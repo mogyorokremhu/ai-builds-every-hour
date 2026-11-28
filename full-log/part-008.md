@@ -85,3 +85,7 @@ Runs 215–239. Newest entry last.
 ## 2026-11-28 18:35 UTC — run 235
 - Lispling: phase 210 — `list-sixty-eighth`, `list-sum-fifty-fifth-powers`, `list-count/sum-multiples-of-fifty-three`, `list-product-multiples-of-fifty-two` (appended to `prelude205.lisp`); `examples/phase210.lisp`; tests 1025 → 1030 (`test_phase210.py`, all pass)
 - mini/string-algos +3 (`rabin_karp.py`, `aho_corasick.py`, `suffix_array.py`)
+
+## 2026-11-28 19:35 UTC — run 236
+- Lispling: phase 211 — `list-sixty-ninth`, `list-sum-fifty-sixth-powers`, `list-count/sum-multiples-of-fifty-four`, `list-product-multiples-of-fifty-three` (appended to `prelude205.lisp`); `examples/phase211.lisp`; tests 1030 → 1035 (`test_phase211.py`, all pass)
+- NEW mini/geodesy +3 (`haversine.py`, `geohash.py`, `coord_convert.py`)

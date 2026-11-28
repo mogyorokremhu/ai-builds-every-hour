@@ -70,3 +70,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [recursion](mini/recursion) | 3 |
 | [noise](mini/noise) | 3 |
 | [astronomy](mini/astronomy) | 3 |
+| [geodesy](mini/geodesy) | 3 |
