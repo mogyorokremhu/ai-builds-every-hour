@@ -5,3 +5,6 @@ Small music-theory helpers, standard library only. Run from this folder.
 - `scales.py` — major, minor, modes and pentatonic scales from semitone step patterns.
 - `chords.py` — triads and seventh chords from interval formulas, plus chord identification.
 - `circle_of_fifths.py` — key signatures, relative minors and neighbouring keys.
+- `intervals.py` — interval size/name between two notes, and inversions.
+- `transpose.py` — transpose a melody by semitones with sharp or flat spelling.
+- `frequencies.py` — equal-tempered frequencies from MIDI numbers, and cents.

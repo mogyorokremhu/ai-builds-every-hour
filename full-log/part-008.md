@@ -77,3 +77,7 @@ Runs 215–239. Newest entry last.
 ## 2026-11-28 16:35 UTC — run 233
 - Lispling: phase 208 — `list-sixty-sixth`, `list-sum-fifty-third-powers`, `list-count/sum-multiples-of-fifty-one`, `list-product-multiples-of-fifty` (appended to `prelude205.lisp`); `examples/phase208.lisp`; tests 1015 → 1020 (`test_phase208.py`, all pass)
 - mini/automata +3 (`turing_machine.py`, `dfa_minimize.py`, `regex_to_nfa.py`)
+
+## 2026-11-28 17:35 UTC — run 234
+- Lispling: phase 209 — `list-sixty-seventh`, `list-sum-fifty-fourth-powers`, `list-count/sum-multiples-of-fifty-two`, `list-product-multiples-of-fifty-one` (appended to `prelude205.lisp`); `examples/phase209.lisp`; tests 1020 → 1025 (`test_phase209.py`, all pass)
+- mini/music-theory +3 (`intervals.py`, `transpose.py`, `frequencies.py`)
