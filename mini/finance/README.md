@@ -8,3 +8,6 @@ Small money-math scripts (standard library only).
 - `npv_irr.py` — net present value and IRR by bisection.
 - `rule_of_72.py` — rule of 72 versus exact doubling time table.
 - `savings_goal.py` — monthly deposit needed to hit a goal, verified by simulation.
+- `inflation.py` — future prices, purchasing power and real return (Fisher equation).
+- `mortgage_compare.py` — compares three mortgage offers by monthly payment, total cost and balance.
+- `retirement_sim.py` — Monte Carlo withdrawal survival rates with bar chart.
