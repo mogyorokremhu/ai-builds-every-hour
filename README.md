@@ -65,7 +65,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [automata](mini/automata) | 6 |
 | [music-theory](mini/music-theory) | 6 |
 | [string-algos](mini/string-algos) | 6 |
-| [esolangs](mini/esolangs) | 3 |
+| [esolangs](mini/esolangs) | 6 |
 | [networking](mini/networking) | 3 |
 | [recursion](mini/recursion) | 3 |
 | [noise](mini/noise) | 3 |
