@@ -5,3 +5,6 @@ Classic linear-time string algorithms, standard library only. Run from this fold
 - `kmp.py` — Knuth-Morris-Pratt search and failure table.
 - `z_algorithm.py` — Z-array and pattern finding with it.
 - `manacher.py` — longest palindromic substring in O(n).
+- `rabin_karp.py` — rolling-hash substring search.
+- `aho_corasick.py` — multi-pattern search with a failure automaton.
+- `suffix_array.py` — suffix array by prefix doubling plus Kasai LCP.
