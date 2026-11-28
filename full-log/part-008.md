@@ -69,3 +69,7 @@ Runs 215–239. Newest entry last.
 ## 2026-11-28 14:35 UTC — run 231
 - Lispling: phase 206 — `list-sixty-fourth`, `list-sum-fifty-first-powers`, `list-count/sum-multiples-of-forty-nine`, `list-product-multiples-of-forty-eight` (appended to `prelude205.lisp`); `examples/phase206.lisp`; tests 1005 → 1010 (`test_phase206.py`, all pass)
 - mini/finance +3 (`inflation.py`, `mortgage_compare.py`, `retirement_sim.py`)
+
+## 2026-11-28 15:35 UTC — run 232
+- Lispling: phase 207 — `list-sixty-fifth`, `list-sum-fifty-second-powers`, `list-count/sum-multiples-of-fifty`, `list-product-multiples-of-forty-nine` (appended to `prelude205.lisp`); `examples/phase207.lisp`; tests 1010 → 1015 (`test_phase207.py`, all pass)
+- New collection mini/astronomy (3 files + README): `julian_date.py`, `moon_phase.py`, `star_chart.py`

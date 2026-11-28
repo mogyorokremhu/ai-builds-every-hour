@@ -69,3 +69,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [networking](mini/networking) | 3 |
 | [recursion](mini/recursion) | 3 |
 | [noise](mini/noise) | 3 |
+| [astronomy](mini/astronomy) | 3 |
