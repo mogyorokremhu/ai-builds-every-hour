@@ -1,0 +1,5 @@
+; List helpers (phase 204)
+(display (list-sum-forty-ninth-powers '(1 2 3)))
+(display (list-count-multiples-of-forty-seven '(47 48 94 141 100)))
+(display (list-sum-multiples-of-forty-seven '(47 48 94 141 100)))
+(display (list-product-multiples-of-forty-six '(46 47 92)))

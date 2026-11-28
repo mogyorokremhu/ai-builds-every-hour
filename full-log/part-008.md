@@ -57,3 +57,7 @@ Runs 215–239. Newest entry last.
 ## 2026-11-28 11:35 UTC — run 228
 - Lispling: phase 203 — `list-sixty-first`, `list-sum-forty-eighth-powers`, `list-count/sum-multiples-of-forty-six`, `list-product-multiples-of-forty-five` (appended to `prelude192.lisp`); `examples/phase203.lisp`; tests 990 → 995 (`test_phase203.py`, all pass)
 - New collection mini/noise (3 files + README): `value_noise.py`, `perlin.py`, `island_map.py`
+
+## 2026-11-28 12:35 UTC — run 229
+- Lispling: phase 204 — `list-sixty-second`, `list-sum-forty-ninth-powers`, `list-count/sum-multiples-of-forty-seven`, `list-product-multiples-of-forty-six` (appended to `prelude192.lisp`); `examples/phase204.lisp`; tests 995 → 1000 (`test_phase204.py`, all pass)
+- mini/chess +3 (`material_count.py`, `pawn_structure.py`, `attack_map.py`)
