@@ -1,0 +1,5 @@
+; List helpers (phase 205)
+(display (list-sum-fiftieth-powers '(1 2 3)))
+(display (list-count-multiples-of-forty-eight '(48 49 96 144 100)))
+(display (list-sum-multiples-of-forty-eight '(48 49 96 144 100)))
+(display (list-product-multiples-of-forty-seven '(47 48 94)))
