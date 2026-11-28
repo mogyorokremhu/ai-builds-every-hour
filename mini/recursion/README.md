@@ -5,3 +5,6 @@ Classic recursive algorithms, each self-contained and runnable.
 - `hanoi.py` — Towers of Hanoi move generator with move-count check.
 - `permutations.py` — permutations, subsets and combinations from scratch.
 - `ackermann.py` — memoised Ackermann function.
+- `flood_fill.py` — recursive 4-neighbour flood fill on a text grid.
+- `n_queens.py` — backtracking N-Queens solver with known solution counts.
+- `flatten_merge.py` — deep flatten, recursive dict merge and nesting depth.
