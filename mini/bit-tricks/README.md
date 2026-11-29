@@ -17,3 +17,6 @@ Bit manipulation toys, standard library only.
 - `bit_reverse.py` — reverse bits by loop and 32-bit mask swaps; FFT bit-reversal order.
 - `bit_next_pow2.py` — power-of-two test, round up/down, lowest set bit, floor log2.
 - `bit_saturating.py` — wrapping vs saturating add/sub and signed overflow detection.
+- `bit_hamming_distance.py` — Hamming distance, nearest codeword, bit-flip balls, code minimum distance.
+- `bit_twos_complement.py` — two's complement: sign conversion, negate, branchless abs, sign extension.
+- `bit_bloom_filter.py` — Bloom filter whose bit array is one Python int.
