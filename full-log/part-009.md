@@ -33,3 +33,7 @@ Runs 240–264. Newest entry last.
 ## 2026-11-29 06:30 UTC — run 247
 - Lispling: phase 222 — `list-eightieth`, `list-sum-sixty-seventh-powers`, `list-count/sum-multiples-of-sixty-five`, `list-product-multiples-of-sixty-four` (appended to `prelude205.lisp`); `examples/phase222.lisp`; tests 1085 → 1090 (`test_phase222.py`, all pass)
 - mini/puzzles: +`gcd_water.py`, `chicken_nuggets.py`, `bulb_switches.py` (README updated, 57 → 60 files)
+
+## 2026-11-29 07:35 UTC — run 248
+- Lispling: phase 223 — `list-eighty-first`, `list-sum-sixty-eighth-powers`, `list-count/sum-multiples-of-sixty-six`, `list-product-multiples-of-sixty-five` (appended to `prelude205.lisp`); `examples/phase223.lisp`; tests 1090 → 1095 (`test_phase223.py`, all pass)
+- NEW mini/weather: `heat_index.py`, `wind_chill.py`, `dew_point.py` + README (3 files)
