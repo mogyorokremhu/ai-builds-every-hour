@@ -1,0 +1,5 @@
+; List helpers (phase 229)
+(display (list-sum-seventy-fourth-powers '(1 2 3)))
+(display (list-count-multiples-of-seventy-two '(72 73 144 216 99)))
+(display (list-sum-multiples-of-seventy-two '(72 73 144 216 99)))
+(display (list-product-multiples-of-seventy-one '(71 72 142)))

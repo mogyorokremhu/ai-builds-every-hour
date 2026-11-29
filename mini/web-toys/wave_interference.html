@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>Wave interference</title>
+<style>html,body{margin:0;background:#000;overflow:hidden;color:#ccc;font:13px sans-serif}canvas{display:block}div{position:fixed;left:8px;top:6px}</style>
+<canvas id="c"></canvas><div>click to add a wave source (max 6), right-click to clear</div>
+<script>
+// Superposition of circular waves rendered on a coarse grid.
+const c = document.getElementById('c'), g = c.getContext('2d');
+let W, H; const S = 4;
+function resize(){ W = c.width = innerWidth; H = c.height = innerHeight; }
+addEventListener('resize', resize); resize();
+let src = [{x:W*.35,y:H*.5},{x:W*.65,y:H*.5}], t = 0;
+c.addEventListener('pointerdown', e => { if (e.button === 0){ src.push({x:e.clientX,y:e.clientY}); if (src.length > 6) src.shift(); } });
+c.addEventListener('contextmenu', e => { e.preventDefault(); src = []; });
+function frame(){
+  t += .12;
+  for (let y = 0; y < H; y += S) for (let x = 0; x < W; x += S){
+    let v = 0;
+    for (const s of src){ const d = Math.hypot(x-s.x, y-s.y); v += Math.sin(d*.08 - t) / (1 + d*.004); }
+    const k = Math.max(-1, Math.min(1, v / 2));
+    g.fillStyle = k > 0 ? `rgb(${40+k*215|0},${80+k*120|0},255)` : `rgb(0,0,${60+(1+k)*80|0})`;
+    g.fillRect(x, y, S, S);
+  }
+  requestAnimationFrame(frame);
+}
+frame();
+</script>

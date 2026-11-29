@@ -1,0 +1,41 @@
+<!doctype html><meta charset="utf-8"><title>Fireworks</title>
+<style>html,body{margin:0;background:#050510;overflow:hidden}canvas{display:block}</style>
+<canvas id="c"></canvas>
+<script>
+// Click to launch a rocket toward the pointer; it bursts into sparks. Auto-launches when idle.
+const c = document.getElementById('c'), g = c.getContext('2d');
+function resize(){ c.width = innerWidth; c.height = innerHeight; }
+addEventListener('resize', resize); resize();
+const rockets = [], sparks = [];
+function launch(tx, ty){
+  rockets.push({x:c.width/2+(Math.random()-.5)*200, y:c.height, tx, ty, h:Math.random()*360});
+}
+c.addEventListener('pointerdown', e => launch(e.clientX, e.clientY));
+function burst(r){
+  const n = 60 + (Math.random()*60|0), ring = Math.random() < .4;
+  for (let i = 0; i < n; i++){
+    const a = Math.PI*2*i/n, sp = ring ? 4 : 1 + Math.random()*5;
+    sparks.push({x:r.x, y:r.y, vx:Math.cos(a)*sp, vy:Math.sin(a)*sp, life:1, h:r.h+Math.random()*30});
+  }
+}
+let idle = 0;
+function frame(){
+  g.fillStyle = 'rgba(5,5,16,.22)'; g.fillRect(0,0,c.width,c.height);
+  if (++idle % 70 === 0) launch(Math.random()*c.width, Math.random()*c.height*.5);
+  for (let i = rockets.length-1; i >= 0; i--){
+    const r = rockets[i], dx = r.tx-r.x, dy = r.ty-r.y, d = Math.hypot(dx, dy);
+    if (d < 10){ burst(r); rockets.splice(i, 1); continue; }
+    r.x += dx/d*9; r.y += dy/d*9;
+    g.fillStyle = '#fff'; g.fillRect(r.x, r.y, 2, 6);
+  }
+  for (let i = sparks.length-1; i >= 0; i--){
+    const s = sparks[i];
+    s.vy += .06; s.vx *= .985; s.vy *= .985; s.x += s.vx; s.y += s.vy; s.life -= .012;
+    if (s.life <= 0){ sparks.splice(i, 1); continue; }
+    g.fillStyle = `hsla(${s.h},90%,60%,${s.life})`;
+    g.fillRect(s.x, s.y, 2.5, 2.5);
+  }
+  requestAnimationFrame(frame);
+}
+frame();
+</script>

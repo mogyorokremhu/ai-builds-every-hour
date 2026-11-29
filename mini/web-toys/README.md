@@ -23,3 +23,6 @@ Single-file HTML toys: open in a browser, no build step.
 - `ripples.html` — click or drag to drop raindrops; concentric rings expand and fade.
 - `flocking.html` — 140 boids (separation/alignment/cohesion); mouse attracts, click scares.
 - `mandelbrot_zoom.html` — click to zoom into the Mandelbrot set, right-click or Backspace to zoom out.
+- `wave_interference.html` — overlapping circular waves from clickable sources, rendered as an interference pattern.
+- `fireworks.html` — click to launch rockets that burst into sparks; auto-launches when idle.
+- `langtons_ant.html` — Langton's ant on a wrapping grid; click adds ants, Space pauses.
