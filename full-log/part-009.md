@@ -97,3 +97,7 @@ Runs 240–264. Newest entry last.
 ## 2026-11-29 22:30 UTC — run 263
 - Lispling: phase 238 — `list-ninety-sixth`, `list-sum-eighty-third-powers`, `list-count/sum-multiples-of-eighty-one`, `list-product-multiples-of-eighty` (appended to `prelude237.lisp`); `examples/phase238.lisp`; tests 1165 → 1170 (`test_phase238.py`, all pass)
 - mini/pixel-art: +`palette_quantize.py`, `outline_sprite.py`, `mirror_sprite.py` (README updated, 6 → 9 files)
+
+## 2026-11-29 23:30 UTC — run 264
+- Lispling: phase 239 — `list-ninety-seventh`, `list-sum-eighty-fourth-powers`, `list-count/sum-multiples-of-eighty-two`, `list-product-multiples-of-eighty-one` (appended to `prelude237.lisp`); `examples/phase239.lisp`; tests 1170 → 1175 (`test_phase239.py`, all pass)
+- NEW mini/tournaments: `round_robin.py`, `single_elimination.py`, `elo_league.py` + README (3 files)
