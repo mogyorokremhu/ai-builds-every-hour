@@ -14,3 +14,6 @@ Classic sorting algorithms, each self-contained with a self-checking demo.
 - `gnome_sort.py` — gnome sort (walk forward, step back on inversion).
 - `comb_sort.py` — comb sort with a shrinking gap of 1.3.
 - `pancake_sort.py` — sorts using only prefix flips and returns the flip list.
+- `bitonic_sort.py` — bitonic sorting network (padded to a power of two).
+- `strand_sort.py` — pulls ascending strands from the input and merges them.
+- `odd_even_sort.py` — odd-even transposition sort that reports rounds used.

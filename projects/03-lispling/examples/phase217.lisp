@@ -1,0 +1,5 @@
+; List helpers (phase 217)
+(display (list-sum-sixty-second-powers '(1 2 3)))
+(display (list-count-multiples-of-sixty '(60 61 120 180 99)))
+(display (list-sum-multiples-of-sixty '(60 61 120 180 99)))
+(display (list-product-multiples-of-fifty-nine '(59 60 118)))
