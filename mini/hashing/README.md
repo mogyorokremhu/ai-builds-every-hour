@@ -8,3 +8,6 @@ Small hash-based algorithms, each self-contained (run from this folder, e.g. `py
 - `adler32.py` — Adler-32 checksum verified against zlib.
 - `crc32.py` — table-driven CRC-32 (IEEE) verified against zlib.
 - `minhash.py` — MinHash signatures estimating Jaccard similarity.
+- `djb2.py` — DJB2 and SDBM string hashes with bucket-distribution check.
+- `murmur3.py` — MurmurHash3 x86 32-bit with published test vectors.
+- `hash_table.py` — open-addressing hash table with tombstones and resizing.
