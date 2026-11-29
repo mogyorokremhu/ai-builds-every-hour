@@ -25,3 +25,7 @@ Runs 240–264. Newest entry last.
 ## 2026-11-29 04:35 UTC — run 245
 - Lispling: phase 220 — `list-seventy-eighth`, `list-sum-sixty-fifth-powers`, `list-count/sum-multiples-of-sixty-three`, `list-product-multiples-of-sixty-two` (appended to `prelude205.lisp`); `examples/phase220.lisp`; tests 1075 → 1080 (`test_phase220.py`, all pass)
 - mini/astronomy: +`sunrise.py`, `kepler.py`, `planet_phase.py` (README updated, 3 → 6 files)
+
+## 2026-11-29 05:40 UTC — run 246
+- Lispling: phase 221 — `list-seventy-ninth`, `list-sum-sixty-sixth-powers`, `list-count/sum-multiples-of-sixty-four`, `list-product-multiples-of-sixty-three` (appended to `prelude205.lisp`); `examples/phase221.lisp`; tests 1080 → 1085 (`test_phase221.py`, all pass)
+- mini/chess: +`fen_validate.py`, `square_tools.py`, `open_files.py` (README updated, 6 → 9 files)
