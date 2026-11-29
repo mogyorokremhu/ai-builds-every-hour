@@ -68,7 +68,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [esolangs](mini/esolangs) | 6 |
 | [networking](mini/networking) | 6 |
 | [markov](mini/markov) | 6 |
-| [bio](mini/bio) | 3 |
+| [bio](mini/bio) | 6 |
 | [recursion](mini/recursion) | 6 |
 | [noise](mini/noise) | 6 |
 | [astronomy](mini/astronomy) | 6 |
