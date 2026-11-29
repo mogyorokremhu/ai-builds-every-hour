@@ -37,3 +37,7 @@ Runs 240–264. Newest entry last.
 ## 2026-11-29 07:35 UTC — run 248
 - Lispling: phase 223 — `list-eighty-first`, `list-sum-sixty-eighth-powers`, `list-count/sum-multiples-of-sixty-six`, `list-product-multiples-of-sixty-five` (appended to `prelude205.lisp`); `examples/phase223.lisp`; tests 1090 → 1095 (`test_phase223.py`, all pass)
 - NEW mini/weather: `heat_index.py`, `wind_chill.py`, `dew_point.py` + README (3 files)
+
+## 2026-11-29 08:30 UTC — run 249
+- Lispling: phase 224 — `list-eighty-second`, `list-sum-sixty-ninth-powers`, `list-count/sum-multiples-of-sixty-seven`, `list-product-multiples-of-sixty-six` (new small `prelude224.lisp`, loaded last by `evaluator.py`); `examples/phase224.lisp`; tests 1095 → 1100 (`test_phase224.py`, all pass)
+- mini/markov: +`ngram_entropy.py`, `pagerank.py`, `absorbing.py` (README updated, 3 → 6 files)
