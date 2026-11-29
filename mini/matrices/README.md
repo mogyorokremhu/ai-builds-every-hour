@@ -11,3 +11,6 @@ Exact matrix algorithms, each self-contained with a built-in check.
 - `trace_norms.py` — trace, Frobenius, 1- and infinity-norms.
 - `spiral_matrix.py` — builds an n x n spiral and reads matrices in spiral order.
 - `gauss_jordan_solve.py` — exact linear system solver with fractions.
+- `adjugate_cofactor.py` — cofactor matrix, adjugate and adjugate-based inverse.
+- `cramer.py` — Cramer's rule linear system solver with fractions.
+- `kronecker.py` — Kronecker product, Hadamard product and vec operator.
