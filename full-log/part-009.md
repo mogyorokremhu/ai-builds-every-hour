@@ -49,3 +49,7 @@ Runs 240–264. Newest entry last.
 ## 2026-11-29 10:30 UTC — run 251
 - Lispling: phase 226 — `list-eighty-fourth`, `list-sum-seventy-first-powers`, `list-count/sum-multiples-of-sixty-nine`, `list-product-multiples-of-sixty-eight` (appended to `prelude224.lisp`); `examples/phase226.lisp`; tests 1105 → 1110 (`test_phase226.py`, all pass)
 - mini/bio: +`hamming_distance.py`, `melting_temp.py`, `kmer_count.py` (README updated, 3 → 6 files)
+
+## 2026-11-29 11:30 UTC — run 252
+- Lispling: phase 227 — `list-eighty-fifth`, `list-sum-seventy-second-powers`, `list-count/sum-multiples-of-seventy`, `list-product-multiples-of-sixty-nine` (appended to `prelude224.lisp`); `examples/phase227.lisp`; tests 1110 → 1115 (`test_phase227.py`, all pass)
+- NEW mini/unit-conversion: `temperature.py`, `length.py`, `cooking.py` + README (3 files)
