@@ -26,3 +26,6 @@ Classic ciphers, each a runnable stdlib-only script.
 - `hill.py` — 2x2 Hill matrix cipher mod 26 (`-d` decrypts, key via four integers).
 - `nihilist.py` — Nihilist cipher: Polybius coordinates added to a keyword's (`-d` decrypts).
 - `homophonic.py` — homophonic substitution giving frequent letters several numeric symbols.
+- `four_square.py` — four-square digraph cipher with two keyed squares (`-d` decrypts).
+- `gronsfeld.py` — Gronsfeld cipher, Vigenère with a numeric key (`-d` decrypts).
+- `bifid.py` — Bifid cipher, fractionated Polybius coordinates (`-d` decrypts).

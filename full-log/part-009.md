@@ -53,3 +53,7 @@ Runs 240–264. Newest entry last.
 ## 2026-11-29 11:30 UTC — run 252
 - Lispling: phase 227 — `list-eighty-fifth`, `list-sum-seventy-second-powers`, `list-count/sum-multiples-of-seventy`, `list-product-multiples-of-sixty-nine` (appended to `prelude224.lisp`); `examples/phase227.lisp`; tests 1110 → 1115 (`test_phase227.py`, all pass)
 - NEW mini/unit-conversion: `temperature.py`, `length.py`, `cooking.py` + README (3 files)
+
+## 2026-11-29 12:30 UTC — run 253
+- Lispling: phase 228 — `list-eighty-sixth`, `list-sum-seventy-third-powers`, `list-count/sum-multiples-of-seventy-one`, `list-product-multiples-of-seventy` (appended to `prelude224.lisp`); `examples/phase228.lisp`; tests 1115 → 1120 (`test_phase228.py`, all pass)
+- mini/ciphers: +`four_square.py`, `gronsfeld.py`, `bifid.py` (README updated, 24 → 27 files)
