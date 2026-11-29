@@ -1,0 +1,5 @@
+; List helpers (phase 216)
+(display (list-sum-sixty-first-powers '(1 2 3)))
+(display (list-count-multiples-of-fifty-nine '(59 60 118 177 99)))
+(display (list-sum-multiples-of-fifty-nine '(59 60 118 177 99)))
+(display (list-product-multiples-of-fifty-eight '(58 59 116)))

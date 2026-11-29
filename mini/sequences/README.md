@@ -8,3 +8,6 @@ Famous integer sequences, each self-contained with built-in asserts.
 - `thue_morse.py` — Thue-Morse terms by popcount parity and substitution, cube-free check.
 - `zeckendorf.py` — unique non-consecutive Fibonacci decompositions of integers.
 - `pascal_mod.py` — Pascal's triangle mod m, Lucas' theorem check, Sierpinski rendering.
+- `catalan.py` — Catalan numbers by recurrence, binomial formula and Dyck-path counting.
+- `stern.py` — Stern's diatomic sequence and the Calkin-Wilf enumeration of rationals.
+- `kolakoski.py` — self-describing run-length sequence over {1,2}.
