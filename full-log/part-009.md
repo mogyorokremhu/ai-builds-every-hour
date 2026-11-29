@@ -45,3 +45,7 @@ Runs 240–264. Newest entry last.
 ## 2026-11-29 09:30 UTC — run 250
 - Lispling: phase 225 — `list-eighty-third`, `list-sum-seventieth-powers`, `list-count/sum-multiples-of-sixty-eight`, `list-product-multiples-of-sixty-seven` (appended to `prelude224.lisp`); `examples/phase225.lisp`; tests 1100 → 1105 (`test_phase225.py`, all pass)
 - mini/noise: +`simplex_1d.py`, `worley.py`, `histogram.py` (README updated, 3 → 6 files)
+
+## 2026-11-29 10:30 UTC — run 251
+- Lispling: phase 226 — `list-eighty-fourth`, `list-sum-seventy-first-powers`, `list-count/sum-multiples-of-sixty-nine`, `list-product-multiples-of-sixty-eight` (appended to `prelude224.lisp`); `examples/phase226.lisp`; tests 1105 → 1110 (`test_phase226.py`, all pass)
+- mini/bio: +`hamming_distance.py`, `melting_temp.py`, `kmer_count.py` (README updated, 3 → 6 files)
