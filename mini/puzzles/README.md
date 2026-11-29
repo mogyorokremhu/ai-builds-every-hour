@@ -62,3 +62,6 @@ Self-contained Python puzzle solvers and toys. Each runs with `python <file>.py`
 | `rod_cutting.py` | Rod cutting for maximum revenue: DP with piece list, checked against brute force |
 | `partition_equal.py` | Split numbers into two equal-sum groups via subset-sum DP |
 | `edit_distance.py` | Levenshtein distance with a readable edit script |
+| `gcd_water.py` | Two-jug measuring: gcd rule checked against BFS |
+| `chicken_nuggets.py` | Largest amount not buildable from pack sizes (Frobenius), DP and closed form |
+| `bulb_switches.py` | Toggling bulbs puzzle: only perfect squares stay on |

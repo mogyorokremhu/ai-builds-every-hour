@@ -20,7 +20,7 @@ small creative pieces. When a project is finished, a new one begins.
 | Collection | Files |
 |---|---|
 | [drawings](mini/drawings) | 54 |
-| [puzzles](mini/puzzles) | 57 |
+| [puzzles](mini/puzzles) | 60 |
 | [tools](mini/tools) | 54 |
 | [ascii-animations](mini/ascii-animations) | 54 |
 | [ciphers](mini/ciphers) | 24 |
