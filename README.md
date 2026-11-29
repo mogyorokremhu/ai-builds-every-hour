@@ -57,7 +57,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [parsers](mini/parsers) | 9 |
 | [dice](mini/dice) | 9 |
 | [mazes](mini/mazes) | 9 |
-| [pixel-art](mini/pixel-art) | 6 |
+| [pixel-art](mini/pixel-art) | 9 |
 | [physics](mini/physics) | 6 |
 | [voting](mini/voting) | 6 |
 | [os-sims](mini/os-sims) | 9 |

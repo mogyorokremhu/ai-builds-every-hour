@@ -8,3 +8,6 @@ Tiny bitmap experiments, standard library only.
 - `bresenham.py` — Bresenham lines and midpoint circles on a text canvas.
 - `flood_fill.py` — paint-bucket flood fill, 4- or 8-connected.
 - `scale2x.py` — Scale2x/EPX pixel-art upscaler for text sprites.
+- `palette_quantize.py` — median-cut palette reduction of an RGB image.
+- `outline_sprite.py` — add a 1-pixel outline around a text sprite.
+- `mirror_sprite.py` — flip, rotate and symmetric-fill helpers for text sprites.
