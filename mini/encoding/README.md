@@ -11,3 +11,6 @@ Byte/text encodings implemented by hand, each with a self-check.
 - `base85_codec.py` — Ascii85 (base85) encoder/decoder checked against the stdlib.
 - `uuencode.py` — classic uuencode/uudecode with 45-byte lines.
 - `varint_leb128.py` — LEB128 (unsigned/signed) varints and ZigZag.
+- `base58_codec.py` — Base58 (Bitcoin alphabet) with leading-zero handling.
+- `bech32_lite.py` — Bech32 (BIP-173) checksum encode/decode.
+- `quoted_printable.py` — quoted-printable encoder/decoder checked against `quopri`.

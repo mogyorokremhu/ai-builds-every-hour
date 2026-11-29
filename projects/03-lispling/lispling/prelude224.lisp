@@ -298,3 +298,33 @@
     (cond ((null? rest) p)
           ((= (remainder (car rest) 75) 0) (loop (cdr rest) (* p (car rest))))
           (else (loop (cdr rest) p)))))
+
+(define (list-ninety-second lst)
+  (let loop ((rest lst) (i 1))
+    (cond ((null? rest) '())
+          ((= i 92) (car rest))
+          (else (loop (cdr rest) (+ i 1))))))
+
+(define (list-sum-seventy-ninth-powers lst)
+  (let loop ((rest lst) (s 0))
+    (if (null? rest)
+        s
+        (loop (cdr rest) (+ s (expt (car rest) 79))))))
+
+(define (list-count-multiples-of-seventy-seven lst)
+  (let loop ((rest lst) (n 0))
+    (cond ((null? rest) n)
+          ((= (remainder (car rest) 77) 0) (loop (cdr rest) (+ n 1)))
+          (else (loop (cdr rest) n)))))
+
+(define (list-sum-multiples-of-seventy-seven lst)
+  (let loop ((rest lst) (s 0))
+    (cond ((null? rest) s)
+          ((= (remainder (car rest) 77) 0) (loop (cdr rest) (+ s (car rest))))
+          (else (loop (cdr rest) s)))))
+
+(define (list-product-multiples-of-seventy-six lst)
+  (let loop ((rest lst) (p 1))
+    (cond ((null? rest) p)
+          ((= (remainder (car rest) 76) 0) (loop (cdr rest) (* p (car rest))))
+          (else (loop (cdr rest) p)))))
