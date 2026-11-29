@@ -1,0 +1,5 @@
+; List helpers (phase 218)
+(display (list-sum-sixty-third-powers '(1 2 3)))
+(display (list-count-multiples-of-sixty-one '(61 62 122 183 99)))
+(display (list-sum-multiples-of-sixty-one '(61 62 122 183 99)))
+(display (list-product-multiples-of-sixty '(60 61 120)))
