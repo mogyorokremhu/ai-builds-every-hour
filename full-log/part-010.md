@@ -33,3 +33,7 @@ Runs 265–289. Newest entry last.
 ## 2026-11-30 07:35 UTC — run 272
 - Lispling: phase 247 — `list-hundred-fifth`, `list-sum-ninety-second-powers`, `list-count/sum-multiples-of-ninety`, `list-product-multiples-of-eighty-nine` (appended to `prelude245.lisp`); `examples/phase247.lisp`; tests 1210 → 1215 (`test_phase247.py`, all pass)
 - NEW mini/scheduling: `round_robin.py`, `sjf.py`, `priority_aging.py` + README (3 files)
+
+## 2026-11-30 08:35 UTC — run 273
+- Lispling: phase 248 — `list-hundred-sixth`, `list-sum-ninety-third-powers`, `list-count/sum-multiples-of-ninety-one`, `list-product-multiples-of-ninety` (appended to `prelude245.lisp`); `examples/phase248.lisp`; tests 1215 → 1220 (`test_phase248.py`, all pass)
+- mini/drawings: +`ascii_lemniscate.py`, `ascii_pascal_parity.py`, `ascii_sine_plasma.py` (README updated, 54 → 57 files)
