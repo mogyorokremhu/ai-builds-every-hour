@@ -1,0 +1,5 @@
+; List helpers (phase 263)
+(display (list-sum-hundred-eighth-powers '(1 2 3)))
+(display (list-count-multiples-of-hundred-six '(106 107 212 318 100)))
+(display (list-sum-multiples-of-hundred-six '(106 107 212 318 100)))
+(display (list-product-multiples-of-hundred-five '(105 106 210)))
