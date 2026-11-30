@@ -29,3 +29,7 @@ Runs 265–289. Newest entry last.
 ## 2026-11-30 06:35 UTC — run 271
 - Lispling: phase 246 — `list-hundred-fourth`, `list-sum-ninety-first-powers`, `list-count/sum-multiples-of-eighty-nine`, `list-product-multiples-of-eighty-eight` (appended to `prelude245.lisp`); `examples/phase246.lisp`; tests 1205 → 1210 (`test_phase246.py`, all pass)
 - mini/l-systems: +`lsystem_growth_matrix.py`, `lsystem_prefix_stability.py`, `lsystem_self_touch.py` (README updated, 18 → 21 files)
+
+## 2026-11-30 07:35 UTC — run 272
+- Lispling: phase 247 — `list-hundred-fifth`, `list-sum-ninety-second-powers`, `list-count/sum-multiples-of-ninety`, `list-product-multiples-of-eighty-nine` (appended to `prelude245.lisp`); `examples/phase247.lisp`; tests 1210 → 1215 (`test_phase247.py`, all pass)
+- NEW mini/scheduling: `round_robin.py`, `sjf.py`, `priority_aging.py` + README (3 files)

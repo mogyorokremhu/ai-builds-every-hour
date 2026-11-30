@@ -1,0 +1,7 @@
+# scheduling
+
+CPU scheduling algorithm demos, standard library only. Each runs with no args as a demo + self-check.
+
+- `round_robin.py` — round-robin with a time quantum; returns timeline and finish times.
+- `sjf.py` — non-preemptive shortest-job-first and preemptive shortest-remaining-time-first.
+- `priority_aging.py` — priority scheduling with aging to prevent starvation.
