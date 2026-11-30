@@ -57,3 +57,7 @@ Runs 265–289. Newest entry last.
 ## 2026-11-30 13:35 UTC — run 278
 - Lispling: phase 253 — `list-hundred-eleventh`, `list-sum-ninety-eighth-powers`, `list-count/sum-multiples-of-ninety-six`, `list-product-multiples-of-ninety-five` (appended to `prelude245.lisp`); `examples/phase253.lisp`; tests 1240 → 1245 (`test_phase253.py`, all pass)
 - mini/physics: +`projectile_drag.py`, `kepler_solver.py`, `wave_interference.py` (README updated, 6 → 9 files)
+
+## 2026-11-30 14:35 UTC — run 279
+- Lispling: phase 254 — `list-hundred-twelfth`, `list-sum-ninety-ninth-powers`, `list-count/sum-multiples-of-ninety-seven`, `list-product-multiples-of-ninety-six` (appended to `prelude245.lisp`); `examples/phase254.lisp`; tests 1245 → 1250 (`test_phase254.py`, all pass)
+- mini/voting: +`borda.py`, `coombs.py`, `manipulation.py` (README updated, 6 → 9 files)
