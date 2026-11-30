@@ -8,3 +8,6 @@ Tiny physics simulations (standard library only).
 - `spring.py` — damped spring-mass oscillator with an ASCII displacement plot.
 - `collision.py` — 1-D collisions with a restitution coefficient; momentum/energy check.
 - `doppler.py` — Doppler shift of a moving sound source or observer.
+- `projectile_drag.py` — RK4 projectile with quadratic air drag vs. vacuum.
+- `kepler_solver.py` — Newton solver for Kepler's equation; prints orbit positions.
+- `wave_interference.py` — ASCII two-source wave interference pattern.
