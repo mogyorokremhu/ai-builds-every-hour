@@ -65,3 +65,7 @@ Runs 265–289. Newest entry last.
 ## 2026-11-30 15:35 UTC — run 280
 - Lispling: phase 255 — `list-hundred-thirteenth`, `list-sum-hundredth-powers`, `list-count/sum-multiples-of-ninety-eight`, `list-product-multiples-of-ninety-seven` (appended to `prelude245.lisp`); `examples/phase255.lisp`; tests 1250 → 1255 (`test_phase255.py`, all pass)
 - NEW mini/cards: `poker_eval.py`, `shuffle_analysis.py`, `blackjack_basic.py` + README (3 files)
+
+## 2026-11-30 16:35 UTC — run 281
+- Lispling: phase 256 — `list-hundred-fourteenth`, `list-sum-hundred-first-powers`, `list-count/sum-multiples-of-ninety-nine`, `list-product-multiples-of-ninety-eight` (NEW small `prelude256.lisp`, registered in `evaluator.py`); `examples/phase256.lisp`; tests 1255 → 1260 (`test_phase256.py`, all pass)
+- mini/text-analysis: +`bigram_collocations.py`, `lexical_overlap.py`, `heaps_law.py` (README updated, 12 → 15 files)
