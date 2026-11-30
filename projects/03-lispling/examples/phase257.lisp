@@ -1,0 +1,5 @@
+; List helpers (phase 257)
+(display (list-sum-hundred-second-powers '(1 2 3)))
+(display (list-count-multiples-of-hundred '(100 101 200 300 99)))
+(display (list-sum-multiples-of-hundred '(100 101 200 300 99)))
+(display (list-product-multiples-of-ninety-nine '(99 100 198)))

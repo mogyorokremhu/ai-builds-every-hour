@@ -22,3 +22,6 @@ Classic data structures from scratch, standard library only. Each file runs a sm
 - `splay_tree.py` — top-down splay tree; recently accessed keys rise to the root.
 - `count_min_sketch.py` — approximate frequency counts in fixed memory (never underestimates).
 - `order_statistic_tree.py` — k-th smallest and rank queries via binary descent on a Fenwick tree.
+- `xor_trie.py` — binary trie for maximum-XOR-pair and best-XOR-partner queries.
+- `rope.py` — rope with O(log n) index, split, insert and delete over big strings.
+- `cuckoo_hash.py` — cuckoo hash set with two tables and automatic rehash on eviction cycles.

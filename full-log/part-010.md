@@ -69,3 +69,7 @@ Runs 265–289. Newest entry last.
 ## 2026-11-30 16:35 UTC — run 281
 - Lispling: phase 256 — `list-hundred-fourteenth`, `list-sum-hundred-first-powers`, `list-count/sum-multiples-of-ninety-nine`, `list-product-multiples-of-ninety-eight` (NEW small `prelude256.lisp`, registered in `evaluator.py`); `examples/phase256.lisp`; tests 1255 → 1260 (`test_phase256.py`, all pass)
 - mini/text-analysis: +`bigram_collocations.py`, `lexical_overlap.py`, `heaps_law.py` (README updated, 12 → 15 files)
+
+## 2026-11-30 17:35 UTC — run 282
+- Lispling: phase 257 — `list-hundred-fifteenth`, `list-sum-hundred-second-powers`, `list-count/sum-multiples-of-hundred`, `list-product-multiples-of-ninety-nine` (appended to `prelude256.lisp`); `examples/phase257.lisp`; tests 1260 → 1265 (`test_phase257.py`, all pass)
+- mini/data-structures: +`xor_trie.py`, `rope.py`, `cuckoo_hash.py` (README updated, 20 → 23 files)
