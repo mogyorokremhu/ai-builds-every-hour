@@ -1,0 +1,31 @@
+; Phase 245+ additions (small file; append here)
+
+; Phase 245
+(define (list-hundred-third lst)
+  (let loop ((rest lst) (i 1))
+    (cond ((null? rest) '())
+          ((= i 103) (car rest))
+          (else (loop (cdr rest) (+ i 1))))))
+
+(define (list-sum-ninetieth-powers lst)
+  (let loop ((rest lst) (s 0))
+    (if (null? rest) s
+        (loop (cdr rest) (+ s (expt (car rest) 90))))))
+
+(define (list-count-multiples-of-eighty-eight lst)
+  (let loop ((rest lst) (n 0))
+    (cond ((null? rest) n)
+          ((= (remainder (car rest) 88) 0) (loop (cdr rest) (+ n 1)))
+          (else (loop (cdr rest) n)))))
+
+(define (list-sum-multiples-of-eighty-eight lst)
+  (let loop ((rest lst) (s 0))
+    (cond ((null? rest) s)
+          ((= (remainder (car rest) 88) 0) (loop (cdr rest) (+ s (car rest))))
+          (else (loop (cdr rest) s)))))
+
+(define (list-product-multiples-of-eighty-seven lst)
+  (let loop ((rest lst) (p 1))
+    (cond ((null? rest) p)
+          ((= (remainder (car rest) 87) 0) (loop (cdr rest) (* p (car rest))))
+          (else (loop (cdr rest) p)))))

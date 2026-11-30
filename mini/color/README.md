@@ -11,3 +11,6 @@ Colour maths and palettes, each file self-contained.
 - `cmyk.py` — RGB ↔ CMYK conversion.
 - `color_blind.py` — simulate protanopia/deuteranopia/tritanopia on a colour.
 - `color_wheel_ascii.py` — truecolor hue/saturation wheel in the terminal.
+- `delta_e.py` — CIE76 Delta E colour difference via CIELAB, with a plain-language verdict.
+- `kelvin_to_rgb.py` — blackbody colour temperature (Kelvin) to RGB swatches.
+- `lightness_ramp.py` — one-hue lightness ramp of N steps as hex plus terminal swatches.
