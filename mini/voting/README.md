@@ -8,3 +8,6 @@ Voting-system demos on random ranked ballots, standard library only. Run from th
 - `plurality.py` — first-past-the-post with majority check and top-two runoff.
 - `approval.py` — approval voting where each voter approves their top k.
 - `score_voting.py` — range voting with ranks mapped linearly to 0–10 scores.
+- `borda.py` — Borda count points vs plurality first places.
+- `coombs.py` — Coombs' method (eliminate the most-last-ranked candidate).
+- `manipulation.py` — searches for single voters who can profit from lying under plurality.
