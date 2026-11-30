@@ -26,3 +26,6 @@ Tiny text-mode automata, each self-contained.
 - `coral.py` — Coral (B3/S45678): survive-heavy rule where a small seed dies back.
 - `rule90_sierpinski.py` — Rule 90 Sierpinski triangle, verified against Pascal mod 2.
 - `epidemic.py` — SIR epidemic CA (S/I/R) with per-generation counts.
+- `rule150_xor.py` — Rule 150 (XOR) fractal with a linearity/superposition check.
+- `gnarl.py` — Gnarl (B1/S1): sparse set-based simulation growing from two cells.
+- `vote.py` — Vote (B5678/S45678) majority rule smoothing random noise.
