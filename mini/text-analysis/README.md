@@ -14,3 +14,6 @@ Tiny text-statistics scripts, each self-contained with a built-in check.
 - `char_entropy.py` — Shannon entropy of characters and words.
 - `zipf.py` — least-squares fit of Zipf's law slope.
 - `keyword_rake.py` — RAKE-style keyword phrase extraction.
+- `bigram_collocations.py` — word collocations ranked by pointwise mutual information.
+- `lexical_overlap.py` — Jaccard, Dice and cosine similarity of two texts' vocabularies.
+- `heaps_law.py` — vocabulary growth curve with a log-log Heaps' law fit.
