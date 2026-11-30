@@ -8,3 +8,6 @@ Small astronomy calculations in pure Python (standard library only).
 - `sunrise.py` — approximate sunrise/sunset times (UTC) from date, latitude and longitude.
 - `kepler.py` — Newton solver for Kepler's equation and orbit positions.
 - `planet_phase.py` — synodic periods between planets.
+- `easter.py` — date of Easter for any Gregorian year.
+- `day_length.py` — hours of daylight from latitude and day of year.
+- `orbital_period.py` — Kepler's third law periods and circular speeds.
