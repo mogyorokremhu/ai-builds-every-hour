@@ -49,3 +49,7 @@ Runs 265–289. Newest entry last.
 ## 2026-11-30 11:35 UTC — run 276
 - Lispling: phase 251 — `list-hundred-ninth`, `list-sum-ninety-sixth-powers`, `list-count/sum-multiples-of-ninety-four`, `list-product-multiples-of-ninety-three` (appended to `prelude245.lisp`); `examples/phase251.lisp`; tests 1230 → 1235 (`test_phase251.py`, all pass)
 - NEW mini/regex: `thompson_nfa.py`, `regex_to_dfa.py`, `glob_match.py` + README (3 files)
+
+## 2026-11-30 12:35 UTC — run 277
+- Lispling: phase 252 — `list-hundred-tenth`, `list-sum-ninety-seventh-powers`, `list-count/sum-multiples-of-ninety-five`, `list-product-multiples-of-ninety-four` (appended to `prelude245.lisp`); `examples/phase252.lisp`; tests 1235 → 1240 (`test_phase252.py`, all pass)
+- mini/ascii-animations: +`langton_ant.py`, `sine_scroller.py`, `vortex.py` (README updated, 54 → 57 files)

@@ -60,6 +60,9 @@ or for a fixed number of frames with `--frames N`. Most accept `--fps`, `--width
 | [tide.py](tide.py) | Waves rolling in and out over foam and wet sand |
 | [mandala.py](mandala.py) | Breathing N-fold radial mandala (`--folds`) |
 | [comet.py](comet.py) | Comet on an elliptical orbit with a tail pointing away from the sun |
+| [langton_ant.py](langton_ant.py) | Langton's ant: turn on colour, flip, step; chaos then a diagonal highway (`--steps`) |
+| [sine_scroller.py](sine_scroller.py) | Demoscene sine scroller with a 5x5 block font (`--text`) |
+| [vortex.py](vortex.py) | Particles spiral faster toward a central sink, then respawn at the rim (`--count`) |
 
 ```bash
 python fire.py
