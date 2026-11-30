@@ -45,3 +45,7 @@ Runs 265–289. Newest entry last.
 ## 2026-11-30 10:35 UTC — run 275
 - Lispling: phase 250 — `list-hundred-eighth`, `list-sum-ninety-fifth-powers`, `list-count/sum-multiples-of-ninety-three`, `list-product-multiples-of-ninety-two` (appended to `prelude245.lisp`); `examples/phase250.lisp`; tests 1225 → 1230 (`test_phase250.py`, all pass)
 - mini/puzzles: +`happy_prime.py`, `sieve_gaps.py`, `russian_peasant.py` (README updated, 60 → 63 files)
+
+## 2026-11-30 11:35 UTC — run 276
+- Lispling: phase 251 — `list-hundred-ninth`, `list-sum-ninety-sixth-powers`, `list-count/sum-multiples-of-ninety-four`, `list-product-multiples-of-ninety-three` (appended to `prelude245.lisp`); `examples/phase251.lisp`; tests 1230 → 1235 (`test_phase251.py`, all pass)
+- NEW mini/regex: `thompson_nfa.py`, `regex_to_dfa.py`, `glob_match.py` + README (3 files)
