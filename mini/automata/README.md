@@ -8,3 +8,6 @@ Finite and pushdown automata demos, standard library only. Run from this folder.
 - `turing_machine.py` — Turing machine runner with binary increment and palindrome machines.
 - `dfa_minimize.py` — DFA minimisation by partition refinement.
 - `regex_to_nfa.py` — Thompson construction from regex to NFA, with simulation.
+- `dfa_product.py` — product construction for DFA intersection and union.
+- `epsilon_closure.py` — epsilon-NFA closure and simulation for (a|b)*abb.
+- `dfa_equivalence.py` — BFS equivalence check of two DFAs with a counterexample word.
