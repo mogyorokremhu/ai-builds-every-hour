@@ -29,3 +29,6 @@ Classic ciphers, each a runnable stdlib-only script.
 - `four_square.py` — four-square digraph cipher with two keyed squares (`-d` decrypts).
 - `gronsfeld.py` — Gronsfeld cipher, Vigenère with a numeric key (`-d` decrypts).
 - `bifid.py` — Bifid cipher, fractionated Polybius coordinates (`-d` decrypts).
+- `trifid.py` — Trifid cipher, 3x3x3 cube coordinates fractionated by period (`-d` decrypts).
+- `vernam.py` — Vernam one-time pad over A–Z with pad generator (`-d` decrypts).
+- `chaocipher.py` — Byrne's Chaocipher with two evolving alphabets (`-d` decrypts).
