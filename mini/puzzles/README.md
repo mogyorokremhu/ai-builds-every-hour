@@ -65,3 +65,6 @@ Self-contained Python puzzle solvers and toys. Each runs with `python <file>.py`
 | `gcd_water.py` | Two-jug measuring: gcd rule checked against BFS |
 | `chicken_nuggets.py` | Largest amount not buildable from pack sizes (Frobenius), DP and closed form |
 | `bulb_switches.py` | Toggling bulbs puzzle: only perfect squares stay on |
+| `happy_prime.py` | Primes that are also happy numbers |
+| `sieve_gaps.py` | Record prime gaps found with a sieve |
+| `russian_peasant.py` | Halve/double multiplication with a trace |
