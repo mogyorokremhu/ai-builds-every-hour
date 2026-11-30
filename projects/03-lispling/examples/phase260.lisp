@@ -1,0 +1,5 @@
+; List helpers (phase 260)
+(display (list-sum-hundred-fifth-powers '(1 2 3)))
+(display (list-count-multiples-of-hundred-three '(103 104 206 309 100)))
+(display (list-sum-multiples-of-hundred-three '(103 104 206 309 100)))
+(display (list-product-multiples-of-hundred-two '(102 103 204)))
