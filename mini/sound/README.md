@@ -26,3 +26,6 @@ WAV generators using only the standard library (`wave`, `struct`, `math`).
 - `wobble_bass.py` — saw bass through a low-pass filter whose cutoff is swept by an LFO.
 - `detune_supersaw.py` — seven detuned saws summed into a thick supersaw tone.
 - `wavetable.py` — wavetable oscillator morphing sine → triangle → square with interpolation.
+- `chorus.py` — three LFO-modulated delay taps thicken a saw wave.
+- `portamento.py` — sine glides smoothly between notes.
+- `additive.py` — clarinet-like tone from odd harmonics.

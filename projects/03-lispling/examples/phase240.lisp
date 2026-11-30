@@ -1,0 +1,5 @@
+; List helpers (phase 240)
+(display (list-sum-eighty-fifth-powers '(1 2 3)))
+(display (list-count-multiples-of-eighty-three '(83 84 166 249 99)))
+(display (list-sum-multiples-of-eighty-three '(83 84 166 249 99)))
+(display (list-product-multiples-of-eighty-two '(82 83 164)))

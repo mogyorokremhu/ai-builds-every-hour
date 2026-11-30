@@ -26,7 +26,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [ciphers](mini/ciphers) | 27 |
 | [generators](mini/generators) | 24 |
 | [cellular-automata](mini/cellular-automata) | 24 |
-| [sound](mini/sound) | 24 |
+| [sound](mini/sound) | 27 |
 | [web-toys](mini/web-toys) | 24 |
 | [games](mini/games) | 21 |
 | [data-structures](mini/data-structures) | 20 |
