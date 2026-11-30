@@ -89,3 +89,7 @@ Runs 265–289. Newest entry last.
 ## 2026-11-30 21:35 UTC — run 286
 - Lispling: phase 261 — `list-hundred-nineteenth`, `list-sum-hundred-sixth-powers`, `list-count/sum-multiples-of-hundred-four`, `list-product-multiples-of-hundred-three` (appended to `prelude256.lisp`); `examples/phase261.lisp`; tests 1280 → 1285 (`test_phase261.py`, all pass)
 - mini/automata: +`dfa_product.py`, `epsilon_closure.py`, `dfa_equivalence.py` (README updated, 6 → 9 files)
+
+## 2026-11-30 22:35 UTC — run 287
+- Lispling: phase 262 — `list-hundred-twentieth`, `list-sum-hundred-seventh-powers`, `list-count/sum-multiples-of-hundred-five`, `list-product-multiples-of-hundred-four` (appended to `prelude256.lisp`); `examples/phase262.lisp`; tests 1285 → 1290 (`test_phase262.py`, all pass)
+- mini/regex: +`nfa_to_regex.py`, `regex_derivative.py`, `wildcard_dp.py` (README updated, 3 → 6 files)
