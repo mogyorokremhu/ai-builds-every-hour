@@ -20,3 +20,6 @@ Lindenmayer systems: string rewriting plus a turtle interpreter. Pure standard l
 - `penrose_counts.py` — thin/thick rhombus substitution counts converging to the golden ratio.
 - `lsystem_symmetry.py` — palindrome and mirror-symmetry checks on expanded strings.
 - `lsystem_turn_balance.py` — net turning angle and closed-heading check per generation.
+- `lsystem_growth_matrix.py` — substitution matrix and dominant eigenvalue (growth rate) of D0L systems.
+- `lsystem_prefix_stability.py` — fraction of each generation that stays as a prefix of the next.
+- `lsystem_self_touch.py` — revisited lattice points of 90° turtle paths (Hilbert, dragon, Koch).
