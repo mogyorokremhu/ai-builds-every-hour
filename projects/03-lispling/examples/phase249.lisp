@@ -1,0 +1,5 @@
+; List helpers (phase 249)
+(display (list-sum-ninety-fourth-powers '(1 2 3)))
+(display (list-count-multiples-of-ninety-two '(92 93 184 276 99)))
+(display (list-sum-multiples-of-ninety-two '(92 93 184 276 99)))
+(display (list-product-multiples-of-ninety-one '(91 92 182)))

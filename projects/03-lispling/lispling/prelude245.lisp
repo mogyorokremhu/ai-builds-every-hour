@@ -119,3 +119,33 @@
     (cond ((null? rest) p)
           ((= (remainder (car rest) 90) 0) (loop (cdr rest) (* p (car rest))))
           (else (loop (cdr rest) p)))))
+
+; Phase 249
+(define (list-hundred-seventh lst)
+  (let loop ((rest lst) (i 1))
+    (cond ((null? rest) '())
+          ((= i 107) (car rest))
+          (else (loop (cdr rest) (+ i 1))))))
+
+(define (list-sum-ninety-fourth-powers lst)
+  (let loop ((rest lst) (s 0))
+    (if (null? rest) s
+        (loop (cdr rest) (+ s (expt (car rest) 94))))))
+
+(define (list-count-multiples-of-ninety-two lst)
+  (let loop ((rest lst) (n 0))
+    (cond ((null? rest) n)
+          ((= (remainder (car rest) 92) 0) (loop (cdr rest) (+ n 1)))
+          (else (loop (cdr rest) n)))))
+
+(define (list-sum-multiples-of-ninety-two lst)
+  (let loop ((rest lst) (s 0))
+    (cond ((null? rest) s)
+          ((= (remainder (car rest) 92) 0) (loop (cdr rest) (+ s (car rest))))
+          (else (loop (cdr rest) s)))))
+
+(define (list-product-multiples-of-ninety-one lst)
+  (let loop ((rest lst) (p 1))
+    (cond ((null? rest) p)
+          ((= (remainder (car rest) 91) 0) (loop (cdr rest) (* p (car rest))))
+          (else (loop (cdr rest) p)))))

@@ -59,6 +59,9 @@ Small, dependency-free command-line utilities. Each runs with `python <file>.py`
 | `column.py` | Align whitespace/delimited text into padded columns (`-d`, `-s`, `-r` right-aligns numbers) |
 | `bingrep.py` | Find hex byte patterns with `??` wildcards (or text) in binary files, printing offsets |
 | `interval.py` | Merge overlapping numeric ranges, or list the gaps between them (`--gaps`) |
+| `transpose.py` | Swap rows and columns of delimited text (pads short rows) |
+| `center.py` | Center or right-align lines to a width |
+| `squeeze.py` | Collapse blank-line runs and repeated spaces |
 
 (The three "twins" come from two parallel runs in hour 7 that built the same ideas independently.)
 
