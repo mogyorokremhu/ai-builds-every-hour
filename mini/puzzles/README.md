@@ -68,3 +68,6 @@ Self-contained Python puzzle solvers and toys. Each runs with `python <file>.py`
 | `happy_prime.py` | Primes that are also happy numbers |
 | `sieve_gaps.py` | Record prime gaps found with a sieve |
 | `russian_peasant.py` | Halve/double multiplication with a trace |
+| `narcissistic_numbers.py` | Armstrong numbers: digit powers summing to the number |
+| `egyptian_fractions.py` | Greedy decomposition into distinct unit fractions |
+| `digital_root.py` | Digital root, additive persistence and the mod-9 shortcut |
