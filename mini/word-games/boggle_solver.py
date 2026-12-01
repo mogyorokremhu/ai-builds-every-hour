@@ -45,6 +45,7 @@ def main() -> None:
     grid = ["cat", "ser", "tea"]
     res = solve(grid, DICT.split())
     print(res)
+    assert "cat" in res and "tea" in res
     assert "cat" in res and "set" in res
     assert all(len(w) >= 3 for w in res)
     print("ok")
