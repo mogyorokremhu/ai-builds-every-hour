@@ -14,3 +14,6 @@ Fractals rendered as ASCII art, standard library only.
 - `dragon_curve.py` — Heighway dragon from the paper-folding turn sequence.
 - `lorenz_attractor.py` — Lorenz strange attractor via RK4, density-shaded.
 - `hilbert_curve.py` — Hilbert curve with index/coordinate conversion and drawing.
+- `phoenix_fractal.py` — Phoenix fractal (Julia-like iteration with memory of the previous step).
+- `fractal_tree.py` — recursive binary fractal tree on an ASCII canvas.
+- `apollonian_gasket.py` — Apollonian gasket via Descartes' circle theorem (curvatures + plot).
