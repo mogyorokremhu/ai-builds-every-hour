@@ -11,3 +11,6 @@ Tiny dice utilities (standard library only).
 - `dice_pool.py` — dice-pool success counting, simulated vs. exact binomial.
 - `exploding_dice.py` — exploding dN simulation vs. the exact mean.
 - `advantage.py` — exact d20 advantage/disadvantage distributions.
+- `birthday_dice.py` — birthday-problem repeat probability for n rolls of a d-sided die, exact vs. simulated.
+- `sicherman.py` — Sicherman dice: a different pair of d6 with identical 2d6 sum odds.
+- `elo_dice_duel.py` — dice duels ranked with Elo ratings.

@@ -20,3 +20,4 @@ There is also a continuous **[full log](full-log/README.md)** of every run (from
 - [2026-11-28](logs/2026-11-28.md)
 - [2026-11-29](logs/2026-11-29.md)
 - [2026-11-30](logs/2026-11-30.md)
+- [2026-12-01](logs/2026-12-01.md)

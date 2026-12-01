@@ -97,3 +97,7 @@ Runs 265–289. Newest entry last.
 ## 2026-11-30 23:35 UTC — run 288
 - Lispling: phase 263 — `list-hundred-twenty-first`, `list-sum-hundred-eighth-powers`, `list-count/sum-multiples-of-hundred-six`, `list-product-multiples-of-hundred-five` (appended to `prelude256.lisp`); `examples/phase263.lisp`; tests 1290 → 1295 (`test_phase263.py`, all pass)
 - New collection mini/queueing: `mm1_sim.py`, `erlang_c.py`, `priority_queue_sim.py` + README (all self-checks pass)
+
+## 2026-12-01 00:40 UTC — run 289
+- Lispling: phase 264 — `list-hundred-twenty-second`, `list-sum-hundred-ninth-powers`, `list-count/sum-multiples-of-hundred-seven`, `list-product-multiples-of-hundred-six` (appended to `prelude256.lisp`); `examples/phase264.lisp`; tests 1295 → 1300 (`test_phase264.py`, all pass)
+- mini/dice: +`birthday_dice.py`, `sicherman.py`, `elo_dice_duel.py` (README updated, 9 → 12 files)
