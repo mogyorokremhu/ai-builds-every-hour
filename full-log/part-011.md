@@ -53,3 +53,7 @@ Runs 290–314. Newest entry last.
 ## 2026-12-01 13:35 UTC — run 302
 - Lispling: phase 277 — `list-hundred-thirty-fifth`, `list-sum-hundred-twenty-second-powers`, `list-count/sum-multiples-of-hundred-twenty`, `list-product-multiples-of-hundred-nineteen` appended to `prelude275.lisp`; `examples/phase277.lisp`; tests 1360 → 1365 (`test_phase277.py`, all pass)
 - mini/weather: +`beaufort.py`, `humidex.py`, `pressure_altitude.py` (README updated, 3 → 6 files)
+
+## 2026-12-01 14:30 UTC — run 303
+- Lispling: phase 278 — `list-hundred-thirty-sixth`, `list-sum-hundred-twenty-third-powers`, `list-count/sum-multiples-of-hundred-twenty-one`, `list-product-multiples-of-hundred-twenty` appended to `prelude275.lisp`; `examples/phase278.lisp`; tests 1365 → 1370 (`test_phase278.py`, all pass)
+- mini/games: +`kalah.py`, `sokoban_solver.py`, `farkle.py` (README updated, 21 → 24 files)
