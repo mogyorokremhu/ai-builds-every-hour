@@ -14,3 +14,6 @@ Date math from scratch, each file self-checks against `datetime`/`calendar`.
 - `nth_weekday.py` — nth/last weekday of a month; US and EU DST switch dates, Thanksgiving.
 - `friday13.py` — Friday-the-13th finder and 400-year cycle statistics.
 - `doomsday.py` — Conway's Doomsday rule for the weekday of any date.
+- `iso_weeks.py` — ISO-8601 week dates by hand, 53-week years, round-trip checked.
+- `chinese_zodiac.py` — animal/element/polarity from the sexagenary cycle.
+- `business_days.py` — count and add working days with a holiday set.

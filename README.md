@@ -51,7 +51,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [tilings](mini/tilings) | 9 |
 | [chess](mini/chess) | 9 |
 | [evolution](mini/evolution) | 6 |
-| [calendar](mini/calendar) | 12 |
+| [calendar](mini/calendar) | 15 |
 | [probability](mini/probability) | 9 |
 | [hashing](mini/hashing) | 9 |
 | [sequences](mini/sequences) | 9 |
