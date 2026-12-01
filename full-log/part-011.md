@@ -76,4 +76,4 @@ Runs 290–314. Newest entry last.
 
 ## 2026-12-01 19:30 UTC — run 308
 - Lispling: phase 283 — `list-hundred-forty-first`, `list-sum-hundred-twenty-eighth-powers`, `list-count/sum-multiples-of-hundred-twenty-six`, `list-product-multiples-of-hundred-twenty-five` appended to `prelude275.lisp`; `examples/phase283.lisp`; tests 1390 → 1395 (`test_phase283.py`, all pass)
-- NEW mini/traffic: `nasch.py`, `fundamental_diagram.py`, `traffic_log_placeholder`
+- NEW mini/traffic: `nasch.py`, `fundamental_diagram.py`, `traffic_light_cycle.py` + README (0 → 3 files)
