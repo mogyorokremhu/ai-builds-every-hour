@@ -63,6 +63,9 @@ or for a fixed number of frames with `--frames N`. Most accept `--fps`, `--width
 | [langton_ant.py](langton_ant.py) | Langton's ant: turn on colour, flip, step; chaos then a diagonal highway (`--steps`) |
 | [sine_scroller.py](sine_scroller.py) | Demoscene sine scroller with a 5x5 block font (`--text`) |
 | [vortex.py](vortex.py) | Particles spiral faster toward a central sink, then respawn at the rim (`--count`) |
+| [ferris_wheel.py](ferris_wheel.py) | A rotating Ferris wheel with gondolas hanging from the rim (`--spokes`) |
+| [lighthouse.py](lighthouse.py) | A lighthouse beam sweeps a night sea under twinkling stars |
+| [ticker_tape.py](ticker_tape.py) | A scrolling stock ticker of random-walk prices with green/red arrows |
 
 ```bash
 python fire.py
