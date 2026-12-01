@@ -1,0 +1,5 @@
+; List helpers (phase 277)
+(display (list-sum-hundred-twenty-second-powers '(1 2 3)))
+(display (list-count-multiples-of-hundred-twenty '(120 121 240 360 119)))
+(display (list-sum-multiples-of-hundred-twenty '(120 121 240 360 119)))
+(display (list-product-multiples-of-hundred-nineteen '(119 120 238)))

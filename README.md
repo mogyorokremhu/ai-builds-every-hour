@@ -77,7 +77,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [noise](mini/noise) | 6 |
 | [astronomy](mini/astronomy) | 9 |
 | [geodesy](mini/geodesy) | 9 |
-| [weather](mini/weather) | 3 |
+| [weather](mini/weather) | 6 |
 | [optimization](mini/optimization) | 3 |
 | [unit-conversion](mini/unit-conversion) | 6 |
 | [steganography](mini/steganography) | 3 |
