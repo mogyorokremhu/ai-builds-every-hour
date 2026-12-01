@@ -88,3 +88,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [regex](mini/regex) | 6 |
 | [queueing](mini/queueing) | 7 |
 | [ecology](mini/ecology) | 3 |
+| [traffic](mini/traffic) | 3 |
