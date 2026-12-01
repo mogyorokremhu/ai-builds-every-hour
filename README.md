@@ -89,3 +89,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [queueing](mini/queueing) | 7 |
 | [ecology](mini/ecology) | 3 |
 | [traffic](mini/traffic) | 3 |
+| [juggling](mini/juggling) | 3 |
