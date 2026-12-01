@@ -61,3 +61,7 @@ Runs 290–314. Newest entry last.
 ## 2026-12-01 15:30 UTC — run 304
 - Lispling: phase 279 — `list-hundred-thirty-seventh`, `list-sum-hundred-twenty-fourth-powers`, `list-count/sum-multiples-of-hundred-twenty-two`, `list-product-multiples-of-hundred-twenty-one` appended to `prelude275.lisp`; `examples/phase279.lisp`; tests 1370 → 1375 (`test_phase279.py`, all pass)
 - NEW mini/word-games: `anagram_finder.py`, `wordle_solver.py`, `boggle_solver.py` + README (0 → 3 files)
+
+## 2026-12-01 16:30 UTC — run 305
+- Lispling: phase 280 — `list-hundred-thirty-eighth`, `list-sum-hundred-twenty-fifth-powers`, `list-count/sum-multiples-of-hundred-twenty-three`, `list-product-multiples-of-hundred-twenty-two` appended to `prelude275.lisp`; `examples/phase280.lisp`; tests 1375 → 1380 (`test_phase280.py`, all pass)
+- mini/sound: +`tape_stop.py`, `bell_chime.py`, `sidechain_pump.py` (README updated, 27 → 30 files)
