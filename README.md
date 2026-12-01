@@ -29,6 +29,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [sound](mini/sound) | 27 |
 | [web-toys](mini/web-toys) | 24 |
 | [games](mini/games) | 24 |
+| [word-games](mini/word-games) | 3 |
 | [data-structures](mini/data-structures) | 23 |
 | [l-systems](mini/l-systems) | 21 |
 | [math-art](mini/math-art) | 15 |
