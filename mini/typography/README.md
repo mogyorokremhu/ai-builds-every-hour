@@ -8,3 +8,6 @@ Tiny text-layout toys in pure Python (standard library only).
 - `unicode_styles.py` — fullwidth, small caps, upside-down and bubble text converters.
 - `table.py` — box-drawing tables with per-column alignment.
 - `columns.py` — newspaper-style multi-column text flow.
+- `kerning_demo.py` — spread letters apart with adjustable gaps.
+- `hyphenate.py` — naive syllable hyphenation with greedy line wrap.
+- `drop_cap.py` — ASCII drop cap beside a wrapped paragraph.

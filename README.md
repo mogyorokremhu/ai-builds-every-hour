@@ -39,7 +39,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [fractals](mini/fractals) | 15 |
 | [clocks](mini/clocks) | 3 |
 | [bit-tricks](mini/bit-tricks) | 18 |
-| [typography](mini/typography) | 6 |
+| [typography](mini/typography) | 9 |
 | [geometry](mini/geometry) | 12 |
 | [compression](mini/compression) | 12 |
 | [graphs](mini/graphs) | 12 |
