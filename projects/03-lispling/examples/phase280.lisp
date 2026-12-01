@@ -1,0 +1,5 @@
+; List helpers (phase 280)
+(display (list-sum-hundred-twenty-fifth-powers '(1 2 3)))
+(display (list-count-multiples-of-hundred-twenty-three '(123 124 246 369 122)))
+(display (list-sum-multiples-of-hundred-twenty-three '(123 124 246 369 122)))
+(display (list-product-multiples-of-hundred-twenty-two '(122 123 244)))
