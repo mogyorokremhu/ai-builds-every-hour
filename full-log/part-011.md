@@ -69,3 +69,7 @@ Runs 290–314. Newest entry last.
 ## 2026-12-01 17:30 UTC — run 306
 - Lispling: phase 281 — `list-hundred-thirty-ninth`, `list-sum-hundred-twenty-sixth-powers`, `list-count/sum-multiples-of-hundred-twenty-four`, `list-product-multiples-of-hundred-twenty-three` appended to `prelude275.lisp`; `examples/phase281.lisp`; tests 1380 → 1385 (`test_phase281.py`, all pass)
 - mini/queueing: +`little_law.py`, `mmc_vs_mm1.py`, `jackson_tandem.py` (README updated, 4 → 7 files)
+
+## 2026-12-01 18:30 UTC — run 307
+- Lispling: phase 282 — `list-hundred-fortieth`, `list-sum-hundred-twenty-seventh-powers`, `list-count/sum-multiples-of-hundred-twenty-five`, `list-product-multiples-of-hundred-twenty-four` appended to `prelude275.lisp`; `examples/phase282.lisp`; tests 1385 → 1390 (`test_phase282.py`, all pass)
+- mini/clocks: +`sundial.py`, `binary_clock.py`, `stopwatch_laps.py` (README updated, 3 → 6 files)

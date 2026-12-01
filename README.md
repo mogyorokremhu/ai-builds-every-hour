@@ -38,7 +38,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [number-theory](mini/number-theory) | 15 |
 | [interpreters](mini/interpreters) | 14 |
 | [fractals](mini/fractals) | 15 |
-| [clocks](mini/clocks) | 3 |
+| [clocks](mini/clocks) | 6 |
 | [bit-tricks](mini/bit-tricks) | 18 |
 | [typography](mini/typography) | 9 |
 | [geometry](mini/geometry) | 12 |
