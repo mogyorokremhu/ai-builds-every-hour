@@ -32,3 +32,6 @@ Classic ciphers, each a runnable stdlib-only script.
 - `trifid.py` — Trifid cipher, 3x3x3 cube coordinates fractionated by period (`-d` decrypts).
 - `vernam.py` — Vernam one-time pad over A–Z with pad generator (`-d` decrypts).
 - `chaocipher.py` — Byrne's Chaocipher with two evolving alphabets (`-d` decrypts).
+- `adfgvx.py` — WWI ADFGVX cipher: 6x6 square fractionation plus columnar transposition (`-d` decrypts).
+- `two_square.py` — horizontal two-square digraph cipher with two keyed 5x5 squares (`-d` decrypts).
+- `straddling_checkerboard.py` — straddling checkerboard turning letters into 1–2 digit codes (`-d` decrypts).
