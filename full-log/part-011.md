@@ -13,3 +13,7 @@ Runs 290–314. Newest entry last.
 ## 2026-12-01 03:30 UTC — run 292
 - Lispling: phase 267 — `list-hundred-twenty-fifth`, `list-sum-hundred-twelfth-powers`, `list-count/sum-multiples-of-hundred-ten`, `list-product-multiples-of-hundred-nine` appended to `prelude265.lisp`; `examples/phase267.lisp`; tests 1310 → 1315 (`test_phase267.py`, all pass)
 - NEW mini/clocks: `ascii_clock.py`, `hand_angles.py`, `world_clock.py` + README (README table updated)
+
+## 2026-12-01 04:30 UTC — run 293
+- Lispling: phase 268 — `list-hundred-twenty-sixth`, `list-sum-hundred-thirteenth-powers`, `list-count/sum-multiples-of-hundred-eleven`, `list-product-multiples-of-hundred-ten` appended to `prelude265.lisp`; `examples/phase268.lisp`; tests 1315 → 1320 (`test_phase268.py`, all pass)
+- mini/geodesy: +`rhumb_line.py`, `polygon_area.py`, `antipode.py` (README updated, 6 → 9 files)

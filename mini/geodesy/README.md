@@ -8,3 +8,6 @@ Maps and coordinates, each file self-contained and runnable.
 - `midpoint.py` — great-circle midpoint and centroid of several points.
 - `cross_track.py` — cross-track and along-track distance relative to a great-circle path.
 - `bounding_box.py` — lat/lon bounding box for a radius, plus point-in-box test.
+- `rhumb_line.py` — rhumb line (constant-bearing) distance and bearing.
+- `polygon_area.py` — spherical polygon area and perimeter.
+- `antipode.py` — antipodal point and near-antipode test.
