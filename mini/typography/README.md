@@ -11,3 +11,6 @@ Tiny text-layout toys in pure Python (standard library only).
 - `kerning_demo.py` — spread letters apart with adjustable gaps.
 - `hyphenate.py` — naive syllable hyphenation with greedy line wrap.
 - `drop_cap.py` — ASCII drop cap beside a wrapped paragraph.
+- `ruler.py` — three-line column ruler with ticks and numbers.
+- `box_text.py` — wrap text in a single/double/round/ascii box.
+- `leader_dots.py` — menu and TOC lines with dot leaders.
