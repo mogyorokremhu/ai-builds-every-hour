@@ -33,3 +33,7 @@ Runs 290–314. Newest entry last.
 ## 2026-12-01 08:35 UTC — run 297
 - Lispling: phase 272 — `list-hundred-thirtieth`, `list-sum-hundred-seventeenth-powers`, `list-count/sum-multiples-of-hundred-fifteen`, `list-product-multiples-of-hundred-fourteen` appended to `prelude265.lisp`; `examples/phase272.lisp`; tests 1335 → 1340 (`test_phase272.py`, all pass)
 - mini/generators: +`tavern_name.py`, `spell_name.py`, `constellation.py` (README updated, 24 → 27 files)
+
+## 2026-12-01 09:35 UTC — run 298
+- Lispling: phase 273 — `list-hundred-thirty-first`, `list-sum-hundred-eighteenth-powers`, `list-count/sum-multiples-of-hundred-sixteen`, `list-product-multiples-of-hundred-fifteen` appended to `prelude265.lisp`; `examples/phase273.lisp`; tests 1340 → 1345 (`test_phase273.py`, all pass)
+- mini/voting: +`schulze.py`, `kemeny.py`, `bucklin.py` (README updated, 9 → 12 files)

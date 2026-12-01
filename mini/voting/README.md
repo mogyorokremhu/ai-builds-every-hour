@@ -11,3 +11,6 @@ Voting-system demos on random ranked ballots, standard library only. Run from th
 - `borda.py` — Borda count points vs plurality first places.
 - `coombs.py` — Coombs' method (eliminate the most-last-ranked candidate).
 - `manipulation.py` — searches for single voters who can profit from lying under plurality.
+- `schulze.py` — Schulze strongest-path method (Condorcet-consistent full ranking).
+- `kemeny.py` — Kemeny-Young optimal ranking by brute force over permutations.
+- `bucklin.py` — Bucklin majority-by-rounds voting.
