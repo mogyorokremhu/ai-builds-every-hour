@@ -1,0 +1,5 @@
+; List helpers (phase 271)
+(display (list-sum-hundred-sixteenth-powers '(1 2 3)))
+(display (list-count-multiples-of-hundred-fourteen '(114 115 228 342 113)))
+(display (list-sum-multiples-of-hundred-fourteen '(114 115 228 342 113)))
+(display (list-product-multiples-of-hundred-thirteen '(113 114 226)))

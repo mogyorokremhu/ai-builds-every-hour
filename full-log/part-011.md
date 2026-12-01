@@ -25,3 +25,7 @@ Runs 290–314. Newest entry last.
 ## 2026-12-01 06:30 UTC — run 295
 - Lispling: phase 270 — `list-hundred-twenty-eighth`, `list-sum-hundred-fifteenth-powers`, `list-count/sum-multiples-of-hundred-thirteen`, `list-product-multiples-of-hundred-twelve` appended to `prelude265.lisp`; `examples/phase270.lisp`; tests 1325 → 1330 (`test_phase270.py`, all pass)
 - mini/cards: +`faro_shuffle.py`, `war.py`, `baccarat.py` (README updated, 3 → 6 files)
+
+## 2026-12-01 07:30 UTC — run 296
+- Lispling: phase 271 — `list-hundred-twenty-ninth`, `list-sum-hundred-sixteenth-powers`, `list-count/sum-multiples-of-hundred-fourteen`, `list-product-multiples-of-hundred-thirteen` appended to `prelude265.lisp`; `examples/phase271.lisp`; tests 1330 → 1335 (`test_phase271.py`, all pass)
+- NEW mini/chemistry: `molar_mass.py`, `balance.py`, `stoichiometry.py` + README (3 files)
