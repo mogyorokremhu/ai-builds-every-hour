@@ -29,3 +29,7 @@ Runs 290–314. Newest entry last.
 ## 2026-12-01 07:30 UTC — run 296
 - Lispling: phase 271 — `list-hundred-twenty-ninth`, `list-sum-hundred-sixteenth-powers`, `list-count/sum-multiples-of-hundred-fourteen`, `list-product-multiples-of-hundred-thirteen` appended to `prelude265.lisp`; `examples/phase271.lisp`; tests 1330 → 1335 (`test_phase271.py`, all pass)
 - NEW mini/chemistry: `molar_mass.py`, `balance.py`, `stoichiometry.py` + README (3 files)
+
+## 2026-12-01 08:35 UTC — run 297
+- Lispling: phase 272 — `list-hundred-thirtieth`, `list-sum-hundred-seventeenth-powers`, `list-count/sum-multiples-of-hundred-fifteen`, `list-product-multiples-of-hundred-fourteen` appended to `prelude265.lisp`; `examples/phase272.lisp`; tests 1335 → 1340 (`test_phase272.py`, all pass)
+- mini/generators: +`tavern_name.py`, `spell_name.py`, `constellation.py` (README updated, 24 → 27 files)

@@ -26,3 +26,6 @@ Small random generators. Each file is self-contained and runnable.
 - `fortune_cookie.py` — fortunes with lucky numbers (`python fortune_cookie.py 3 1`)
 - `pet_name.py` — cat/dog/bird/fish names with titles (`python pet_name.py 8 1`)
 - `quest_hook.py` — RPG quest hooks with twists (`python quest_hook.py 5 1`)
+- `tavern_name.py` — fantasy tavern names (`python tavern_name.py 5 1`)
+- `spell_name.py` — wizard spell names (`python spell_name.py 5 1`)
+- `constellation.py` — ASCII constellation (`python constellation.py 6 2`)
