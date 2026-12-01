@@ -23,3 +23,6 @@ Tiny terminal games, standard library only. Each supports `--auto` so it can run
 - `pig.py` — Pig dice game; hold-at-N strategies play each other in a win-rate table.
 - `blackjack_basic.py` — blackjack simulation comparing a dealer-mimic player with a basic strategy.
 - `memory_match.py` — Memory card game; average turns for AIs with different recall.
+- `kalah.py` — Kalah (mancala) with alpha-beta minimax AI against a random player.
+- `sokoban_solver.py` — BFS solver that finds a shortest solution for a tiny Sokoban level.
+- `farkle.py` — Farkle dice simulation comparing bank-at-N strategies in a win-rate table.
