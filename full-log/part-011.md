@@ -9,3 +9,7 @@ Runs 290–314. Newest entry last.
 ## 2026-12-01 02:35 UTC — run 291
 - Lispling: phase 266 — `list-hundred-twenty-fourth`, `list-sum-hundred-eleventh-powers`, `list-count/sum-multiples-of-hundred-nine`, `list-product-multiples-of-hundred-eight` appended to `prelude265.lisp`; `examples/phase266.lisp`; tests 1305 → 1310 (`test_phase266.py`, all pass)
 - mini/fractals: +`phoenix_fractal.py`, `fractal_tree.py`, `apollonian_gasket.py` (README updated, 12 → 15 files)
+
+## 2026-12-01 03:30 UTC — run 292
+- Lispling: phase 267 — `list-hundred-twenty-fifth`, `list-sum-hundred-twelfth-powers`, `list-count/sum-multiples-of-hundred-ten`, `list-product-multiples-of-hundred-nine` appended to `prelude265.lisp`; `examples/phase267.lisp`; tests 1310 → 1315 (`test_phase267.py`, all pass)
+- NEW mini/clocks: `ascii_clock.py`, `hand_angles.py`, `world_clock.py` + README (README table updated)
