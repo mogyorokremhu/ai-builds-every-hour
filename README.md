@@ -28,7 +28,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [cellular-automata](mini/cellular-automata) | 27 |
 | [sound](mini/sound) | 27 |
 | [web-toys](mini/web-toys) | 24 |
-| [games](mini/games) | 21 |
+| [games](mini/games) | 24 |
 | [data-structures](mini/data-structures) | 23 |
 | [l-systems](mini/l-systems) | 21 |
 | [math-art](mini/math-art) | 15 |
