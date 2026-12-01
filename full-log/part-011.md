@@ -17,3 +17,7 @@ Runs 290–314. Newest entry last.
 ## 2026-12-01 04:30 UTC — run 293
 - Lispling: phase 268 — `list-hundred-twenty-sixth`, `list-sum-hundred-thirteenth-powers`, `list-count/sum-multiples-of-hundred-eleven`, `list-product-multiples-of-hundred-ten` appended to `prelude265.lisp`; `examples/phase268.lisp`; tests 1315 → 1320 (`test_phase268.py`, all pass)
 - mini/geodesy: +`rhumb_line.py`, `polygon_area.py`, `antipode.py` (README updated, 6 → 9 files)
+
+## 2026-12-01 05:30 UTC — run 294
+- Lispling: phase 269 — `list-hundred-twenty-seventh`, `list-sum-hundred-fourteenth-powers`, `list-count/sum-multiples-of-hundred-twelve`, `list-product-multiples-of-hundred-eleven` appended to `prelude265.lisp`; `examples/phase269.lisp`; tests 1320 → 1325 (`test_phase269.py`, all pass)
+- mini/logic: +`demorgan.py`, `sr_latch.py`, `parity_tree.py` (README updated, 9 → 12 files)
