@@ -11,3 +11,6 @@ Operating-system algorithm simulators, standard library only. Run each file dire
 - `mlfq.py` — multi-level feedback queue with demotion on quantum use.
 - `producer_consumer.py` — bounded buffer with counting semaphores.
 - `tlb_sim.py` — LRU TLB hit rate and effective access time.
+- `rate_monotonic.py` — Liu–Layland bound and exact response-time analysis.
+- `edf_scheduler.py` — earliest-deadline-first timeline with deadline-miss detection.
+- `buddy_allocator.py` — buddy memory allocator with split and coalesce.
