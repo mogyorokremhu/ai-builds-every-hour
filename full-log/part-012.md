@@ -85,3 +85,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 22:30 UTC — run 335
 - Lispling: phase 310 — `list-hundred-sixty-eighth`, `list-sum-hundred-fifty-fifth-powers`, `list-count/sum-multiples-of-hundred-fifty-three`, `list-product-multiples-of-hundred-fifty-two` appended to `prelude301.lisp`; `examples/phase310.lisp`; tests 1525 → 1530 (`test_phase310.py`, all pass)
 - mini/juggling: +`mirror_pattern.py`, `throw_stats.py`, `state_graph.py` (README updated, 5 → 8 files)
+
+## 2026-12-02 23:30 UTC — run 336
+- Lispling: phase 311 — `list-hundred-sixty-ninth`, `list-sum-hundred-fifty-sixth-powers`, `list-count/sum-multiples-of-hundred-fifty-four`, `list-product-multiples-of-hundred-fifty-three` appended to `prelude301.lisp`; `examples/phase311.lisp`; tests 1530 → 1535 (`test_phase311.py`, all pass)
+- mini/poetry (NEW): `syllables.py`, `rhyme_scheme.py`, `acrostic.py` + README (3 files)
