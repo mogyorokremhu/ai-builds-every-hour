@@ -5,3 +5,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 02:30 UTC — run 315
 - Lispling: phase 290 — `list-hundred-forty-eighth`, `list-sum-hundred-thirty-fifth-powers`, `list-count/sum-multiples-of-hundred-thirty-three`, `list-product-multiples-of-hundred-thirty-two` appended to `prelude284.lisp`; `examples/phase290.lisp`; tests 1425 → 1430 (`test_phase290.py`, all pass)
 - mini/bio: +`gc_skew.py`, `protein_mass.py`, `palindromes.py` (README updated, 6 → 9 files)
+
+## 2026-12-02 03:30 UTC — run 316
+- Lispling: phase 291 — `list-hundred-forty-ninth`, `list-sum-hundred-thirty-sixth-powers`, `list-count/sum-multiples-of-hundred-thirty-four`, `list-product-multiples-of-hundred-thirty-three` appended to `prelude284.lisp`; `examples/phase291.lisp`; tests 1430 → 1435 (`test_phase291.py`, all pass)
+- NEW mini/game-theory: `prisoners_tournament.py`, `nash_finder.py`, `zero_sum_mixed.py` + README (3 files), added to README table
