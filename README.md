@@ -91,3 +91,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [traffic](mini/traffic) | 3 |
 | [juggling](mini/juggling) | 3 |
 | [game-theory](mini/game-theory) | 3 |
+| [braille](mini/braille) | 3 |

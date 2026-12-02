@@ -1,0 +1,7 @@
+# braille
+
+Unicode braille (U+2800 block) toys, standard library only.
+
+- `braille_text.py` — grade-1 braille encoder/decoder with number and capital signs.
+- `braille_plot.py` — terminal line plots on a 2x4 sub-pixel braille canvas.
+- `braille_image.py` — ordered-dither bitmap rendering with braille cells.

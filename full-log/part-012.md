@@ -21,3 +21,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 06:30 UTC — run 319
 - Lispling: phase 294 — `list-hundred-fifty-second`, `list-sum-hundred-thirty-ninth-powers`, `list-count/sum-multiples-of-hundred-thirty-seven`, `list-product-multiples-of-hundred-thirty-six` appended to `prelude284.lisp`; `examples/phase294.lisp`; tests 1445 → 1450 (`test_phase294.py`, all pass)
 - mini/evolution: +`simulated_annealing.py`, `differential_evolution.py`, `particle_swarm.py` (README updated, 6 → 9 files)
+
+## 2026-12-02 07:30 UTC — run 320
+- Lispling: phase 295 — `list-hundred-fifty-third`, `list-sum-hundred-fortieth-powers`, `list-count/sum-multiples-of-hundred-thirty-eight`, `list-product-multiples-of-hundred-thirty-seven` appended to `prelude284.lisp`; `examples/phase295.lisp`; tests 1450 → 1455 (`test_phase295.py`, all pass)
+- NEW mini/braille: `braille_text.py`, `braille_plot.py`, `braille_image.py` + README (3 files)
