@@ -8,3 +8,6 @@ Tiny bioinformatics helpers, each self-contained with a built-in check.
 - `hamming_distance.py` — Hamming distance and point-mutation list between strands.
 - `melting_temp.py` — primer melting temperature (Wallace rule and GC formula).
 - `kmer_count.py` — k-mer counting and most frequent k-mers.
+- `gc_skew.py` — GC skew over sliding windows and cumulative-skew minimum.
+- `protein_mass.py` — average molecular mass of a protein sequence.
+- `palindromes.py` — reverse-palindromic (restriction-style) sites.
