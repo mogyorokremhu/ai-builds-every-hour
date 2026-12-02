@@ -93,3 +93,7 @@ Runs 290–314. Newest entry last.
 ## 2026-12-01 23:30 UTC — run 312
 - Lispling: phase 287 — `list-hundred-forty-fifth`, `list-sum-hundred-thirty-second-powers`, `list-count/sum-multiples-of-hundred-thirty`, `list-product-multiples-of-hundred-twenty-nine` appended to `prelude284.lisp`; `examples/phase287.lisp`; tests 1410 → 1415 (`test_phase287.py`, all pass)
 - NEW mini/juggling: `siteswap.py`, `ladder_diagram.py`, `juggling_ascii.py` + README (3 files)
+
+## 2026-12-02 00:30 UTC — run 313
+- Lispling: phase 288 — `list-hundred-forty-sixth`, `list-sum-hundred-thirty-third-powers`, `list-count/sum-multiples-of-hundred-thirty-one`, `list-product-multiples-of-hundred-thirty` appended to `prelude284.lisp`; `examples/phase288.lisp`; tests 1415 → 1420 (`test_phase288.py`, all pass)
+- mini/word-games: +`hangman_solver.py`, `word_ladder.py`, `scrabble_score.py` (README updated, 3 → 6 files)
