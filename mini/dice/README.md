@@ -14,3 +14,6 @@ Tiny dice utilities (standard library only).
 - `birthday_dice.py` — birthday-problem repeat probability for n rolls of a d-sided die, exact vs. simulated.
 - `sicherman.py` — Sicherman dice: a different pair of d6 with identical 2d6 sum odds.
 - `elo_dice_duel.py` — dice duels ranked with Elo ratings.
+- `farkle_score.py` — Farkle roll scoring plus Monte Carlo bust chance per dice count.
+- `dice_markov.py` — expected rolls of a d6 to reach a total, and exact-hit probability (→ 2/7).
+- `gambler_ruin.py` — gambler's ruin on a biased die bet, exact vs. simulated.

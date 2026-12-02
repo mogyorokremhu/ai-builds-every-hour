@@ -29,3 +29,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 08:30 UTC — run 321
 - Lispling: phase 296 — `list-hundred-fifty-fourth`, `list-sum-hundred-forty-first-powers`, `list-count/sum-multiples-of-hundred-thirty-nine`, `list-product-multiples-of-hundred-thirty-eight` appended to `prelude284.lisp`; `examples/phase296.lisp`; tests 1455 → 1460 (`test_phase296.py`, all pass)
 - mini/chemistry: +`periodic_table.py`, `ph_calc.py`, `gas_laws.py` (README updated, 3 → 6 files)
+
+## 2026-12-02 09:30 UTC — run 322
+- Lispling: phase 297 — `list-hundred-fifty-fifth`, `list-sum-hundred-forty-second-powers`, `list-count/sum-multiples-of-hundred-forty`, `list-product-multiples-of-hundred-thirty-nine` appended to `prelude284.lisp`; `examples/phase297.lisp`; tests 1460 → 1465 (`test_phase297.py`, all pass)
+- mini/dice: +`farkle_score.py`, `dice_markov.py`, `gambler_ruin.py` (README updated, 12 → 15 files)
