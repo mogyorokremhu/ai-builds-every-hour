@@ -77,3 +77,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 20:30 UTC — run 333
 - Lispling: phase 308 — `list-hundred-sixty-sixth`, `list-sum-hundred-fifty-third-powers`, `list-count/sum-multiples-of-hundred-fifty-one`, `list-product-multiples-of-hundred-fifty` appended to `prelude301.lisp`; `examples/phase308.lisp`; tests 1515 → 1520 (`test_phase308.py`, all pass)
 - mini/esolangs: +`brainloller_size.py`, `brainfuck_trace.py`, `lambda_calc.py` (README updated, 6 → 9 files)
+
+## 2026-12-02 21:30 UTC — run 334
+- Lispling: phase 309 — `list-hundred-sixty-seventh`, `list-sum-hundred-fifty-fourth-powers`, `list-count/sum-multiples-of-hundred-fifty-two`, `list-product-multiples-of-hundred-fifty-one` appended to `prelude301.lisp`; `examples/phase309.lisp`; tests 1520 → 1525 (`test_phase309.py`, all pass)
+- mini/word-games: +`spelling_bee.py`, `cryptogram.py`, `palindromes.py` (README updated, 6 → 9 files)
