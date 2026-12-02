@@ -61,3 +61,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 16:30 UTC — run 329
 - Lispling: phase 304 — `list-hundred-sixty-second`, `list-sum-hundred-forty-ninth-powers`, `list-count/sum-multiples-of-hundred-forty-seven`, `list-product-multiples-of-hundred-forty-six` appended to `prelude301.lisp`; `examples/phase304.lisp`; tests 1495 → 1500 (`test_phase304.py`, all pass)
 - mini/os-sims: +`rate_monotonic.py`, `edf_scheduler.py`, `buddy_allocator.py` (README updated, 9 → 12 files)
+
+## 2026-12-02 17:30 UTC — run 330
+- Lispling: phase 305 — `list-hundred-sixty-third`, `list-sum-hundred-fiftieth-powers`, `list-count/sum-multiples-of-hundred-forty-eight`, `list-product-multiples-of-hundred-forty-seven` appended to `prelude301.lisp`; `examples/phase305.lisp`; tests 1500 → 1505 (`test_phase305.py`, all pass)
+- mini/parsers: +`pratt_parser.py`, `duration_parser.py`, `cron_parser.py` (README updated, 9 → 12 files)

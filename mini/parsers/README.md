@@ -11,3 +11,6 @@ Small hand-written parsers, each with a built-in self-check.
 - `url_parser.py` — regex-free URL splitter (scheme, userinfo, host, port, path, query, fragment) checked against urllib.
 - `toml_lite_parser.py` — TOML subset (tables, nested tables, scalars, arrays) checked against tomllib.
 - `markdown_inline.py` — recursive Markdown inline parser (bold, italic, code, links) to escaped HTML.
+- `pratt_parser.py` — Pratt precedence-climbing parser (unary minus, right-assoc `^`, function calls) to AST and value.
+- `duration_parser.py` — '1h30m', '2 days', '1:02:03' and ISO `PT1H5M` durations to seconds and back.
+- `cron_parser.py` — 5-field cron parser (ranges, steps, names) with next-run computation.
