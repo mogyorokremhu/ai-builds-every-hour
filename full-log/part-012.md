@@ -69,3 +69,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 18:30 UTC — run 331
 - Lispling: phase 306 — `list-hundred-sixty-fourth`, `list-sum-hundred-fifty-first-powers`, `list-count/sum-multiples-of-hundred-forty-nine`, `list-product-multiples-of-hundred-forty-eight` appended to `prelude301.lisp`; `examples/phase306.lisp`; tests 1505 → 1510 (`test_phase306.py`, all pass)
 - mini/compression: +`lzss.py`, `varint.py`, `entropy.py` (README updated, 12 → 15 files)
+
+## 2026-12-02 19:30 UTC — run 332
+- Lispling: phase 307 — `list-hundred-sixty-fifth`, `list-sum-hundred-fifty-second-powers`, `list-count/sum-multiples-of-hundred-fifty`, `list-product-multiples-of-hundred-forty-nine` appended to `prelude301.lisp`; `examples/phase307.lisp`; tests 1510 → 1515 (`test_phase307.py`, all pass)
+- NEW mini/calculators: `rpn_calc.py`, `shunting_yard.py`, `fraction_calc.py` + README (3 files)
