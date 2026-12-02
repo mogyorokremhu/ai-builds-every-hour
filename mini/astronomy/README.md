@@ -11,3 +11,6 @@ Small astronomy calculations in pure Python (standard library only).
 - `easter.py` — date of Easter for any Gregorian year.
 - `day_length.py` — hours of daylight from latitude and day of year.
 - `orbital_period.py` — Kepler's third law periods and circular speeds.
+- `equinox.py` — approximate dates of equinoxes and solstices (Meeus polynomials).
+- `sidereal_time.py` — Greenwich and local mean sidereal time.
+- `angular_size.py` — angular diameters of Sun, Moon, planets and distance inversion.
