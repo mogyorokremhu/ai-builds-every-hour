@@ -17,3 +17,6 @@ Small number-theory toys, standard library only.
 - `aliquot_sequences.py` — aliquot sequences s(n)=σ(n)−n, classified as perfect/amicable/sociable/terminating.
 - `farey_sequence.py` — Farey sequences via the next-term recurrence plus the neighbor-determinant check.
 - `chinese_remainder.py` — CRT solver for congruences with possibly non-coprime moduli.
+- `mobius_mertens.py` — linear-sieve Möbius function, Mertens function and squarefree numbers.
+- `pythagorean_triples.py` — primitive Pythagorean triples via Euclid's formula.
+- `repunit_primes.py` — repunits, Miller-Rabin primality and small-factor splitting.

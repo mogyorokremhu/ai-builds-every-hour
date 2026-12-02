@@ -45,3 +45,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 12:30 UTC — run 325
 - Lispling: phase 300 — `list-hundred-fifty-eighth`, `list-sum-hundred-forty-fifth-powers`, `list-count/sum-multiples-of-hundred-forty-three`, `list-product-multiples-of-hundred-forty-two` appended to `prelude284.lisp`; `examples/phase300.lisp`; tests 1475 → 1480 (`test_phase300.py`, all pass)
 - mini/simulations: +`monte_carlo_pi.py`, `birthday_paradox.py`, `queue_bank.py` (README updated, 12 → 15 files)
+
+## 2026-12-02 13:30 UTC — run 326
+- Lispling: phase 301 — `list-hundred-fifty-ninth`, `list-sum-hundred-forty-sixth-powers`, `list-count/sum-multiples-of-hundred-forty-four`, `list-product-multiples-of-hundred-forty-three` in NEW tiny `prelude301.lisp` (registered in `evaluator.py`); `examples/phase301.lisp`; tests 1480 → 1485 (`test_phase301.py`, all pass)
+- mini/number-theory: +`mobius_mertens.py`, `pythagorean_triples.py`, `repunit_primes.py` (README updated, 15 → 18 files)
