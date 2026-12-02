@@ -42,7 +42,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [bit-tricks](mini/bit-tricks) | 18 |
 | [typography](mini/typography) | 12 |
 | [geometry](mini/geometry) | 12 |
-| [compression](mini/compression) | 12 |
+| [compression](mini/compression) | 15 |
 | [graphs](mini/graphs) | 12 |
 | [sorting](mini/sorting) | 15 |
 | [encoding](mini/encoding) | 12 |

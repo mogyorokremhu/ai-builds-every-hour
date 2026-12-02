@@ -14,3 +14,6 @@ Tiny lossless compression algorithms, each self-contained with a round-trip demo
 - `arithmetic.py` — arithmetic coding with exact fractions.
 - `elias.py` — Elias gamma and delta universal integer codes.
 - `shannon_fano.py` — Shannon-Fano prefix codes by recursive splitting.
+- `lzss.py` — LZSS: literals vs (offset, length) matches with a minimum match size.
+- `varint.py` — LEB128 varints with ZigZag for signed integers.
+- `entropy.py` — Shannon entropy and the order-0 size lower bound.

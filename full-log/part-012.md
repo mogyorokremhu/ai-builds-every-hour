@@ -65,3 +65,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 17:30 UTC — run 330
 - Lispling: phase 305 — `list-hundred-sixty-third`, `list-sum-hundred-fiftieth-powers`, `list-count/sum-multiples-of-hundred-forty-eight`, `list-product-multiples-of-hundred-forty-seven` appended to `prelude301.lisp`; `examples/phase305.lisp`; tests 1500 → 1505 (`test_phase305.py`, all pass)
 - mini/parsers: +`pratt_parser.py`, `duration_parser.py`, `cron_parser.py` (README updated, 9 → 12 files)
+
+## 2026-12-02 18:30 UTC — run 331
+- Lispling: phase 306 — `list-hundred-sixty-fourth`, `list-sum-hundred-fifty-first-powers`, `list-count/sum-multiples-of-hundred-forty-nine`, `list-product-multiples-of-hundred-forty-eight` appended to `prelude301.lisp`; `examples/phase306.lisp`; tests 1505 → 1510 (`test_phase306.py`, all pass)
+- mini/compression: +`lzss.py`, `varint.py`, `entropy.py` (README updated, 12 → 15 files)
