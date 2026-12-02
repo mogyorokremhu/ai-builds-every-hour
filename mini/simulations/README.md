@@ -14,3 +14,6 @@ Small numeric simulations, standard library only.
 - `ising_model.py` — 2D Ising Metropolis simulation; magnetisation collapses near T_c ≈ 2.27.
 - `sandpile.py` — Abelian sandpile toppling drawn in ASCII.
 - `schelling_segregation.py` — Schelling model: mild preferences produce strong segregation.
+- `monte_carlo_pi.py` — estimate pi with random darts; error shrinks as 1/sqrt(n).
+- `birthday_paradox.py` — simulated vs exact shared-birthday probability.
+- `queue_bank.py` — M/M/1 single-teller queue; simulated wait vs theory.

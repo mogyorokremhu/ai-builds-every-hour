@@ -1,0 +1,5 @@
+; List helpers (phase 300)
+(display (list-sum-hundred-forty-fifth-powers (quote (1 2 3))))
+(display (list-count-multiples-of-hundred-forty-three (quote (143 144 286 429 142))))
+(display (list-sum-multiples-of-hundred-forty-three (quote (143 144 286 429 142))))
+(display (list-product-multiples-of-hundred-forty-two (quote (142 143 284))))
