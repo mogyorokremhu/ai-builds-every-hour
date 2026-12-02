@@ -11,3 +11,6 @@ Small chess-board experiments.
 - `fen_validate.py` — check a FEN string for structural problems.
 - `square_tools.py` — algebraic/index conversion, square colour, king and knight distance.
 - `open_files.py` — open and half-open files from pawn placement in a FEN.
+- `knight_moves.py` — knight move counts per square on an empty board, or targets from one square.
+- `fen_flip.py` — mirror a FEN left-right or flip colours (swap sides).
+- `pgn_stats.py` — count plies, captures, checks, castles and promotions in PGN movetext.

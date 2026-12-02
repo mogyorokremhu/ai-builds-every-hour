@@ -407,3 +407,32 @@
     (cond ((null? rest) p)
           ((= (remainder (car rest) 139) 0) (loop (cdr rest) (* p (car rest))))
           (else (loop (cdr rest) p)))))
+
+(define (list-hundred-fifty-sixth lst)
+  (let loop ((rest lst) (i 1))
+    (cond ((null? rest) '())
+          ((= i 156) (car rest))
+          (else (loop (cdr rest) (+ i 1))))))
+
+(define (list-sum-hundred-forty-third-powers lst)
+  (let loop ((rest lst) (s 0))
+    (if (null? rest) s
+        (loop (cdr rest) (+ s (expt (car rest) 143))))))
+
+(define (list-count-multiples-of-hundred-forty-one lst)
+  (let loop ((rest lst) (n 0))
+    (cond ((null? rest) n)
+          ((= (remainder (car rest) 141) 0) (loop (cdr rest) (+ n 1)))
+          (else (loop (cdr rest) n)))))
+
+(define (list-sum-multiples-of-hundred-forty-one lst)
+  (let loop ((rest lst) (s 0))
+    (cond ((null? rest) s)
+          ((= (remainder (car rest) 141) 0) (loop (cdr rest) (+ s (car rest))))
+          (else (loop (cdr rest) s)))))
+
+(define (list-product-multiples-of-hundred-forty lst)
+  (let loop ((rest lst) (p 1))
+    (cond ((null? rest) p)
+          ((= (remainder (car rest) 140) 0) (loop (cdr rest) (* p (car rest))))
+          (else (loop (cdr rest) p)))))

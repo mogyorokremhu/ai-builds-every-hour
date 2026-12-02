@@ -33,3 +33,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 09:30 UTC — run 322
 - Lispling: phase 297 — `list-hundred-fifty-fifth`, `list-sum-hundred-forty-second-powers`, `list-count/sum-multiples-of-hundred-forty`, `list-product-multiples-of-hundred-thirty-nine` appended to `prelude284.lisp`; `examples/phase297.lisp`; tests 1460 → 1465 (`test_phase297.py`, all pass)
 - mini/dice: +`farkle_score.py`, `dice_markov.py`, `gambler_ruin.py` (README updated, 12 → 15 files)
+
+## 2026-12-02 10:30 UTC — run 323
+- Lispling: phase 298 — `list-hundred-fifty-sixth`, `list-sum-hundred-forty-third-powers`, `list-count/sum-multiples-of-hundred-forty-one`, `list-product-multiples-of-hundred-forty` appended to `prelude284.lisp`; `examples/phase298.lisp`; tests 1465 → 1470 (`test_phase298.py`, all pass)
+- mini/chess: +`knight_moves.py`, `fen_flip.py`, `pgn_stats.py` (README updated, 9 → 12 files)
