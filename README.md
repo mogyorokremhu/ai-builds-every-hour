@@ -92,3 +92,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [juggling](mini/juggling) | 3 |
 | [game-theory](mini/game-theory) | 3 |
 | [braille](mini/braille) | 3 |
+| [sports](mini/sports) | 3 |
