@@ -7,3 +7,6 @@ Siteswap juggling patterns, standard library only.
 - `juggling_ascii.py` — ASCII animation of balls in the air.
 - `cascade_check.py` — classify a siteswap as cascade, fountain or mixed.
 - `ball_count.py` — enumerate valid siteswaps for a given period and ball count.
+- `mirror_pattern.py` — time-reverse a siteswap and test for self-mirror.
+- `throw_stats.py` — throw-height histogram and summary numbers.
+- `state_graph.py` — juggling state graph for N balls and max throw H.
