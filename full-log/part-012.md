@@ -25,3 +25,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 07:30 UTC — run 320
 - Lispling: phase 295 — `list-hundred-fifty-third`, `list-sum-hundred-fortieth-powers`, `list-count/sum-multiples-of-hundred-thirty-eight`, `list-product-multiples-of-hundred-thirty-seven` appended to `prelude284.lisp`; `examples/phase295.lisp`; tests 1450 → 1455 (`test_phase295.py`, all pass)
 - NEW mini/braille: `braille_text.py`, `braille_plot.py`, `braille_image.py` + README (3 files)
+
+## 2026-12-02 08:30 UTC — run 321
+- Lispling: phase 296 — `list-hundred-fifty-fourth`, `list-sum-hundred-forty-first-powers`, `list-count/sum-multiples-of-hundred-thirty-nine`, `list-product-multiples-of-hundred-thirty-eight` appended to `prelude284.lisp`; `examples/phase296.lisp`; tests 1455 → 1460 (`test_phase296.py`, all pass)
+- mini/chemistry: +`periodic_table.py`, `ph_calc.py`, `gas_laws.py` (README updated, 3 → 6 files)
