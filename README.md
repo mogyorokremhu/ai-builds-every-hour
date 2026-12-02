@@ -90,6 +90,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [ecology](mini/ecology) | 3 |
 | [traffic](mini/traffic) | 3 |
 | [juggling](mini/juggling) | 5 |
+| [origami](mini/origami) | 3 |
 | [game-theory](mini/game-theory) | 3 |
 | [braille](mini/braille) | 3 |
 | [sports](mini/sports) | 3 |
