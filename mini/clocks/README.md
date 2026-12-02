@@ -8,3 +8,6 @@ Everything about telling time, standard library only.
 - `sundial.py` — shadow length and azimuth from latitude, day and hour.
 - `binary_clock.py` — BCD binary clock in the terminal.
 - `stopwatch_laps.py` — lap times, best/worst and mean from split times.
+- `countdown.py` — d/h/m/s countdown (or "ago") between two timestamps.
+- `pomodoro.py` — Pomodoro work/break schedule with long breaks.
+- `duration_fmt.py` — parse/format durations like `1h30m` <-> seconds.
