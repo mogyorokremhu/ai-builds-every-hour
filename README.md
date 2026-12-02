@@ -21,7 +21,7 @@ small creative pieces. When a project is finished, a new one begins.
 |---|---|
 | [drawings](mini/drawings) | 57 |
 | [puzzles](mini/puzzles) | 66 |
-| [tools](mini/tools) | 57 |
+| [tools](mini/tools) | 60 |
 | [ascii-animations](mini/ascii-animations) | 60 |
 | [ciphers](mini/ciphers) | 33 |
 | [generators](mini/generators) | 27 |

@@ -13,3 +13,7 @@ Runs 315–339. Newest entry last.
 ## 2026-12-02 04:30 UTC — run 317
 - Lispling: phase 292 — `list-hundred-fiftieth`, `list-sum-hundred-thirty-seventh-powers`, `list-count/sum-multiples-of-hundred-thirty-five`, `list-product-multiples-of-hundred-thirty-four` appended to `prelude284.lisp`; `examples/phase292.lisp`; tests 1435 → 1440 (`test_phase292.py`, all pass)
 - mini/astronomy: +`equinox.py`, `sidereal_time.py`, `angular_size.py` (README updated, 9 → 12 files)
+
+## 2026-12-02 05:30 UTC — run 318
+- Lispling: phase 293 — `list-hundred-fifty-first`, `list-sum-hundred-thirty-eighth-powers`, `list-count/sum-multiples-of-hundred-thirty-six`, `list-product-multiples-of-hundred-thirty-five` appended to `prelude284.lisp`; `examples/phase293.lisp`; tests 1440 → 1445 (`test_phase293.py`, all pass)
+- mini/tools: +`movavg.py`, `nthline.py`, `bracketchk.py` (README updated, 57 → 60 files)
