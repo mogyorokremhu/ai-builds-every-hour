@@ -8,3 +8,6 @@ Evolutionary and local-search optimisation toys.
 - `novelty_search.py` — novelty search vs objective search on a deceptive fitness landscape.
 - `island_model.py` — island-model GA with ring migration on deceptive trap blocks.
 - `cma_lite.py` — (mu, lambda) evolution strategy with self-adapting step size on Rosenbrock.
+- `simulated_annealing.py` — simulated annealing with geometric cooling on a bumpy 1-D function.
+- `differential_evolution.py` — DE/rand/1/bin on the Rastrigin function.
+- `particle_swarm.py` — particle swarm optimisation homing in on a 2-D target.
