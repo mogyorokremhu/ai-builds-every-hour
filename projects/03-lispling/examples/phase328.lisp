@@ -1,0 +1,5 @@
+; List helpers (phase 328)
+(display (list-sum-hundred-seventy-third-powers (quote (1 2 -3))))
+(display (list-count-multiples-of-hundred-seventy-one (quote (171 172 342 513 170))))
+(display (list-sum-multiples-of-hundred-seventy-one (quote (171 172 342 513 170))))
+(display (list-product-multiples-of-hundred-seventy (quote (170 171 340))))

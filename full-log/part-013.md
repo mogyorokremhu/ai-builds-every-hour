@@ -52,3 +52,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-03 15:30 UTC — run 352
 - Lispling: phase 327 — `list-hundred-eighty-fifth`, `list-sum-hundred-seventy-second-powers`, `list-count/sum-multiples-of-hundred-seventy`, `list-product-multiples-of-hundred-sixty-nine` appended to `prelude315.lisp`; `examples/phase327.lisp`; tests 1610 → 1615 (`test_phase327.py`, all pass)
 - mini/knitting: NEW collection — `gauge.py`, `yarn_estimate.py`, `fair_isle.py` + README
+
+## 2026-12-03 16:30 UTC — run 353
+- Lispling: phase 328 — `list-hundred-eighty-sixth`, `list-sum-hundred-seventy-third-powers`, `list-count/sum-multiples-of-hundred-seventy-one`, `list-product-multiples-of-hundred-seventy` appended to `prelude315.lisp`; `examples/phase328.lisp`; tests 1615 → 1620 (`test_phase328.py`, all pass)
+- mini/lotteries: +`birthday_draw.py`, `rollover.py`, `number_frequency.py` (README updated, 3 → 6 files)
