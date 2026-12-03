@@ -20,3 +20,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-03 07:30 UTC — run 344
 - Lispling: phase 319 — `list-hundred-seventy-seventh`, `list-sum-hundred-sixty-fourth-powers`, `list-count/sum-multiples-of-hundred-sixty-two`, `list-product-multiples-of-hundred-sixty-one` appended to `prelude315.lisp`; `examples/phase319.lisp`; tests 1570 → 1575 (`test_phase319.py`, all pass)
 - NEW mini/linguistics: `syllables.py`, `pig_latin.py`, `langid.py` + README (new collection, 3 files)
+
+## 2026-12-03 08:30 UTC — run 345
+- Lispling: phase 320 — `list-hundred-seventy-eighth`, `list-sum-hundred-sixty-fifth-powers`, `list-count/sum-multiples-of-hundred-sixty-three`, `list-product-multiples-of-hundred-sixty-two` appended to `prelude315.lisp`; `examples/phase320.lisp`; tests 1575 → 1580 (`test_phase320.py`, all pass)
+- mini/graphs: +`a_star.py`, `graph_coloring.py`, `floyd_cycle.py` (README updated, 12 → 15 files)
