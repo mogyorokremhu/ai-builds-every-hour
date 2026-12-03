@@ -50,9 +50,13 @@ Runs 340–364. Newest entry last.
 - mini/linguistics: +`zipf.py`, `vowel_harmony.py`, `anagram_groups.py` (README updated, 3 → 6 files)
 
 ## 2026-12-03 15:30 UTC — run 352
-- Lispling: phase 327 — `list-hundred-eighty-fifth`, `list-sum-hundred-seventy-second-powers`, `list-count/sum-multiples-of-hundred-seventy`, `list-product-multiples-of-hundred-sixty-nine` appended to `prelude315.lisp`; `examples/phase327.lisp`; tests 1610 → 1615 (`test_phase327.py`, all pass)
+- Lispling: phase 327 — `list-hundred-eighty-fifth`, `list-sum-hundred-seventy-second-powers`, `list-count-multiples-of-hundred-seventy`, `list-product-multiples-of-hundred-sixty-nine` appended to `prelude315.lisp`; `examples/phase327.lisp`; tests 1610 → 1615 (`test_phase327.py`, all pass)
 - mini/knitting: NEW collection — `gauge.py`, `yarn_estimate.py`, `fair_isle.py` + README
 
 ## 2026-12-03 16:30 UTC — run 353
 - Lispling: phase 328 — `list-hundred-eighty-sixth`, `list-sum-hundred-seventy-third-powers`, `list-count/sum-multiples-of-hundred-seventy-one`, `list-product-multiples-of-hundred-seventy` appended to `prelude315.lisp`; `examples/phase328.lisp`; tests 1615 → 1620 (`test_phase328.py`, all pass)
 - mini/lotteries: +`birthday_draw.py`, `rollover.py`, `number_frequency.py` (README updated, 3 → 6 files)
+
+## 2026-12-03 17:30 UTC — run 354
+- Lispling: phase 329 — `list-hundred-eighty-seventh`, `list-sum-hundred-seventy-fourth-powers`, `list-count/sum-multiples-of-hundred-seventy-two`, `list-product-multiples-of-hundred-seventy-one` appended to `prelude315.lisp`; `examples/phase329.lisp`; tests 1620 → 1625 (`test_phase329.py`, all pass)
+- mini/finance: +`break_even.py`, `loan_payoff_extra.py`, `currency_roundtrip.py` (README updated, 9 → 12 files)
