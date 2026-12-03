@@ -20,3 +20,6 @@ Bit manipulation toys, standard library only.
 - `bit_hamming_distance.py` — Hamming distance, nearest codeword, bit-flip balls, code minimum distance.
 - `bit_twos_complement.py` — two's complement: sign conversion, negate, branchless abs, sign extension.
 - `bit_bloom_filter.py` — Bloom filter whose bit array is one Python int.
+- `bit_rotate.py` — rotate left/right and byte swap at any width.
+- `bit_isolate.py` — isolate/clear/smear lowest and highest set bits.
+- `bit_count_ranges.py` — count set bits over a range in O(log n).
