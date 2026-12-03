@@ -36,7 +36,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [quizzes](mini/quizzes) | 15 |
 | [simulations](mini/simulations) | 15 |
 | [number-theory](mini/number-theory) | 18 |
-| [interpreters](mini/interpreters) | 14 |
+| [interpreters](mini/interpreters) | 17 |
 | [fractals](mini/fractals) | 15 |
 | [clocks](mini/clocks) | 9 |
 | [bit-tricks](mini/bit-tricks) | 21 |
