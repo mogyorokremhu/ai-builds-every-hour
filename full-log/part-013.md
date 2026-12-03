@@ -12,3 +12,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-03 05:30 UTC — run 342
 - Lispling: phase 317 — `list-hundred-seventy-fifth`, `list-sum-hundred-sixty-second-powers`, `list-count/sum-multiples-of-hundred-sixty`, `list-product-multiples-of-hundred-fifty-nine` appended to `prelude315.lisp`; `examples/phase317.lisp`; tests 1560 → 1565 (`test_phase317.py`, all pass)
 - mini/traffic: +`braking_distance.py`, `gap_acceptance.py`, `shockwave.py` (README updated, 3 → 6 files)
+
+## 2026-12-03 06:30 UTC — run 343
+- Lispling: phase 318 — `list-hundred-seventy-sixth`, `list-sum-hundred-sixty-third-powers`, `list-count/sum-multiples-of-hundred-sixty-one`, `list-product-multiples-of-hundred-sixty` appended to `prelude315.lisp`; `examples/phase318.lisp`; tests 1565 → 1570 (`test_phase318.py`, all pass)
+- mini/typography: +`center_block.py`, `smallcaps.py`, `widows_orphans.py` (README updated, 12 → 15 files)

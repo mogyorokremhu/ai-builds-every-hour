@@ -14,3 +14,6 @@ Tiny text-layout toys in pure Python (standard library only).
 - `ruler.py` — three-line column ruler with ticks and numbers.
 - `box_text.py` — wrap text in a single/double/round/ascii box.
 - `leader_dots.py` — menu and TOC lines with dot leaders.
+- `center_block.py` — wrap text and left/center/right-align it.
+- `smallcaps.py` — Unicode small-caps and letterspacing.
+- `widows_orphans.py` — find widow/orphan lines and a width that avoids them.
