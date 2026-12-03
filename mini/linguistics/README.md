@@ -5,3 +5,6 @@ Small language toys in pure Python (standard library only).
 - `syllables.py` — heuristic English syllable counter.
 - `pig_latin.py` — Pig Latin encoder plus decode candidates.
 - `langid.py` — guess a text's language from letter-frequency ranks.
+- `zipf.py` — rank/frequency table and log-log slope (Zipf's law).
+- `vowel_harmony.py` — Hungarian vowel harmony suffix picker (-ban/-ben, -nak/-nek).
+- `anagram_groups.py` — group words into anagram families.

@@ -44,3 +44,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-03 13:30 UTC — run 350
 - Lispling: phase 325 — `list-hundred-eighty-third`, `list-sum-hundred-seventieth-powers`, `list-count/sum-multiples-of-hundred-sixty-eight`, `list-product-multiples-of-hundred-sixty-seven` appended to `prelude315.lisp`; `examples/phase325.lisp`; tests 1600 → 1605 (`test_phase325.py`, all pass)
 - mini/probability: +`expected_max.py`, `geometric_wait.py`, `poker_hands.py` (README updated, 9 → 12 files)
+
+## 2026-12-03 14:30 UTC — run 351
+- Lispling: phase 326 — `list-hundred-eighty-fourth`, `list-sum-hundred-seventy-first-powers`, `list-count/sum-multiples-of-hundred-sixty-nine`, `list-product-multiples-of-hundred-sixty-eight` appended to `prelude315.lisp`; `examples/phase326.lisp`; tests 1605 → 1610 (`test_phase326.py`, all pass)
+- mini/linguistics: +`zipf.py`, `vowel_harmony.py`, `anagram_groups.py` (README updated, 3 → 6 files)
