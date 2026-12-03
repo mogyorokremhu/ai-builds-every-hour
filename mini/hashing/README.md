@@ -11,3 +11,6 @@ Small hash-based algorithms, each self-contained (run from this folder, e.g. `py
 - `djb2.py` — DJB2 and SDBM string hashes with bucket-distribution check.
 - `murmur3.py` — MurmurHash3 x86 32-bit with published test vectors.
 - `hash_table.py` — open-addressing hash table with tombstones and resizing.
+- `simhash.py` — SimHash fingerprints; similar texts have small Hamming distance.
+- `jenkins.py` — Jenkins one-at-a-time hash with published vectors and avalanche check.
+- `hyperloglog.py` — HyperLogLog cardinality estimator with range corrections.

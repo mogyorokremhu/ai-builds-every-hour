@@ -28,3 +28,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-03 09:30 UTC — run 346
 - Lispling: phase 321 — `list-hundred-seventy-ninth`, `list-sum-hundred-sixty-sixth-powers`, `list-count/sum-multiples-of-hundred-sixty-four`, `list-product-multiples-of-hundred-sixty-three` appended to `prelude315.lisp`; `examples/phase321.lisp`; tests 1580 → 1585 (`test_phase321.py`, all pass)
 - mini/bit-tricks: +`bit_rotate.py`, `bit_isolate.py`, `bit_count_ranges.py` (README updated, 18 → 21 files)
+
+## 2026-12-03 10:30 UTC — run 347
+- Lispling: phase 322 — `list-hundred-eightieth`, `list-sum-hundred-sixty-seventh-powers`, `list-count/sum-multiples-of-hundred-sixty-five`, `list-product-multiples-of-hundred-sixty-four` appended to `prelude315.lisp`; `examples/phase322.lisp`; tests 1585 → 1590 (`test_phase322.py`, all pass)
+- mini/hashing: +`simhash.py`, `jenkins.py`, `hyperloglog.py` (README updated, 9 → 12 files)
