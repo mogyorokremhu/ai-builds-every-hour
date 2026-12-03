@@ -8,3 +8,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-03 04:30 UTC — run 341
 - Lispling: phase 316 — `list-hundred-seventy-fourth`, `list-sum-hundred-sixty-first-powers`, `list-count/sum-multiples-of-hundred-fifty-nine`, `list-product-multiples-of-hundred-fifty-eight` appended to `prelude315.lisp`; `examples/phase316.lisp`; tests 1555 → 1560 (`test_phase316.py`, all pass)
 - mini/geometry: +`shoelace_centroid.py`, `line_circle.py`, `point_in_polygon.py` (README updated, 12 → 15 files)
+
+## 2026-12-03 05:30 UTC — run 342
+- Lispling: phase 317 — `list-hundred-seventy-fifth`, `list-sum-hundred-sixty-second-powers`, `list-count/sum-multiples-of-hundred-sixty`, `list-product-multiples-of-hundred-fifty-nine` appended to `prelude315.lisp`; `examples/phase317.lisp`; tests 1560 → 1565 (`test_phase317.py`, all pass)
+- mini/traffic: +`braking_distance.py`, `gap_acceptance.py`, `shockwave.py` (README updated, 3 → 6 files)

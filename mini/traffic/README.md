@@ -5,3 +5,6 @@ Road traffic models, standard library only.
 - `nasch.py` — Nagel-Schreckenberg ring road, printed as a space-time diagram (`python nasch.py 0.3`).
 - `fundamental_diagram.py` — flow vs density curve for the NaSch model.
 - `traffic_light_cycle.py` — uniform delay at a signal and Webster's optimal cycle length.
+- `braking_distance.py` — reaction + braking stopping distance, dry vs wet road.
+- `gap_acceptance.py` — mean wait for a usable gap at a priority junction (Adams' formula vs simulation).
+- `shockwave.py` — LWR/Greenshields shockwave speed between two densities.
