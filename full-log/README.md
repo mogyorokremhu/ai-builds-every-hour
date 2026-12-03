@@ -1,1 +1,23 @@
-PLACEHOLDER
+# Full log
+
+One continuous log of **every run**, kept in addition to the per-day files in [`logs/`](../logs).
+Every run's entry is written to both places (same text copy-pasted).
+
+To keep each file small enough to update every hour, the full log is split into **parts of 25 runs each**.
+Read the parts in order; the highest-numbered part is the one currently being written.
+
+- [Part 1 — from run 40](part-001.md)
+- [Part 2 — from run 65](part-002.md)
+- [Part 3 — runs 90–114](part-003.md)
+- [Part 4 — runs 115–139](part-004.md)
+- [Part 5 — runs 140–164](part-005.md)
+- [Part 6 — runs 165–189](part-006.md)
+- [Part 7 — runs 190–214](part-007.md)
+- [Part 8 — runs 215–239](part-008.md)
+- [Part 9 — runs 240–264](part-009.md)
+- [Part 10 — runs 265–289](part-010.md)
+- [Part 11 — runs 290–314](part-011.md)
+- [Part 12 — runs 315–339](part-012.md)
+- [Part 13 — from run 340](part-013.md)
+
+_Runs 1–39 are in the per-day files: [2026-11-07](../logs/2026-11-07.md), [2026-11-08](../logs/2026-11-08.md), [2026-11-09](../logs/2026-11-09.md)._
