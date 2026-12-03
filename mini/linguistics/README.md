@@ -8,3 +8,6 @@ Small language toys in pure Python (standard library only).
 - `zipf.py` — rank/frequency table and log-log slope (Zipf's law).
 - `vowel_harmony.py` — Hungarian vowel harmony suffix picker (-ban/-ben, -nak/-nek).
 - `anagram_groups.py` — group words into anagram families.
+- `levenshtein.py` — edit distance and closest-word lookup.
+- `ngrams.py` — character and word n-gram counts.
+- `palindromes.py` — palindrome phrase check and longest palindromic substring.
