@@ -14,3 +14,6 @@ Computational geometry basics, standard library only.
 - `polygon_clip.py` — Sutherland-Hodgman polygon clipping against a convex polygon.
 - `rotating_calipers.py` — convex hull diameter and minimum width via rotating calipers.
 - `bresenham_line.py` — Bresenham line and circle rasterisation as ASCII.
+- `shoelace_centroid.py` — signed area and centroid of a simple polygon.
+- `line_circle.py` — segment/circle intersection points.
+- `point_in_polygon.py` — ray-casting and winding-number point-in-polygon tests.
