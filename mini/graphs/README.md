@@ -14,3 +14,6 @@ Classic graph algorithms, each self-contained and runnable.
 - `articulation_points.py` — cut vertices via Tarjan's low-link DFS.
 - `scc_tarjan.py` — strongly connected components of a digraph (Kosaraju).
 - `euler_path.py` — Eulerian path/circuit with Hierholzer's algorithm.
+- `a_star.py` — A* grid pathfinding with Manhattan heuristic.
+- `graph_coloring.py` — greedy Welsh-Powell graph colouring.
+- `floyd_cycle.py` — cycle start/length in a functional graph (tortoise and hare).
