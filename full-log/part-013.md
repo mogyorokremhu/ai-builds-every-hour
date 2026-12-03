@@ -64,3 +64,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-03 18:30 UTC — run 355
 - Lispling: phase 330 — `list-hundred-eighty-eighth`, `list-sum-hundred-seventy-fifth-powers`, `list-count/sum-multiples-of-hundred-seventy-three`, `list-product-multiples-of-hundred-seventy-two` appended to `prelude315.lisp`; `examples/phase330.lisp`; tests 1625 → 1630 (`test_phase330.py`, all pass)
 - mini/linguistics: +`levenshtein.py`, `ngrams.py`, `palindromes.py` (README updated, 6 → 9 files)
+
+## 2026-12-03 19:30 UTC — run 356
+- Lispling: phase 331 — `list-hundred-eighty-ninth`, `list-sum-hundred-seventy-sixth-powers`, `list-count/sum-multiples-of-hundred-seventy-four`, `list-product-multiples-of-hundred-seventy-three` appended to `prelude315.lisp`; `examples/phase331.lisp`; tests 1630 → 1635 (`test_phase331.py`, all pass)
+- mini/gardening (NEW): `frost_planner.py`, `watering_sim.py`, `companion_check.py` + README
