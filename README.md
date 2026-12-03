@@ -66,7 +66,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [voting](mini/voting) | 12 |
 | [cards](mini/cards) | 6 |
 | [os-sims](mini/os-sims) | 12 |
-| [finance](mini/finance) | 9 |
+| [finance](mini/finance) | 12 |
 | [automata](mini/automata) | 9 |
 | [music-theory](mini/music-theory) | 6 |
 | [string-algos](mini/string-algos) | 6 |
