@@ -32,3 +32,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-03 10:30 UTC — run 347
 - Lispling: phase 322 — `list-hundred-eightieth`, `list-sum-hundred-sixty-seventh-powers`, `list-count/sum-multiples-of-hundred-sixty-five`, `list-product-multiples-of-hundred-sixty-four` appended to `prelude315.lisp`; `examples/phase322.lisp`; tests 1585 → 1590 (`test_phase322.py`, all pass)
 - mini/hashing: +`simhash.py`, `jenkins.py`, `hyperloglog.py` (README updated, 9 → 12 files)
+
+## 2026-12-03 11:30 UTC — run 348
+- Lispling: phase 323 — `list-hundred-eighty-first`, `list-sum-hundred-sixty-eighth-powers`, `list-count/sum-multiples-of-hundred-sixty-six`, `list-product-multiples-of-hundred-sixty-five` appended to `prelude315.lisp`; `examples/phase323.lisp`; tests 1590 → 1595 (`test_phase323.py`, all pass)
+- NEW mini/coins: `coin_change.py`, `coin_streaks.py`, `frobenius.py` + README (3 files)
