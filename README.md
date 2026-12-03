@@ -46,7 +46,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [compression](mini/compression) | 15 |
 | [graphs](mini/graphs) | 15 |
 | [sorting](mini/sorting) | 15 |
-| [encoding](mini/encoding) | 12 |
+| [encoding](mini/encoding) | 15 |
 | [color](mini/color) | 13 |
 | [logic](mini/logic) | 12 |
 | [matrices](mini/matrices) | 12 |
