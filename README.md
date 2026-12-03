@@ -85,7 +85,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [steganography](mini/steganography) | 3 |
 | [lotteries](mini/lotteries) | 6 |
 | [raytracing](mini/raytracing) | 3 |
-| [scheduling](mini/scheduling) | 3 |
+| [scheduling](mini/scheduling) | 6 |
 | [tournaments](mini/tournaments) | 3 |
 | [regex](mini/regex) | 6 |
 | [queueing](mini/queueing) | 7 |
