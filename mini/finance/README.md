@@ -11,3 +11,6 @@ Small money-math scripts (standard library only).
 - `inflation.py` — future prices, purchasing power and real return (Fisher equation).
 - `mortgage_compare.py` — compares three mortgage offers by monthly payment, total cost and balance.
 - `retirement_sim.py` — Monte Carlo withdrawal survival rates with bar chart.
+- `break_even.py` — break-even units and profit at half/equal/double volume.
+- `loan_payoff_extra.py` — months and interest saved by paying extra each month.
+- `currency_roundtrip.py` — how FX spreads eat money over repeated round trips.
