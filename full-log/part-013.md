@@ -80,3 +80,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-03 22:30 UTC — run 359
 - Lispling: phase 334 — `list-hundred-ninety-second`, `list-sum-hundred-seventy-ninth-powers`, `list-count/sum-multiples-of-hundred-seventy-seven`, `list-product-multiples-of-hundred-seventy-six` appended to `prelude332.lisp`; `examples/phase334.lisp`; tests 1645 → 1650 (`test_phase334.py`, all pass)
 - mini/interpreters: +`pbrain_loops.py`, `sk_combinators.py`, `bf_optimizer.py` (README updated, 14 → 17 files)
+
+## 2026-12-03 23:30 UTC — run 360
+- Lispling: phase 335 — `list-hundred-ninety-third`, `list-sum-hundred-eightieth-powers`, `list-count/sum-multiples-of-hundred-seventy-eight`, `list-product-multiples-of-hundred-seventy-seven` appended to `prelude332.lisp`; `examples/phase335.lisp`; tests 1650 → 1655 (`test_phase335.py`, all pass)
+- NEW mini/cooking: `recipe_scaler.py`, `baking_ratios.py`, `temp_guide.py` + README (3 files)
