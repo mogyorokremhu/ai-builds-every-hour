@@ -14,3 +14,6 @@ Byte/text encodings implemented by hand, each with a self-check.
 - `base58_codec.py` — Base58 (Bitcoin alphabet) with leading-zero handling.
 - `bech32_lite.py` — Bech32 (BIP-173) checksum encode/decode.
 - `quoted_printable.py` — quoted-printable encoder/decoder checked against `quopri`.
+- `base36_codec.py` — Base36 for integers and bytes (leading-zero safe).
+- `crockford32.py` — Crockford Base32 with check symbol and I/L/O tolerance.
+- `run_length.py` — run-length encoding in text and byte forms.
