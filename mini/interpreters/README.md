@@ -16,3 +16,6 @@ Tiny interpreters for small languages, standard library only.
 - `bf_to_c.py` — Brainfuck-to-C transpiler with indented output.
 - `postfix_to_infix.py` — postfix to minimal-parenthesis infix converter (precedence and associativity aware).
 - `cellular_vm.py` — 1-D cellular automaton runner for any Wolfram rule number (default Rule 110).
+- `pbrain_loops.py` — Brainfuck profiler: runs a program and counts executed instructions per op.
+- `sk_combinators.py` — SKI combinator calculus parser and leftmost-outermost reducer.
+- `bf_optimizer.py` — Brainfuck run-length optimizer with clear-loop detection and a runner.
