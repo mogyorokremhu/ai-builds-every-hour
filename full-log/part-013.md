@@ -40,3 +40,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-03 12:30 UTC — run 349
 - Lispling: phase 324 — `list-hundred-eighty-second`, `list-sum-hundred-sixty-ninth-powers`, `list-count/sum-multiples-of-hundred-sixty-seven`, `list-product-multiples-of-hundred-sixty-six` appended to `prelude315.lisp`; `examples/phase324.lisp`; tests 1595 → 1600 (`test_phase324.py`, all pass)
 - mini/origami: +`fold_angles.py`, `paper_sizes.py`, `fold_count.py` (README updated, 3 → 6 files)
+
+## 2026-12-03 13:30 UTC — run 350
+- Lispling: phase 325 — `list-hundred-eighty-third`, `list-sum-hundred-seventieth-powers`, `list-count/sum-multiples-of-hundred-sixty-eight`, `list-product-multiples-of-hundred-sixty-seven` appended to `prelude315.lisp`; `examples/phase325.lisp`; tests 1600 → 1605 (`test_phase325.py`, all pass)
+- mini/probability: +`expected_max.py`, `geometric_wait.py`, `poker_hands.py` (README updated, 9 → 12 files)

@@ -11,3 +11,6 @@ Probability puzzles checked by simulation, each self-contained with a built-in c
 - `secretary_problem.py` — optimal stopping: skip n/e candidates, win ~37% of the time.
 - `bayes_disease_test.py` — base-rate fallacy: exact Bayes posterior vs. simulated screening.
 - `dice_sum_distribution.py` — sum-of-dice distribution by convolution vs. simulation.
+- `expected_max.py` — expected maximum of n dice: closed form vs. simulation.
+- `geometric_wait.py` — waiting time for the first success (mean 1/p) vs. simulation.
+- `poker_hands.py` — one-pair and flush odds by counting vs. simulated deals.
