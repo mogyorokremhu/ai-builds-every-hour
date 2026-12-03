@@ -8,3 +8,6 @@ Small weather-formula helpers, each self-contained with a built-in check.
 - `beaufort.py` — Beaufort force number and description from wind speed.
 - `humidex.py` — Canadian humidex from temperature and dew point, with comfort bands.
 - `pressure_altitude.py` — standard-atmosphere pressure/altitude conversion and sea-level reduction.
+- `lapse_rate.py` — temperature at altitude and atmospheric stability from lapse rate.
+- `wet_bulb.py` — Stull wet-bulb temperature approximation.
+- `uv_index.py` — UV index category and minutes-to-burn estimate.
