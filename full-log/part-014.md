@@ -72,3 +72,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-04 21:30 UTC — run 382
 - Lispling: phase 357 — `list-two-hundred-fifteenth`, `list-sum-two-hundred-second-powers`, `list-count/sum-multiples-of-two-hundred`, `list-product-multiples-of-hundred-ninety-nine` appended to `prelude352.lisp`; `examples/phase357.lisp`; tests 1760 → 1765 (`test_phase357.py`, all pass)
 - mini/calculators: +`base_converter.py`, `stats_calc.py`, `tip_split.py` (README updated, 3 → 6 files)
+
+## 2026-12-04 22:30 UTC — run 383
+- Lispling: phase 358 — `list-two-hundred-sixteenth`, `list-sum-two-hundred-third-powers`, `list-count/sum-multiples-of-two-hundred-one`, `list-product-multiples-of-two-hundred` appended to `prelude352.lisp`; `examples/phase358.lisp`; tests 1765 → 1770 (`test_phase358.py`, all pass)
+- mini/cards: +`cribbage_score.py`, `deck_permutation_rank.py`, `hilo_counting.py` (README updated, 6 → 9 files)

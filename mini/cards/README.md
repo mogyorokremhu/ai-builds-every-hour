@@ -8,3 +8,6 @@ Playing-card demos, standard library only. Run from this folder.
 - `faro_shuffle.py` — perfect out/in shuffles and the number needed to restore a deck.
 - `war.py` — simulates the card game War and reports game-length statistics.
 - `baccarat.py` — punto banco with the standard third-card rules; outcome frequencies.
+- `cribbage_score.py` — cribbage hand scorer: fifteens, pairs, runs, flush, nobs.
+- `deck_permutation_rank.py` — rank/unrank deck orderings via the factorial number system.
+- `hilo_counting.py` — Hi-Lo counting with a bet spread vs flat betting in simplified blackjack.
