@@ -17,3 +17,6 @@ Tiny terminal quizzes, standard library only. Each supports `--auto` (and `--see
 - `modulo_quiz.py` — remainders of small division problems.
 - `square_quiz.py` — squares up to 25 and cubes up to 10.
 - `percent_quiz.py` — percentage-of questions.
+- `hex_quiz.py` — hexadecimal to decimal and back.
+- `factorial_quiz.py` — small factorials and inverse factorials.
+- `parity_quiz.py` — even/odd of sums and products.
