@@ -106,3 +106,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [elevators](mini/elevators) | 3 |
 | [dominoes](mini/dominoes) | 3 |
 | [state-machines](mini/state-machines) | 3 |
+| [rhythm](mini/rhythm) | 3 |
