@@ -17,3 +17,6 @@ Pictures from maths. Pure standard library, each file runnable on its own.
 - `newton_fractal_ascii.py` — Newton's-method basins of attraction for z³ − 1, one character per root.
 - `pythagoras_tree_svg.py` — Pythagoras tree of recursive squares written to an SVG file.
 - `cardioid_string_art_svg.py` — times-table string art (k=2 cardioid, k=3 nephroid) as SVG.
+- `apollonian_ascii.py` — greedy circle packing drawn as ASCII circles.
+- `truchet_ascii.py` — Truchet diagonal tiles forming flowing patterns.
+- `maurer_rose_svg.py` — Maurer rose (rose curve with fixed angle steps) as SVG.
