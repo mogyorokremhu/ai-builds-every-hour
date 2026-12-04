@@ -75,7 +75,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [networking](mini/networking) | 6 |
 | [markov](mini/markov) | 9 |
 | [bio](mini/bio) | 9 |
-| [recursion](mini/recursion) | 6 |
+| [recursion](mini/recursion) | 9 |
 | [noise](mini/noise) | 6 |
 | [astronomy](mini/astronomy) | 12 |
 | [geodesy](mini/geodesy) | 9 |
