@@ -8,3 +8,6 @@ Small music-theory helpers, standard library only. Run from this folder.
 - `intervals.py` — interval size/name between two notes, and inversions.
 - `transpose.py` — transpose a melody by semitones with sharp or flat spelling.
 - `frequencies.py` — equal-tempered frequencies from MIDI numbers, and cents.
+- `diatonic_chords.py` — diatonic triads of a major key and Roman-numeral analysis.
+- `nashville.py` — Nashville number system conversion between keys.
+- `voice_leading.py` — smooth voicings that minimize total semitone movement.

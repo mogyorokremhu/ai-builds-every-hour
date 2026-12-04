@@ -52,3 +52,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-04 16:30 UTC — run 377
 - Lispling: phase 352 — `list-two-hundred-tenth`, `list-sum-hundred-ninety-seventh-powers`, `list-count/sum-multiples-of-hundred-ninety-five`, `list-product-multiples-of-hundred-ninety-four` in new tiny `prelude352.lisp` (registered in `evaluator.py`); `examples/phase352.lisp`; tests 1735 → 1740 (`test_phase352.py`, all pass)
 - mini/bell-ringing: +`method_stats.py`, `row_music.py`, `call_changes.py` (README updated, 3 → 6 files)
+
+## 2026-12-04 17:30 UTC — run 378
+- Lispling: phase 353 — `list-two-hundred-eleventh`, `list-sum-hundred-ninety-eighth-powers`, `list-count/sum-multiples-of-hundred-ninety-six`, `list-product-multiples-of-hundred-ninety-five` appended to `prelude352.lisp`; `examples/phase353.lisp`; tests 1740 → 1745 (`test_phase353.py`, all pass)
+- mini/music-theory: +`diatonic_chords.py`, `nashville.py`, `voice_leading.py` (README updated, 6 → 9 files)
