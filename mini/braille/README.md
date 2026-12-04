@@ -8,3 +8,6 @@ Unicode braille (U+2800 block) toys, standard library only.
 - `braille_clock.py` — big 3x5 dot-font clock digits rendered in braille cells.
 - `braille_life.py` — Conway's Game of Life on a wrapping grid, drawn in braille.
 - `braille_sparkline.py` — two-values-per-character braille sparklines.
+- `braille_bars.py` — horizontal bar chart with half-cell resolution.
+- `braille_wave.py` — sine wave plotted on a braille sub-pixel grid.
+- `braille_maze.py` — recursive-backtracker maze rendered as braille pixels.

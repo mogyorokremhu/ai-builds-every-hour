@@ -32,3 +32,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-04 11:30 UTC — run 372
 - Lispling: phase 347 — `list-two-hundred-fifth`, `list-sum-hundred-ninety-second-powers`, `list-count/sum-multiples-of-hundred-ninety`, `list-product-multiples-of-hundred-eighty-nine` appended to `prelude340.lisp`; `examples/phase347.lisp`; tests 1710 → 1715 (`test_phase347.py`, all pass)
 - NEW mini/bell-ringing: `plain_hunt.py`, `extent_check.py`, `plain_bob_minimus.py` + README (3 files)
+
+## 2026-12-04 12:30 UTC — run 373
+- Lispling: phase 348 — `list-two-hundred-sixth`, `list-sum-hundred-ninety-third-powers`, `list-count/sum-multiples-of-hundred-ninety-one`, `list-product-multiples-of-hundred-ninety` appended to `prelude340.lisp`; `examples/phase348.lisp`; tests 1715 → 1720 (`test_phase348.py`, all pass)
+- mini/braille: +`braille_bars.py`, `braille_wave.py`, `braille_maze.py` (README updated, 6 → 9 files)
