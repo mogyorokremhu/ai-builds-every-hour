@@ -17,3 +17,6 @@ Tiny text-layout toys in pure Python (standard library only).
 - `center_block.py` — wrap text and left/center/right-align it.
 - `smallcaps.py` — Unicode small-caps and letterspacing.
 - `widows_orphans.py` — find widow/orphan lines and a width that avoids them.
+- `pull_quote.py` — framed pull quote with attribution line.
+- `roman_outline.py` — I./A./1./a. outline numbering from indented text.
+- `line_numbers.py` — right-aligned line numbers with a gutter rule.
