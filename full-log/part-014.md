@@ -16,3 +16,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-04 07:30 UTC — run 368
 - Lispling: phase 343 — `list-two-hundred-first`, `list-sum-hundred-eighty-eighth-powers`, `list-count/sum-multiples-of-hundred-eighty-six`, `list-product-multiples-of-hundred-eighty-five` appended to `prelude340.lisp`; `examples/phase343.lisp`; tests 1690 → 1695 (`test_phase343.py`, all pass)
 - NEW mini/state-machines: `vending_machine.py`, `elevator.py`, `dfa_minimizer.py` + README (3 files)
+
+## 2026-12-04 08:30 UTC — run 369
+- Lispling: phase 344 — `list-two-hundred-second`, `list-sum-hundred-eighty-ninth-powers`, `list-count/sum-multiples-of-hundred-eighty-seven`, `list-product-multiples-of-hundred-eighty-six` appended to `prelude340.lisp`; `examples/phase344.lisp`; tests 1695 → 1700 (`test_phase344.py`, all pass)
+- mini/recursion: +`collatz_tree.py`, `pascal_binomial.py`, `gray_code.py` (README updated, 6 → 9 files)
