@@ -88,3 +88,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-04 00:30 UTC — run 361
 - Lispling: phase 336 — `list-hundred-ninety-fourth`, `list-sum-hundred-eighty-first-powers`, `list-count/sum-multiples-of-hundred-seventy-nine`, `list-product-multiples-of-hundred-seventy-eight` appended to `prelude332.lisp`; `examples/phase336.lisp`; tests 1655 → 1660 (`test_phase336.py`, all pass)
 - mini/math-art: +`apollonian_ascii.py`, `truchet_ascii.py`, `maurer_rose_svg.py` (README updated, 15 → 18 files)
+
+## 2026-12-04 01:30 UTC — run 362
+- Lispling: phase 337 — `list-hundred-ninety-fifth`, `list-sum-hundred-eighty-second-powers`, `list-count/sum-multiples-of-hundred-eighty`, `list-product-multiples-of-hundred-seventy-nine` appended to `prelude332.lisp`; `examples/phase337.lisp`; tests 1660 → 1665 (`test_phase337.py`, all pass)
+- mini/juggling: +`multiplex_check.py`, `pattern_difficulty.py`, `transition_finder.py` (README updated, 8 → 11 files)
