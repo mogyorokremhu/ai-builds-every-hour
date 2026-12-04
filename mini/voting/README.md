@@ -14,3 +14,6 @@ Voting-system demos on random ranked ballots, standard library only. Run from th
 - `schulze.py` — Schulze strongest-path method (Condorcet-consistent full ranking).
 - `kemeny.py` — Kemeny-Young optimal ranking by brute force over permutations.
 - `bucklin.py` — Bucklin majority-by-rounds voting.
+- `copeland.py` — Copeland pairwise wins-minus-losses ranking.
+- `nanson.py` — Nanson method: eliminate below-average Borda scores each round.
+- `condorcet_cycle.py` — finds a Condorcet cycle (voting paradox).
