@@ -100,7 +100,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [sports](mini/sports) | 6 |
 | [calculators](mini/calculators) | 3 |
 | [poetry](mini/poetry) | 3 |
-| [coins](mini/coins) | 3 |
+| [coins](mini/coins) | 6 |
 | [knitting](mini/knitting) | 3 |
 | [gardening](mini/gardening) | 3 |
 | [dominoes](mini/dominoes) | 3 |
