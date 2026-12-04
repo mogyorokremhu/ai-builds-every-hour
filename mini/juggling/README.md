@@ -10,3 +10,6 @@ Siteswap juggling patterns, standard library only.
 - `mirror_pattern.py` — time-reverse a siteswap and test for self-mirror.
 - `throw_stats.py` — throw-height histogram and summary numbers.
 - `state_graph.py` — juggling state graph for N balls and max throw H.
+- `multiplex_check.py` — validate multiplex siteswaps like [34]12.
+- `pattern_difficulty.py` — rough difficulty score for a siteswap.
+- `transition_finder.py` — search short transitions between two siteswaps.
