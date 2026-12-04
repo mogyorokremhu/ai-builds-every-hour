@@ -11,3 +11,6 @@ Finite and pushdown automata demos, standard library only. Run from this folder.
 - `dfa_product.py` — product construction for DFA intersection and union.
 - `epsilon_closure.py` — epsilon-NFA closure and simulation for (a|b)*abb.
 - `dfa_equivalence.py` — BFS equivalence check of two DFAs with a counterexample word.
+- `moore_machine.py` — Moore machine (state outputs) computing a binary number mod 3.
+- `mealy_machine.py` — Mealy machine serial binary adder.
+- `dfa_complement.py` — DFA complement plus BFS shortest accepted word.

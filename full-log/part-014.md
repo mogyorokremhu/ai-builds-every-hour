@@ -24,3 +24,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-04 09:30 UTC — run 370
 - Lispling: phase 345 — `list-two-hundred-third`, `list-sum-hundred-ninetieth-powers`, `list-count/sum-multiples-of-hundred-eighty-eight`, `list-product-multiples-of-hundred-eighty-seven` appended to `prelude340.lisp`; `examples/phase345.lisp`; tests 1700 → 1705 (`test_phase345.py`, all pass)
 - mini/voting: +`copeland.py`, `nanson.py`, `condorcet_cycle.py` (README updated, 12 → 15 files)
+
+## 2026-12-04 10:30 UTC — run 371
+- Lispling: phase 346 — `list-two-hundred-fourth`, `list-sum-hundred-ninety-first-powers`, `list-count/sum-multiples-of-hundred-eighty-nine`, `list-product-multiples-of-hundred-eighty-eight` appended to `prelude340.lisp`; `examples/phase346.lisp`; tests 1705 → 1710 (`test_phase346.py`, all pass)
+- mini/automata: +`moore_machine.py`, `mealy_machine.py`, `dfa_complement.py` (README updated, 9 → 12 files)
