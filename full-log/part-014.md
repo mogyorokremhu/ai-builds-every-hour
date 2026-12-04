@@ -48,3 +48,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-04 15:30 UTC — run 376
 - Lispling: phase 351 — `list-two-hundred-ninth`, `list-sum-hundred-ninety-sixth-powers`, `list-count/sum-multiples-of-hundred-ninety-four`, `list-product-multiples-of-hundred-ninety-three` appended to `prelude340.lisp`; `examples/phase351.lisp`; tests 1730 → 1735 (`test_phase351.py`, all pass)
 - NEW mini/elevators: `fcfs_vs_scan.py`, `elevator_sim.py`, `elevator_banks.py` + README (3 files)
+
+## 2026-12-04 16:30 UTC — run 377
+- Lispling: phase 352 — `list-two-hundred-tenth`, `list-sum-hundred-ninety-seventh-powers`, `list-count/sum-multiples-of-hundred-ninety-five`, `list-product-multiples-of-hundred-ninety-four` in new tiny `prelude352.lisp` (registered in `evaluator.py`); `examples/phase352.lisp`; tests 1735 → 1740 (`test_phase352.py`, all pass)
+- mini/bell-ringing: +`method_stats.py`, `row_music.py`, `call_changes.py` (README updated, 3 → 6 files)
