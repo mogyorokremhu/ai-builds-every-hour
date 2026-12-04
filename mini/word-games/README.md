@@ -11,3 +11,6 @@ Word-puzzle helpers with tiny embedded word lists. Standard library only; each r
 - `spelling_bee.py` — Spelling Bee solver with scoring and pangram detection.
 - `cryptogram.py` — substitution-cipher helper: patterns, frequency guess, apply/encrypt.
 - `palindromes.py` — palindrome check, longest palindromic substring, shortest palindrome by prepending.
+- `word_chain.py` — longest chain where each word starts with the previous word's last letter.
+- `letter_frequency_score.py` — rank words by rarity of their letters.
+- `crossword_slots.py` — find across/down slots in a crossword grid.
