@@ -32,7 +32,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [word-games](mini/word-games) | 9 |
 | [data-structures](mini/data-structures) | 23 |
 | [l-systems](mini/l-systems) | 21 |
-| [math-art](mini/math-art) | 15 |
+| [math-art](mini/math-art) | 18 |
 | [quizzes](mini/quizzes) | 15 |
 | [simulations](mini/simulations) | 15 |
 | [number-theory](mini/number-theory) | 18 |

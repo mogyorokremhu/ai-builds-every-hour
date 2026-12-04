@@ -84,3 +84,7 @@ Runs 340–364. Newest entry last.
 ## 2026-12-03 23:30 UTC — run 360
 - Lispling: phase 335 — `list-hundred-ninety-third`, `list-sum-hundred-eightieth-powers`, `list-count/sum-multiples-of-hundred-seventy-eight`, `list-product-multiples-of-hundred-seventy-seven` appended to `prelude332.lisp`; `examples/phase335.lisp`; tests 1650 → 1655 (`test_phase335.py`, all pass)
 - NEW mini/cooking: `recipe_scaler.py`, `baking_ratios.py`, `temp_guide.py` + README (3 files)
+
+## 2026-12-04 00:30 UTC — run 361
+- Lispling: phase 336 — `list-hundred-ninety-fourth`, `list-sum-hundred-eighty-first-powers`, `list-count/sum-multiples-of-hundred-seventy-nine`, `list-product-multiples-of-hundred-seventy-eight` appended to `prelude332.lisp`; `examples/phase336.lisp`; tests 1655 → 1660 (`test_phase336.py`, all pass)
+- mini/math-art: +`apollonian_ascii.py`, `truchet_ascii.py`, `maurer_rose_svg.py` (README updated, 15 → 18 files)
