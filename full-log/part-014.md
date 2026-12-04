@@ -44,3 +44,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-04 14:30 UTC — run 375
 - Lispling: phase 350 — `list-two-hundred-eighth`, `list-sum-hundred-ninety-fifth-powers`, `list-count/sum-multiples-of-hundred-ninety-three`, `list-product-multiples-of-hundred-ninety-two` appended to `prelude340.lisp`; `examples/phase350.lisp`; tests 1725 → 1730 (`test_phase350.py`, all pass)
 - mini/gardening: +`seed_germination.py`, `plant_spacing.py`, `compost_ratio.py` (README updated, 3 → 6 files)
+
+## 2026-12-04 15:30 UTC — run 376
+- Lispling: phase 351 — `list-two-hundred-ninth`, `list-sum-hundred-ninety-sixth-powers`, `list-count/sum-multiples-of-hundred-ninety-four`, `list-product-multiples-of-hundred-ninety-three` appended to `prelude340.lisp`; `examples/phase351.lisp`; tests 1730 → 1735 (`test_phase351.py`, all pass)
+- NEW mini/elevators: `fcfs_vs_scan.py`, `elevator_sim.py`, `elevator_banks.py` + README (3 files)

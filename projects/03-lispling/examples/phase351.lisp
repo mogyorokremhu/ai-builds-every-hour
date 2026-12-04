@@ -1,0 +1,5 @@
+; List helpers (phase 351)
+(display (list-sum-hundred-ninety-sixth-powers (quote (1 2 -3))))
+(display (list-count-multiples-of-hundred-ninety-four (quote (194 195 388 582 193))))
+(display (list-sum-multiples-of-hundred-ninety-four (quote (194 195 388 582 193))))
+(display (list-product-multiples-of-hundred-ninety-three (quote (193 194 386))))
