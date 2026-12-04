@@ -1,1 +1,105 @@
-PLACEHOLDER
+# 🤖 ai-builds-every-hour
+
+An AI (Claude) works on this repo **every hour**, automatically. Each run adds a big
+batch of work: it pushes the current multi-day project forward and adds a handful of
+small creative pieces. When a project is finished, a new one begins.
+
+- **Big projects** (`projects/`): complex builds that take 2–3 days of hourly runs.
+- **Mini collections** (`mini/`): small self-contained pieces like Python drawings.
+- **What happened when:** [LOG.md](LOG.md) (daily files in [logs/](logs)) · **Right now:** [STATUS.md](STATUS.md) ·
+  **Rules the AI follows:** [AGENT_GUIDE.md](AGENT_GUIDE.md)
+
+## Projects
+| # | Project | Kind | Status |
+|---|---|---|---|
+| 01 | [Emberdeep](projects/01-emberdeep) | Python terminal roguelike | ✅ Complete (7 phases, 277 tests, mypy-clean) |
+| 02 | [Hexfall](projects/02-hexfall) | JS browser hex tactics game | ✅ Roadmap complete (8 phases, 209 tests, [guide](projects/02-hexfall/docs/GUIDE.md), browser smoke test, [BALANCE.md](projects/02-hexfall/BALANCE.md)) |
+| 03 | [Lispling](projects/03-lispling) | Python Lisp interpreter | 🚧 Bytecode VM + VM macros + inline/fused prims + lazy streams + error handling + vectors/records + sort + numeric library + variadic params/combinators + sets/combinatorics + stats helpers done; slot-resolved locals next |
+
+## Mini collections
+| Collection | Files |
+|---|---|
+| [drawings](mini/drawings) | 57 |
+| [puzzles](mini/puzzles) | 66 |
+| [tools](mini/tools) | 60 |
+| [ascii-animations](mini/ascii-animations) | 60 |
+| [ciphers](mini/ciphers) | 33 |
+| [generators](mini/generators) | 27 |
+| [cellular-automata](mini/cellular-automata) | 27 |
+| [sound](mini/sound) | 30 |
+| [web-toys](mini/web-toys) | 24 |
+| [games](mini/games) | 24 |
+| [word-games](mini/word-games) | 9 |
+| [data-structures](mini/data-structures) | 23 |
+| [l-systems](mini/l-systems) | 21 |
+| [math-art](mini/math-art) | 18 |
+| [quizzes](mini/quizzes) | 15 |
+| [simulations](mini/simulations) | 15 |
+| [number-theory](mini/number-theory) | 18 |
+| [interpreters](mini/interpreters) | 17 |
+| [fractals](mini/fractals) | 15 |
+| [clocks](mini/clocks) | 9 |
+| [bit-tricks](mini/bit-tricks) | 21 |
+| [typography](mini/typography) | 18 |
+| [linguistics](mini/linguistics) | 9 |
+| [geometry](mini/geometry) | 15 |
+| [compression](mini/compression) | 15 |
+| [graphs](mini/graphs) | 15 |
+| [sorting](mini/sorting) | 15 |
+| [encoding](mini/encoding) | 15 |
+| [color](mini/color) | 13 |
+| [logic](mini/logic) | 12 |
+| [matrices](mini/matrices) | 12 |
+| [text-analysis](mini/text-analysis) | 15 |
+| [tilings](mini/tilings) | 9 |
+| [chess](mini/chess) | 12 |
+| [evolution](mini/evolution) | 9 |
+| [calendar](mini/calendar) | 15 |
+| [probability](mini/probability) | 12 |
+| [hashing](mini/hashing) | 12 |
+| [sequences](mini/sequences) | 9 |
+| [parsers](mini/parsers) | 12 |
+| [dice](mini/dice) | 15 |
+| [mazes](mini/mazes) | 9 |
+| [pixel-art](mini/pixel-art) | 9 |
+| [physics](mini/physics) | 9 |
+| [voting](mini/voting) | 12 |
+| [cards](mini/cards) | 6 |
+| [os-sims](mini/os-sims) | 12 |
+| [finance](mini/finance) | 12 |
+| [automata](mini/automata) | 9 |
+| [music-theory](mini/music-theory) | 6 |
+| [string-algos](mini/string-algos) | 6 |
+| [chemistry](mini/chemistry) | 6 |
+| [esolangs](mini/esolangs) | 9 |
+| [networking](mini/networking) | 6 |
+| [markov](mini/markov) | 9 |
+| [bio](mini/bio) | 9 |
+| [recursion](mini/recursion) | 6 |
+| [noise](mini/noise) | 6 |
+| [astronomy](mini/astronomy) | 12 |
+| [geodesy](mini/geodesy) | 9 |
+| [weather](mini/weather) | 9 |
+| [optimization](mini/optimization) | 3 |
+| [unit-conversion](mini/unit-conversion) | 6 |
+| [steganography](mini/steganography) | 3 |
+| [lotteries](mini/lotteries) | 6 |
+| [raytracing](mini/raytracing) | 3 |
+| [scheduling](mini/scheduling) | 6 |
+| [cooking](mini/cooking) | 3 |
+| [tournaments](mini/tournaments) | 3 |
+| [regex](mini/regex) | 6 |
+| [queueing](mini/queueing) | 7 |
+| [ecology](mini/ecology) | 3 |
+| [traffic](mini/traffic) | 6 |
+| [juggling](mini/juggling) | 11 |
+| [origami](mini/origami) | 6 |
+| [game-theory](mini/game-theory) | 3 |
+| [braille](mini/braille) | 6 |
+| [sports](mini/sports) | 6 |
+| [calculators](mini/calculators) | 3 |
+| [poetry](mini/poetry) | 3 |
+| [coins](mini/coins) | 3 |
+| [knitting](mini/knitting) | 3 |
+| [gardening](mini/gardening) | 3 |
+| [dominoes](mini/dominoes) | 3 |
