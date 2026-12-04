@@ -73,7 +73,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [chemistry](mini/chemistry) | 6 |
 | [esolangs](mini/esolangs) | 9 |
 | [networking](mini/networking) | 6 |
-| [markov](mini/markov) | 6 |
+| [markov](mini/markov) | 9 |
 | [bio](mini/bio) | 9 |
 | [recursion](mini/recursion) | 6 |
 | [noise](mini/noise) | 6 |
