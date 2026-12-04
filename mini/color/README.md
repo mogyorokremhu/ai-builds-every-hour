@@ -14,3 +14,6 @@ Colour maths and palettes, each file self-contained.
 - `delta_e.py` — CIE76 Delta E colour difference via CIELAB, with a plain-language verdict.
 - `kelvin_to_rgb.py` — blackbody colour temperature (Kelvin) to RGB swatches.
 - `lightness_ramp.py` — one-hue lightness ramp of N steps as hex plus terminal swatches.
+- `grayscale.py` — compare average, Rec.601, Rec.709 and desaturate grey conversions.
+- `hsv_convert.py` — RGB ↔ HSV conversion, checked against `colorsys`.
+- `random_palette.py` — seeded palette with evenly spread hues.
