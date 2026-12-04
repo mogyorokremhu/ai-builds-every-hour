@@ -103,3 +103,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [knitting](mini/knitting) | 3 |
 | [gardening](mini/gardening) | 3 |
 | [dominoes](mini/dominoes) | 3 |
+| [state-machines](mini/state-machines) | 3 |
