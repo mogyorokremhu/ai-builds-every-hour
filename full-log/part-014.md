@@ -64,3 +64,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-04 19:30 UTC — run 380
 - Lispling: phase 355 — `list-two-hundred-thirteenth`, `list-sum-two-hundredth-powers`, `list-count/sum-multiples-of-hundred-ninety-eight`, `list-product-multiples-of-hundred-ninety-seven` appended to `prelude352.lisp`; `examples/phase355.lisp`; tests 1750 → 1755 (`test_phase355.py`, all pass)
 - NEW mini/rhythm: `euclidean.py`, `polyrhythm.py`, `rhythm_necklace.py` + README (3 files)
+
+## 2026-12-04 20:30 UTC — run 381
+- Lispling: phase 356 — `list-two-hundred-fourteenth`, `list-sum-two-hundred-first-powers`, `list-count/sum-multiples-of-hundred-ninety-nine`, `list-product-multiples-of-hundred-ninety-eight` appended to `prelude352.lisp`; `examples/phase356.lisp`; tests 1755 → 1760 (`test_phase356.py`, all pass)
+- mini/word-games: +`word_chain.py`, `letter_frequency_score.py`, `crossword_slots.py` (README updated, 9 → 12 files)
