@@ -28,3 +28,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-04 10:30 UTC — run 371
 - Lispling: phase 346 — `list-two-hundred-fourth`, `list-sum-hundred-ninety-first-powers`, `list-count/sum-multiples-of-hundred-eighty-nine`, `list-product-multiples-of-hundred-eighty-eight` appended to `prelude340.lisp`; `examples/phase346.lisp`; tests 1705 → 1710 (`test_phase346.py`, all pass)
 - mini/automata: +`moore_machine.py`, `mealy_machine.py`, `dfa_complement.py` (README updated, 9 → 12 files)
+
+## 2026-12-04 11:30 UTC — run 372
+- Lispling: phase 347 — `list-two-hundred-fifth`, `list-sum-hundred-ninety-second-powers`, `list-count/sum-multiples-of-hundred-ninety`, `list-product-multiples-of-hundred-eighty-nine` appended to `prelude340.lisp`; `examples/phase347.lisp`; tests 1710 → 1715 (`test_phase347.py`, all pass)
+- NEW mini/bell-ringing: `plain_hunt.py`, `extent_check.py`, `plain_bob_minimus.py` + README (3 files)
