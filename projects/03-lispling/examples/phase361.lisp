@@ -1,0 +1,5 @@
+; List helpers (phase 361)
+(display (list-sum-two-hundred-sixth-powers (quote (1 2 -3))))
+(display (list-count-multiples-of-two-hundred-four (quote (204 205 408 612 203))))
+(display (list-sum-multiples-of-two-hundred-four (quote (204 205 408 612 203))))
+(display (list-product-multiples-of-two-hundred-three (quote (203 204 406))))
