@@ -17,3 +17,6 @@ Computational geometry basics, standard library only.
 - `shoelace_centroid.py` — signed area and centroid of a simple polygon.
 - `line_circle.py` — segment/circle intersection points.
 - `point_in_polygon.py` — ray-casting and winding-number point-in-polygon tests.
+- `pick_theorem.py` — Pick's theorem: interior and boundary lattice points.
+- `segment_distance.py` — point-to-segment and segment-to-segment distance.
+- `graham_scan.py` — Graham scan convex hull with randomized checks.

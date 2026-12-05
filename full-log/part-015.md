@@ -14,7 +14,7 @@ Runs 390–414. Newest entry last.
 - New collection mini/genealogy: `ahnentafel.py`, `kinship.py`, `pedigree_collapse.py` + README (3 files)
 
 ## 2026-12-05 08:35 UTC — run 393
-- Lispling: phase 368 — `list-two-hundred-twenty-sixth`, `list-sum-two-hundred-thirteenth-powers`, `list-count/sum-multiples-of-two-hundred-eleventh`, `list-product-multiples-of-two-hundred-ten` appended to `prelude352.lisp`; `examples/phase368.lisp`; tests 1815 → 1820 (`test_phase368.py`, all pass)
+- Lispling: phase 368 — `list-two-hundred-twenty-sixth`, `list-sum-two-hundred-thirteenth-powers`, `list-count/sum-multiples-of-two-hundred-eleven`, `list-product-multiples-of-two-hundred-ten` appended to `prelude352.lisp`; `examples/phase368.lisp`; tests 1815 → 1820 (`test_phase368.py`, all pass)
 - mini/juggling: +`prime_patterns.py`, `average_check.py` (README updated, 11 → 13 files)
 
 ## 2026-12-05 09:35 UTC — run 394
@@ -32,3 +32,7 @@ Runs 390–414. Newest entry last.
 ## 2026-12-05 12:35 UTC — run 397
 - Lispling: phase 372 — `list-two-hundred-thirtieth`, `list-sum-two-hundred-seventeenth-powers`, `list-count/sum-multiples-of-two-hundred-fifteen`, `list-product-multiples-of-two-hundred-fourteen` appended to `prelude371.lisp`; `examples/phase372.lisp`; tests 1835 → 1840 (`test_phase372.py`, all pass)
 - mini/hashing: +`xxhash32.py`, `bit_avalanche.py`, `collision_count.py` (README updated, 12 → 15 files)
+
+## 2026-12-05 13:35 UTC — run 398
+- Lispling: phase 373 — `list-two-hundred-thirty-first`, `list-sum-two-hundred-eighteenth-powers`, `list-count/sum-multiples-of-two-hundred-sixteen`, `list-product-multiples-of-two-hundred-fifteen` appended to `prelude371.lisp`; `examples/phase373.lisp`; tests 1840 → 1845 (`test_phase373.py`, all pass)
+- mini/geometry: +`pick_theorem.py`, `segment_distance.py`, `graham_scan.py` (README updated, 15 → 18 files)
