@@ -84,7 +84,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [optimization](mini/optimization) | 3 |
 | [unit-conversion](mini/unit-conversion) | 6 |
 | [steganography](mini/steganography) | 3 |
-| [lotteries](mini/lotteries) | 6 |
+| [lotteries](mini/lotteries) | 9 |
 | [raytracing](mini/raytracing) | 3 |
 | [scheduling](mini/scheduling) | 6 |
 | [cooking](mini/cooking) | 3 |
