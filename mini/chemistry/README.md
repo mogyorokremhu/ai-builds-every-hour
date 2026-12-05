@@ -8,3 +8,6 @@ Stdlib-only chemistry helpers (run inside this folder).
 - `periodic_table.py` — look up elements 1–86 by symbol, name or atomic number.
 - `ph_calc.py` — pH of strong/weak acids and bases plus Henderson-Hasselbalch buffers.
 - `gas_laws.py` — ideal, van der Waals and combined gas law calculations.
+- `electron_config.py` — Aufbau electron configurations (with known exceptions), noble-gas shorthand, unpaired electrons.
+- `titration.py` — weak/strong acid vs strong base titration curve with buffer and equivalence-point pH.
+- `thermochem.py` — reaction dH, dS, dG from formation data and the spontaneity crossover temperature.

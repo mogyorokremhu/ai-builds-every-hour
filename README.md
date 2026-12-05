@@ -72,7 +72,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [bell-ringing](mini/bell-ringing) | 6 |
 | [music-theory](mini/music-theory) | 9 |
 | [string-algos](mini/string-algos) | 9 |
-| [chemistry](mini/chemistry) | 6 |
+| [chemistry](mini/chemistry) | 9 |
 | [esolangs](mini/esolangs) | 9 |
 | [networking](mini/networking) | 9 |
 | [markov](mini/markov) | 9 |
