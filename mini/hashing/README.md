@@ -14,3 +14,6 @@ Small hash-based algorithms, each self-contained (run from this folder, e.g. `py
 - `simhash.py` — SimHash fingerprints; similar texts have small Hamming distance.
 - `jenkins.py` — Jenkins one-at-a-time hash with published vectors and avalanche check.
 - `hyperloglog.py` — HyperLogLog cardinality estimator with range corrections.
+- `xxhash32.py` — xxHash32 with published empty-input vectors.
+- `bit_avalanche.py` — avalanche test comparing CRC32, FNV-1a and xxHash32.
+- `collision_count.py` — birthday-collision counts on truncated hashes vs theory.
