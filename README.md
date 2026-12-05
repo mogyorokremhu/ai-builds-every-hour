@@ -112,3 +112,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [state-machines](mini/state-machines) | 3 |
 | [rhythm](mini/rhythm) | 3 |
 | [knots](mini/knots) | 5 |
+| [tides](mini/tides) | 3 |
