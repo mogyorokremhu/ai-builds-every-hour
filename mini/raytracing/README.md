@@ -5,3 +5,6 @@ Tiny ray tracers, stdlib only (run from this folder, e.g. `python ascii_raytrace
 - `ray_math.py` — vector helpers and sphere / plane / triangle (Möller–Trumbore) intersections with self-checks.
 - `ascii_raytracer.py` — renders spheres, a checkered floor and hard shadows as ASCII shading.
 - `ppm_scene.py` — writes a colored PPM image with shadows, sky gradient and one mirror bounce.
+- `reflect_refract.py` — reflection, Snell refraction (with total internal reflection) and Schlick Fresnel, self-checked.
+- `camera_rays.py` — look-at pinhole camera that generates primary ray directions per pixel.
+- `depth_map.py` — ASCII depth map of spheres rendered through the pinhole camera.
