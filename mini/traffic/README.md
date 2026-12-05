@@ -8,3 +8,6 @@ Road traffic models, standard library only.
 - `braking_distance.py` — reaction + braking stopping distance, dry vs wet road.
 - `gap_acceptance.py` — mean wait for a usable gap at a priority junction (Adams' formula vs simulation).
 - `shockwave.py` — LWR/Greenshields shockwave speed between two densities.
+- `flow_conservation.py` — flow = density x speed and bottleneck queue growth.
+- `mm1_toll_booth.py` — M/M/1 toll booth utilisation, queue length and wait.
+- `roundabout_capacity.py` — single-lane roundabout entry capacity vs circulating flow.
