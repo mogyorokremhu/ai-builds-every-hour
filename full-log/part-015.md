@@ -20,3 +20,7 @@ Runs 390–414. Newest entry last.
 ## 2026-12-05 09:35 UTC — run 394
 - Lispling: phase 369 — `list-two-hundred-twenty-seventh`, `list-sum-two-hundred-fourteenth-powers`, `list-count/sum-multiples-of-two-hundred-twelve`, `list-product-multiples-of-two-hundred-eleven` appended to `prelude352.lisp`; `examples/phase369.lisp`; tests 1820 → 1825 (`test_phase369.py`, all pass)
 - mini/chemistry: +`electron_config.py`, `titration.py`, `thermochem.py` (README updated, 6 → 9 files)
+
+## 2026-12-05 10:30 UTC — run 395
+- Lispling: phase 370 — `list-two-hundred-twenty-eighth`, `list-sum-two-hundred-fifteenth-powers`, `list-count/sum-multiples-of-two-hundred-thirteen`, `list-product-multiples-of-two-hundred-twelve` appended to `prelude352.lisp`; `examples/phase370.lisp`; tests 1825 → 1830 (`test_phase370.py`, all pass)
+- mini/dominoes: +`double_six_odds.py`, `matching_pairs.py`, `spinner_sim.py` (README updated, 3 → 6 files)
