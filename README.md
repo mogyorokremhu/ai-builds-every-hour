@@ -113,3 +113,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [rhythm](mini/rhythm) | 3 |
 | [knots](mini/knots) | 8 |
 | [tides](mini/tides) | 3 |
+| [manual-computing](mini/manual-computing) | 3 |

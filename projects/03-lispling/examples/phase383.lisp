@@ -1,0 +1,5 @@
+; List helpers (phase 383)
+(display (list-sum-two-hundred-twenty-eighth-powers (quote (1 2 -3))))
+(display (list-count-multiples-of-two-hundred-twenty-six (quote (225 226 452 678 211))))
+(display (list-sum-multiples-of-two-hundred-twenty-six (quote (225 226 452 678 211))))
+(display (list-product-multiples-of-two-hundred-twenty-five (quote (224 225 450))))
