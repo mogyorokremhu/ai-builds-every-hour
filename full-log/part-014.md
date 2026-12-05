@@ -88,3 +88,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-05 01:29 UTC — run 386
 - Lispling: phase 361 — `list-two-hundred-nineteenth`, `list-sum-two-hundred-sixth-powers`, `list-count/sum-multiples-of-two-hundred-four`, `list-product-multiples-of-two-hundred-three` appended to `prelude352.lisp`; `examples/phase361.lisp`; tests 1780 → 1785 (`test_phase361.py`, all pass)
 - mini/string-algos: +`lcs_dp.py`, `edit_distance.py`, `burrows_wheeler.py` (README updated, 6 → 9 files)
+
+## 2026-12-05 02:30 UTC — run 387
+- Lispling: phase 362 — `list-two-hundred-twentieth`, `list-sum-two-hundred-seventh-powers`, `list-count/sum-multiples-of-two-hundred-five`, `list-product-multiples-of-two-hundred-four` appended to `prelude352.lisp`; `examples/phase362.lisp`; tests 1785 → 1790 (`test_phase362.py`, all pass)
+- mini/lotteries: +`prize_tiers.py`, `wheel_system.py`, `ticket_checker.py` (README updated, 6 → 9 files)
