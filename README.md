@@ -96,7 +96,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [regex](mini/regex) | 6 |
 | [queueing](mini/queueing) | 7 |
 | [ecology](mini/ecology) | 3 |
-| [traffic](mini/traffic) | 6 |
+| [traffic](mini/traffic) | 9 |
 | [juggling](mini/juggling) | 13 |
 | [origami](mini/origami) | 9 |
 | [game-theory](mini/game-theory) | 3 |
