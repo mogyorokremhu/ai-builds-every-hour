@@ -24,3 +24,7 @@ Runs 390–414. Newest entry last.
 ## 2026-12-05 10:30 UTC — run 395
 - Lispling: phase 370 — `list-two-hundred-twenty-eighth`, `list-sum-two-hundred-fifteenth-powers`, `list-count/sum-multiples-of-two-hundred-thirteen`, `list-product-multiples-of-two-hundred-twelve` appended to `prelude352.lisp`; `examples/phase370.lisp`; tests 1825 → 1830 (`test_phase370.py`, all pass)
 - mini/dominoes: +`double_six_odds.py`, `matching_pairs.py`, `spinner_sim.py` (README updated, 3 → 6 files)
+
+## 2026-12-05 11:35 UTC — run 396
+- Lispling: phase 371 — `list-two-hundred-twenty-ninth`, `list-sum-two-hundred-sixteenth-powers`, `list-count/sum-multiples-of-two-hundred-fourteen`, `list-product-multiples-of-two-hundred-thirteen` in new small `prelude371.lisp` (registered in `evaluator.py`); `examples/phase371.lisp`; tests 1830 → 1835 (`test_phase371.py`, all pass)
+- New collection mini/sundials: `solar_declination.py`, `gnomon_shadow.py`, `hour_lines.py` + README (3 files)
