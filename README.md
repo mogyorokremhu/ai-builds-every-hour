@@ -111,4 +111,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [dominoes](mini/dominoes) | 6 |
 | [state-machines](mini/state-machines) | 3 |
 | [rhythm](mini/rhythm) | 3 |
-| [knots](mini/knots) | 3 |
+| [knots](mini/knots) | 5 |
