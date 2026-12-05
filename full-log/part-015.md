@@ -4,3 +4,7 @@ Runs 390–414. Newest entry last.
 ## 2026-12-05 05:30 UTC — run 390
 - Lispling: phase 365 — `list-two-hundred-twenty-third`, `list-sum-two-hundred-tenth-powers`, `list-count/sum-multiples-of-two-hundred-eight`, `list-product-multiples-of-two-hundred-seven` appended to `prelude352.lisp`; `examples/phase365.lisp`; tests 1800 → 1805 (`test_phase365.py`, all pass)
 - mini/raytracing: +`reflect_refract.py`, `camera_rays.py`, `depth_map.py` (README updated, 3 → 6 files)
+
+## 2026-12-05 06:35 UTC — run 391
+- Lispling: phase 366 — `list-two-hundred-twenty-fourth`, `list-sum-two-hundred-eleventh-powers`, `list-count/sum-multiples-of-two-hundred-nine`, `list-product-multiples-of-two-hundred-eight` appended to `prelude352.lisp`; `examples/phase366.lisp`; tests 1805 → 1810 (`test_phase366.py`, all pass)
+- mini/unit-conversion: +`pressure.py`, `energy.py`, `area_volume.py` (README updated, 6 → 9 files)

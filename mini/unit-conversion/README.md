@@ -8,3 +8,6 @@ Small unit converters.
 - `mass.py` — metric and imperial masses, pounds-and-ounces formatting.
 - `speed.py` — m/s, km/h, mph, knots, Mach, running pace.
 - `data_size.py` — decimal vs binary byte units and human-readable sizes.
+- `pressure.py` — Pa, bar, atm, psi, mmHg, inHg, torr conversions.
+- `energy.py` — joules, calories, Wh/kWh, BTU, eV, foot-pounds.
+- `area_volume.py` — area (m², acres, hectares…) and volume (litres, gallons…) converters.

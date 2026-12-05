@@ -83,7 +83,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [geodesy](mini/geodesy) | 9 |
 | [weather](mini/weather) | 9 |
 | [optimization](mini/optimization) | 3 |
-| [unit-conversion](mini/unit-conversion) | 6 |
+| [unit-conversion](mini/unit-conversion) | 9 |
 | [steganography](mini/steganography) | 3 |
 | [lotteries](mini/lotteries) | 9 |
 | [raytracing](mini/raytracing) | 6 |
