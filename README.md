@@ -82,6 +82,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [astronomy](mini/astronomy) | 12 |
 | [geodesy](mini/geodesy) | 9 |
 | [weather](mini/weather) | 12 |
+| [lighthouses](mini/lighthouses) | 3 |
 | [optimization](mini/optimization) | 3 |
 | [unit-conversion](mini/unit-conversion) | 9 |
 | [genealogy](mini/genealogy) | 3 |

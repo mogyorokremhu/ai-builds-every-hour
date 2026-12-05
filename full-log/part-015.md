@@ -40,3 +40,7 @@ Runs 390–414. Newest entry last.
 ## 2026-12-05 14:35 UTC — run 399
 - Lispling: phase 374 — `list-two-hundred-thirty-second`, `list-sum-two-hundred-nineteenth-powers`, `list-count/sum-multiples-of-two-hundred-seventeen`, `list-product-multiples-of-two-hundred-sixteen` appended to `prelude371.lisp`; `examples/phase374.lisp`; tests 1845 → 1850 (`test_phase374.py`, all pass)
 - mini/weather: +`saturation_vapor.py`, `rain_intensity.py`, `degree_days.py` (README updated, 9 → 12 files)
+
+## 2026-12-05 15:35 UTC — run 400
+- Lispling: phase 375 — `list-two-hundred-thirty-third`, `list-sum-two-hundred-twentieth-powers`, `list-count/sum-multiples-of-two-hundred-eighteen`, `list-product-multiples-of-two-hundred-seventeen` appended to `prelude371.lisp`; `examples/phase375.lisp`; tests 1850 → 1855 (`test_phase375.py`, all pass)
+- New collection mini/lighthouses: `visible_range.py`, `flash_pattern.py`, `sector_light.py` + README (3 files)
