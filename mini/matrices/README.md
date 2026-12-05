@@ -14,3 +14,6 @@ Exact matrix algorithms, each self-contained with a built-in check.
 - `adjugate_cofactor.py` — cofactor matrix, adjugate and adjugate-based inverse.
 - `cramer.py` — Cramer's rule linear system solver with fractions.
 - `kronecker.py` — Kronecker product, Hadamard product and vec operator.
+- `nullspace.py` — exact kernel basis from fraction RREF.
+- `gram_schmidt.py` — exact Gram-Schmidt orthogonalisation.
+- `eigen2x2.py` — eigenvalues and eigenvectors of a 2x2 matrix.

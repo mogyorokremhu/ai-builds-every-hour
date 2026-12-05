@@ -49,7 +49,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [encoding](mini/encoding) | 15 |
 | [color](mini/color) | 13 |
 | [logic](mini/logic) | 12 |
-| [matrices](mini/matrices) | 12 |
+| [matrices](mini/matrices) | 15 |
 | [text-analysis](mini/text-analysis) | 15 |
 | [tilings](mini/tilings) | 9 |
 | [chess](mini/chess) | 12 |

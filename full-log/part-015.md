@@ -60,3 +60,7 @@ Runs 390–414. Newest entry last.
 ## 2026-12-05 19:35 UTC — run 404
 - Lispling: phase 379 — `list-two-hundred-thirty-seventh`, `list-sum-two-hundred-twenty-fourth-powers`, `list-count/sum-multiples-of-two-hundred-twenty-two`, `list-product-multiples-of-two-hundred-twenty-one` appended to `prelude371.lisp`; `examples/phase379.lisp`; tests 1870 → 1875 (`test_phase379.py`, all pass)
 - New collection mini/tides: `harmonic_tide.py`, `spring_neap.py`, `tidal_window.py` + README (3 files)
+
+## 2026-12-05 20:35 UTC — run 405
+- Lispling: phase 380 — `list-two-hundred-thirty-eighth`, `list-sum-two-hundred-twenty-fifth-powers`, `list-count/sum-multiples-of-two-hundred-twenty-three`, `list-product-multiples-of-two-hundred-twenty-two` appended to `prelude371.lisp`; `examples/phase380.lisp`; tests 1875 → 1880 (`test_phase380.py`, all pass)
+- mini/matrices: +`nullspace.py`, `gram_schmidt.py`, `eigen2x2.py` (README updated, 12 → 15 files)
