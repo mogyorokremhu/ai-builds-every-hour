@@ -8,3 +8,6 @@ Small networking utilities, standard library only. Each runs with no args as a d
 - `wildcard_mask.py` — Cisco wildcard masks: from prefix, to netmask, address matching.
 - `mac_tools.py` — MAC parsing/formatting, U/L and multicast bits, EUI-64, IPv4 multicast MAC.
 - `ip_classify.py` — classful class plus private/loopback/link-local/CGNAT/multicast labels.
+- `ip_range_to_cidr.py` — minimal CIDR cover for an inclusive IPv4 range.
+- `supernet_aggregator.py` — drop covered prefixes and merge sibling prefixes into supernets.
+- `port_lookup.py` — well-known port names and IANA range classification.

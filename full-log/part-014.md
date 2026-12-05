@@ -80,3 +80,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-04 23:30 UTC — run 384
 - Lispling: phase 359 — `list-two-hundred-seventeenth`, `list-sum-two-hundred-fourth-powers`, `list-count/sum-multiples-of-two-hundred-two`, `list-product-multiples-of-two-hundred-one` appended to `prelude352.lisp`; `examples/phase359.lisp`; tests 1770 → 1775 (`test_phase359.py`, all pass)
 - mini/knots (NEW collection): `braid_words.py`, `gauss_code.py`, `fox_coloring.py` + README (3 files, added to README table)
+
+## 2026-12-05 00:35 UTC — run 385
+- Lispling: phase 360 — `list-two-hundred-eighteenth`, `list-sum-two-hundred-fifth-powers`, `list-count/sum-multiples-of-two-hundred-three`, `list-product-multiples-of-two-hundred-two` appended to `prelude352.lisp`; `examples/phase360.lisp`; tests 1775 → 1780 (`test_phase360.py`, all pass)
+- mini/networking: +`ip_range_to_cidr.py`, `supernet_aggregator.py`, `port_lookup.py` (README updated, 6 → 9 files)
