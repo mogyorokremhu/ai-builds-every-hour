@@ -11,3 +11,6 @@ Small weather-formula helpers, each self-contained with a built-in check.
 - `lapse_rate.py` — temperature at altitude and atmospheric stability from lapse rate.
 - `wet_bulb.py` — Stull wet-bulb temperature approximation.
 - `uv_index.py` — UV index category and minutes-to-burn estimate.
+- `saturation_vapor.py` — Tetens saturation vapor pressure and mixing ratio.
+- `rain_intensity.py` — rain-rate categories and accumulation from samples.
+- `degree_days.py` — heating/cooling degree days from daily min/max.

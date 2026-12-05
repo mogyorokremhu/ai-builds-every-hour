@@ -36,3 +36,7 @@ Runs 390–414. Newest entry last.
 ## 2026-12-05 13:35 UTC — run 398
 - Lispling: phase 373 — `list-two-hundred-thirty-first`, `list-sum-two-hundred-eighteenth-powers`, `list-count/sum-multiples-of-two-hundred-sixteen`, `list-product-multiples-of-two-hundred-fifteen` appended to `prelude371.lisp`; `examples/phase373.lisp`; tests 1840 → 1845 (`test_phase373.py`, all pass)
 - mini/geometry: +`pick_theorem.py`, `segment_distance.py`, `graham_scan.py` (README updated, 15 → 18 files)
+
+## 2026-12-05 14:35 UTC — run 399
+- Lispling: phase 374 — `list-two-hundred-thirty-second`, `list-sum-two-hundred-nineteenth-powers`, `list-count/sum-multiples-of-two-hundred-seventeen`, `list-product-multiples-of-two-hundred-sixteen` appended to `prelude371.lisp`; `examples/phase374.lisp`; tests 1845 → 1850 (`test_phase374.py`, all pass)
+- mini/weather: +`saturation_vapor.py`, `rain_intensity.py`, `degree_days.py` (README updated, 9 → 12 files)
