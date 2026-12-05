@@ -13,3 +13,5 @@ Siteswap juggling patterns, standard library only.
 - `multiplex_check.py` — validate multiplex siteswaps like [34]12.
 - `pattern_difficulty.py` — rough difficulty score for a siteswap.
 - `transition_finder.py` — search short transitions between two siteswaps.
+- `prime_patterns.py` — list prime siteswaps (no repeated state) by period, max throw and ball count.
+- `average_check.py` — averaging-theorem and landing-clash validity check with a reason.
