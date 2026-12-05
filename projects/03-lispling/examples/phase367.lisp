@@ -1,0 +1,5 @@
+; List helpers (phase 367)
+(display (list-sum-two-hundred-twelfth-powers (quote (1 2 -3))))
+(display (list-count-multiples-of-two-hundred-ten (quote (209 210 420 630 208))))
+(display (list-sum-multiples-of-two-hundred-ten (quote (209 210 420 630 208))))
+(display (list-product-multiples-of-two-hundred-nine (quote (208 209 418))))
