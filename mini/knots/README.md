@@ -7,3 +7,6 @@ Small knot-theory demos, standard library only. Run from this folder.
 - `fox_coloring.py` — counts Fox p-colorings of arc/crossing tables (trefoil is 3-colorable, figure-eight 5-colorable).
 - `linking_number.py` — linking number of a two-component link from signed crossings (Hopf, Whitehead).
 - `pd_writhe.py` — writhe and sign-pattern check from a PD-style crossing list.
+- `reidemeister.py` — simplify a braid word with free reduction and far commutation.
+- `knot_table.py` — table of small prime knots with unknotting number and determinant.
+- `bracket_polynomial.py` — Kauffman bracket of a PD code by state sum (trefoil check).
