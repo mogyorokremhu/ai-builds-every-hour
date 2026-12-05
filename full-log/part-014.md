@@ -96,3 +96,7 @@ Runs 365–389. Newest entry last.
 ## 2026-12-05 03:35 UTC — run 388
 - Lispling: phase 363 — `list-two-hundred-twenty-first`, `list-sum-two-hundred-eighth-powers`, `list-count/sum-multiples-of-two-hundred-six`, `list-product-multiples-of-two-hundred-five` appended to `prelude352.lisp`; `examples/phase363.lisp`; tests 1790 → 1795 (`test_phase363.py`, all pass)
 - mini/signaling (NEW): `semaphore.py`, `morse_timing.py`, `nautical_flags.py` + README
+
+## 2026-12-05 04:30 UTC — run 389
+- Lispling: phase 364 — `list-two-hundred-twenty-second`, `list-sum-two-hundred-ninth-powers`, `list-count/sum-multiples-of-two-hundred-seven`, `list-product-multiples-of-two-hundred-six` appended to `prelude352.lisp`; `examples/phase364.lisp`; tests 1795 → 1800 (`test_phase364.py`, all pass)
+- mini/tournaments: +`swiss_system.py`, `double_elimination.py`, `bracket_pool_odds.py` (README updated, 3 → 6 files)
