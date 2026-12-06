@@ -60,3 +60,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-06 20:30 UTC — run 429
 - Lispling: phase 404 — `list-two-hundred-sixty-second`, `list-sum-two-hundred-forty-ninth-powers`, `list-count/sum-multiples-of-two-hundred-forty-seven`, `list-product-multiples-of-two-hundred-forty-six` appended to `prelude401.lisp`; `examples/phase404.lisp`; tests 1995 → 2000 (`test_phase404.py`, all pass)
 - mini/sundials: +`equation_of_time.py`, `noon_time.py`, `analemma_points.py` (README updated, 3 → 6 files)
+
+## 2026-12-06 21:30 UTC — run 430
+- Lispling: phase 405 — `list-two-hundred-sixty-third`, `list-sum-two-hundred-fiftieth-powers`, `list-count/sum-multiples-of-two-hundred-forty-eight`, `list-product-multiples-of-two-hundred-forty-seven` appended to `prelude401.lisp`; `examples/phase405.lisp`; tests 2000 → 2005 (`test_phase405.py`, all pass)
+- mini/sorting: +`cycle_sort.py`, `tree_sort.py`, `stooge_sort.py` (README updated, 15 → 18 files)

@@ -17,3 +17,6 @@ Classic sorting algorithms, each self-contained with a self-checking demo.
 - `bitonic_sort.py` — bitonic sorting network (padded to a power of two).
 - `strand_sort.py` — pulls ascending strands from the input and merges them.
 - `odd_even_sort.py` — odd-even transposition sort that reports rounds used.
+- `cycle_sort.py` — cycle sort that minimises writes and reports the write count.
+- `tree_sort.py` — binary-search-tree sort with duplicate counters and iterative in-order walk.
+- `stooge_sort.py` — deliberately slow recursive stooge sort that counts calls.
