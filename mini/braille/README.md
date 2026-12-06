@@ -11,3 +11,6 @@ Unicode braille (U+2800 block) toys, standard library only.
 - `braille_bars.py` — horizontal bar chart with half-cell resolution.
 - `braille_wave.py` — sine wave plotted on a braille sub-pixel grid.
 - `braille_maze.py` — recursive-backtracker maze rendered as braille pixels.
+- `braille_histogram.py` — histogram of random data drawn in braille dots.
+- `braille_dither.py` — Floyd-Steinberg dithering of a generated image into braille.
+- `braille_scroll.py` — scrolling braille text banner frames.

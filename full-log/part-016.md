@@ -24,3 +24,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-06 11:35 UTC — run 420
 - Lispling: phase 395 — `list-two-hundred-fifty-third`, `list-sum-two-hundred-fortieth-powers`, `list-count/sum-multiples-of-two-hundred-thirty-eight`, `list-product-multiples-of-two-hundred-thirty-seven` appended to `prelude386.lisp`; `examples/phase395.lisp`; tests 1950 → 1955 (`test_phase395.py`, all pass)
 - mini/weaving (new collection): `draft_weave.py`, `yarn_calc.py`, `tapestry_pixels.py` + README (3 files)
+
+## 2026-12-06 12:35 UTC — run 421
+- Lispling: phase 396 — `list-two-hundred-fifty-fourth`, `list-sum-two-hundred-forty-first-powers`, `list-count/sum-multiples-of-two-hundred-thirty-nine`, `list-product-multiples-of-two-hundred-thirty-eight` appended to `prelude386.lisp`; `examples/phase396.lisp`; tests 1955 → 1960 (`test_phase396.py`, all pass)
+- mini/braille: +`braille_histogram.py`, `braille_dither.py`, `braille_scroll.py` (README updated, 9 → 12 files)
