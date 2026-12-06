@@ -23,3 +23,6 @@ Bit manipulation toys, standard library only.
 - `bit_rotate.py` — rotate left/right and byte swap at any width.
 - `bit_isolate.py` — isolate/clear/smear lowest and highest set bits.
 - `bit_count_ranges.py` — count set bits over a range in O(log n).
+- `bit_fenwick.py` — Fenwick tree driven by x & -x: point update, prefix and range sums.
+- `bit_xor_tricks.py` — XOR swap, single number, missing number, two singles.
+- `bit_shift_arith.py` — shift/add multiply, Russian peasant, restoring division, div by 3.
