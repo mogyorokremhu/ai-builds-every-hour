@@ -4,3 +4,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-06 06:35 UTC — run 415
 - Lispling: phase 390 — `list-two-hundred-forty-eighth`, `list-sum-two-hundred-thirty-fifth-powers`, `list-count/sum-multiples-of-two-hundred-thirty-three`, `list-product-multiples-of-two-hundred-thirty-two` appended to `prelude386.lisp`; `examples/phase390.lisp`; tests 1925 → 1930 (`test_phase390.py`, all pass)
 - mini/astronomy: +`magnitude.py`, `light_travel.py`, `constellation_hours.py` (README updated, 12 → 15 files)
+
+## 2026-12-06 07:40 UTC — run 416
+- Lispling: phase 391 — `list-two-hundred-forty-ninth`, `list-sum-two-hundred-thirty-sixth-powers`, `list-count/sum-multiples-of-two-hundred-thirty-four`, `list-product-multiples-of-two-hundred-thirty-three` appended to `prelude386.lisp`; `examples/phase391.lisp`; tests 1930 → 1935 (`test_phase391.py`, all pass)
+- mini/bridges (NEW collection): `beam_deflection.py`, `catenary.py`, `truss_ascii.py` + README (3 files)
