@@ -8,3 +8,6 @@ Procedural noise in pure Python (standard library only), rendered as ASCII.
 - `simplex_1d.py` — 1D simplex-style gradient noise drawn as an ASCII waveform.
 - `worley.py` — Worley/cellular noise: distance to the nearest random feature point.
 - `histogram.py` — histogram of Perlin noise values (imports `perlin.py`).
+- `domain_warp.py` — domain warping: bends one Perlin field with another (imports `perlin.py`).
+- `turbulence.py` — turbulence, ridged and marble patterns from Perlin octaves (imports `perlin.py`).
+- `autocorrelation.py` — autocorrelation of Perlin vs white noise (imports `perlin.py`).
