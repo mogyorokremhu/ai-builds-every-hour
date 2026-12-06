@@ -14,3 +14,6 @@ Tiny bioinformatics helpers, each self-contained with a built-in check.
 - `restriction_digest.py` — restriction enzyme cut sites and digest fragment lengths.
 - `six_frames.py` — translate all six reading frames.
 - `assembly_stats.py` — N50 / L50 and summary stats from contig lengths.
+- `reverse_complement.py` — reverse complement with IUPAC ambiguity codes (DNA/RNA).
+- `nucleotide_entropy.py` — Shannon entropy of a sequence and sliding windows.
+- `mutation_sim.py` — point-mutation simulator with transition/transversion bias.
