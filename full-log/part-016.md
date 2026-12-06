@@ -36,3 +36,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-06 14:30 UTC — run 423
 - Lispling: phase 398 — `list-two-hundred-fifty-sixth`, `list-sum-two-hundred-forty-third-powers`, `list-count/sum-multiples-of-two-hundred-forty-one`, `list-product-multiples-of-two-hundred-forty` appended to `prelude386.lisp`; `examples/phase398.lisp`; tests 1965 → 1970 (`test_phase398.py`, all pass)
 - mini/bio: +`reverse_complement.py`, `nucleotide_entropy.py`, `mutation_sim.py` (README updated, 12 → 15 files)
+
+## 2026-12-06 15:30 UTC — run 424
+- Lispling: phase 399 — `list-two-hundred-fifty-seventh`, `list-sum-two-hundred-forty-fourth-powers`, `list-count/sum-multiples-of-two-hundred-forty-two`, `list-product-multiples-of-two-hundred-forty-one` appended to `prelude386.lisp`; `examples/phase399.lisp`; tests 1970 → 1975 (`test_phase399.py`, all pass)
+- mini/sailing (new collection): `hull_speed.py`, `tack_planner.py`, `beaufort.py` + README (3 files)
