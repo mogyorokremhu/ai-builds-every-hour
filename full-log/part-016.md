@@ -52,3 +52,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-06 18:30 UTC — run 427
 - Lispling: phase 402 — `list-two-hundred-sixtieth`, `list-sum-two-hundred-forty-seventh-powers`, `list-count/sum-multiples-of-two-hundred-forty-five`, `list-product-multiples-of-two-hundred-forty-four` in new `prelude401.lisp` (registered as PRELUDE401); `examples/phase402.lisp`; tests 1985 → 1990 (`test_phase402.py`, all pass)
 - mini/dominoes: +`pip_balance.py`, `tile_counter.py`, `bridge_count.py` (README updated, 6 → 9 files)
+
+## 2026-12-06 19:30 UTC — run 428
+- Lispling: phase 403 — `list-two-hundred-sixty-first`, `list-sum-two-hundred-forty-eighth-powers`, `list-count/sum-multiples-of-two-hundred-forty-six`, `list-product-multiples-of-two-hundred-forty-five` appended to `prelude401.lisp`; `examples/phase403.lisp`; tests 1990 → 1995 (`test_phase403.py`, all pass)
+- mini/pottery (NEW collection): `kiln_schedule.py`, `glaze_ratio.py`, `clay_shrinkage.py` + README (3 files)
