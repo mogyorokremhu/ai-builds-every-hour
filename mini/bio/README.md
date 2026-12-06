@@ -11,3 +11,6 @@ Tiny bioinformatics helpers, each self-contained with a built-in check.
 - `gc_skew.py` — GC skew over sliding windows and cumulative-skew minimum.
 - `protein_mass.py` — average molecular mass of a protein sequence.
 - `palindromes.py` — reverse-palindromic (restriction-style) sites.
+- `restriction_digest.py` — restriction enzyme cut sites and digest fragment lengths.
+- `six_frames.py` — translate all six reading frames.
+- `assembly_stats.py` — N50 / L50 and summary stats from contig lengths.
