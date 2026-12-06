@@ -26,3 +26,6 @@ Single-file HTML toys: open in a browser, no build step.
 - `wave_interference.html` — overlapping circular waves from clickable sources, rendered as an interference pattern.
 - `fireworks.html` — click to launch rockets that burst into sparks; auto-launches when idle.
 - `langtons_ant.html` — Langton's ant on a wrapping grid; click adds ants, Space pauses.
+- `kaleidoscope.html` — drag to draw with N-fold mirrored symmetry; +/- changes mirror count.
+- `matrix_rain.html` — falling green glyph columns; click pauses, wheel changes speed.
+- `spirograph.html` — hypotrochoid curves with sliders for R, r and pen distance d.

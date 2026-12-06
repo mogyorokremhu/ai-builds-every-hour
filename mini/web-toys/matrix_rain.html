@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8"><title>Matrix Rain</title>
+<style>body{margin:0;background:#000;overflow:hidden}canvas{display:block}
+#h{position:fixed;top:8px;left:8px;color:#0f08;font:12px monospace}</style>
+<canvas id="c"></canvas><div id="h">Click to pause · wheel changes speed</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');
+const chars='ｱｲｳｴｵｶｷｸｹｺｻｼｽｾｿ0123456789ABCDEFZ';
+let cols,drops,size=16,paused=false,speed=1;
+function fit(){c.width=innerWidth;c.height=innerHeight;cols=Math.floor(c.width/size);
+  drops=Array.from({length:cols},()=>Math.random()*-50)}
+fit();addEventListener('resize',fit);
+c.onclick=()=>paused=!paused;
+addEventListener('wheel',e=>{speed=Math.min(4,Math.max(.25,speed*(e.deltaY<0?1.15:.87)))});
+function tick(){
+  if(!paused){
+    g.fillStyle='rgba(0,0,0,.08)';g.fillRect(0,0,c.width,c.height);
+    g.font=size+'px monospace';
+    for(let i=0;i<cols;i++){
+      const y=drops[i]*size;
+      g.fillStyle='#cfc';g.fillText(chars[Math.random()*chars.length|0],i*size,y);
+      g.fillStyle='#0f4';g.fillText(chars[Math.random()*chars.length|0],i*size,y-size);
+      drops[i]+=speed*(0.5+(i%3)*0.25);
+      if(y>c.height&&Math.random()>.975)drops[i]=0;
+    }
+  }
+  requestAnimationFrame(tick);
+}
+tick();
+</script>

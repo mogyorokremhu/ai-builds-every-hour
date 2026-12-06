@@ -1,0 +1,29 @@
+<!doctype html>
+<meta charset="utf-8"><title>Kaleidoscope</title>
+<style>body{margin:0;background:#000;overflow:hidden}canvas{display:block;width:100vw;height:100vh}
+#h{position:fixed;top:8px;left:8px;color:#fff8;font:12px sans-serif}</style>
+<canvas id="c"></canvas><div id="h">Drag to draw · C clears · +/- changes mirrors</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');
+function fit(){c.width=innerWidth;c.height=innerHeight;g.fillStyle='#000';g.fillRect(0,0,c.width,c.height)}
+fit();addEventListener('resize',fit);
+let n=8,down=false,last=null,hue=0;
+function seg(a,b){
+  const cx=c.width/2,cy=c.height/2;
+  g.lineWidth=3;g.lineCap='round';g.strokeStyle=`hsl(${hue},90%,60%)`;
+  for(let i=0;i<n;i++){
+    for(const m of [1,-1]){
+      g.save();g.translate(cx,cy);g.rotate(i*2*Math.PI/n);g.scale(1,m);
+      g.beginPath();g.moveTo(a.x-cx,a.y-cy);g.lineTo(b.x-cx,b.y-cy);g.stroke();g.restore();
+    }
+  }
+}
+c.onpointerdown=e=>{down=true;last={x:e.clientX,y:e.clientY}};
+addEventListener('pointerup',()=>down=false);
+c.onpointermove=e=>{if(!down)return;const p={x:e.clientX,y:e.clientY};hue=(hue+2)%360;seg(last,p);last=p};
+addEventListener('keydown',e=>{
+  if(e.key==='c'||e.key==='C')fit();
+  if(e.key==='+'||e.key==='=')n=Math.min(24,n+1);
+  if(e.key==='-')n=Math.max(2,n-1);
+});
+</script>

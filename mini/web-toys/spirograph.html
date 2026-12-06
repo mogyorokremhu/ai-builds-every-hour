@@ -1,0 +1,31 @@
+<!doctype html>
+<meta charset="utf-8"><title>Spirograph</title>
+<style>body{margin:0;background:#111;color:#ddd;font:13px sans-serif;display:flex;flex-direction:column;align-items:center}
+canvas{background:#000;margin:8px}label{margin:0 8px}</style>
+<canvas id="c" width="560" height="560"></canvas>
+<div><label>R <input id="R" type="range" min="40" max="200" value="150"></label>
+<label>r <input id="r" type="range" min="5" max="150" value="52"></label>
+<label>d <input id="d" type="range" min="5" max="200" value="90"></label>
+<button id="go">Draw</button></div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d');
+const $=id=>document.getElementById(id);
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+function draw(){
+  const R=+$('R').value,r=+$('r').value,d=+$('d').value;
+  g.clearRect(0,0,560,560);
+  const turns=r/gcd(R,r),steps=turns*360;
+  g.beginPath();
+  for(let i=0;i<=steps;i++){
+    const t=i*Math.PI/180;
+    const x=(R-r)*Math.cos(t)+d*Math.cos((R-r)/r*t);
+    const y=(R-r)*Math.sin(t)-d*Math.sin((R-r)/r*t);
+    const s=250/(Math.abs(R-r)+d);
+    i?g.lineTo(280+x*s,280+y*s):g.moveTo(280+x*s,280+y*s);
+  }
+  g.strokeStyle=`hsl(${(R*3+r*7+d*5)%360},85%,60%)`;g.lineWidth=1.2;g.stroke();
+}
+$('go').onclick=draw;
+for(const id of ['R','r','d'])$(id).oninput=draw;
+draw();
+</script>

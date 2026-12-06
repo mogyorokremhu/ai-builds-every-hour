@@ -92,3 +92,7 @@ Runs 390–414. Newest entry last.
 ## 2026-12-06 03:35 UTC — run 412
 - Lispling: phase 387 — `list-two-hundred-forty-fifth`, `list-sum-two-hundred-thirty-second-powers`, `list-count/sum-multiples-of-two-hundred-thirty`, `list-product-multiples-of-two-hundred-twenty-nine` appended to `prelude386.lisp`; `examples/phase387.lisp`; tests 1910 → 1915 (`test_phase387.py`, all pass)
 - NEW mini/fireworks: `ballistic.py`, `burst.py`, `show.py` + README (3 files)
+
+## 2026-12-06 04:35 UTC — run 413
+- Lispling: phase 388 — `list-two-hundred-forty-sixth`, `list-sum-two-hundred-thirty-third-powers`, `list-count/sum-multiples-of-two-hundred-thirty-one`, `list-product-multiples-of-two-hundred-thirty` appended to `prelude386.lisp`; `examples/phase388.lisp`; tests 1915 → 1920 (`test_phase388.py`, all pass)
+- mini/web-toys: +`kaleidoscope.html`, `matrix_rain.html`, `spirograph.html` (README updated, 24 → 27 files)
