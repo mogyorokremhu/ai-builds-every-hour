@@ -88,3 +88,7 @@ Runs 390–414. Newest entry last.
 ## 2026-12-06 02:30 UTC — run 411
 - Lispling: phase 386 — `list-two-hundred-forty-fourth`, `list-sum-two-hundred-thirty-first-powers`, `list-count/sum-multiples-of-two-hundred-twenty-nine`, `list-product-multiples-of-two-hundred-twenty-eight` in NEW small `prelude386.lisp` (registered last in `evaluator.py`); `examples/phase386.lisp`; tests 1905 → 1910 (`test_phase386.py`, all pass)
 - mini/sequences: +`padovan.py`, `golomb.py`, `van_eck.py` (README updated, 9 → 12 files)
+
+## 2026-12-06 03:35 UTC — run 412
+- Lispling: phase 387 — `list-two-hundred-forty-fifth`, `list-sum-two-hundred-thirty-second-powers`, `list-count/sum-multiples-of-two-hundred-thirty`, `list-product-multiples-of-two-hundred-twenty-nine` appended to `prelude386.lisp`; `examples/phase387.lisp`; tests 1910 → 1915 (`test_phase387.py`, all pass)
+- NEW mini/fireworks: `ballistic.py`, `burst.py`, `show.py` + README (3 files)

@@ -1,0 +1,5 @@
+; List helpers (phase 387)
+(display (list-sum-two-hundred-thirty-second-powers (quote (1 -1 2))))
+(display (list-count-multiples-of-two-hundred-thirty (quote (230 460 100))))
+(display (list-sum-multiples-of-two-hundred-thirty (quote (230 460 100))))
+(display (list-product-multiples-of-two-hundred-twenty-nine (quote (229 458 5))))
