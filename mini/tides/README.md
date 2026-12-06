@@ -5,3 +5,6 @@ Tide and lunar-cycle arithmetic, standard library only.
 - `harmonic_tide.py` — sum-of-constituents tide height prediction (M2, S2, N2, K1, O1) as an ASCII chart.
 - `spring_neap.py` — spring/neap cycle from the beat between M2 and S2, with moon-phase mapping.
 - `tidal_window.py` — find the time windows when a tide is high enough for a boat to cross a bar.
+- `tide_table.py` — daily table of high/low water times and heights from M2 + S2.
+- `rule_of_twelfths.py` — 1-2-3-3-2-1 rule of twelfths for height between low and high water.
+- `tide_clock.py` — high-water times drifting ~50 minutes later each day.
