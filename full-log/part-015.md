@@ -96,3 +96,7 @@ Runs 390–414. Newest entry last.
 ## 2026-12-06 04:35 UTC — run 413
 - Lispling: phase 388 — `list-two-hundred-forty-sixth`, `list-sum-two-hundred-thirty-third-powers`, `list-count/sum-multiples-of-two-hundred-thirty-one`, `list-product-multiples-of-two-hundred-thirty` appended to `prelude386.lisp`; `examples/phase388.lisp`; tests 1915 → 1920 (`test_phase388.py`, all pass)
 - mini/web-toys: +`kaleidoscope.html`, `matrix_rain.html`, `spirograph.html` (README updated, 24 → 27 files)
+
+## 2026-12-06 05:30 UTC — run 414
+- Lispling: phase 389 — `list-two-hundred-forty-seventh`, `list-sum-two-hundred-thirty-fourth-powers`, `list-count/sum-multiples-of-two-hundred-thirty-two`, `list-product-multiples-of-two-hundred-thirty-one` appended to `prelude386.lisp`; `examples/phase389.lisp`; tests 1920 → 1925 (`test_phase389.py`, all pass)
+- mini/tides: +`tide_table.py`, `rule_of_twelfths.py`, `tide_clock.py` (README updated, 3 → 6 files)
