@@ -11,3 +11,6 @@ Tilings and subdivisions, each self-contained with a built-in check.
 - `fibonacci_word.py` — 1-D aperiodic tiling by L/S tiles; ratio tends to φ.
 - `brick_bond.py` — running and stack bond brick patterns with joint checks.
 - `cairo_count.py` — Cairo pentagonal tiling counts and angle-sum check.
+- `ammann_beenker.py` — Ammann-Beenker inflation matrix; rhomb/square ratio tends to 1/√2, silver ratio.
+- `spiral_tiling.py` — Fibonacci squares spiral into a gap-free rectangle (89 x 55 for 10 squares).
+- `wallpaper_groups.py` — the 17 wallpaper groups by lattice; orbifold cost check (all equal 2).

@@ -76,3 +76,7 @@ Runs 390–414. Newest entry last.
 ## 2026-12-05 23:35 UTC — run 408
 - Lispling: phase 383 — `list-two-hundred-forty-first`, `list-sum-two-hundred-twenty-eighth-powers`, `list-count/sum-multiples-of-two-hundred-twenty-six`, `list-product-multiples-of-two-hundred-twenty-five` appended to `prelude371.lisp`; `examples/phase383.lisp`; tests 1890 → 1895 (`test_phase383.py`, all pass)
 - NEW mini/manual-computing: `abacus.py`, `napiers_bones.py`, `slide_rule.py` + README (3 files)
+
+## 2026-12-06 00:35 UTC — run 409
+- Lispling: phase 384 — `list-two-hundred-forty-second`, `list-sum-two-hundred-twenty-ninth-powers`, `list-count/sum-multiples-of-two-hundred-twenty-seven`, `list-product-multiples-of-two-hundred-twenty-six` appended to `prelude371.lisp`; `examples/phase384.lisp`; tests 1895 → 1900 (`test_phase384.py`, all pass)
+- mini/tilings: +`ammann_beenker.py`, `spiral_tiling.py`, `wallpaper_groups.py` (README updated, 9 → 12 files)
