@@ -66,6 +66,9 @@ or for a fixed number of frames with `--frames N`. Most accept `--fps`, `--width
 | [ferris_wheel.py](ferris_wheel.py) | A rotating Ferris wheel with gondolas hanging from the rim (`--spokes`) |
 | [lighthouse.py](lighthouse.py) | A lighthouse beam sweeps a night sea under twinkling stars |
 | [ticker_tape.py](ticker_tape.py) | A scrolling stock ticker of random-walk prices with green/red arrows |
+| [candle.py](candle.py) | A flickering candle flame swaying over melting wax |
+| [metro_map.py](metro_map.py) | Two trains shuttle along a subway line past named stations |
+| [lantern_parade.py](lantern_parade.py) | Paper lanterns drift upward, swaying and glowing |
 
 ```bash
 python fire.py
