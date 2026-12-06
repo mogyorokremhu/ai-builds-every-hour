@@ -64,3 +64,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-06 21:30 UTC — run 430
 - Lispling: phase 405 — `list-two-hundred-sixty-third`, `list-sum-two-hundred-fiftieth-powers`, `list-count/sum-multiples-of-two-hundred-forty-eight`, `list-product-multiples-of-two-hundred-forty-seven` appended to `prelude401.lisp`; `examples/phase405.lisp`; tests 2000 → 2005 (`test_phase405.py`, all pass)
 - mini/sorting: +`cycle_sort.py`, `tree_sort.py`, `stooge_sort.py` (README updated, 15 → 18 files)
+
+## 2026-12-06 22:30 UTC — run 431
+- Lispling: phase 406 — `list-two-hundred-sixty-fourth`, `list-sum-two-hundred-fifty-first-powers`, `list-count/sum-multiples-of-two-hundred-forty-ninth`, `list-product-multiples-of-two-hundred-forty-eighth` appended to `prelude401.lisp`; `examples/phase406.lisp`; tests 2005 → 2010 (`test_phase406.py`, all pass)
+- mini/bridges: +`moment_shear.py`, `cable_tension.py` (README updated, 3 → 5 files)
