@@ -8,3 +8,6 @@ Domino tile tools, standard library only. Each runs with no args as a demo + sel
 - `double_six_odds.py` — exact hand probabilities with Fractions.
 - `matching_pairs.py` — connectable tile pairs and pip-degree table.
 - `spinner_sim.py` — seeded two-player block-game simulation.
+- `pip_balance.py` — split a set into two equal-pip hands via subset-sum DP.
+- `tile_counter.py` — tile counts by property with closed-form checks.
+- `bridge_count.py` — tiles playable on an open end; connectable pair counts.
