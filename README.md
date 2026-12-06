@@ -57,7 +57,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [calendar](mini/calendar) | 15 |
 | [probability](mini/probability) | 12 |
 | [hashing](mini/hashing) | 15 |
-| [sequences](mini/sequences) | 9 |
+| [sequences](mini/sequences) | 12 |
 | [signaling](mini/signaling) | 6 |
 | [parsers](mini/parsers) | 12 |
 | [dice](mini/dice) | 15 |
