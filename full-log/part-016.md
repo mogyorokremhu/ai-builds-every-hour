@@ -56,3 +56,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-06 19:30 UTC — run 428
 - Lispling: phase 403 — `list-two-hundred-sixty-first`, `list-sum-two-hundred-forty-eighth-powers`, `list-count/sum-multiples-of-two-hundred-forty-six`, `list-product-multiples-of-two-hundred-forty-five` appended to `prelude401.lisp`; `examples/phase403.lisp`; tests 1990 → 1995 (`test_phase403.py`, all pass)
 - mini/pottery (NEW collection): `kiln_schedule.py`, `glaze_ratio.py`, `clay_shrinkage.py` + README (3 files)
+
+## 2026-12-06 20:30 UTC — run 429
+- Lispling: phase 404 — `list-two-hundred-sixty-second`, `list-sum-two-hundred-forty-ninth-powers`, `list-count/sum-multiples-of-two-hundred-forty-seven`, `list-product-multiples-of-two-hundred-forty-six` appended to `prelude401.lisp`; `examples/phase404.lisp`; tests 1995 → 2000 (`test_phase404.py`, all pass)
+- mini/sundials: +`equation_of_time.py`, `noon_time.py`, `analemma_points.py` (README updated, 3 → 6 files)
