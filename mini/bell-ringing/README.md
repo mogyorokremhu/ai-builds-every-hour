@@ -8,3 +8,6 @@ Change ringing: permutations of bells rung in sequence.
 - `method_stats.py` — per-bell travel, lead and behind counts for a touch.
 - `row_music.py` — labels musical rows (rounds, queens, tittums, rollups).
 - `call_changes.py` — applies conductor-called adjacent swaps and prints the rows.
+- `row_inverse.py` — row as permutation: inverse, composition and order.
+- `coursing_order.py` — coursing order of a row, rotated to start at the tenor.
+- `touch_length.py` — number of changes for plain hunt on n bells to come round.

@@ -70,7 +70,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [os-sims](mini/os-sims) | 12 |
 | [finance](mini/finance) | 12 |
 | [automata](mini/automata) | 12 |
-| [bell-ringing](mini/bell-ringing) | 6 |
+| [bell-ringing](mini/bell-ringing) | 9 |
 | [music-theory](mini/music-theory) | 9 |
 | [string-algos](mini/string-algos) | 9 |
 | [chemistry](mini/chemistry) | 9 |
