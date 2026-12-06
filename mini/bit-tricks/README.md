@@ -26,3 +26,6 @@ Bit manipulation toys, standard library only.
 - `bit_fenwick.py` — Fenwick tree driven by x & -x: point update, prefix and range sums.
 - `bit_xor_tricks.py` — XOR swap, single number, missing number, two singles.
 - `bit_shift_arith.py` — shift/add multiply, Russian peasant, restoring division, div by 3.
+- `bit_gray_ops.py` — Gray-code increment without converting back, plus the ruler sequence.
+- `bit_subset_sum_mask.py` — subset-sum enumeration over bitmasks using the lowest-bit recurrence.
+- `bit_popcount_table.py` — popcount lookup table by recurrence, 32-bit popcount from a 16-bit table.

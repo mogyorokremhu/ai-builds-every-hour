@@ -44,3 +44,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-06 16:30 UTC — run 425
 - Lispling: phase 400 — `list-two-hundred-fifty-eighth`, `list-sum-two-hundred-forty-fifth-powers`, `list-count/sum-multiples-of-two-hundred-forty-three`, `list-product-multiples-of-two-hundred-forty-two` appended to `prelude386.lisp`; `examples/phase400.lisp`; tests 1975 → 1980 (`test_phase400.py`, all pass)
 - mini/weaving: +`float_length.py`, `selvedge_ends.py`, `shrinkage.py` (README updated, 3 → 6 files)
+
+## 2026-12-06 17:30 UTC — run 426
+- Lispling: phase 401 — `list-two-hundred-fifty-ninth`, `list-sum-two-hundred-forty-sixth-powers`, `list-count/sum-multiples-of-two-hundred-forty-four`, `list-product-multiples-of-two-hundred-forty-three` appended to `prelude386.lisp`; `examples/phase401.lisp`; tests 1980 → 1985 (`test_phase401.py`, all pass)
+- mini/bit-tricks: +`bit_gray_ops.py`, `bit_subset_sum_mask.py`, `bit_popcount_table.py` (README updated, 24 → 27 files)
