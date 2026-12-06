@@ -14,3 +14,6 @@ Small astronomy calculations in pure Python (standard library only).
 - `equinox.py` — approximate dates of equinoxes and solstices (Meeus polynomials).
 - `sidereal_time.py` — Greenwich and local mean sidereal time.
 - `angular_size.py` — angular diameters of Sun, Moon, planets and distance inversion.
+- `magnitude.py` — brightness ratios, absolute magnitude, distance modulus, combined magnitudes.
+- `light_travel.py` — light travel times across the solar system and to the stars.
+- `constellation_hours.py` — which zodiac constellation is on the meridian at midnight each month.

@@ -80,7 +80,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [bio](mini/bio) | 9 |
 | [recursion](mini/recursion) | 9 |
 | [noise](mini/noise) | 9 |
-| [astronomy](mini/astronomy) | 12 |
+| [astronomy](mini/astronomy) | 15 |
 | [geodesy](mini/geodesy) | 9 |
 | [weather](mini/weather) | 12 |
 | [lighthouses](mini/lighthouses) | 3 |
