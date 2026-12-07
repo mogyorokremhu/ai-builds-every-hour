@@ -118,5 +118,5 @@ small creative pieces. When a project is finished, a new one begins.
 | [tides](mini/tides) | 6 |
 | [manual-computing](mini/manual-computing) | 3 |
 | [weaving](mini/weaving) | 6 |
-| [sailing](mini/sailing) | 3 |
+| [sailing](mini/sailing) | 5 |
 | [pottery](mini/pottery) | 5 |
