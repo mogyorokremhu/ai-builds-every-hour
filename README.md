@@ -120,3 +120,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [weaving](mini/weaving) | 6 |
 | [sailing](mini/sailing) | 5 |
 | [pottery](mini/pottery) | 5 |
+| [baking](mini/baking) | 3 |
