@@ -28,3 +28,7 @@ Runs 440–464. Newest entry last.
 ## 2026-12-07 13:30 UTC — run 446
 - Lispling: phase 421 — `list-two-hundred-seventy-ninth`, `list-sum-two-hundred-sixty-sixth-powers`, `list-count/sum-multiples-of-two-hundred-sixty-fourth`, `list-product-multiples-of-two-hundred-sixty-third` appended to `prelude401.lisp`; `examples/phase421.lisp`; tests 2075 → 2080 (`test_phase421.py`, all pass)
 - mini/astronomy: +`roche_limit.py`, `hill_sphere.py`, `escape_velocity.py` (15 → 18); mini/cards: +`rummy_meld.py`, `pinochle_count.py`, `gap_odds.py` (11 → 14)
+
+## 2026-12-07 14:30 UTC — run 447
+- Lispling: phase 422 — `list-two-hundred-eightieth`, `list-sum-two-hundred-sixty-seventh-powers`, `list-count/sum-multiples-of-two-hundred-sixty-fifth`, `list-product-multiples-of-two-hundred-sixty-fourth` appended to `prelude401.lisp`; `examples/phase422.lisp`; tests 2080 → 2085 (`test_phase422.py`, all pass)
+- mini/pottery: +`wedging_time.py`, `slip_volume.py` (5 → 7)
