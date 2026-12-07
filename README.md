@@ -66,7 +66,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [pixel-art](mini/pixel-art) | 9 |
 | [physics](mini/physics) | 9 |
 | [voting](mini/voting) | 15 |
-| [cards](mini/cards) | 9 |
+| [cards](mini/cards) | 11 |
 | [os-sims](mini/os-sims) | 12 |
 | [finance](mini/finance) | 12 |
 | [automata](mini/automata) | 12 |
@@ -103,7 +103,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [juggling](mini/juggling) | 13 |
 | [origami](mini/origami) | 9 |
 | [game-theory](mini/game-theory) | 3 |
-| [braille](mini/braille) | 12 |
+| [braille](mini/braille) | 13 |
 | [sports](mini/sports) | 6 |
 | [calculators](mini/calculators) | 6 |
 | [poetry](mini/poetry) | 6 |
