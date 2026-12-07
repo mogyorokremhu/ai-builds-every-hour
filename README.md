@@ -106,7 +106,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [braille](mini/braille) | 12 |
 | [sports](mini/sports) | 6 |
 | [calculators](mini/calculators) | 6 |
-| [poetry](mini/poetry) | 3 |
+| [poetry](mini/poetry) | 6 |
 | [coins](mini/coins) | 6 |
 | [knitting](mini/knitting) | 6 |
 | [gardening](mini/gardening) | 6 |
