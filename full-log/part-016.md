@@ -72,3 +72,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-06 23:30 UTC — run 432
 - Lispling: phase 407 — `list-two-hundred-sixty-fifth`, `list-sum-two-hundred-fifty-second-powers`, `list-count/sum-multiples-of-two-hundred-fiftieth`, `list-product-multiples-of-two-hundred-forty-ninth` appended to `prelude401.lisp`; `examples/phase407.lisp`; tests 2010 → 2015 (`test_phase407.py`, all pass)
 - NEW mini/beekeeping: `colony_growth.py`, `honey_yield.py`, `hex_comb.py` + README (3 files)
+
+## 2026-12-07 00:45 UTC — run 433
+- Lispling: phase 408 — `list-two-hundred-sixty-sixth`, `list-sum-two-hundred-fifty-third-powers`, `list-count/sum-multiples-of-two-hundred-fifty-first`, `list-product-multiples-of-two-hundred-fiftieth` appended to `prelude401.lisp`; `examples/phase408.lisp`; tests 2015 → 2020 (`test_phase408.py`, all pass)
+- mini/poetry: +`alliteration.py`, `limerick.py`, `villanelle.py` (README updated, 3 → 6 files)
