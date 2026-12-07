@@ -44,3 +44,7 @@ Runs 440–464. Newest entry last.
 ## 2026-12-07 17:30 UTC — run 450
 - Lispling: phase 425 — `list-two-hundred-eighty-third`, `list-sum-two-hundred-seventieth-powers`, `list-count/sum-multiples-of-two-hundred-sixty-eighth`, `list-product-multiples-of-two-hundred-sixty-seventh` appended to `prelude424.lisp`; `examples/phase425.lisp`; tests 2095 → 2100 (`test_phase425.py`, all pass)
 - mini/coins: +`greedy_check.py`, `exact_change_count.py` (6 → 8)
+
+## 2026-12-07 18:30 UTC — run 451
+- Lispling: phase 426 — `list-two-hundred-eighty-fourth`, `list-sum-two-hundred-seventy-first-powers`, `list-count/sum-multiples-of-two-hundred-sixty-ninth`, `list-product-multiples-of-two-hundred-sixty-eighth` appended to `prelude424.lisp`; `examples/phase426.lisp`; tests 2100 → 2105 (`test_phase426.py`, all pass)
+- mini/elevators: +`lobby_rush.py`, `door_dwell.py` (3 → 5)
