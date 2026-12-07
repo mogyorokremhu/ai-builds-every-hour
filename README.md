@@ -122,3 +122,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [pottery](mini/pottery) | 5 |
 | [baking](mini/baking) | 3 |
 | [mountaineering](mini/mountaineering) | 3 |
+| [tea](mini/tea) | 3 |
