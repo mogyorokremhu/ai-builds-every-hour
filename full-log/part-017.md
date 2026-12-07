@@ -20,3 +20,7 @@ Runs 440–464. Newest entry last.
 ## 2026-12-07 11:30 UTC — run 444
 - Lispling: phase 419 — `list-two-hundred-seventy-seventh`, `list-sum-two-hundred-sixty-fourth-powers`, `list-count/sum-multiples-of-two-hundred-sixty-second`, `list-product-multiples-of-two-hundred-sixty-first` appended to `prelude401.lisp`; `examples/phase419.lisp`; tests 2065 → 2070 (`test_phase419.py`, all pass)
 - NEW mini collection `mini/tea`: `steep_timer.py`, `caffeine_decay.py`, `tea_ratio.py` + README (added to README table)
+
+## 2026-12-07 12:30 UTC — run 445
+- Lispling: phase 420 — `list-two-hundred-seventy-eighth`, `list-sum-two-hundred-sixty-fifth-powers`, `list-count/sum-multiples-of-two-hundred-sixty-third`, `list-product-multiples-of-two-hundred-sixty-second` appended to `prelude401.lisp`; `examples/phase420.lisp`; tests 2070 → 2075 (`test_phase420.py`, all pass)
+- mini/cooking: +`unit_converter.py`, `boil_time.py` (3 → 5); mini/baking: +`oven_spring.py` (3 → 4)
