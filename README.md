@@ -119,4 +119,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [manual-computing](mini/manual-computing) | 3 |
 | [weaving](mini/weaving) | 6 |
 | [sailing](mini/sailing) | 3 |
-| [pottery](mini/pottery) | 3 |
+| [pottery](mini/pottery) | 5 |
