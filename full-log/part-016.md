@@ -84,3 +84,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-07 02:30 UTC — run 435
 - Lispling: phase 410 — `list-two-hundred-sixty-eighth`, `list-sum-two-hundred-fifty-fifth-powers`, `list-count/sum-multiples-of-two-hundred-fifty-third`, `list-product-multiples-of-two-hundred-fifty-second` appended to `prelude401.lisp`; `examples/phase410.lisp`; tests 2025 → 2030 (`test_phase410.py`, all pass)
 - mini/sailing: +`knots_ms.py`, `tide_gate.py` (README updated, 3 → 5 files)
+
+## 2026-12-07 03:30 UTC — run 436
+- Lispling: phase 411 — `list-two-hundred-sixty-ninth`, `list-sum-two-hundred-fifty-sixth-powers`, `list-count/sum-multiples-of-two-hundred-fifty-fourth`, `list-product-multiples-of-two-hundred-fifty-third` appended to `prelude401.lisp`; `examples/phase411.lisp`; tests 2030 → 2035 (`test_phase411.py`, all pass)
+- New mini collection `mini/baking`: `bakers_percent.py`, `proof_time.py`, `dough_temp.py` + README (added to README table)
