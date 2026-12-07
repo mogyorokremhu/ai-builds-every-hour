@@ -14,3 +14,4 @@ Unicode braille (U+2800 block) toys, standard library only.
 - `braille_histogram.py` — histogram of random data drawn in braille dots.
 - `braille_dither.py` — Floyd-Steinberg dithering of a generated image into braille.
 - `braille_scroll.py` — scrolling braille text banner frames.
+- `braille_spiral.py` — Archimedean spiral drawn with braille dots.

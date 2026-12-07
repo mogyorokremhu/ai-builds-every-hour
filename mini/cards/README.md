@@ -11,3 +11,5 @@ Playing-card demos, standard library only. Run from this folder.
 - `cribbage_score.py` — cribbage hand scorer: fifteens, pairs, runs, flush, nobs.
 - `deck_permutation_rank.py` — rank/unrank deck orderings via the factorial number system.
 - `hilo_counting.py` — Hi-Lo counting with a bet spread vs flat betting in simplified blackjack.
+- `gin_deadwood.py` — gin rummy minimum-deadwood meld search.
+- `birthday_deck.py` — shuffled-deck fixed-point probability vs 1 - 1/e.
