@@ -81,7 +81,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [recursion](mini/recursion) | 9 |
 | [noise](mini/noise) | 9 |
 | [bridges](mini/bridges) | 5 |
-| [beekeeping](mini/beekeeping) | 3 |
+| [beekeeping](mini/beekeeping) | 5 |
 | [astronomy](mini/astronomy) | 15 |
 | [geodesy](mini/geodesy) | 9 |
 | [weather](mini/weather) | 12 |
