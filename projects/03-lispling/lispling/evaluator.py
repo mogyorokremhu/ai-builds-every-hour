@@ -34,6 +34,7 @@ PRELUDE352 = Path(__file__).with_name("prelude352.lisp")  # phase 352+ additions
 PRELUDE371 = Path(__file__).with_name("prelude371.lisp")  # phase 371+ additions
 PRELUDE386 = Path(__file__).with_name("prelude386.lisp")  # phase 386+ additions
 PRELUDE401 = Path(__file__).with_name("prelude401.lisp")  # phase 401+ additions
+PRELUDE424 = Path(__file__).with_name("prelude424.lisp")  # phase 424+ additions
 
 
 def global_env(out=print, prelude=True) -> Env:
@@ -43,7 +44,7 @@ def global_env(out=print, prelude=True) -> Env:
     env.update(stdlib.make())
     env.update(vectors.make())
     if prelude:
-        for path in (PRELUDE, PRELUDE28, PRELUDE55, PRELUDE84, PRELUDE129, PRELUDE149, PRELUDE162, PRELUDE178, PRELUDE192, PRELUDE205, PRELUDE224, PRELUDE237, PRELUDE245, PRELUDE256, PRELUDE265, PRELUDE275, PRELUDE284, PRELUDE301, PRELUDE315, PRELUDE332, PRELUDE340, PRELUDE352, PRELUDE371, PRELUDE386, PRELUDE401):
+        for path in (PRELUDE, PRELUDE28, PRELUDE55, PRELUDE84, PRELUDE129, PRELUDE149, PRELUDE162, PRELUDE178, PRELUDE192, PRELUDE205, PRELUDE224, PRELUDE237, PRELUDE245, PRELUDE256, PRELUDE265, PRELUDE275, PRELUDE284, PRELUDE301, PRELUDE315, PRELUDE332, PRELUDE340, PRELUDE352, PRELUDE371, PRELUDE386, PRELUDE401, PRELUDE424):
             for e in parse(path.read_text()):
                 evaluate(e, env)
     return env

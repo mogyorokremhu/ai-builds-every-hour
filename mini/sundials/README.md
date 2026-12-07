@@ -8,3 +8,4 @@ Sundial geometry.
 - `equation_of_time.py` — equation of time (sundial vs clock) by day of year.
 - `noon_time.py` — clock time of solar noon from longitude and date.
 - `analemma_points.py` — analemma points (equation of time vs declination).
+- `shadow_length_table.py` — hourly shadow length of a vertical gnomon.
