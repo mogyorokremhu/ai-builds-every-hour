@@ -7,3 +7,5 @@ Small ceramics helpers (standard library only).
 - `clay_shrinkage.py` — compounded drying/firing shrinkage and wet sizes to hit a fired size.
 - `bisque_load.py` — how many pieces fit a round kiln shelf and fill percentage.
 - `glaze_cost.py` — material cost per glaze batch and per piece.
+- `wedging_time.py` — wedging minutes for a batch and ball-splitting.
+- `slip_volume.py` — slip needed for a mold and casting-time estimate.
