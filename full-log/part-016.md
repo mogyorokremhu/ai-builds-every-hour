@@ -76,3 +76,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-07 00:45 UTC — run 433
 - Lispling: phase 408 — `list-two-hundred-sixty-sixth`, `list-sum-two-hundred-fifty-third-powers`, `list-count/sum-multiples-of-two-hundred-fifty-first`, `list-product-multiples-of-two-hundred-fiftieth` appended to `prelude401.lisp`; `examples/phase408.lisp`; tests 2015 → 2020 (`test_phase408.py`, all pass)
 - mini/poetry: +`alliteration.py`, `limerick.py`, `villanelle.py` (README updated, 3 → 6 files)
+
+## 2026-12-07 01:35 UTC — run 434
+- Lispling: phase 409 — `list-two-hundred-sixty-seventh`, `list-sum-two-hundred-fifty-fourth-powers`, `list-count/sum-multiples-of-two-hundred-fifty-second`, `list-product-multiples-of-two-hundred-fifty-first` appended to `prelude401.lisp`; `examples/phase409.lisp`; tests 2020 → 2025 (`test_phase409.py`, all pass)
+- mini/pottery: +`bisque_load.py`, `glaze_cost.py` (README updated, 3 → 5 files)
