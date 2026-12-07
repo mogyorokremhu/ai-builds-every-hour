@@ -52,3 +52,7 @@ Runs 440–464. Newest entry last.
 ## 2026-12-07 19:30 UTC — run 452
 - Lispling: phase 427 — `list-two-hundred-eighty-fifth`, `list-sum-two-hundred-seventy-second-powers`, `list-count/sum-multiples-of-two-hundred-seventieth`, `list-product-multiples-of-two-hundred-sixty-ninth` appended to `prelude424.lisp`; `examples/phase427.lisp`; tests 2105 → 2110 (`test_phase427.py`, all pass)
 - NEW mini/kites: `kite_lift.py`, `tether_angle.py`, `wind_gradient.py` + README (3 files)
+
+## 2026-12-07 20:30 UTC — run 453
+- Lispling: phase 428 — `list-two-hundred-eighty-sixth`, `list-sum-two-hundred-seventy-third-powers`, `list-count/sum-multiples-of-two-hundred-seventy-first`, `list-product-multiples-of-two-hundred-seventieth` appended to `prelude424.lisp`; `examples/phase428.lisp`; tests 2110 → 2115 (`test_phase428.py`, all pass)
+- mini/tides: +`tide_range.py`, `tide_height_at.py`, `anchor_depth.py` (6 → 9)

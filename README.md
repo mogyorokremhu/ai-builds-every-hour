@@ -115,7 +115,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [state-machines](mini/state-machines) | 3 |
 | [rhythm](mini/rhythm) | 3 |
 | [knots](mini/knots) | 8 |
-| [tides](mini/tides) | 6 |
+| [tides](mini/tides) | 9 |
 | [manual-computing](mini/manual-computing) | 3 |
 | [weaving](mini/weaving) | 8 |
 | [sailing](mini/sailing) | 5 |

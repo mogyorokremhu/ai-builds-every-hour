@@ -8,3 +8,6 @@ Tide and lunar-cycle arithmetic, standard library only.
 - `tide_table.py` — daily table of high/low water times and heights from M2 + S2.
 - `rule_of_twelfths.py` — 1-2-3-3-2-1 rule of twelfths for height between low and high water.
 - `tide_clock.py` — high-water times drifting ~50 minutes later each day.
+- `tide_range.py` — classify tidal range as micro/meso/macro/mega-tidal (Davies).
+- `tide_height_at.py` — cosine interpolation of height between a low and high water, and time-to-height.
+- `anchor_depth.py` — depth under the keel, grounding check at low water, and anchor scope length.
