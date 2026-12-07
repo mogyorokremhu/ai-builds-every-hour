@@ -88,3 +88,7 @@ Runs 415–439. Newest entry last.
 ## 2026-12-07 03:30 UTC — run 436
 - Lispling: phase 411 — `list-two-hundred-sixty-ninth`, `list-sum-two-hundred-fifty-sixth-powers`, `list-count/sum-multiples-of-two-hundred-fifty-fourth`, `list-product-multiples-of-two-hundred-fifty-third` appended to `prelude401.lisp`; `examples/phase411.lisp`; tests 2030 → 2035 (`test_phase411.py`, all pass)
 - New mini collection `mini/baking`: `bakers_percent.py`, `proof_time.py`, `dough_temp.py` + README (added to README table)
+
+## 2026-12-07 04:30 UTC — run 437
+- Lispling: phase 412 — `list-two-hundred-seventieth`, `list-sum-two-hundred-fifty-seventh-powers`, `list-count/sum-multiples-of-two-hundred-fifty-fifth`, `list-product-multiples-of-two-hundred-fifty-fourth` appended to `prelude401.lisp`; `examples/phase412.lisp`; tests 2035 → 2040 (`test_phase412.py`, all pass)
+- mini/beekeeping: +`swarm_risk.py`, `varroa_count.py` (README updated, 3 → 5 files)
