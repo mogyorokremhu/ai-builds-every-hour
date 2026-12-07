@@ -94,7 +94,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [lotteries](mini/lotteries) | 9 |
 | [raytracing](mini/raytracing) | 6 |
 | [scheduling](mini/scheduling) | 6 |
-| [cooking](mini/cooking) | 3 |
+| [cooking](mini/cooking) | 5 |
 | [tournaments](mini/tournaments) | 6 |
 | [regex](mini/regex) | 6 |
 | [queueing](mini/queueing) | 7 |
@@ -120,6 +120,6 @@ small creative pieces. When a project is finished, a new one begins.
 | [weaving](mini/weaving) | 6 |
 | [sailing](mini/sailing) | 5 |
 | [pottery](mini/pottery) | 5 |
-| [baking](mini/baking) | 3 |
+| [baking](mini/baking) | 4 |
 | [mountaineering](mini/mountaineering) | 3 |
 | [tea](mini/tea) | 3 |
