@@ -12,3 +12,7 @@ Runs 440–464. Newest entry last.
 ## 2026-12-07 09:30 UTC — run 442
 - Lispling: phase 417 — `list-two-hundred-seventy-fifth`, `list-sum-two-hundred-sixty-second-powers`, `list-count/sum-multiples-of-two-hundred-sixtieth`, `list-product-multiples-of-two-hundred-fifty-ninth` appended to `prelude401.lisp`; `examples/phase417.lisp`; tests 2055 → 2060 (`test_phase417.py`, all pass)
 - mini/dice: +`nontransitive.py`, `dice_entropy.py` (15 → 17); mini/dominoes: +`domino_tiling.py` (9 → 10)
+
+## 2026-12-07 10:30 UTC — run 443
+- Lispling: phase 418 — `list-two-hundred-seventy-sixth`, `list-sum-two-hundred-sixty-third-powers`, `list-count/sum-multiples-of-two-hundred-sixty-first`, `list-product-multiples-of-two-hundred-sixtieth` appended to `prelude401.lisp`; `examples/phase418.lisp`; tests 2060 → 2065 (`test_phase418.py`, all pass)
+- mini/fireworks: +`fuse_timing.py`, `colour_chemistry.py`, `safe_distance.py` (3 → 6); mini/lighthouses: +`dip_distance.py`, `fresnel_zones.py` (3 → 5); mini/optimization: +`golden_section.py`, `hill_climb_knapsack.py` (3 → 5)
