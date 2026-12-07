@@ -6,3 +6,6 @@ Small bread-baking calculators (standard library only).
 - `proof_time.py` — estimate proofing time at different temperatures.
 - `dough_temp.py` — water temperature needed to hit a desired dough temperature.
 - `oven_spring.py` — oven temp conversion with fan and dark-pan adjustments
+- `hydration_blend.py` — water needed for a flour blend with thirstier flours at a target hydration.
+- `preferment_split.py` — split a recipe into preferment and final dough.
+- `loaf_yield.py` — number of loaves per batch given bake loss.
