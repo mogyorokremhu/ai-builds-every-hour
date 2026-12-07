@@ -17,3 +17,6 @@ Small astronomy calculations in pure Python (standard library only).
 - `magnitude.py` — brightness ratios, absolute magnitude, distance modulus, combined magnitudes.
 - `light_travel.py` — light travel times across the solar system and to the stars.
 - `constellation_hours.py` — which zodiac constellation is on the meridian at midnight each month.
+- `roche_limit.py` — Roche limit for icy/rocky satellites around several bodies.
+- `hill_sphere.py` — Hill sphere radii of the planets.
+- `escape_velocity.py` — escape and surface-orbit velocities.

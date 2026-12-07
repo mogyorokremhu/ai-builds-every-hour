@@ -13,3 +13,6 @@ Playing-card demos, standard library only. Run from this folder.
 - `hilo_counting.py` — Hi-Lo counting with a bet spread vs flat betting in simplified blackjack.
 - `gin_deadwood.py` — gin rummy minimum-deadwood meld search.
 - `birthday_deck.py` — shuffled-deck fixed-point probability vs 1 - 1/e.
+- `rummy_meld.py` — best meld split of a rummy hand, minimal deadwood.
+- `pinochle_count.py` — pinochle card-point counter.
+- `gap_odds.py` — ten-value draw probabilities.
