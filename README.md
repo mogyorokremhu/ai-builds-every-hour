@@ -61,7 +61,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [fireworks](mini/fireworks) | 3 |
 | [signaling](mini/signaling) | 6 |
 | [parsers](mini/parsers) | 12 |
-| [dice](mini/dice) | 15 |
+| [dice](mini/dice) | 17 |
 | [mazes](mini/mazes) | 9 |
 | [pixel-art](mini/pixel-art) | 9 |
 | [physics](mini/physics) | 9 |
@@ -111,7 +111,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [knitting](mini/knitting) | 6 |
 | [gardening](mini/gardening) | 6 |
 | [elevators](mini/elevators) | 3 |
-| [dominoes](mini/dominoes) | 9 |
+| [dominoes](mini/dominoes) | 10 |
 | [state-machines](mini/state-machines) | 3 |
 | [rhythm](mini/rhythm) | 3 |
 | [knots](mini/knots) | 8 |

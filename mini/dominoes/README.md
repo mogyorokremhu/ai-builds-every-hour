@@ -11,3 +11,4 @@ Domino tile tools, standard library only. Each runs with no args as a demo + sel
 - `pip_balance.py` — split a set into two equal-pip hands via subset-sum DP.
 - `tile_counter.py` — tile counts by property with closed-form checks.
 - `bridge_count.py` — tiles playable on an open end; connectable pair counts.
+- `domino_tiling.py` — count domino tilings of an m x n board with broken-profile DP (8x8 = 12988816).

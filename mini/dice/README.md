@@ -17,3 +17,5 @@ Tiny dice utilities (standard library only).
 - `farkle_score.py` — Farkle roll scoring plus Monte Carlo bust chance per dice count.
 - `dice_markov.py` — expected rolls of a d6 to reach a total, and exact-hit probability (→ 2/7).
 - `gambler_ruin.py` — gambler's ruin on a biased die bet, exact vs. simulated.
+- `nontransitive.py` — Efron's nontransitive dice: A>B>C>D>A, each 2/3, exact fractions.
+- `dice_entropy.py` — Shannon entropy of the sum of N dice vs. the uniform maximum.
