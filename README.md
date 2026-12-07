@@ -89,7 +89,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [optimization](mini/optimization) | 5 |
 | [unit-conversion](mini/unit-conversion) | 9 |
 | [genealogy](mini/genealogy) | 3 |
-| [sundials](mini/sundials) | 6 |
+| [sundials](mini/sundials) | 7 |
 | [steganography](mini/steganography) | 3 |
 | [lotteries](mini/lotteries) | 9 |
 | [raytracing](mini/raytracing) | 6 |
@@ -117,7 +117,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [knots](mini/knots) | 8 |
 | [tides](mini/tides) | 6 |
 | [manual-computing](mini/manual-computing) | 3 |
-| [weaving](mini/weaving) | 6 |
+| [weaving](mini/weaving) | 8 |
 | [sailing](mini/sailing) | 5 |
 | [pottery](mini/pottery) | 7 |
 | [bookbinding](mini/bookbinding) | 3 |
