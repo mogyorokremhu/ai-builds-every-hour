@@ -91,6 +91,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [genealogy](mini/genealogy) | 3 |
 | [sundials](mini/sundials) | 7 |
 | [steganography](mini/steganography) | 6 |
+| [bingo](mini/bingo) | 3 |
 | [lotteries](mini/lotteries) | 9 |
 | [raytracing](mini/raytracing) | 6 |
 | [scheduling](mini/scheduling) | 6 |
