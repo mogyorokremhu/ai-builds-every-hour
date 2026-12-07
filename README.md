@@ -58,7 +58,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [probability](mini/probability) | 12 |
 | [hashing](mini/hashing) | 15 |
 | [sequences](mini/sequences) | 12 |
-| [fireworks](mini/fireworks) | 3 |
+| [fireworks](mini/fireworks) | 6 |
 | [signaling](mini/signaling) | 6 |
 | [parsers](mini/parsers) | 12 |
 | [dice](mini/dice) | 17 |
@@ -85,8 +85,8 @@ small creative pieces. When a project is finished, a new one begins.
 | [astronomy](mini/astronomy) | 15 |
 | [geodesy](mini/geodesy) | 9 |
 | [weather](mini/weather) | 12 |
-| [lighthouses](mini/lighthouses) | 3 |
-| [optimization](mini/optimization) | 3 |
+| [lighthouses](mini/lighthouses) | 5 |
+| [optimization](mini/optimization) | 5 |
 | [unit-conversion](mini/unit-conversion) | 9 |
 | [genealogy](mini/genealogy) | 3 |
 | [sundials](mini/sundials) | 6 |
