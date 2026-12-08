@@ -44,3 +44,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-08 18:35 UTC — run 475
 - Starhaven Phase 3 task 6 (phase done): ship/inventory panel — `src/ship/overview.js` view-model (bars, slot/type rules as reasons, old-save ship fallback), `src/ui/ship.js` panel with refuel/repair/buy/sell, wired into `index.html`/`main.js`; `tests/overview.test.js`, 76 tests pass
 - mini/text-analysis: +`tf_idf.py`, `hapax_legomena.py`, `sentence_lengths.py` (15 → 18)
+
+## 2026-12-08 19:35 UTC — run 476
+- Starhaven Phase 4 task 1 + planner core of task 2: jump graph (`src/world/jumps.js` — k-nearest edges + MST for guaranteed connectivity, fuel/day costs) and Dijkstra route planner by fuel/time/distance (`src/world/routes.js`); `tests/jumps.test.js` (checked against Bellman-Ford), 81 tests pass
+- NEW mini/pendulums: `simple_pendulum.py`, `double_pendulum.py`, `foucault.py` + README
