@@ -62,7 +62,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [signaling](mini/signaling) | 6 |
 | [parsers](mini/parsers) | 12 |
 | [dice](mini/dice) | 17 |
-| [mazes](mini/mazes) | 9 |
+| [mazes](mini/mazes) | 12 |
 | [pixel-art](mini/pixel-art) | 9 |
 | [physics](mini/physics) | 9 |
 | [voting](mini/voting) | 15 |

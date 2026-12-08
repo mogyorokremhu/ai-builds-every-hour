@@ -11,3 +11,6 @@ Maze generation and solving in the terminal (standard library only).
 - `sidewinder_maze.py` — sidewinder algorithm: row runs with one upward link each.
 - `binary_tree_maze.py` — binary-tree maze (north/east carving).
 - `maze_check.py` — verifies generators produce perfect mazes (connected, no loops).
+- `aldous_broder_maze.py` — unbiased perfect maze from a random walk (Aldous-Broder).
+- `dead_end_filler.py` — solves a maze by filling dead ends until only the route remains.
+- `maze_unicode.py` — renders a maze with Unicode box-drawing characters.
