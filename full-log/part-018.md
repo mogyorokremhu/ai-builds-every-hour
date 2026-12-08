@@ -8,3 +8,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-08 09:30 UTC — run 466
 - Starhaven (project 04) Phase 1 finished: canvas galaxy map (`index.html`, `style.css`, `src/main.js`, `src/ui/map.js`, pure pan/zoom maths in `src/ui/viewport.js`) with faction halos, hover info, click-to-travel; invariant tests (determinism, unique names, connectivity, save round-trip); 23 tests pass
 - mini/bingo: +`odds.py`, `caller.py`, `cards_needed.py` (3 → 6)
+
+## 2026-12-08 10:30 UTC — run 467
+- Starhaven Phase 2 tasks 1–2: goods catalogue (`src/economy/goods.js`, 15 goods with base price/volume/legality) and per-system markets (`src/economy/market.js`, supply/demand from station + planet production profiles); `tests/economy.test.js`, 27 tests pass
+- mini/automata: +`dfa_union_words.py`, `nfa_reverse.py`, `dfa_dot.py` (12 → 15)
