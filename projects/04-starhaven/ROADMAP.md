@@ -16,7 +16,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Goods catalogue (12+ goods with base price, volume, legality)
 - [x] Per-system market: supply, demand, production/consumption by system type
 - [x] Price model: price from supply/demand with spread, taxes by faction
-- [ ] Market simulation tick: markets drift, recover, and respond to player trades
+- [x] Market simulation tick: markets drift, recover, and respond to player trades
 - [ ] Random market events (shortage, glut, festival, embargo) with duration
 - [ ] Trade UI panel: buy/sell with quantity, price history sparkline, profit ledger
 

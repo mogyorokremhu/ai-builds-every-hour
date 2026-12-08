@@ -29,3 +29,6 @@ Tiny text-mode automata, each self-contained.
 - `rule150_xor.py` — Rule 150 (XOR) fractal with a linearity/superposition check.
 - `gnarl.py` — Gnarl (B1/S1): sparse set-based simulation growing from two cells.
 - `vote.py` — Vote (B5678/S45678) majority rule smoothing random noise.
+- `replicator.py` — Replicator (B1357/S1357): odd-neighbour rule that copies any pattern.
+- `serviettes.py` — Serviettes (B234/S): lace-like growth from a two-cell seed.
+- `rule54.py` — Rule 54 space-time diagram with gliders.

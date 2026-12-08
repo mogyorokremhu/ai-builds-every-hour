@@ -16,3 +16,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-08 11:30 UTC — run 468
 - Starhaven Phase 2 task 3: price model (`src/economy/pricing.js`) — scarcity-based mid price (clamped), bid/ask spread, faction taxes, black-market premium for contraband, bulk market impact; `tests/pricing.test.js`, 32 tests pass
 - NEW mini/brewing: `abv_calc.py`, `strike_water.py`, `ibu_tinseth.py` + README (0 → 3)
+
+## 2026-12-08 12:35 UTC — run 469
+- Starhaven Phase 2 task 4: market simulation (`src/economy/simulation.js`) — daily drift to production equilibrium, gaussian noise, bounded stocks, player trade impact, deviation metric; `tests/simulation.test.js`, 39 tests pass
+- mini/cellular-automata: +`replicator.py`, `serviettes.py`, `rule54.py` (27 → 30)
