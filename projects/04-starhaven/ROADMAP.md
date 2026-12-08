@@ -7,7 +7,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 ## Phase 1 — Foundations
 - [x] Seeded RNG module (mulberry32 or similar) with helpers: int, pick, weighted pick, shuffle, gaussian
 - [x] Galaxy generator: 60–90 star systems with names, positions, star types, planets/stations
-- [ ] Factions: 4–5 factions with territories assigned to systems
+- [x] Factions: 4–5 factions with territories assigned to systems
 - [ ] Game state object + JSON save/load (localStorage) with a version field
 - [ ] Canvas galaxy map in `index.html`: pan/zoom, system hover info, faction colours
 - [ ] Unit tests for RNG determinism, generator invariants (connected graph, unique names) and save round-trip
