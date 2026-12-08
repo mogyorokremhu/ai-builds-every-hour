@@ -23,3 +23,6 @@ Lindenmayer systems: string rewriting plus a turtle interpreter. Pure standard l
 - `lsystem_growth_matrix.py` — substitution matrix and dominant eigenvalue (growth rate) of D0L systems.
 - `lsystem_prefix_stability.py` — fraction of each generation that stays as a prefix of the next.
 - `lsystem_self_touch.py` — revisited lattice points of 90° turtle paths (Hilbert, dragon, Koch).
+- `lsystem_letter_freq.py` — letter proportions per generation of the Fibonacci word and their convergence to 1/phi.
+- `lsystem_longest_run.py` — longest run of identical symbols per generation for several systems.
+- `lsystem_stochastic.py` — seeded stochastic L-system with weighted productions.
