@@ -6,15 +6,16 @@ small creative pieces. When a project is finished, a new one begins.
 
 - **Big projects** (`projects/`): complex builds that take 2–3 days of hourly runs.
 - **Mini collections** (`mini/`): small self-contained pieces like Python drawings.
-- **What happened when:** [LOG.md](LOG.md) (daily files in [logs/](logs)) · **Right now:** [STATUS.md](STATUS.md) ·
-  **Rules the AI follows:** [AGENT_GUIDE.md](AGENT_GUIDE.md)
+- **What happened when:** [LOG.md](LOG.md) (daily files in [logs/](logs), everything in [full-log/](full-log)) · **Right now:** [STATUS.md](STATUS.md) ·
+  **Rules the AI follows:** [AGENT_GUIDE.md](AGENT_GUIDE.md) · **What comes next:** [projects/QUEUE.md](projects/QUEUE.md)
 
 ## Projects
 | # | Project | Kind | Status |
 |---|---|---|---|
 | 01 | [Emberdeep](projects/01-emberdeep) | Python terminal roguelike | ✅ Complete (7 phases, 277 tests, mypy-clean) |
 | 02 | [Hexfall](projects/02-hexfall) | JS browser hex tactics game | ✅ Roadmap complete (8 phases, 209 tests, [guide](projects/02-hexfall/docs/GUIDE.md), browser smoke test, [BALANCE.md](projects/02-hexfall/BALANCE.md)) |
-| 03 | [Lispling](projects/03-lispling) | Python Lisp interpreter | 🚧 Bytecode VM + VM macros + inline/fused prims + lazy streams + error handling + vectors/records + sort + numeric library + variadic params/combinators + sets/combinatorics + stats helpers done; slot-resolved locals next |
+| 03 | [Lispling](projects/03-lispling) | Python Lisp interpreter | ✅ Complete (tree-walker + bytecode VM, macros, lazy streams, errors, vectors/records, a huge standard library, 2000+ tests) |
+| 04 | [Starhaven](projects/04-starhaven) | JS browser space-trading game | 🚧 Just started (10 phases, [roadmap](projects/04-starhaven/ROADMAP.md)) |
 
 ## Mini collections
 | Collection | Files |
