@@ -61,3 +61,6 @@ Small, self-contained Python art scripts. Most use the built-in `turtle` module
 | `ascii_pascal_parity.py` | Pascal triangle mod 2 (Sierpinski pattern) |
 | `ascii_sine_plasma.py` | Static sine-wave plasma with a character ramp |
 | `ascii_lemniscate.py` | Nested Bernoulli lemniscates (figure eights) |
+| `ascii_cycloid.py` | Cycloid arches traced by a rolling circle |
+| `ascii_butterfly_curve.py` | Fay's butterfly curve |
+| `ascii_astroid.py` | Astroid envelope from sliding ladder segments |

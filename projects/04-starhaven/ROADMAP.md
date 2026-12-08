@@ -23,8 +23,8 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 ## Phase 3 — Ship & inventory
 - [x] Hull classes (6+) with cargo, fuel, armour, module slots
 - [x] Cargo hold logic: capacity by volume, illegal goods flagged
-- [ ] Module catalogue: engines, shields, weapons, scanners, cargo pods
-- [ ] Shipyard: buy/sell hulls and modules, trade-in values
+- [x] Module catalogue: engines, shields, weapons, scanners, cargo pods
+- [x] Shipyard: buy/sell hulls and modules, trade-in values
 - [ ] Repairs and refuelling with prices that vary by system
 - [ ] Ship/inventory UI panel and tests for capacity and module rules
 
@@ -82,4 +82,4 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [ ] `docs/GUIDE.md` player guide
 - [ ] Seed sharing and a replay/autoplay demo mode
 - [ ] Final README for the project with screenshots-as-text and feature list
-- [ ] Mark ✅ in the top-level README and hand over to the next project in `projects/QUEUE.md`
+- [ ] Mark ✅ in the top-level `README.md` and hand over to the next project in `projects/QUEUE.md`
