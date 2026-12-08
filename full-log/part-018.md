@@ -28,3 +28,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-08 14:35 UTC — run 471
 - Starhaven Phase 2 task 6 (Phase 2 complete): trade panel — `src/economy/trade.js` (buy/sell, avg-cost profit ledger, price history, sparkline), `src/ui/trade.js` panel wired into `index.html`/`main.js`; `tests/trade.test.js`, 52 tests pass
 - mini/data-structures: +`van_emde_boas.py`, `pairing_heap.py`, `disjoint_interval_set.py` (23 → 26)
+
+## 2026-12-08 15:35 UTC — run 472
+- Starhaven Phase 3 tasks 1–2: hull classes (`src/ship/hulls.js`, 7 hulls, ship factory) and cargo hold logic by volume with contraband flagging (`src/ship/hold.js`); `tests/ship.test.js`, 59 tests pass
+- NEW mini/orienteering: `pace_count.py`, `bearing_calc.py`, `course_planner.py` + README (0 → 3)
