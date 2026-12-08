@@ -8,3 +8,6 @@ Regular-expression machinery, standard library only. Each runs with no args as a
 - `nfa_to_regex.py` — DFA → regex by state elimination, verified against `re`.
 - `regex_derivative.py` — Brzozowski-derivative matcher over a tiny regex AST.
 - `wildcard_dp.py` — `?`/`*` wildcard matching via DP, cross-checked by brute force.
+- `nfa_epsilon_closure.py` — epsilon-closure/move on a hand-built NFA with a state trace, checked against `re`.
+- `literal_prefix.py` — extracts a regex's required literal prefix to prefilter lines before matching.
+- `regex_fuzzer.py` — random regex/string fuzzer comparing a tiny backtracking matcher with `re`.

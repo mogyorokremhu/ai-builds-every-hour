@@ -98,7 +98,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [scheduling](mini/scheduling) | 6 |
 | [cooking](mini/cooking) | 5 |
 | [tournaments](mini/tournaments) | 6 |
-| [regex](mini/regex) | 6 |
+| [regex](mini/regex) | 9 |
 | [queueing](mini/queueing) | 7 |
 | [ecology](mini/ecology) | 3 |
 | [traffic](mini/traffic) | 9 |

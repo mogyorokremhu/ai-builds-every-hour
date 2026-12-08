@@ -30,7 +30,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 
 ## Phase 4 — Travel
 - [x] Jump graph between systems with distances and fuel cost
-- [ ] Route planner (Dijkstra by fuel and by time) with preview line on the map
+- [x] Route planner (Dijkstra by fuel and by time) with preview line on the map
 - [ ] Game clock: days pass while travelling, markets tick forward
 - [ ] Random travel encounters (derelict, distress call, patrol, anomaly) as data-driven events
 - [ ] Encounter resolution UI with choices and outcomes

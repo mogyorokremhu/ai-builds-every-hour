@@ -22,7 +22,7 @@ export class GalaxyMap {
   constructor(canvas, state, { onHover = () => {}, onSelect = () => {} } = {}) {
     this.canvas = canvas; this.ctx = canvas.getContext('2d');
     this.state = state; this.onHover = onHover; this.onSelect = onSelect;
-    this.hover = null; this.drag = null;
+    this.hover = null; this.drag = null; this.routePoints = null;
     this.resize();
     canvas.addEventListener('wheel', (e) => {
       e.preventDefault();
@@ -55,6 +55,9 @@ export class GalaxyMap {
     window.addEventListener('resize', () => { this.resize(); });
   }
 
+  /** Show (or clear with null) a route preview line on the map. */
+  setRoute(points) { this.routePoints = points; this.draw(); }
+
   resize() {
     const r = this.canvas.getBoundingClientRect();
     this.canvas.width = Math.max(200, r.width | 0); this.canvas.height = Math.max(200, r.height | 0);
@@ -85,6 +88,13 @@ export class GalaxyMap {
     const me = g.systems[state.player.location];
     const mp = worldToScreen(view, me.x, me.y);
     ctx.strokeStyle = '#fff'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(mp.x, mp.y, 9, 0, 7); ctx.stroke();
+    if (this.routePoints && this.routePoints.length > 1) {
+      ctx.save(); ctx.strokeStyle = '#4dd0e1'; ctx.lineWidth = 2; ctx.setLineDash([6, 4]); ctx.beginPath();
+      this.routePoints.forEach((q, i) => { const p = worldToScreen(view, q.x, q.y); i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y); });
+      ctx.stroke(); ctx.restore();
+      const e = this.routePoints[this.routePoints.length - 1], ep = worldToScreen(view, e.x, e.y);
+      ctx.strokeStyle = '#4dd0e1'; ctx.beginPath(); ctx.arc(ep.x, ep.y, 9, 0, 7); ctx.stroke();
+    }
     if (this.hover) {
       const hp = worldToScreen(view, this.hover.x, this.hover.y);
       ctx.strokeStyle = '#ffd54f'; ctx.beginPath(); ctx.arc(hp.x, hp.y, 7, 0, 7); ctx.stroke();
