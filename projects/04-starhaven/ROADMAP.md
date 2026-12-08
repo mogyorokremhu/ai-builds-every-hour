@@ -32,7 +32,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Jump graph between systems with distances and fuel cost
 - [x] Route planner (Dijkstra by fuel and by time) with preview line on the map
 - [x] Game clock: days pass while travelling, markets tick forward
-- [ ] Random travel encounters (derelict, distress call, patrol, anomaly) as data-driven events
+- [x] Random travel encounters (derelict, distress call, patrol, anomaly) as data-driven events
 - [ ] Encounter resolution UI with choices and outcomes
 - [ ] Tests for routing optimality, fuel accounting and encounter probabilities
 

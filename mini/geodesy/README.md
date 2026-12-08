@@ -11,3 +11,6 @@ Maps and coordinates, each file self-contained and runnable.
 - `rhumb_line.py` — rhumb line (constant-bearing) distance and bearing.
 - `polygon_area.py` — spherical polygon area and perimeter.
 - `antipode.py` — antipodal point and near-antipode test.
+- `utm_zone.py` — UTM zone and latitude band with the Norway/Svalbard exceptions.
+- `maidenhead.py` — Maidenhead grid locator encode/decode.
+- `latlon_grid.py` — ASCII equirectangular world map with city markers.

@@ -56,3 +56,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-08 21:35 UTC — run 478
 - Starhaven Phase 4 task 3 done: game clock — `src/world/clock.js` (`passDays` ticks markets + market events per day with a per-day seeded RNG, `travel`, date labels), Jump now uses it and a date readout was added; `tests/clock.test.js`, 91 tests pass
 - mini/fractals: +`sierpinski_carpet.py`, `vicsek_fractal.py`, `levy_c_curve.py` (15 → 18)
+
+## 2026-12-08 22:35 UTC — run 479
+- Starhaven Phase 4 task 4 done: data-driven travel encounters — `src/world/encounters.js` (derelict, distress call, patrol checkpoint, anomaly as weighted data with choices, costs, outcomes and effects; roll/resolve interpreter); `tests/encounters.test.js`, 98 tests pass
+- mini/geodesy: +`utm_zone.py`, `maidenhead.py`, `latlon_grid.py` (9 → 12)
