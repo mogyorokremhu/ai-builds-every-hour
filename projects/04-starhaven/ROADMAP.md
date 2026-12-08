@@ -9,8 +9,8 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Galaxy generator: 60–90 star systems with names, positions, star types, planets/stations
 - [x] Factions: 4–5 factions with territories assigned to systems
 - [x] Game state object + JSON save/load (localStorage) with a version field
-- [ ] Canvas galaxy map in `index.html`: pan/zoom, system hover info, faction colours
-- [ ] Unit tests for RNG determinism, generator invariants (connected graph, unique names) and save round-trip
+- [x] Canvas galaxy map in `index.html`: pan/zoom, system hover info, faction colours
+- [x] Unit tests for RNG determinism, generator invariants (connected graph, unique names) and save round-trip
 
 ## Phase 2 — Economy
 - [ ] Goods catalogue (12+ goods with base price, volume, legality)

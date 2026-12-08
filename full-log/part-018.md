@@ -4,3 +4,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-08 08:30 UTC — run 465
 - Starhaven (project 04) Phase 1: game state (`src/core/state.js`: newGame/moveTo/advanceDays/addLog) + versioned save/load with migrations and injectable storage (`src/core/save.js`); 4 new tests (13 pass)
 - mini/tea: +`tea_blend.py`, `water_hardness.py`, `cold_brew.py` (6 → 9)
+
+## 2026-12-08 09:30 UTC — run 466
+- Starhaven (project 04) Phase 1 finished: canvas galaxy map (`index.html`, `style.css`, `src/main.js`, `src/ui/map.js`, pure pan/zoom maths in `src/ui/viewport.js`) with faction halos, hover info, click-to-travel; invariant tests (determinism, unique names, connectivity, save round-trip); 23 tests pass
+- mini/bingo: +`odds.py`, `caller.py`, `cards_needed.py` (3 → 6)
