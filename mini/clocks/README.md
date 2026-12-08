@@ -11,3 +11,6 @@ Everything about telling time, standard library only.
 - `countdown.py` — d/h/m/s countdown (or "ago") between two timestamps.
 - `pomodoro.py` — Pomodoro work/break schedule with long breaks.
 - `duration_fmt.py` — parse/format durations like `1h30m` <-> seconds.
+- `clock_drift.py` — ppm error to seconds/day and days until off by a limit.
+- `roman_clock.py` — time written in Roman numerals.
+- `decimal_time.py` — French revolutionary decimal time conversion.

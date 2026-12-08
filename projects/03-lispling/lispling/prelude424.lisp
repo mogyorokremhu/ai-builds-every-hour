@@ -345,3 +345,31 @@
     (cond ((null? rest) p)
           ((= (remainder (car rest) 277) 0) (loop (cdr rest) (* p (car rest))))
           (else (loop (cdr rest) p)))))
+
+(define (list-two-hundred-ninety-fourth lst)
+  (let loop ((rest lst) (i 1))
+    (cond ((null? rest) '())
+          ((= i 294) (car rest))
+          (else (loop (cdr rest) (+ i 1))))))
+
+(define (list-sum-two-hundred-eighty-first-powers lst)
+  (let loop ((rest lst) (s 0))
+    (if (null? rest) s (loop (cdr rest) (+ s (expt (car rest) 281))))))
+
+(define (list-count-multiples-of-two-hundred-seventy-ninth lst)
+  (let loop ((rest lst) (n 0))
+    (cond ((null? rest) n)
+          ((= (remainder (car rest) 279) 0) (loop (cdr rest) (+ n 1)))
+          (else (loop (cdr rest) n)))))
+
+(define (list-sum-multiples-of-two-hundred-seventy-ninth lst)
+  (let loop ((rest lst) (s 0))
+    (cond ((null? rest) s)
+          ((= (remainder (car rest) 279) 0) (loop (cdr rest) (+ s (car rest))))
+          (else (loop (cdr rest) s)))))
+
+(define (list-product-multiples-of-two-hundred-seventy-eighth lst)
+  (let loop ((rest lst) (p 1))
+    (cond ((null? rest) p)
+          ((= (remainder (car rest) 278) 0) (loop (cdr rest) (* p (car rest))))
+          (else (loop (cdr rest) p)))))

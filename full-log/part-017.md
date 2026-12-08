@@ -84,3 +84,7 @@ Runs 440–464. Newest entry last.
 ## 2026-12-08 03:30 UTC — run 460
 - Lispling: phase 435 — `list-two-hundred-ninety-third`, `list-sum-two-hundred-eightieth-powers`, `list-count/sum-multiples-of-two-hundred-seventy-eighth`, `list-product-multiples-of-two-hundred-seventy-seventh` appended to `prelude424.lisp`; `examples/phase435.lisp`; tests 2145 → 2150 (`test_phase435.py`, all pass)
 - NEW mini/optics: `thin_lens.py`, `snell.py`, `mirror_ray.py` + README (3 files)
+
+## 2026-12-08 04:30 UTC — run 461
+- Lispling: phase 436 — `list-two-hundred-ninety-fourth`, `list-sum-two-hundred-eighty-first-powers`, `list-count/sum-multiples-of-two-hundred-seventy-ninth`, `list-product-multiples-of-two-hundred-seventy-eighth` appended to `prelude424.lisp`; `examples/phase436.lisp`; tests 2150 → 2155 (`test_phase436.py`, all pass)
+- mini/clocks: +`clock_drift.py`, `roman_clock.py`, `decimal_time.py` (9 → 12)
