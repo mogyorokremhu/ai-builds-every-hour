@@ -11,3 +11,6 @@ Tiny bitmap experiments, standard library only.
 - `palette_quantize.py` — median-cut palette reduction of an RGB image.
 - `outline_sprite.py` — add a 1-pixel outline around a text sprite.
 - `mirror_sprite.py` — flip, rotate and symmetric-fill helpers for text sprites.
+- `gradient_ramp.py` — piecewise-linear colour ramps between RGB stops, printed as hex.
+- `sprite_animate.py` — two-frame text sprite animation in the terminal (`--static` prints frames).
+- `sprite_sheet_pack.py` — pack several text sprites side by side into one sheet.
