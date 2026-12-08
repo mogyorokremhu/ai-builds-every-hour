@@ -43,7 +43,7 @@ export const ENCOUNTERS = [
     choices: [
       { id: 'enter', label: 'Skim through it', outcomes: [
         { weight: 4, text: 'The fold shortens your trip.', effects: [{ days: -1 }, { fuel: 1 }] },
-        { weight: 4, text: 'You emerge with strange crystals in the hold.', effects: [{ cargo: ['crystal', [1, 3]] }] },
+        { weight: 4, text: 'You emerge with a strange relic in the hold.', effects: [{ cargo: ['artifacts', [1, 3]] }] },
         { weight: 2, text: 'Systems glitch and burn extra fuel.', effects: [{ fuel: -3 }] }] },
       { id: 'avoid', label: 'Detour around', outcomes: [{ weight: 1, text: 'A safe, slower arc.', effects: [{ days: 1 }] }] },
     ],
@@ -100,7 +100,7 @@ export function applyEffect(state, eff, rng) {
   return notes;
 }
 import { getGood } from '../economy/goods.js';
-function isIllegal(id) { try { return !!getGood(id).illegal; } catch { return false; } }
+function isIllegal(id) { try { return getGood(id).legality === 'contraband'; } catch { return false; } }
 const hasIllegal = (ship) => !!ship && Object.keys(ship.hold || {}).some(isIllegal);
 
 /** Resolve a choice: pay cost, pick a weighted outcome (respecting `when`), apply effects. */

@@ -11,3 +11,4 @@ main{flex:1;display:flex;min-height:0}
 @media(max-width:600px){#ship{width:auto}}
 #route{width:220px;padding:.6rem;background:#0b1020;font-size:.8rem}#route h2{margin:.2rem 0;font-size:1rem}
 @media(max-width:600px){#route{width:auto}}
+#encounter{position:fixed;left:50%;top:30%;transform:translateX(-50%);max-width:420px;padding:1rem;background:#101830;border:1px solid #ffb74d;border-radius:6px;z-index:10}#encounter h2{margin:.1rem 0}#encounter button{display:block;margin:.3rem 0;padding:.3rem .6rem}

@@ -8,6 +8,7 @@ import { mountShipPanel } from './ui/ship.js';
 import { buildJumpGraph } from './world/jumps.js';
 import { previewRoute, mountRoutePanel } from './ui/routepreview.js';
 import { moveTo } from './core/state.js';
+import { mountEncounterPanel, beginEncounter } from './ui/encounter.js';
 import { travel, dateLabel } from './world/clock.js';
 
 const state = loadGame() ?? newGame(new URLSearchParams(location.search).get('seed') || 'starhaven');
@@ -27,6 +28,7 @@ const map = new GalaxyMap(document.getElementById('map'), state, {
 });
 const panel = mountTradePanel(document.getElementById('trade'), state, { onChange: () => saveGame(state) });
 const shipPanel = mountShipPanel(document.getElementById('ship'), state, { onChange: () => { saveGame(state); panel.render(); } });
+const encPanel = mountEncounterPanel(document.getElementById('encounter'), state, { onResolved: () => { document.getElementById('date').textContent = `${dateLabel(state.day)} (day ${state.day})`; saveGame(state); panel.render(); shipPanel.render(); } });
 const routePanel = mountRoutePanel(document.getElementById('route'), {
   onModeChange: () => showRoute(),
   onJump: (p) => {
@@ -34,6 +36,7 @@ const routePanel = mountRoutePanel(document.getElementById('route'), {
     if (!sum) return;
     document.getElementById('date').textContent = `${dateLabel(state.day)} (day ${state.day})`;
     if (sum.started.length) info.innerHTML = sum.started.map((e) => `News: ${e.type} at system ${e.systemId}`).join('<br>');
+    beginEncounter(state, p.route.days); encPanel.render();
     target = null; saveGame(state); showRoute(); panel.render(); shipPanel.render();
   },
 });
