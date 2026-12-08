@@ -84,7 +84,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [bridges](mini/bridges) | 8 |
 | [beekeeping](mini/beekeeping) | 5 |
 | [astronomy](mini/astronomy) | 18 |
-| [geodesy](mini/geodesy) | 9 |
+| [geodesy](mini/geodesy) | 12 |
 | [weather](mini/weather) | 12 |
 | [lighthouses](mini/lighthouses) | 5 |
 | [optimization](mini/optimization) | 5 |
