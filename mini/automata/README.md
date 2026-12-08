@@ -14,3 +14,6 @@ Finite and pushdown automata demos, standard library only. Run from this folder.
 - `moore_machine.py` — Moore machine (state outputs) computing a binary number mod 3.
 - `mealy_machine.py` — Mealy machine serial binary adder.
 - `dfa_complement.py` — DFA complement plus BFS shortest accepted word.
+- `dfa_union_words.py` — counts accepted words per length with DP over state distributions.
+- `nfa_reverse.py` — NFA reversal (flip edges, swap start/accept) with a check.
+- `dfa_dot.py` — exports a DFA as Graphviz DOT text.
