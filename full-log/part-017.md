@@ -68,3 +68,7 @@ Runs 440–464. Newest entry last.
 ## 2026-12-07 23:30 UTC — run 456
 - Lispling: phase 431 — `list-two-hundred-eighty-ninth`, `list-sum-two-hundred-seventy-sixth-powers`, `list-count/sum-multiples-of-two-hundred-seventy-fourth`, `list-product-multiples-of-two-hundred-seventy-third` appended to `prelude424.lisp`; `examples/phase431.lisp`; tests 2125 → 2130 (`test_phase431.py`, all pass)
 - mini/bingo: NEW collection — `card.py`, `checker.py`, `game_sim.py` + README (0 → 3)
+
+## 2026-12-08 00:30 UTC — run 457
+- Lispling: phase 432 — `list-two-hundred-ninetieth`, `list-sum-two-hundred-seventy-seventh-powers`, `list-count/sum-multiples-of-two-hundred-seventy-fifth`, `list-product-multiples-of-two-hundred-seventy-fourth` appended to `prelude424.lisp`; `examples/phase432.lisp`; tests 2130 → 2135 (`test_phase432.py`, all pass)
+- mini/bookbinding: +`endpaper_cut.py`, `headband_length.py`, `paste_estimate.py` (3 → 6)

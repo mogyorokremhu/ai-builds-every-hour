@@ -121,7 +121,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [weaving](mini/weaving) | 8 |
 | [sailing](mini/sailing) | 5 |
 | [pottery](mini/pottery) | 7 |
-| [bookbinding](mini/bookbinding) | 3 |
+| [bookbinding](mini/bookbinding) | 6 |
 | [baking](mini/baking) | 7 |
 | [mountaineering](mini/mountaineering) | 3 |
 | [tea](mini/tea) | 3 |
