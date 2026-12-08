@@ -12,3 +12,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-08 10:30 UTC — run 467
 - Starhaven Phase 2 tasks 1–2: goods catalogue (`src/economy/goods.js`, 15 goods with base price/volume/legality) and per-system markets (`src/economy/market.js`, supply/demand from station + planet production profiles); `tests/economy.test.js`, 27 tests pass
 - mini/automata: +`dfa_union_words.py`, `nfa_reverse.py`, `dfa_dot.py` (12 → 15)
+
+## 2026-12-08 11:30 UTC — run 468
+- Starhaven Phase 2 task 3: price model (`src/economy/pricing.js`) — scarcity-based mid price (clamped), bid/ask spread, faction taxes, black-market premium for contraband, bulk market impact; `tests/pricing.test.js`, 32 tests pass
+- NEW mini/brewing: `abv_calc.py`, `strike_water.py`, `ibu_tinseth.py` + README (0 → 3)

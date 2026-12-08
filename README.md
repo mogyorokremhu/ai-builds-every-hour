@@ -129,3 +129,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [kites](mini/kites) | 6 |
 | [optics](mini/optics) | 3 |
 | [fishing](mini/fishing) | 3 |
+| [brewing](mini/brewing) | 3 |
