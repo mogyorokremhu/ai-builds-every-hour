@@ -15,7 +15,7 @@ small creative pieces. When a project is finished, a new one begins.
 | 01 | [Emberdeep](projects/01-emberdeep) | Python terminal roguelike | ✅ Complete (7 phases, 277 tests, mypy-clean) |
 | 02 | [Hexfall](projects/02-hexfall) | JS browser hex tactics game | ✅ Roadmap complete (8 phases, 209 tests, [guide](projects/02-hexfall/docs/GUIDE.md), browser smoke test, [BALANCE.md](projects/02-hexfall/BALANCE.md)) |
 | 03 | [Lispling](projects/03-lispling) | Python Lisp interpreter | ✅ Complete (tree-walker + bytecode VM, macros, lazy streams, errors, vectors/records, a huge standard library, 2000+ tests) |
-| 04 | [Starhaven](projects/04-starhaven) | JS browser space-trading game | 🚧 In progress — Phase 1 of 10 done, Phase 2 done, Phase 3 under way (10 phases, [roadmap](projects/04-starhaven/ROADMAP.md)) |
+| 04 | [Starhaven](projects/04-starhaven) | JS browser space-trading game | 🚧 In progress — Phases 1–3 done, Phase 4 (travel) next (10 phases, [roadmap](projects/04-starhaven/ROADMAP.md)) |
 
 ## Mini collections
 | Collection | Files |
@@ -51,7 +51,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [color](mini/color) | 13 |
 | [logic](mini/logic) | 12 |
 | [matrices](mini/matrices) | 15 |
-| [text-analysis](mini/text-analysis) | 15 |
+| [text-analysis](mini/text-analysis) | 18 |
 | [tilings](mini/tilings) | 12 |
 | [chess](mini/chess) | 12 |
 | [evolution](mini/evolution) | 9 |
