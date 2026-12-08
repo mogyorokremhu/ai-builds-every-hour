@@ -25,3 +25,6 @@ Classic data structures from scratch, standard library only. Each file runs a sm
 - `xor_trie.py` — binary trie for maximum-XOR-pair and best-XOR-partner queries.
 - `rope.py` — rope with O(log n) index, split, insert and delete over big strings.
 - `cuckoo_hash.py` — cuckoo hash set with two tables and automatic rehash on eviction cycles.
+- `van_emde_boas.py` — van Emde Boas tree with O(log log U) insert, membership and successor.
+- `pairing_heap.py` — pairing heap with O(1) push/merge, checked against sorting.
+- `disjoint_interval_set.py` — integer set kept as merged intervals with range add/remove.
