@@ -40,3 +40,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-08 17:35 UTC — run 474
 - Starhaven Phase 3 task 5: repairs and refuelling (`src/ship/repairs.js` — per-system prices from hashed local factor, station kind and faction tax; partial buys when short of credits; cheapest-system lookup); `tests/repairs.test.js`, 71 tests pass
 - mini/physics: +`escape_velocity.py`, `rocket_equation.py`, `terminal_velocity.py` (9 → 12)
+
+## 2026-12-08 18:35 UTC — run 475
+- Starhaven Phase 3 task 6 (phase done): ship/inventory panel — `src/ship/overview.js` view-model (bars, slot/type rules as reasons, old-save ship fallback), `src/ui/ship.js` panel with refuel/repair/buy/sell, wired into `index.html`/`main.js`; `tests/overview.test.js`, 76 tests pass
+- mini/text-analysis: +`tf_idf.py`, `hapax_legomena.py`, `sentence_lengths.py` (15 → 18)

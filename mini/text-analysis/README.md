@@ -17,3 +17,6 @@ Tiny text-statistics scripts, each self-contained with a built-in check.
 - `bigram_collocations.py` — word collocations ranked by pointwise mutual information.
 - `lexical_overlap.py` — Jaccard, Dice and cosine similarity of two texts' vocabularies.
 - `heaps_law.py` — vocabulary growth curve with a log-log Heaps' law fit.
+- `tf_idf.py` — TF-IDF scores of the most distinctive words per document.
+- `hapax_legomena.py` — words occurring once and their share of the vocabulary.
+- `sentence_lengths.py` — sentence length statistics with a text histogram.

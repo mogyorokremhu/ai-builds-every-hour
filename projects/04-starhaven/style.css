@@ -7,3 +7,5 @@ main{flex:1;display:flex;min-height:0}
 @media(max-width:600px){main{flex-direction:column}#info{width:auto}}
 #trade{width:380px;padding:.6rem;background:#0b1020;font-size:.8rem;overflow:auto}#trade h2{margin:.2rem 0}#trade table{width:100%;border-collapse:collapse}#trade td,#trade th{padding:1px 3px;text-align:left}#trade button{margin-left:2px}.msg{color:#ffb74d;min-height:1.2em}
 @media(max-width:600px){#trade{width:auto}}
+#ship{width:300px;padding:.6rem;background:#0b1020;font-size:.8rem;overflow:auto}#ship h2{margin:.2rem 0;font-size:1rem}#ship h3{margin:.4rem 0 .1rem;font-size:.85rem}#ship ul{margin:0;padding-left:1rem}#ship pre{margin:.3rem 0}
+@media(max-width:600px){#ship{width:auto}}
