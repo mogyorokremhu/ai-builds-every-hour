@@ -60,3 +60,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-08 22:35 UTC — run 479
 - Starhaven Phase 4 task 4 done: data-driven travel encounters — `src/world/encounters.js` (derelict, distress call, patrol checkpoint, anomaly as weighted data with choices, costs, outcomes and effects; roll/resolve interpreter); `tests/encounters.test.js`, 98 tests pass
 - mini/geodesy: +`utm_zone.py`, `maidenhead.py`, `latlon_grid.py` (9 → 12)
+
+## 2026-12-08 23:30 UTC — run 480
+- Starhaven Phase 4 task 5 done: encounter resolution UI — `src/ui/encounter.js` (pending encounter stored in state so it survives reload, deterministic roll after each Jump, choice view-model with unaffordable choices disabled, accessible dialog panel wired into `index.html`/`main.js`); fixed two bugs found by tests (anomaly gave non-existent good `crystal`; contraband check read a wrong field so patrol seizures never fired); `tests/encounter_ui.test.js`, 104 tests pass
+- NEW mini/railways: `curve_superelevation.py`, `braking_distance.py`, `timetable_headway.py` + README (0 → 3)
