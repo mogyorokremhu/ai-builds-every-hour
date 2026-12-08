@@ -25,7 +25,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Cargo hold logic: capacity by volume, illegal goods flagged
 - [x] Module catalogue: engines, shields, weapons, scanners, cargo pods
 - [x] Shipyard: buy/sell hulls and modules, trade-in values
-- [ ] Repairs and refuelling with prices that vary by system
+- [x] Repairs and refuelling with prices that vary by system
 - [ ] Ship/inventory UI panel and tests for capacity and module rules
 
 ## Phase 4 — Travel

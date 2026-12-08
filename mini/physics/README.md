@@ -11,3 +11,6 @@ Tiny physics simulations (standard library only).
 - `projectile_drag.py` — RK4 projectile with quadratic air drag vs. vacuum.
 - `kepler_solver.py` — Newton solver for Kepler's equation; prints orbit positions.
 - `wave_interference.py` — ASCII two-source wave interference pattern.
+- `escape_velocity.py` — surface gravity, orbital and escape speed for Moon to Sun.
+- `rocket_equation.py` — Tsiolkovsky delta-v, propellant needed, two-stage rockets.
+- `terminal_velocity.py` — terminal speed and time-to-95% for skydivers, raindrops, feathers.
