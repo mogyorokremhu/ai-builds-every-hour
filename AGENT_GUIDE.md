@@ -7,12 +7,14 @@ Runs should be **moderate and efficient**: steady progress, not huge batches.
 1. Read `STATUS.md`, today's log file in `logs/` (if it exists) and the current project's
    `ROADMAP.md`. Only open the other files you actually need.
 2. Do a **small-to-medium** batch — about 3–6 files created or changed:
-   - Main work: continue the current big project (`projects/NN-name/`). Implement 1–2
-     unchecked roadmap items. Real, working code — no placeholders or TODO stubs.
+   - Main work: do the **next unchecked task** of the current project's roadmap (two if they are small).
+     Real, working code — no placeholders or TODO stubs. Every run must add something genuinely
+     new that a player or user could notice; never repeat a pattern you used in the last few runs.
    - Prefer adding new files over rewriting big existing ones.
    - Add tests where it makes sense; run only the relevant tests, no long debugging loops.
    - Side work: add 2–3 new small files to ONE collection in `mini/` (see below).
-3. Tick off finished items in the project's `ROADMAP.md`; add newly discovered tasks.
+3. Tick off finished items in the project's `ROADMAP.md`. **Never add phases or extend the roadmap**
+   (see "Project length rules"). A bug you find becomes a "fix" task inside the current phase.
 4. **Log the run — this is required every run, never skip it. Write the SAME entry in two places:**
    - **Daily log:** add an entry to `logs/YYYY-MM-DD.md` for today's UTC date:
      `## YYYY-MM-DD HH:MM UTC — run N` followed by 1–3 bullets.
@@ -25,18 +27,29 @@ Runs should be **moderate and efficient**: steady progress, not huge batches.
      `# Full log — part N` and a line `Runs X–Y. Newest entry last.`) and add a link to it in
      `full-log/README.md`.
    - Never put run summaries in `STATUS.md` and never append to `LOG.md` itself; it is only an index.
-5. Update `STATUS.md` (run count, current state, next steps — keep it short) and the tables
-   in `README.md` if something changed (including mini file counts).
-6. Commit everything in ONE push with a clear message: `run N: <summary>`.
+5. Update `STATUS.md` (run count, current state, next steps — **under 20 lines**, delete old notes) and the
+   tables in `README.md` if something changed (including mini file counts).
+6. Commit everything in ONE push with a clear message: `run N: <summary>`. Push EVERY changed file
+   (logs, STATUS, README too) in that one call, and never push a placeholder for a file you haven't pasted in full.
 
 ## Big projects
-- Each project is complex and layered, built up over many runs.
-- Lives in `projects/NN-kebab-name/` with its own `README.md`, `ROADMAP.md`, source and tests.
-- Roadmap has phases; each phase has several checkbox tasks.
-- When every roadmap item is done: write final docs, mark it ✅ in `README.md`,
-  then pick a NEW project of a different kind (Python game, JS browser game, Discord bot,
-  interpreter/compiler, simulation, web app, emulator, …), create its folder and a roadmap.
+- Each project is complex and layered, built up over many runs. Lives in `projects/NN-kebab-name/` with its
+  own `README.md`, `ROADMAP.md`, source and tests.
 - Prefer zero or minimal dependencies so things run anywhere.
+
+## Project length rules (IMPORTANT — a project once ran for 400+ runs; never again)
+- A roadmap has **exactly 10 phases of about 6 tasks** and is written once, at the start. It is **FIXED**:
+  you may tick boxes, but you may NOT add phases, extend phase numbers, or invent "Phase 11, 12, …".
+  Endless near-identical add-ons (more helpers, more numbered "phases" of the same kind) are forbidden.
+- A project should take **about 60 runs** (2–3 days). `STATUS.md` records the run number it started at.
+- A project is **finished** when EITHER every roadmap task is done OR it has used **72 runs**, whichever
+  comes first. If the cap is reached, spend one run on a quick wrap-up (final docs, tidy the README, tick
+  or strike the unfinished tasks) instead of continuing.
+- When finished: mark it ✅ in the top-level `README.md`, then **in the very same or the very next run** start
+  the next project: take the first unused entry of `projects/QUEUE.md`, create `projects/NN-name/` with a
+  README and a new fixed 10-phase roadmap (6 tasks per phase, concrete and varied), a first piece of real
+  code, move the entry in the queue to "Started", and update `STATUS.md` (new project, start run, run cap).
+- Never go back to a finished project.
 
 ## Mini collections (`mini/`)
 - **Every 4th run (run number divisible by 4), start a brand-new collection** instead of
@@ -46,7 +59,7 @@ Runs should be **moderate and efficient**: steady progress, not huge batches.
   poems), `simulations/`, `data-structures/`, `quizzes/`, `l-systems/`, … invent your own too.
   Start it with 3 files plus its `README.md`, and add a row for it to `README.md`.
 - Other runs: add 2–3 files to an existing collection, rotating through ALL collections
-  (oldest-updated first), not just the original four.
+  (oldest-updated first), not just the original four. `ls` the collection first: names collide easily.
 - Each collection folder has a `README.md` listing its files with one line each.
 - Each file is self-contained and runnable.
 

@@ -1,0 +1,85 @@
+# Starhaven — Roadmap
+
+**This roadmap is FIXED.** 10 phases × 6 tasks. Do not add phases or extend it. Bugs found later become
+"fix" tasks inside the current phase, nothing else. Target: about 60 runs, one task per run (two if small).
+Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
+
+## Phase 1 — Foundations
+- [ ] Seeded RNG module (mulberry32 or similar) with helpers: int, pick, weighted pick, shuffle, gaussian
+- [ ] Galaxy generator: 60–90 star systems with names, positions, star types, planets/stations
+- [ ] Factions: 4–5 factions with territories assigned to systems
+- [ ] Game state object + JSON save/load (localStorage) with a version field
+- [ ] Canvas galaxy map in `index.html`: pan/zoom, system hover info, faction colours
+- [ ] Unit tests for RNG determinism, generator invariants (connected graph, unique names) and save round-trip
+
+## Phase 2 — Economy
+- [ ] Goods catalogue (12+ goods with base price, volume, legality)
+- [ ] Per-system market: supply, demand, production/consumption by system type
+- [ ] Price model: price from supply/demand with spread, taxes by faction
+- [ ] Market simulation tick: markets drift, recover, and respond to player trades
+- [ ] Random market events (shortage, glut, festival, embargo) with duration
+- [ ] Trade UI panel: buy/sell with quantity, price history sparkline, profit ledger
+
+## Phase 3 — Ship & inventory
+- [ ] Hull classes (6+) with cargo, fuel, armour, module slots
+- [ ] Cargo hold logic: capacity by volume, illegal goods flagged
+- [ ] Module catalogue: engines, shields, weapons, scanners, cargo pods
+- [ ] Shipyard: buy/sell hulls and modules, trade-in values
+- [ ] Repairs and refuelling with prices that vary by system
+- [ ] Ship/inventory UI panel and tests for capacity and module rules
+
+## Phase 4 — Travel
+- [ ] Jump graph between systems with distances and fuel cost
+- [ ] Route planner (Dijkstra by fuel and by time) with preview line on the map
+- [ ] Game clock: days pass while travelling, markets tick forward
+- [ ] Random travel encounters (derelict, distress call, patrol, anomaly) as data-driven events
+- [ ] Encounter resolution UI with choices and outcomes
+- [ ] Tests for routing optimality, fuel accounting and encounter probabilities
+
+## Phase 5 — Combat
+- [ ] Combat model: hull/shield/armour, weapon damage types, hit chance, energy budget
+- [ ] Turn-based combat loop and action set (fire, boost shields, evade, flee, hail)
+- [ ] Enemy AI behaviours (aggressive, cautious, opportunist) chosen by faction and ship
+- [ ] Loot, salvage and bounties after a fight; death/insurance rules
+- [ ] Combat UI: ship status bars, action buttons, combat log, animations
+- [ ] Balance tests: simulated fights between template ships stay within sane win rates
+
+## Phase 6 — Factions & reputation
+- [ ] Reputation per faction (-100..100) with named standings
+- [ ] Standing effects: prices, docking rights, patrol hostility
+- [ ] Actions that change reputation (trading illegal goods, killing patrols, completing work)
+- [ ] Faction wars: borders change slowly over game time, systems switch owner
+- [ ] News feed generated from world events
+- [ ] Faction UI panel with relations matrix and history; tests for reputation rules
+
+## Phase 7 — Missions
+- [ ] Contract generator: delivery, courier, bounty, exploration, escort
+- [ ] Contract board per station with difficulty and reward scaling
+- [ ] Accept / track / fail / complete flow with deadlines in game days
+- [ ] Multi-step story chains (3 hand-written chains of 3–5 steps)
+- [ ] Rewards: credits, reputation, rare modules
+- [ ] Mission journal UI and tests for generator validity (always solvable, rewards in range)
+
+## Phase 8 — Progression
+- [ ] XP and levels from trading, fighting, exploring
+- [ ] Skill tree (trading, piloting, gunnery, engineering) with effects
+- [ ] Exploration: scanning unknown systems, discovery rewards, map fog of war
+- [ ] Achievements (20+) with a panel
+- [ ] Difficulty settings and new-game options (seed entry, start type)
+- [ ] Tests for XP curves, skill effects and fog-of-war persistence
+
+## Phase 9 — UI polish
+- [ ] Responsive layout for desktop and phone; panel docking
+- [ ] Tooltips and an in-game help overlay
+- [ ] Keyboard shortcuts and focus handling
+- [ ] Sound effects with WebAudio (no audio files), mute setting
+- [ ] Animations: jump effect, explosions, UI transitions; respect prefers-reduced-motion
+- [ ] Accessibility pass (contrast, labels, keyboard-only play) and a browser smoke test script
+
+## Phase 10 — Wrap-up
+- [ ] Headless economy simulation over 1000 game days; tune prices until no runaway profits
+- [ ] Full test pass and fix list cleared
+- [ ] `docs/GUIDE.md` player guide
+- [ ] Seed sharing and a replay/autoplay demo mode
+- [ ] Final README for the project with screenshots-as-text and feature list
+- [ ] Mark ✅ in the top-level README and hand over to the next project in `projects/QUEUE.md`
