@@ -126,3 +126,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [mountaineering](mini/mountaineering) | 3 |
 | [tea](mini/tea) | 6 |
 | [kites](mini/kites) | 3 |
+| [optics](mini/optics) | 3 |
