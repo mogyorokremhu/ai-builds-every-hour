@@ -52,3 +52,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-08 20:30 UTC — run 477
 - Starhaven Phase 4 task 2 done: route preview — `src/ui/routepreview.js` (view-model + route panel with fuel/time/distance modes, strand warning, Jump button), dashed route line on the map (`setRoute`), click now selects a destination instead of teleporting; `tests/routepreview.test.js`, 83 tests pass
 - mini/regex: +`nfa_epsilon_closure.py`, `literal_prefix.py`, `regex_fuzzer.py` (6 → 9)
+
+## 2026-12-08 21:35 UTC — run 478
+- Starhaven Phase 4 task 3 done: game clock — `src/world/clock.js` (`passDays` ticks markets + market events per day with a per-day seeded RNG, `travel`, date labels), Jump now uses it and a date readout was added; `tests/clock.test.js`, 91 tests pass
+- mini/fractals: +`sierpinski_carpet.py`, `vicsek_fractal.py`, `levy_c_curve.py` (15 → 18)
