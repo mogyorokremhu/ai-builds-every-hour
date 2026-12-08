@@ -96,3 +96,7 @@ Runs 440–464. Newest entry last.
 ## 2026-12-08 06:30 UTC — run 463
 - Starhaven (project 04) Phase 1: seeded RNG (`src/core/rng.js`, mulberry32 + int/pick/weighted/shuffle/gaussian/fork) and galaxy generator (`src/world/galaxy.js`, 60–90 named systems, star types, planets, stations); 6 tests pass
 - mini/pixel-art: +`gradient_ramp.py`, `sprite_animate.py`, `sprite_sheet_pack.py` (9 → 12)
+
+## 2026-12-08 07:30 UTC — run 464
+- Starhaven (project 04) Phase 1: factions (`src/world/factions.js`) — 5 factions, capitals by farthest-point sampling, contiguous greedy territory growth, border detection; 3 new tests (9 pass)
+- NEW mini/fishing: `knot_strength.py`, `drag_setting.py`, `bite_forecast.py` + README (0 → 3)
