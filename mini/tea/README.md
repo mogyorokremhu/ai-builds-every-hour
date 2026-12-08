@@ -8,3 +8,6 @@ Small tea calculators.
 - `brew_cost.py` — cost per cup by tea type.
 - `cooldown.py` — minutes for a cup to cool to a drinkable temperature.
 - `tea_types.py` — the six tea families with oxidation and flavour notes.
+- `tea_blend.py` — weighted caffeine and brew temperature of a two-tea blend.
+- `water_hardness.py` — rate water hardness and suggest a fix.
+- `cold_brew.py` — cold-brew steeping hours and leaf amounts.
