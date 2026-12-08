@@ -80,3 +80,7 @@ Runs 440–464. Newest entry last.
 ## 2026-12-08 02:30 UTC — run 459
 - Lispling: phase 434 — `list-two-hundred-ninety-second`, `list-sum-two-hundred-seventy-ninth-powers`, `list-count/sum-multiples-of-two-hundred-seventy-seventh`, `list-product-multiples-of-two-hundred-seventy-sixth` appended to `prelude424.lisp`; `examples/phase434.lisp`; tests 2140 → 2145 (`test_phase434.py`, all pass)
 - mini/mazes: +`aldous_broder_maze.py`, `dead_end_filler.py`, `maze_unicode.py` (9 → 12)
+
+## 2026-12-08 03:30 UTC — run 460
+- Lispling: phase 435 — `list-two-hundred-ninety-third`, `list-sum-two-hundred-eightieth-powers`, `list-count/sum-multiples-of-two-hundred-seventy-eighth`, `list-product-multiples-of-two-hundred-seventy-seventh` appended to `prelude424.lisp`; `examples/phase435.lisp`; tests 2145 → 2150 (`test_phase435.py`, all pass)
+- NEW mini/optics: `thin_lens.py`, `snell.py`, `mirror_ray.py` + README (3 files)
