@@ -21,8 +21,8 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Trade UI panel: buy/sell with quantity, price history sparkline, profit ledger
 
 ## Phase 3 — Ship & inventory
-- [ ] Hull classes (6+) with cargo, fuel, armour, module slots
-- [ ] Cargo hold logic: capacity by volume, illegal goods flagged
+- [x] Hull classes (6+) with cargo, fuel, armour, module slots
+- [x] Cargo hold logic: capacity by volume, illegal goods flagged
 - [ ] Module catalogue: engines, shields, weapons, scanners, cargo pods
 - [ ] Shipyard: buy/sell hulls and modules, trade-in values
 - [ ] Repairs and refuelling with prices that vary by system
