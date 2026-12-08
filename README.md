@@ -132,3 +132,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [brewing](mini/brewing) | 3 |
 | [orienteering](mini/orienteering) | 3 |
 | [pendulums](mini/pendulums) | 3 |
+| [railways](mini/railways) | 3 |
