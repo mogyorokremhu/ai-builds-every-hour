@@ -7,7 +7,8 @@ import { mountTradePanel } from './ui/trade.js';
 import { mountShipPanel } from './ui/ship.js';
 import { buildJumpGraph } from './world/jumps.js';
 import { previewRoute, mountRoutePanel } from './ui/routepreview.js';
-import { moveTo, advanceDays } from './core/state.js';
+import { moveTo } from './core/state.js';
+import { travel, dateLabel } from './world/clock.js';
 
 const state = loadGame() ?? newGame(new URLSearchParams(location.search).get('seed') || 'starhaven');
 ensureTradeState(state, createMarkets(state.galaxy));
@@ -29,9 +30,12 @@ const shipPanel = mountShipPanel(document.getElementById('ship'), state, { onCha
 const routePanel = mountRoutePanel(document.getElementById('route'), {
   onModeChange: () => showRoute(),
   onJump: (p) => {
-    if (state.player.ship) state.player.ship.fuel -= p.route.fuel;
-    advanceDays(state, p.route.days); moveTo(state, p.route.path[p.route.path.length - 1]);
+    const sum = travel(state, p.route, moveTo);
+    if (!sum) return;
+    document.getElementById('date').textContent = `${dateLabel(state.day)} (day ${state.day})`;
+    if (sum.started.length) info.innerHTML = sum.started.map((e) => `News: ${e.type} at system ${e.systemId}`).join('<br>');
     target = null; saveGame(state); showRoute(); panel.render(); shipPanel.render();
   },
 });
+document.getElementById('date').textContent = `${dateLabel(state.day)} (day ${state.day})`;
 showRoute();

@@ -17,3 +17,6 @@ Fractals rendered as ASCII art, standard library only.
 - `phoenix_fractal.py` — Phoenix fractal (Julia-like iteration with memory of the previous step).
 - `fractal_tree.py` — recursive binary fractal tree on an ASCII canvas.
 - `apollonian_gasket.py` — Apollonian gasket via Descartes' circle theorem (curvatures + plot).
+- `sierpinski_carpet.py` — Sierpinski carpet via base-3 digit test.
+- `vicsek_fractal.py` — Vicsek box fractal by block substitution.
+- `levy_c_curve.py` — Levy C curve by right-angle segment replacement, ASCII plot.
