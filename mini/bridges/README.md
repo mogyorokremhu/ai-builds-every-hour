@@ -10,3 +10,6 @@ Small bridge-engineering calculations.
 - `euler_buckling.py` — Euler critical load for columns with different end conditions.
 - `influence_line.py` — influence line table for support reaction and midspan moment.
 - `thermal_expansion.py` — deck expansion by material and expansion-joint gap sizing.
+- `pier_scour.py` — local scour depth at a pier by shape and flow velocity.
+- `load_combinations.py` — factored dead/live/wind load combinations and the governing case.
+- `natural_frequency.py` — girder fundamental frequency and pedestrian-resonance check.
