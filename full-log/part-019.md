@@ -24,3 +24,7 @@ Runs 490–514. Newest entry last.
 ## 2026-12-09 14:30 UTC — run 495
 - Starhaven Phase 7 task 5 done: `src/missions/rewards.js` (standing-based credit bonus up to +25%, deterministic rare-module drops by difficulty, guaranteed module for each story chain finale, vault for modules that do not fit) + 4 mission-only rare modules (`quantum-drive`, `aegis-core`, `survey-array`, `void-pod`) kept out of the shop + `tests/rewards.test.js`, 206 tests pass
 - mini/cellular-automata: +`rule_symmetry_classes.py`, `generations_starwars.py`, `hpp_gas.py` (30 → 33)
+
+## 2026-12-09 15:30 UTC — run 496
+- Starhaven Phase 7 task 6 done (Phase 7 complete): `src/ui/journal.js` mission journal panel (active contracts soonest-first with deadline labels, story chain progress, recent history, abandon button) wired into main.js/index.html + `tests/journal_ui.test.js` (generator validity: jump ranges, deadlines, reward bounds across 3 seeds), 209 tests pass
+- New mini collection `mini/snowflakes`: `reiter_crystal.py`, `snow_depth_settle.py`, `avalanche_slope.py` (0 → 3)

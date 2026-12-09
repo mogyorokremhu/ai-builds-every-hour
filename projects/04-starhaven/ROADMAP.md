@@ -58,7 +58,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Accept / track / fail / complete flow with deadlines in game days
 - [x] Multi-step story chains (3 hand-written chains of 3–5 steps)
 - [x] Rewards: credits, reputation, rare modules
-- [ ] Mission journal UI and tests for generator validity (always solvable, rewards in range)
+- [x] Mission journal UI and tests for generator validity (always solvable, rewards in range)
 
 ## Phase 8 — Progression
 - [ ] XP and levels from trading, fighting, exploring
