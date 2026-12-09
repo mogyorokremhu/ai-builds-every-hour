@@ -64,3 +64,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-08 23:30 UTC — run 480
 - Starhaven Phase 4 task 5 done: encounter resolution UI — `src/ui/encounter.js` (pending encounter stored in state so it survives reload, deterministic roll after each Jump, choice view-model with unaffordable choices disabled, accessible dialog panel wired into `index.html`/`main.js`); fixed two bugs found by tests (anomaly gave non-existent good `crystal`; contraband check read a wrong field so patrol seizures never fired); `tests/encounter_ui.test.js`, 104 tests pass
 - NEW mini/railways: `curve_superelevation.py`, `braking_distance.py`, `timetable_headway.py` + README (0 → 3)
+
+## 2026-12-09 00:30 UTC — run 481
+- Starhaven Phase 4 task 6 done: `tests/routing_encounters.test.js` (route optimality vs Bellman-Ford, leg/fuel accounting, encounter chance and weight statistics); Phase 5 task 1 done: `src/combat/model.js` (shield/armour/hull layers, energy/kinetic/explosive damage types, hit chance, energy budget) + `tests/combat_model.test.js`, 119 tests pass
+- mini/logic: +`ripple_subtractor.py`, `priority_encoder.py`, `seven_segment.py` (12 → 15)
