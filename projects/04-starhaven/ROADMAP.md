@@ -48,7 +48,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Reputation per faction (-100..100) with named standings
 - [x] Standing effects: prices, docking rights, patrol hostility
 - [x] Actions that change reputation (trading illegal goods, killing patrols, completing work)
-- [ ] Faction wars: borders change slowly over game time, systems switch owner
+- [x] Faction wars: borders change slowly over game time, systems switch owner
 - [ ] News feed generated from world events
 - [ ] Faction UI panel with relations matrix and history; tests for reputation rules
 

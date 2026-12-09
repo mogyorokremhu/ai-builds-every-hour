@@ -20,3 +20,6 @@ Small number-theory toys, standard library only.
 - `mobius_mertens.py` — linear-sieve Möbius function, Mertens function and squarefree numbers.
 - `pythagorean_triples.py` — primitive Pythagorean triples via Euclid's formula.
 - `repunit_primes.py` — repunits, Miller-Rabin primality and small-factor splitting.
+- `wilson_primality.py` — primality via Wilson's theorem, (n-1)! ≡ -1 (mod n).
+- `partition_numbers.py` — integer partitions p(n) from Euler's pentagonal number theorem.
+- `gaussian_primes.py` — Gaussian prime test and an ASCII plot of the Gaussian primes.
