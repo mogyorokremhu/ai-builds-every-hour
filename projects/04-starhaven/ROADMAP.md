@@ -39,7 +39,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 ## Phase 5 — Combat
 - [x] Combat model: hull/shield/armour, weapon damage types, hit chance, energy budget
 - [x] Turn-based combat loop and action set (fire, boost shields, evade, flee, hail)
-- [ ] Enemy AI behaviours (aggressive, cautious, opportunist) chosen by faction and ship
+- [x] Enemy AI behaviours (aggressive, cautious, opportunist) chosen by faction and ship
 - [ ] Loot, salvage and bounties after a fight; death/insurance rules
 - [ ] Combat UI: ship status bars, action buttons, combat log, animations
 - [ ] Balance tests: simulated fights between template ships stay within sane win rates
