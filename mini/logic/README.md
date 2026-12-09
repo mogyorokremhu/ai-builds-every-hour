@@ -14,3 +14,6 @@ Boolean logic tools, each self-contained with a built-in check.
 - `demorgan.py` — checks De Morgan's laws for 1–8 variables exhaustively.
 - `sr_latch.py` — NOR-based SR latch simulated through set/hold/reset/forbidden states.
 - `parity_tree.py` — balanced XOR-tree parity generator with single-bit error detection.
+- `ripple_subtractor.py` — 4-bit ripple-borrow subtractor from full subtractors, checked on all 256 pairs.
+- `priority_encoder.py` — 4-to-2 priority encoder with a valid flag, exhaustively verified.
+- `seven_segment.py` — BCD to seven-segment table, segment-a boolean formula and ASCII renderer.

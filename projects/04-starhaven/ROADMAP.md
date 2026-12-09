@@ -34,10 +34,10 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Game clock: days pass while travelling, markets tick forward
 - [x] Random travel encounters (derelict, distress call, patrol, anomaly) as data-driven events
 - [x] Encounter resolution UI with choices and outcomes
-- [ ] Tests for routing optimality, fuel accounting and encounter probabilities
+- [x] Tests for routing optimality, fuel accounting and encounter probabilities
 
 ## Phase 5 — Combat
-- [ ] Combat model: hull/shield/armour, weapon damage types, hit chance, energy budget
+- [x] Combat model: hull/shield/armour, weapon damage types, hit chance, energy budget
 - [ ] Turn-based combat loop and action set (fire, boost shields, evade, flee, hail)
 - [ ] Enemy AI behaviours (aggressive, cautious, opportunist) chosen by faction and ship
 - [ ] Loot, salvage and bounties after a fight; death/insurance rules
