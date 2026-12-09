@@ -70,7 +70,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 
 ## Phase 9 — UI polish
 - [x] Responsive layout for desktop and phone; panel docking
-- [ ] Tooltips and an in-game help overlay
+- [x] Tooltips and an in-game help overlay
 - [ ] Keyboard shortcuts and focus handling
 - [ ] Sound effects with WebAudio (no audio files), mute setting
 - [ ] Animations: jump effect, explosions, UI transitions; respect prefers-reduced-motion

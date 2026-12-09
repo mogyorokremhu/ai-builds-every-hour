@@ -14,8 +14,10 @@ import { mountJournalPanel } from './ui/journal.js';
 import { mountAchievementsPanel } from './ui/achievements.js';
 import { travel, dateLabel } from './world/clock.js';
 import { mountLayout } from './ui/layout.js';
+import { mountHelp } from './ui/help.js';
 
 const layoutCtl = mountLayout(document, window, window.localStorage);
+mountHelp(document);
 const params = new URLSearchParams(location.search);
 const state = loadGame() ?? newGame(params.get('seed') || 'starhaven', { difficulty: params.get('difficulty'), start: params.get('start') });
 ensureTradeState(state, createMarkets(state.galaxy));

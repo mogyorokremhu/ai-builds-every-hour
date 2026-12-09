@@ -64,3 +64,6 @@ Small, self-contained Python art scripts. Most use the built-in `turtle` module
 | `ascii_cycloid.py` | Cycloid arches traced by a rolling circle |
 | `ascii_butterfly_curve.py` | Fay's butterfly curve |
 | `ascii_astroid.py` | Astroid envelope from sliding ladder segments |
+| `ascii_heart_curve.py` | Parametric heart curve |
+| `ascii_zigzag_tide.py` | Layered zigzag tide lines |
+| `ascii_nested_squares.py` | Concentric squares with alternating characters |

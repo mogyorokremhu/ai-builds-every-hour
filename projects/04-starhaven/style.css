@@ -44,3 +44,10 @@ section.folded>*:not(.pbar){display:none}
 #dock-tabs button[aria-selected=true]{background:#1b2a55;border-bottom:2px solid #4fc3f7}
 @media(max-width:1099px){#dock-left,#dock-right{width:220px}}
 @media(max-width:699px){main{flex-direction:column;overflow:auto}#dock-left,#dock-right{width:auto;max-height:30vh}#stage{min-height:55vh;flex:none}#dock-bottom{flex-direction:column;max-height:45vh}header{padding:.3rem .5rem}}
+#tooltip{position:fixed;z-index:50;max-width:240px;background:#1b2a55;color:#eceff1;border:1px solid #4fc3f7;border-radius:4px;padding:.4rem .6rem;font-size:.8rem;pointer-events:none}
+#help{position:fixed;inset:0;z-index:60;background:rgba(5,8,20,.8);display:flex;align-items:center;justify-content:center}
+#help[hidden]{display:none}
+.help-box{background:#0b1020;border:1px solid #263154;border-radius:6px;padding:1rem;width:min(520px,92vw);max-height:80vh;overflow:auto;position:relative}
+.help-box input{width:100%;box-sizing:border-box;margin:.5rem 0;padding:.4rem;background:#101830;color:#cfd8dc;border:1px solid #263154}
+.help-close{position:absolute;top:.4rem;right:.5rem;background:none;border:0;color:#90a4ae;font-size:1.4rem;cursor:pointer}
+#help-btn{margin-left:auto;background:#101830;color:#cfd8dc;border:1px solid #263154;border-radius:3px;cursor:pointer}
