@@ -6,6 +6,7 @@ import { tickMarkets } from '../economy/simulation.js';
 import { stepEvents, describeEvent } from '../economy/events.js';
 import { snapshotPrices } from '../economy/trade.js';
 import { advanceWars } from '../factions/wars.js';
+import { collectWarNews, pushNews, marketHeadline } from '../factions/news.js';
 
 export const MAX_STEP_DAYS = 60;
 
@@ -27,11 +28,12 @@ export function passDays(state, days) {
     const rng = dayRng(state);
     tickMarkets(state.markets, 1, rng);
     const { started, ended } = stepEvents(state, state.markets, rng);
-    if (started) { summary.started.push(started); addLog(state, `News: ${describeEvent(started, state.galaxy)}`); }
+    if (started) { summary.started.push(started); pushNews(state, 'market', marketHeadline(state, started)); addLog(state, `News: ${describeEvent(started, state.galaxy)}`); }
     for (const e of ended) { summary.ended.push(e); addLog(state, `Over: ${describeEvent(e, state.galaxy)}`); }
   }
   if (state.priceHistory) snapshotPrices(state);
   summary.captures = advanceWars(state);
+  collectWarNews(state);
   for (const c of summary.captures) addLog(state, `War: ${c.to} captured system ${c.system} from ${c.from}`);
   return summary;
 }

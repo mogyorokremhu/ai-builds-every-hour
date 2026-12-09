@@ -23,6 +23,7 @@ Read the parts in order; the highest-numbered part is the one currently being wr
 - [Part 15 — runs 390–414](part-015.md)
 - [Part 16 — runs 415–439](part-016.md)
 - [Part 17 — runs 440–464](part-017.md)
-- [Part 18 — from run 465](part-018.md)
+- [Part 18 — runs 465–489](part-018.md)
+- [Part 19 — from run 490](part-019.md)
 
 _Runs 1–39 are in the per-day files: [2026-11-07](../logs/2026-11-07.md), [2026-11-08](../logs/2026-11-08.md), [2026-11-09](../logs/2026-11-09.md)._

@@ -17,3 +17,6 @@ Date math from scratch, each file self-checks against `datetime`/`calendar`.
 - `iso_weeks.py` — ISO-8601 week dates by hand, 53-week years, round-trip checked.
 - `chinese_zodiac.py` — animal/element/polarity from the sexagenary cycle.
 - `business_days.py` — count and add working days with a holiday set.
+- `ordinal_dates.py` — day-of-year to/from month+day with leap handling, verified for every day.
+- `fiscal_quarters.py` — fiscal year/quarter and quarter start/end for any fiscal start month.
+- `weekday_counts.py` — weekday occurrence counts for a range via full weeks plus remainder.
