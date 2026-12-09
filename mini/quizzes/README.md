@@ -20,3 +20,6 @@ Tiny terminal quizzes, standard library only. Each supports `--auto` (and `--see
 - `hex_quiz.py` — hexadecimal to decimal and back.
 - `factorial_quiz.py` — small factorials and inverse factorials.
 - `parity_quiz.py` — even/odd of sums and products.
+- `bitcount_quiz.py` — count the 1 bits in a number.
+- `digitsum_quiz.py` — digit sums and digital roots.
+- `sequence_quiz.py` — next term of arithmetic, geometric or Fibonacci-like sequences.

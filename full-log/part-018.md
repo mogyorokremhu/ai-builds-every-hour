@@ -72,3 +72,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-09 01:35 UTC — run 482
 - Starhaven Phase 5 task 2 done: `src/combat/loop.js` (battle state, actions fire/boost/evade/flee/hail, flee-chance formula, truce via hail, 40-turn stalemate cap, `availableActions` for the UI) + `tests/combat_loop.test.js`, 129 tests pass
 - mini/bridges: +`pier_scour.py`, `load_combinations.py`, `natural_frequency.py` (8 → 11)
+
+## 2026-12-09 02:35 UTC — run 483
+- Starhaven Phase 5 task 3 done: `src/combat/ai.js` (aggressive / cautious / opportunist policies, `behaviourFor` maps faction trait + hull size, `policyFor` plugs into `createBattle`) + `tests/combat_ai.test.js`, 136 tests pass
+- mini/quizzes: +`bitcount_quiz.py`, `digitsum_quiz.py`, `sequence_quiz.py` (18 → 21)
