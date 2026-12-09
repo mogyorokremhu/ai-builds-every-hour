@@ -64,7 +64,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] XP and levels from trading, fighting, exploring
 - [x] Skill tree (trading, piloting, gunnery, engineering) with effects
 - [x] Exploration: scanning unknown systems, discovery rewards, map fog of war
-- [ ] Achievements (20+) with a panel
+- [x] Achievements (20+) with a panel
 - [ ] Difficulty settings and new-game options (seed entry, start type)
 - [ ] Tests for XP curves, skill effects and fog-of-war persistence
 
