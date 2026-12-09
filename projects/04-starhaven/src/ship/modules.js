@@ -13,7 +13,16 @@ export const MODULES = [
   { id: 'deep-scanner',  name: 'Deep Scanner',     type: 'scanner', price: 11000, effect: { scanRange: 3 } },
   { id: 'cargo-pod',     name: 'Cargo Pod',        type: 'cargo',   price: 3500,  effect: { cargo: 15 } },
   { id: 'bulk-pod',      name: 'Bulk Pod',         type: 'cargo',   price: 9000,  effect: { cargo: 40 } },
+  // Rare modules: only awarded by missions, never sold in shops (see missions/rewards.js).
+  { id: 'quantum-drive', name: 'Quantum Drive',    type: 'engine',  price: 30000, effect: { fuelEff: 0.35 }, rare: true },
+  { id: 'aegis-core',    name: 'Aegis Core',       type: 'shield',  price: 36000, effect: { shield: 180 },   rare: true },
+  { id: 'survey-array',  name: 'Survey Array',     type: 'scanner', price: 26000, effect: { scanRange: 5 },  rare: true },
+  { id: 'void-pod',      name: 'Void Pod',         type: 'cargo',   price: 24000, effect: { cargo: 70 },     rare: true },
 ];
+
+/** Modules that can be bought in shops (rare ones are mission rewards only). */
+export const SHOP_MODULES = MODULES.filter((m) => !m.rare);
+export const RARE_MODULES = MODULES.filter((m) => m.rare);
 
 const BY_ID = new Map(MODULES.map((m) => [m.id, m]));
 

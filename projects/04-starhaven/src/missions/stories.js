@@ -8,6 +8,7 @@ import { addCargo, removeCargo, freeVolume } from '../ship/hold.js';
 import { ensureShip } from '../ship/overview.js';
 import { changeRep } from '../factions/reputation.js';
 import { addLog } from '../core/state.js';
+import { grantModule, STORY_MODULES } from './rewards.js';
 
 /** Step kinds: goto (just arrive), deliver (carry goods, hand over on arrival), hunt (kill, then arrive). */
 export const CHAINS = [
@@ -132,7 +133,7 @@ export function storyKill(state, kind) {
   return n;
 }
 
-/** Call on arrival: advances any run whose current step ends here. Returns [{chain, step, credits, rep, finished}]. */
+/** Call on arrival: advances any run whose current step ends here. Returns [{chain, step, credits, rep, finished, module}]. */
 export function storyArrive(state, systemId) {
   const st = ensureStories(state);
   const out = [];
@@ -150,7 +151,8 @@ export function storyArrive(state, systemId) {
       changeRep(state, chain.giver, step.rep);
       run.step++; run.hunted = false;
       const finished = run.step >= chain.steps.length;
-      out.push({ chain, step, credits: step.credits, rep: step.rep, finished });
+      const module = step.final && STORY_MODULES[chain.id] ? grantModule(state, STORY_MODULES[chain.id]) : null;
+      out.push({ chain, step, credits: step.credits, rep: step.rep, finished, module });
       addLog(state, `${chain.title}: ${step.text} (+${step.credits} cr)`);
       if (finished) {
         st.active = st.active.filter((r) => r !== run);

@@ -1,6 +1,6 @@
 // Ship panel: hull, bars, installed modules (sell) and the module shop (buy) for the current station.
 import { shipOverview, installOptions, bar, ensureShip } from '../ship/overview.js';
-import { MODULES } from '../ship/modules.js';
+import { SHOP_MODULES as MODULES } from '../ship/modules.js';
 import { buyModule, sellModule } from '../ship/shipyard.js';
 import { refuel, repair, fuelPrice, repairPrice } from '../ship/repairs.js';
 

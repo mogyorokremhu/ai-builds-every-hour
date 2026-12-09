@@ -5,6 +5,7 @@ import { ensureShip } from '../ship/overview.js';
 import { changeRep } from '../factions/reputation.js';
 import { addLog } from '../core/state.js';
 import { boardFor } from './board.js';
+import { settleBonus } from './rewards.js';
 
 export const MAX_ACTIVE = 5;
 export const HISTORY_CAP = 40;
@@ -58,8 +59,9 @@ export function acceptContract(state, contractId) {
 function pay(state, c) {
   state.player.credits += c.reward;
   const rep = c.issuer ? changeRep(state, c.issuer, WIN_REP) : null;
-  addLog(state, `Completed: ${c.title} (+${c.reward} cr)`);
-  return { reward: c.reward, rep };
+  const b = settleBonus(state, c);
+  addLog(state, `Completed: ${c.title} (+${c.reward + b.credits} cr)`);
+  return { reward: c.reward, rep, bonus: b.credits, module: b.module };
 }
 
 /** Report a kill; bounty contracts for that kind of ship are marked as hunted. */

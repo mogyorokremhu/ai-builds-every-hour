@@ -32,3 +32,6 @@ Tiny text-mode automata, each self-contained.
 - `replicator.py` — Replicator (B1357/S1357): odd-neighbour rule that copies any pattern.
 - `serviettes.py` — Serviettes (B234/S): lace-like growth from a two-cell seed.
 - `rule54.py` — Rule 54 space-time diagram with gliders.
+- `rule_symmetry_classes.py` — the 256 elementary rules grouped by mirror/complement symmetry into 88 classes.
+- `generations_starwars.py` — Generations rule B2/S345/C4 with fading dying states.
+- `hpp_gas.py` — HPP lattice gas with particle and momentum conservation checks.
