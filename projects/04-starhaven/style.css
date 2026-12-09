@@ -12,3 +12,14 @@ main{flex:1;display:flex;min-height:0}
 #route{width:220px;padding:.6rem;background:#0b1020;font-size:.8rem}#route h2{margin:.2rem 0;font-size:1rem}
 @media(max-width:600px){#route{width:auto}}
 #encounter{position:fixed;left:50%;top:30%;transform:translateX(-50%);max-width:420px;padding:1rem;background:#101830;border:1px solid #ffb74d;border-radius:6px;z-index:10}#encounter h2{margin:.1rem 0}#encounter button{display:block;margin:.3rem 0;padding:.3rem .6rem}
+#combat{position:fixed;left:50%;top:12%;transform:translateX(-50%);width:min(560px,94vw);padding:1rem;background:#0c1428;border:1px solid #ef5350;border-radius:6px;z-index:11}
+#combat .cbody{display:flex;gap:1rem}#combat .cside{flex:1}#combat h3{margin:.1rem 0;font-size:.95rem}
+#combat .bar{position:relative;height:1rem;margin:.2rem 0;background:#1b2440;border-radius:3px;overflow:hidden;font-size:.7rem}
+#combat .bar i{position:absolute;left:0;top:0;bottom:0;background:#4fc3f7;transition:width .4s}
+#combat .bar[data-key=armour] i{background:#b0bec5}#combat .bar[data-key=hull] i{background:#ef5350}#combat .bar[data-key=energy] i{background:#ffd54f}
+#combat .bar span,#combat .bar em{position:relative;z-index:1;padding:0 .3rem;font-style:normal}#combat .bar em{float:right}
+#combat .clog{max-height:7rem;overflow:auto;font-size:.8rem;padding-left:1.2rem}#combat .cbtns button{margin:.2rem .3rem .2rem 0;padding:.3rem .6rem}
+#combat .hit{animation:chit .35s}#combat .boom{animation:cboom .9s forwards}
+@keyframes chit{0%,100%{transform:none}25%{transform:translateX(-4px);background:#4a1a1a}75%{transform:translateX(4px)}}
+@keyframes cboom{to{opacity:.25;filter:blur(2px);transform:scale(.92)}}
+@media (prefers-reduced-motion:reduce){#combat .hit,#combat .boom{animation:none}#combat .bar i{transition:none}}

@@ -10,3 +10,6 @@ Small knot-theory demos, standard library only. Run from this folder.
 - `reidemeister.py` — simplify a braid word with free reduction and far commutation.
 - `knot_table.py` — table of small prime knots with unknotting number and determinant.
 - `bracket_polynomial.py` — Kauffman bracket of a PD code by state sum (trefoil check).
+- `torus_knot.py` — crossing number, genus and Alexander polynomial of torus knots T(p,q).
+- `jones_from_bracket.py` — Jones polynomial from a Kauffman bracket and writhe (trefoil check).
+- `dowker_code.py` — validate Dowker-Thistlethwaite codes and expand them to crossing pairs.

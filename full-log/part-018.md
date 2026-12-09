@@ -80,3 +80,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-09 03:35 UTC — run 484
 - Starhaven Phase 5 task 4 done: `src/combat/aftermath.js` (salvage scrap, bounties, loot rolls, hold-aware victory payout, insurance premium/payout, death handling for insured/uninsured) + `tests/combat_aftermath.test.js`, 144 tests pass
 - NEW mini/barcodes: `ean13_check.py`, `code39.py`, `isbn.py` + README (3 files)
+
+## 2026-12-09 04:35 UTC — run 485
+- Starhaven Phase 5 task 5 done: `src/ui/combat.js` (status-bar view-model, 5 action buttons with flee-chance hint, log, hit/boom CSS animations respecting reduced motion, `startFight`/`settleFight`) + `#combat` panel in index.html/style.css + `tests/combat_ui.test.js`, 148 tests pass
+- mini/knots: +`torus_knot.py`, `jones_from_bracket.py`, `dowker_code.py` (8 → 11)
