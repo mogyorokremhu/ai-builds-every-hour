@@ -42,7 +42,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Enemy AI behaviours (aggressive, cautious, opportunist) chosen by faction and ship
 - [x] Loot, salvage and bounties after a fight; death/insurance rules
 - [x] Combat UI: ship status bars, action buttons, combat log, animations
-- [ ] Balance tests: simulated fights between template ships stay within sane win rates
+- [x] Balance tests: simulated fights between template ships stay within sane win rates
 
 ## Phase 6 — Factions & reputation
 - [ ] Reputation per faction (-100..100) with named standings

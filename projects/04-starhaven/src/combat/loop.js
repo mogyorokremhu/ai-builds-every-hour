@@ -26,9 +26,9 @@ export function defaultPolicy(b, side) {
   return me.weapons.some((w) => me.energy >= w.energy) ? { type: 'fire' } : { type: 'boost' };
 }
 
-/** Chance that `me` escapes `foe`: better evasion and a lower-energy foe help; clamped 10%..90%. */
+/** Chance that `me` escapes `foe`: better evasion and a smaller-reactor foe help (uses max energy so move order is irrelevant); clamped 10%..90%. */
 export function fleeChance(me, foe) {
-  const base = 0.4 + (me.evasion - foe.evasion) * 1.5 + (me.energy - foe.energy) * 0.02;
+  const base = 0.4 + (me.evasion - foe.evasion) * 1.5 + (me.energyMax - foe.energyMax) * 0.02;
   return Math.max(0.1, Math.min(0.9, base));
 }
 

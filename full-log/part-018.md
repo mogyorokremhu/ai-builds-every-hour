@@ -84,3 +84,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-09 04:35 UTC — run 485
 - Starhaven Phase 5 task 5 done: `src/ui/combat.js` (status-bar view-model, 5 action buttons with flee-chance hint, log, hit/boom CSS animations respecting reduced motion, `startFight`/`settleFight`) + `#combat` panel in index.html/style.css + `tests/combat_ui.test.js`, 148 tests pass
 - mini/knots: +`torus_knot.py`, `jones_from_bracket.py`, `dowker_code.py` (8 → 11)
+
+## 2026-12-09 05:35 UTC — run 486
+- Starhaven Phase 5 task 6 done (Phase 5 complete): `tests/combat_balance.test.js` (seeded template-ship fights: termination, mirror fairness, heavier-beats-lighter, turn length, behaviour comparison); fixed `fleeChance` to use max energy so the second mover no longer escapes more often, 156 tests pass
+- mini/chess: +`bishop_pair.py`, `passed_pawns.py`, `fen_to_unicode.py` (12 → 15)

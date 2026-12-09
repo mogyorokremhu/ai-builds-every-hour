@@ -14,3 +14,6 @@ Small chess-board experiments.
 - `knight_moves.py` — knight move counts per square on an empty board, or targets from one square.
 - `fen_flip.py` — mirror a FEN left-right or flip colours (swap sides).
 - `pgn_stats.py` — count plies, captures, checks, castles and promotions in PGN movetext.
+- `bishop_pair.py` — bishop positions per side and whether each holds the bishop pair.
+- `passed_pawns.py` — passed pawns for each side from a FEN.
+- `fen_to_unicode.py` — render a FEN as a Unicode board with labels.
