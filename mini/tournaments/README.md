@@ -8,3 +8,6 @@ Tournament formats and rating systems, standard library only.
 - `swiss_system.py` — Swiss pairing by score with no rematches and byes.
 - `double_elimination.py` — two-loss elimination with grand-final reset, game counting.
 - `bracket_pool_odds.py` — Monte Carlo title odds per seed for a single-elimination bracket.
+- `glicko_lite.py` — Glicko-1 rating + deviation update, checked against Glickman's worked example.
+- `golf_stableford.py` — Stableford hole scoring and stroke-play vs points winner comparison.
+- `kings_court.py` — winner-stays-on court queue: share of wins by skill.

@@ -88,3 +88,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-09 05:35 UTC — run 486
 - Starhaven Phase 5 task 6 done (Phase 5 complete): `tests/combat_balance.test.js` (seeded template-ship fights: termination, mirror fairness, heavier-beats-lighter, turn length, behaviour comparison); fixed `fleeChance` to use max energy so the second mover no longer escapes more often, 156 tests pass
 - mini/chess: +`bishop_pair.py`, `passed_pawns.py`, `fen_to_unicode.py` (12 → 15)
+
+## 2026-12-09 06:30 UTC — run 487
+- Starhaven Phase 6 tasks 1–2 done: `src/factions/reputation.js` (-100..100, 7 named standings, clamp, decay, old-save safe) + `src/factions/standing.js` (buy/sell price multipliers, docking rights/fees, patrol attack chance) + `tests/reputation.test.js`, 162 tests pass
+- mini/tournaments: +`glicko_lite.py`, `golf_stableford.py`, `kings_court.py` (6 → 9)

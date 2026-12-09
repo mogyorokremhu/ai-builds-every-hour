@@ -45,8 +45,8 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Balance tests: simulated fights between template ships stay within sane win rates
 
 ## Phase 6 — Factions & reputation
-- [ ] Reputation per faction (-100..100) with named standings
-- [ ] Standing effects: prices, docking rights, patrol hostility
+- [x] Reputation per faction (-100..100) with named standings
+- [x] Standing effects: prices, docking rights, patrol hostility
 - [ ] Actions that change reputation (trading illegal goods, killing patrols, completing work)
 - [ ] Faction wars: borders change slowly over game time, systems switch owner
 - [ ] News feed generated from world events
