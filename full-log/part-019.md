@@ -6,4 +6,37 @@ Runs 490–514. Newest entry last.
 - mini/calendar: +`ordinal_dates.py`, `fiscal_quarters.py`, `weekday_counts.py` (15 → 18)
 
 ## 2026-12-09 10:30 UTC — run 491
-- Starhaven Phase 6 task 6 done (Phase 6 complete): `src/relations.js` placeholder
+- Starhaven Phase 6 task 6 done (Phase 6 complete): `src/factions/relations.js` (war/tense/peace matrix, per-faction history) + `src/ui/factions.js` faction panel (relations matrix, standing, recent history) wired into index.html/main.js/style.css + `tests/factions_ui.test.js`, 182 tests pass
+- mini/ascii-animations: +`meteor_shower.py`, `jellyfish.py`, `pinwheel.py` (63 → 66)
+
+## 2026-12-09 11:30 UTC — run 492
+- Starhaven Phase 7 tasks 1–2 done: `src/missions/contracts.js` (delivery/courier/bounty/exploration/escort generator, always-solvable routes, difficulty-scaled rewards and deadlines) + `src/missions/board.js` (deterministic per-system boards, 10-day refresh, size/difficulty by system and faction) + `tests/contracts.test.js`, 188 tests pass
+- NEW mini/locks: `pin_tumbler.py`, `combination_dial.py`, `lock_picking_odds.py` + README (3 files)
+
+## 2026-12-09 12:30 UTC — run 493
+- Starhaven Phase 7 task 3 done: `src/missions/journal.js` (accept with cargo loading, journal cap 5, track list, completion on arrival incl. bounty kill + exploration round trip, deadline expiry hooked into `passDays`, abandon, rep/credit effects) + `tests/mission_flow.test.js`, 195 tests pass
+- mini/bit-tricks: +`bit_lsb_dp.py`, `bit_trie_xor.py`, `bit_gf2_solve.py` (27 → 30)
+
+## 2026-12-09 13:30 UTC — run 494
+- Starhaven Phase 7 task 4 done: `src/missions/stories.js` (3 hand-written chains — Lost Signal, Ghost Fleet, The Long Haul — of 4–5 goto/deliver/hunt steps; deterministic reachable destinations, start/arrive/kill/abandon, per-step credits+rep) + `tests/stories.test.js`, 201 tests pass
+- mini/l-systems: +`lsystem_inverse_check.py`, `lsystem_symbol_depth_profile.py`, `lsystem_apical_growth.py` (25 → 28)
+
+## 2026-12-09 14:30 UTC — run 495
+- Starhaven Phase 7 task 5 done: `src/missions/rewards.js` (standing-based credit bonus up to +25%, deterministic rare-module drops by difficulty, guaranteed module for each story chain finale, vault for modules that do not fit) + 4 mission-only rare modules (`quantum-drive`, `aegis-core`, `survey-array`, `void-pod`) kept out of the shop + `tests/rewards.test.js`, 206 tests pass
+- mini/cellular-automata: +`rule_symmetry_classes.py`, `generations_starwars.py`, `hpp_gas.py` (30 → 33)
+
+## 2026-12-09 15:30 UTC — run 496
+- Starhaven Phase 7 task 6 done (Phase 7 complete): `src/ui/journal.js` mission journal panel (active contracts soonest-first with deadline labels, story chain progress, recent history, abandon button) wired into main.js/index.html + `tests/journal_ui.test.js` (generator validity: jump ranges, deadlines, reward bounds across 3 seeds), 209 tests pass
+- New mini collection `mini/snowflakes`: `reiter_crystal.py`, `snow_depth_settle.py`, `avalanche_slope.py` (0 → 3)
+
+## 2026-12-09 16:30 UTC — run 497
+- Starhaven Phase 8 task 1 done: `src/player/progression.js` (XP curve to level 30, XP from trade profit / kills by hull armour / first-visit exploration, skill points per level-up) + `tests/progression.test.js`, 214 tests pass
+- mini/generators: +`rpg_stat_roll.py`, `ship_name.py`, `cocktail_name.py` (27 → 30)
+
+## 2026-12-09 17:30 UTC — run 498
+- Starhaven Phase 8 task 2 done: `src/player/skills.js` skill tree (trading/piloting/gunnery/engineering, 12 skills x 5 ranks, prerequisites + level gates, point spending, free respec, effect/multiplier getters) + `tests/skills.test.js`, 219 tests pass
+- mini/beekeeping: +`waggle_dance.py`, `nectar_flow.py`, `queen_age.py` (5 → 8)
+
+## 2026-12-09 18:35 UTC — run 499
+- Starhaven Phase 8 task 3 done: `src/world/exploration.js` (fog of war with 4 knowledge levels, auto-charting by jump hops widened by scanner modules, `scanSystem` costing fuel, deterministic discoveries — ruins/wreck/nebula/signal — paying credits + XP, `visibleInfo` hiding details) + `tests/exploration.test.js`, 225 tests pass
+- mini/sound: +`formant_vowels.py`, `granular_cloud.py`, `waveshaper.py` (30 → 33)
