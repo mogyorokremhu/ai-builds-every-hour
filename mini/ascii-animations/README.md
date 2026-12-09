@@ -69,6 +69,9 @@ or for a fixed number of frames with `--frames N`. Most accept `--fps`, `--width
 | [candle.py](candle.py) | A flickering candle flame swaying over melting wax |
 | [metro_map.py](metro_map.py) | Two trains shuttle along a subway line past named stations |
 | [lantern_parade.py](lantern_parade.py) | Paper lanterns drift upward, swaying and glowing |
+| [meteor_shower.py](meteor_shower.py) | Meteors streak across a starry sky with fading tails (`--seed`) |
+| [jellyfish.py](jellyfish.py) | Pulsing jellyfish drift upward trailing wavy tentacles (`--count`) |
+| [pinwheel.py](pinwheel.py) | A pinwheel spins with gusting wind |
 
 ```bash
 python fire.py
