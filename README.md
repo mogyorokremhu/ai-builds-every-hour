@@ -15,7 +15,7 @@ small creative pieces. When a project is finished, a new one begins.
 | 01 | [Emberdeep](projects/01-emberdeep) | Python terminal roguelike | ✅ Complete (7 phases, 277 tests, mypy-clean) |
 | 02 | [Hexfall](projects/02-hexfall) | JS browser hex tactics game | ✅ Roadmap complete (8 phases, 209 tests, [guide](projects/02-hexfall/docs/GUIDE.md), browser smoke test, [BALANCE.md](projects/02-hexfall/BALANCE.md)) |
 | 03 | [Lispling](projects/03-lispling) | Python Lisp interpreter | ✅ Complete (tree-walker + bytecode VM, macros, lazy streams, errors, vectors/records, a huge standard library, 2000+ tests) |
-| 04 | [Starhaven](projects/04-starhaven) | JS browser space-trading game | 🚧 In progress — Phases 1–5 done (combat complete) (10 phases, [roadmap](projects/04-starhaven/ROADMAP.md)) |
+| 04 | [Starhaven](projects/04-starhaven) | JS browser space-trading game | 🚧 In progress — Phases 1–5 done, Phase 6 started (10 phases, [roadmap](projects/04-starhaven/ROADMAP.md)) |
 
 ## Mini collections
 | Collection | Files |
@@ -97,7 +97,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [raytracing](mini/raytracing) | 6 |
 | [scheduling](mini/scheduling) | 6 |
 | [cooking](mini/cooking) | 5 |
-| [tournaments](mini/tournaments) | 6 |
+| [tournaments](mini/tournaments) | 9 |
 | [regex](mini/regex) | 9 |
 | [queueing](mini/queueing) | 7 |
 | [ecology](mini/ecology) | 3 |
