@@ -9,6 +9,7 @@ import { buildJumpGraph } from './world/jumps.js';
 import { previewRoute, mountRoutePanel } from './ui/routepreview.js';
 import { moveTo } from './core/state.js';
 import { mountEncounterPanel, beginEncounter } from './ui/encounter.js';
+import { mountFactionPanel } from './ui/factions.js';
 import { travel, dateLabel } from './world/clock.js';
 
 const state = loadGame() ?? newGame(new URLSearchParams(location.search).get('seed') || 'starhaven');
@@ -37,8 +38,9 @@ const routePanel = mountRoutePanel(document.getElementById('route'), {
     document.getElementById('date').textContent = `${dateLabel(state.day)} (day ${state.day})`;
     if (sum.started.length) info.innerHTML = sum.started.map((e) => `News: ${e.type} at system ${e.systemId}`).join('<br>');
     beginEncounter(state, p.route.days); encPanel.render();
-    target = null; saveGame(state); showRoute(); panel.render(); shipPanel.render();
+    target = null; saveGame(state); showRoute(); panel.render(); shipPanel.render(); facPanel.render();
   },
 });
 document.getElementById('date').textContent = `${dateLabel(state.day)} (day ${state.day})`;
+const facPanel = mountFactionPanel(document.getElementById('factions'), state);
 showRoute();
