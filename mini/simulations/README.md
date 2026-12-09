@@ -17,3 +17,6 @@ Small numeric simulations, standard library only.
 - `monte_carlo_pi.py` — estimate pi with random darts; error shrinks as 1/sqrt(n).
 - `birthday_paradox.py` — simulated vs exact shared-birthday probability.
 - `queue_bank.py` — M/M/1 single-teller queue; simulated wait vs theory.
+- `forest_fire.py` — Drossel-Schwabl forest fire model on a torus.
+- `flocking_boids.py` — boids alignment order parameter over time.
+- `elevator_sim.py` — nearest-call vs sweep elevator policies compared.

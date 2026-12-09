@@ -25,3 +25,22 @@ main{flex:1;display:flex;min-height:0}
 @media (prefers-reduced-motion:reduce){#combat .hit,#combat .boom{animation:none}#combat .bar i{transition:none}}
 #factions{width:260px;padding:.6rem;background:#0b1020;font-size:.8rem;overflow:auto}#factions h2{margin:.2rem 0;font-size:1rem}#factions ul{margin:.4rem 0;padding-left:1rem}.relmatrix{border-collapse:collapse}.relmatrix th,.relmatrix td{padding:1px 4px;text-align:center;font-size:.7rem}.rel-war{color:#ef5350}.rel-tense{color:#ffb74d}
 @media(max-width:600px){#factions{width:auto}}
+/* Phase 9: docking layout */
+#pool{display:none}
+.dock{display:flex;flex-direction:column;gap:2px;overflow:auto;background:#0b1020;min-width:0}
+#dock-left,#dock-right{width:300px;flex:none}
+#dock-right #info{width:auto;flex:none}
+#stage{flex:1;display:flex;flex-direction:column;min-width:0;min-height:0}
+#stage #map{flex:1;min-height:0}
+#dock-bottom{flex:none;max-height:40vh;flex-direction:row;align-items:stretch}
+#dock-bottom>section{flex:1;min-width:0}
+.dock>section{width:auto!important}
+.pbar{display:flex;align-items:center;gap:.3rem;border-bottom:1px solid #1b2440;padding-bottom:2px}
+.pbar b{flex:1;font-size:.8rem;color:#90a4ae}
+.pbar button{background:none;border:1px solid #263154;color:#90a4ae;border-radius:3px;cursor:pointer;min-width:1.6rem;min-height:1.6rem}
+section.folded>*:not(.pbar){display:none}
+#dock-tabs{display:flex;gap:2px;overflow-x:auto;background:#0b1020}
+#dock-tabs button{flex:none;background:#101830;color:#cfd8dc;border:0;padding:.5rem .8rem;min-height:2.2rem}
+#dock-tabs button[aria-selected=true]{background:#1b2a55;border-bottom:2px solid #4fc3f7}
+@media(max-width:1099px){#dock-left,#dock-right{width:220px}}
+@media(max-width:699px){main{flex-direction:column;overflow:auto}#dock-left,#dock-right{width:auto;max-height:30vh}#stage{min-height:55vh;flex:none}#dock-bottom{flex-direction:column;max-height:45vh}header{padding:.3rem .5rem}}

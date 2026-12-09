@@ -3,6 +3,6 @@
 <title>Starhaven</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Starhaven</h1><div id="legend"></div></header>
-<main><canvas id="map" aria-label="Galaxy map"></canvas><aside id="info">Hover a system. Drag to pan, wheel to zoom.</aside><div id="date" aria-live="polite"></div><section id="route"></section><section id="trade"></section><section id="ship"></section><section id="factions"></section><section id="journal"></section><section id="achievements"></section></main><div id="encounter" hidden></div><div id="combat" hidden></div>
+<main><div id="dock-left" class="dock"></div><div id="stage"><canvas id="map" aria-label="Galaxy map"></canvas><div id="dock-tabs" role="tablist" hidden></div><div id="dock-bottom" class="dock"></div></div><div id="dock-right" class="dock"><aside id="info">Hover a system. Drag to pan, wheel to zoom.</aside><div id="date" aria-live="polite"></div></div><div id="pool"><section id="route"></section><section id="trade"></section><section id="ship"></section><section id="factions"></section><section id="journal"></section><section id="achievements"></section></div></main><div id="encounter" hidden></div><div id="combat" hidden></div>
 <script type="module" src="src/main.js"></script>
 </body></html>

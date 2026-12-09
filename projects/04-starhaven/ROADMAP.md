@@ -69,7 +69,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Tests for XP curves, skill effects and fog-of-war persistence
 
 ## Phase 9 — UI polish
-- [ ] Responsive layout for desktop and phone; panel docking
+- [x] Responsive layout for desktop and phone; panel docking
 - [ ] Tooltips and an in-game help overlay
 - [ ] Keyboard shortcuts and focus handling
 - [ ] Sound effects with WebAudio (no audio files), mute setting
