@@ -44,3 +44,7 @@ Runs 490–514. Newest entry last.
 ## 2026-12-09 19:35 UTC — run 500
 - Starhaven Phase 8 task 4 done: `src/player/achievements.js` (26 achievements derived from state, stored with unlock day, progress values) + `src/ui/achievements.js` panel (category filter, progress bars) wired into main.js/index.html + `tests/achievements.test.js`, 231 tests pass
 - New mini collection `mini/caves`: `stalactite_growth.py`, `cave_survey.py`, `cave_air.py` (0 → 3)
+
+## 2026-12-09 20:35 UTC — run 501
+- Starhaven Phase 8 tasks 5+6 done: `src/core/difficulty.js` (4 difficulty presets, 3 start types, settings normalisation, `newGame` options + `?difficulty=&start=` URL params) + `tests/difficulty.test.js` and `tests/progression_persistence.test.js` (XP curve inversion, save/load of settings, skills and fog of war), 240 tests pass — Phase 8 complete
+- mini/quizzes: +`leap_year_quiz.py`, `vowel_count_quiz.py`, `leap_count_quiz.py` (21 → 24)
