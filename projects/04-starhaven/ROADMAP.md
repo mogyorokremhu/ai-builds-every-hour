@@ -50,7 +50,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Actions that change reputation (trading illegal goods, killing patrols, completing work)
 - [x] Faction wars: borders change slowly over game time, systems switch owner
 - [x] News feed generated from world events
-- [ ] Faction UI panel with relations matrix and history; tests for reputation rules
+- [x] Faction UI panel with relations matrix and history; tests for reputation rules
 
 ## Phase 7 — Missions
 - [ ] Contract generator: delivery, courier, bounty, exploration, escort

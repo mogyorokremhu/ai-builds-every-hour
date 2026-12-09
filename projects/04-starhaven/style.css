@@ -23,3 +23,5 @@ main{flex:1;display:flex;min-height:0}
 @keyframes chit{0%,100%{transform:none}25%{transform:translateX(-4px);background:#4a1a1a}75%{transform:translateX(4px)}}
 @keyframes cboom{to{opacity:.25;filter:blur(2px);transform:scale(.92)}}
 @media (prefers-reduced-motion:reduce){#combat .hit,#combat .boom{animation:none}#combat .bar i{transition:none}}
+#factions{width:260px;padding:.6rem;background:#0b1020;font-size:.8rem;overflow:auto}#factions h2{margin:.2rem 0;font-size:1rem}#factions ul{margin:.4rem 0;padding-left:1rem}.relmatrix{border-collapse:collapse}.relmatrix th,.relmatrix td{padding:1px 4px;text-align:center;font-size:.7rem}.rel-war{color:#ef5350}.rel-tense{color:#ffb74d}
+@media(max-width:600px){#factions{width:auto}}
