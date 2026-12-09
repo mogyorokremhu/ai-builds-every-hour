@@ -76,3 +76,7 @@ Runs 465–489. Newest entry last.
 ## 2026-12-09 02:35 UTC — run 483
 - Starhaven Phase 5 task 3 done: `src/combat/ai.js` (aggressive / cautious / opportunist policies, `behaviourFor` maps faction trait + hull size, `policyFor` plugs into `createBattle`) + `tests/combat_ai.test.js`, 136 tests pass
 - mini/quizzes: +`bitcount_quiz.py`, `digitsum_quiz.py`, `sequence_quiz.py` (18 → 21)
+
+## 2026-12-09 03:35 UTC — run 484
+- Starhaven Phase 5 task 4 done: `src/combat/aftermath.js` (salvage scrap, bounties, loot rolls, hold-aware victory payout, insurance premium/payout, death handling for insured/uninsured) + `tests/combat_aftermath.test.js`, 144 tests pass
+- NEW mini/barcodes: `ean13_check.py`, `code39.py`, `isbn.py` + README (3 files)

@@ -133,3 +133,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [orienteering](mini/orienteering) | 3 |
 | [pendulums](mini/pendulums) | 3 |
 | [railways](mini/railways) | 3 |
+| [barcodes](mini/barcodes) | 3 |
