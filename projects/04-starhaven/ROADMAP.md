@@ -53,8 +53,8 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Faction UI panel with relations matrix and history; tests for reputation rules
 
 ## Phase 7 — Missions
-- [ ] Contract generator: delivery, courier, bounty, exploration, escort
-- [ ] Contract board per station with difficulty and reward scaling
+- [x] Contract generator: delivery, courier, bounty, exploration, escort
+- [x] Contract board per station with difficulty and reward scaling
 - [ ] Accept / track / fail / complete flow with deadlines in game days
 - [ ] Multi-step story chains (3 hand-written chains of 3–5 steps)
 - [ ] Rewards: credits, reputation, rare modules
