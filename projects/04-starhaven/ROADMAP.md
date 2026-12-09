@@ -61,7 +61,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Mission journal UI and tests for generator validity (always solvable, rewards in range)
 
 ## Phase 8 — Progression
-- [ ] XP and levels from trading, fighting, exploring
+- [x] XP and levels from trading, fighting, exploring
 - [ ] Skill tree (trading, piloting, gunnery, engineering) with effects
 - [ ] Exploration: scanning unknown systems, discovery rewards, map fog of war
 - [ ] Achievements (20+) with a panel

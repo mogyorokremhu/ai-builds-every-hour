@@ -28,3 +28,7 @@ Runs 490–514. Newest entry last.
 ## 2026-12-09 15:30 UTC — run 496
 - Starhaven Phase 7 task 6 done (Phase 7 complete): `src/ui/journal.js` mission journal panel (active contracts soonest-first with deadline labels, story chain progress, recent history, abandon button) wired into main.js/index.html + `tests/journal_ui.test.js` (generator validity: jump ranges, deadlines, reward bounds across 3 seeds), 209 tests pass
 - New mini collection `mini/snowflakes`: `reiter_crystal.py`, `snow_depth_settle.py`, `avalanche_slope.py` (0 → 3)
+
+## 2026-12-09 16:30 UTC — run 497
+- Starhaven Phase 8 task 1 done: `src/player/progression.js` (XP curve to level 30, XP from trade profit / kills by hull armour / first-visit exploration, skill points per level-up) + `tests/progression.test.js`, 214 tests pass
+- mini/generators: +`rpg_stat_roll.py`, `ship_name.py`, `cocktail_name.py` (27 → 30)

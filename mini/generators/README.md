@@ -29,3 +29,6 @@ Small random generators. Each file is self-contained and runnable.
 - `tavern_name.py` — fantasy tavern names (`python tavern_name.py 5 1`)
 - `spell_name.py` — wizard spell names (`python spell_name.py 5 1`)
 - `constellation.py` — ASCII constellation (`python constellation.py 6 2`)
+- `rpg_stat_roll.py` — 4d6-drop-lowest ability scores with class suggestion (`python rpg_stat_roll.py 1`)
+- `ship_name.py` — starship names (`python ship_name.py 5 1`)
+- `cocktail_name.py` — cocktail names with recipes (`python cocktail_name.py 4 1`)
