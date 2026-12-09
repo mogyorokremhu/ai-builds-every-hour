@@ -34,7 +34,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [data-structures](mini/data-structures) | 26 |
 | [l-systems](mini/l-systems) | 24 |
 | [math-art](mini/math-art) | 18 |
-| [quizzes](mini/quizzes) | 18 |
+| [quizzes](mini/quizzes) | 21 |
 | [simulations](mini/simulations) | 15 |
 | [number-theory](mini/number-theory) | 18 |
 | [interpreters](mini/interpreters) | 17 |
