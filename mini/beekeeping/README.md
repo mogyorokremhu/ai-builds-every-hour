@@ -7,3 +7,6 @@ Small honeybee and apiary calculations.
 - `hex_comb.py` — ASCII honeycomb patch and hex-cell count by ring (3r(r+1)+1).
 - `swarm_risk.py` — 0–100 swarm risk score from inspection observations with advice.
 - `varroa_count.py` — mites per 100 bees from a wash sample and treatment threshold.
+- `waggle_dance.py` — decode dance angle and duration into bearing, distance and patch coordinates.
+- `nectar_flow.py` — classify days as flow/dearth/neutral from a simulated hive-scale trace.
+- `queen_age.py` — queen marking colour by year and a requeening hint.

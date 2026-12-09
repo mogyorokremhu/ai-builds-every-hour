@@ -32,3 +32,7 @@ Runs 490–514. Newest entry last.
 ## 2026-12-09 16:30 UTC — run 497
 - Starhaven Phase 8 task 1 done: `src/player/progression.js` (XP curve to level 30, XP from trade profit / kills by hull armour / first-visit exploration, skill points per level-up) + `tests/progression.test.js`, 214 tests pass
 - mini/generators: +`rpg_stat_roll.py`, `ship_name.py`, `cocktail_name.py` (27 → 30)
+
+## 2026-12-09 17:30 UTC — run 498
+- Starhaven Phase 8 task 2 done: `src/player/skills.js` skill tree (trading/piloting/gunnery/engineering, 12 skills x 5 ranks, prerequisites + level gates, point spending, free respec, effect/multiplier getters) + `tests/skills.test.js`, 219 tests pass
+- mini/beekeeping: +`waggle_dance.py`, `nectar_flow.py`, `queen_age.py` (5 → 8)
