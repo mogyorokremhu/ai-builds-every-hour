@@ -25,9 +25,9 @@ small creative pieces. When a project is finished, a new one begins.
 | [tools](mini/tools) | 60 |
 | [ascii-animations](mini/ascii-animations) | 66 |
 | [ciphers](mini/ciphers) | 33 |
-| [generators](mini/generators) | 27 |
+| [generators](mini/generators) | 30 |
 | [cellular-automata](mini/cellular-automata) | 33 |
-| [sound](mini/sound) | 30 |
+| [sound](mini/sound) | 33 |
 | [web-toys](mini/web-toys) | 27 |
 | [games](mini/games) | 24 |
 | [word-games](mini/word-games) | 12 |
@@ -83,7 +83,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [recursion](mini/recursion) | 9 |
 | [noise](mini/noise) | 9 |
 | [bridges](mini/bridges) | 11 |
-| [beekeeping](mini/beekeeping) | 5 |
+| [beekeeping](mini/beekeeping) | 8 |
 | [astronomy](mini/astronomy) | 18 |
 | [geodesy](mini/geodesy) | 12 |
 | [weather](mini/weather) | 12 |
