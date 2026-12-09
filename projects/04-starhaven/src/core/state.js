@@ -1,24 +1,28 @@
 // Game state: one plain, JSON-serialisable object holding the whole world and the player.
 import { generateGalaxy } from '../world/galaxy.js';
 import { applyFactions } from '../world/factions.js';
+import { normalizeSettings, startingCredits, applyStartType } from './difficulty.js';
 
 export const STATE_VERSION = 1;
 
 /** Create a fresh game from a seed. Starts the player at a random system that has a station. */
-export function newGame(seed = 'starhaven', { name = 'Captain', credits = 1000 } = {}) {
+export function newGame(seed = 'starhaven', { name = 'Captain', credits, difficulty, start: startType } = {}) {
+  const settings = normalizeSettings({ difficulty, start: startType });
   const galaxy = applyFactions(generateGalaxy(seed), 5);
   const withStation = galaxy.systems.filter((s) => s.stations.length > 0);
   const start = (withStation.length ? withStation : galaxy.systems)[
     Math.abs(hash(String(seed))) % (withStation.length || galaxy.systems.length)
   ];
-  return {
+  const state = {
     version: STATE_VERSION,
     seed,
+    settings,
     day: 1,
-    player: { name, credits, location: start.id, visited: [start.id] },
+    player: { name, credits: credits ?? startingCredits(settings), location: start.id, visited: [start.id] },
     galaxy,
     log: [],
   };
+  return applyStartType(state);
 }
 
 function hash(str) {

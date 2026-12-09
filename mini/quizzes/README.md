@@ -23,3 +23,6 @@ Tiny terminal quizzes, standard library only. Each supports `--auto` (and `--see
 - `bitcount_quiz.py` — count the 1 bits in a number.
 - `digitsum_quiz.py` — digit sums and digital roots.
 - `sequence_quiz.py` — next term of arithmetic, geometric or Fibonacci-like sequences.
+- `leap_year_quiz.py` — is this year a leap year? (century rules included)
+- `vowel_count_quiz.py` — count the vowels in a word.
+- `leap_count_quiz.py` — how many leap years fall between two years?
