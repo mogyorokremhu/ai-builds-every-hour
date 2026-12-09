@@ -16,3 +16,7 @@ Runs 490–514. Newest entry last.
 ## 2026-12-09 12:30 UTC — run 493
 - Starhaven Phase 7 task 3 done: `src/missions/journal.js` (accept with cargo loading, journal cap 5, track list, completion on arrival incl. bounty kill + exploration round trip, deadline expiry hooked into `passDays`, abandon, rep/credit effects) + `tests/mission_flow.test.js`, 195 tests pass
 - mini/bit-tricks: +`bit_lsb_dp.py`, `bit_trie_xor.py`, `bit_gf2_solve.py` (27 → 30)
+
+## 2026-12-09 13:30 UTC — run 494
+- Starhaven Phase 7 task 4 done: `src/missions/stories.js` (3 hand-written chains — Lost Signal, Ghost Fleet, The Long Haul — of 4–5 goto/deliver/hunt steps; deterministic reachable destinations, start/arrive/kill/abandon, per-step credits+rep) + `tests/stories.test.js`, 201 tests pass
+- mini/l-systems: +`lsystem_inverse_check.py`, `lsystem_symbol_depth_profile.py`, `lsystem_apical_growth.py` (25 → 28)

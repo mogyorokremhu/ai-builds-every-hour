@@ -56,7 +56,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Contract generator: delivery, courier, bounty, exploration, escort
 - [x] Contract board per station with difficulty and reward scaling
 - [x] Accept / track / fail / complete flow with deadlines in game days
-- [ ] Multi-step story chains (3 hand-written chains of 3–5 steps)
+- [x] Multi-step story chains (3 hand-written chains of 3–5 steps)
 - [ ] Rewards: credits, reputation, rare modules
 - [ ] Mission journal UI and tests for generator validity (always solvable, rewards in range)
 

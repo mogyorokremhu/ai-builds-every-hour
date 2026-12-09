@@ -26,3 +26,6 @@ Lindenmayer systems: string rewriting plus a turtle interpreter. Pure standard l
 - `lsystem_letter_freq.py` — letter proportions per generation of the Fibonacci word and their convergence to 1/phi.
 - `lsystem_longest_run.py` — longest run of identical symbols per generation for several systems.
 - `lsystem_stochastic.py` — seeded stochastic L-system with weighted productions.
+- `lsystem_inverse_check.py` — checks whether a string is a generation of a given D0L system and which one.
+- `lsystem_symbol_depth_profile.py` — splits final symbols by the generation in which they were last created.
+- `lsystem_apical_growth.py` — apical-bud model: internodes, apices and sleeping side buds per generation.
