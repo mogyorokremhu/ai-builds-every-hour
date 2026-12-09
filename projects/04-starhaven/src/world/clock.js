@@ -6,6 +6,7 @@ import { tickMarkets } from '../economy/simulation.js';
 import { stepEvents, describeEvent } from '../economy/events.js';
 import { snapshotPrices } from '../economy/trade.js';
 import { advanceWars } from '../factions/wars.js';
+import { expireContracts } from '../missions/journal.js';
 import { collectWarNews, pushNews, marketHeadline } from '../factions/news.js';
 
 export const MAX_STEP_DAYS = 60;
@@ -22,7 +23,7 @@ export function dayRng(state, day = state.day) {
 export function passDays(state, days) {
   const n = Math.max(0, Math.min(MAX_STEP_DAYS, Math.floor(days)));
   const summary = { days: n, started: [], ended: [] };
-  if (!state.markets) { advanceDays(state, n); return summary; }
+  if (!state.markets) { advanceDays(state, n); summary.expiredContracts = state.missions ? expireContracts(state) : []; return summary; }
   for (let i = 0; i < n; i++) {
     advanceDays(state, 1);
     const rng = dayRng(state);
@@ -34,6 +35,7 @@ export function passDays(state, days) {
   if (state.priceHistory) snapshotPrices(state);
   summary.captures = advanceWars(state);
   collectWarNews(state);
+  summary.expiredContracts = state.missions ? expireContracts(state) : [];
   for (const c of summary.captures) addLog(state, `War: ${c.to} captured system ${c.system} from ${c.from}`);
   return summary;
 }
