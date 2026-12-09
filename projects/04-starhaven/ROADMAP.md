@@ -63,7 +63,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 ## Phase 8 — Progression
 - [x] XP and levels from trading, fighting, exploring
 - [x] Skill tree (trading, piloting, gunnery, engineering) with effects
-- [ ] Exploration: scanning unknown systems, discovery rewards, map fog of war
+- [x] Exploration: scanning unknown systems, discovery rewards, map fog of war
 - [ ] Achievements (20+) with a panel
 - [ ] Difficulty settings and new-game options (seed entry, start type)
 - [ ] Tests for XP curves, skill effects and fog-of-war persistence

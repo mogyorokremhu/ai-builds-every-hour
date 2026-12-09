@@ -32,3 +32,6 @@ WAV generators using only the standard library (`wave`, `struct`, `math`).
 - `tape_stop.py` — a saw chord decelerates and pitch-drops to a halt like a stopping tape.
 - `bell_chime.py` — inharmonic decaying partials make a four-note bell chime.
 - `sidechain_pump.py` — a pad ducks on every kick for the classic pumping EDM feel.
+- `formant_vowels.py` — resonator filters turn a glottal pulse into the vowels A, E, I, O, U.
+- `granular_cloud.py` — hundreds of tiny windowed sine grains bloom into a shimmering cloud.
+- `waveshaper.py` — tanh soft clipping plus a Chebyshev polynomial add harmonics to a sine.
