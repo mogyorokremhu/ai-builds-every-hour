@@ -12,6 +12,8 @@ export const TOOLTIPS = {
   achievements: 'Milestones derived from your game state; progress bars show how close you are.',
 };
 
+import { SHORTCUT_HELP } from './shortcuts.js';
+
 export const HELP_SECTIONS = [
   { id: 'goal', title: 'Goal', body: 'Build a trading fortune across the galaxy. Buy goods where they are cheap, sell where they are scarce, and keep your ship alive.' },
   { id: 'map', title: 'The map', body: 'Drag to pan and use the wheel to zoom. Click a system to plan a route; hover for details.' },
@@ -20,6 +22,7 @@ export const HELP_SECTIONS = [
   { id: 'combat', title: 'Combat', body: 'Fights are turn based. Choose to attack, evade or flee; your ship loadout and skills matter.' },
   { id: 'factions', title: 'Factions', body: 'Each faction has its own opinion of you. Missions and good deeds raise it; piracy lowers it.' },
   { id: 'saving', title: 'Saving', body: 'The game saves automatically. Seeds make a galaxy repeatable: add ?seed=name to the address.' },
+  SHORTCUT_HELP,
 ];
 
 /** Case-insensitive search over help titles and bodies; returns matching sections, best matches first. */
