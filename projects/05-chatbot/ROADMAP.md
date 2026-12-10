@@ -2,8 +2,8 @@
 
 ## Phase 1 — Parsing
 - [x] Tokeniser with quotes, escapes and flags
-- [ ] Command registry and decorator
-- [ ] Typed argument converters (int, user mention, duration)
+- [x] Command registry and decorator
+- [x] Typed argument converters (int, user mention, duration)
 - [ ] Usage strings and help text generation
 - [ ] Error types for bad input
 - [ ] Tests for the parser and registry
