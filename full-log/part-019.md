@@ -60,3 +60,7 @@ Runs 490–514. Newest entry last.
 ## 2026-12-09 23:45 UTC — run 504
 - Starhaven Phase 9 task 3 done: `src/ui/shortcuts.js` (keymap resolver ignoring typing fields/Ctrl combos, number keys 1–6 show panels, M map focus, Alt+, / Alt+. panel focus cycling, Tab trap inside the help dialog, shortcuts section in help) wired into main.js + focus-visible outline + `tests/shortcuts.test.js`, 258 tests pass
 - NEW mini/tarot: `deck.py`, `spreads.py`, `odds.py` + README (new collection, 3 files)
+
+## 2026-12-10 00:30 UTC — run 505
+- Starhaven Phase 9 task 4 done: `src/ui/sound.js` (synthesised WebAudio effects for click/trade/jump/alert/hit/explosion/win/lose, persisted mute, volume, header 🔊 button, `U` shortcut, tooltip) wired into main.js + `tests/sound.test.js`, 265 tests pass
+- mini/esolangs: +`smallfuck.py`, `bf_to_ook.py`, `pdoubleprime.py` (9 → 12)
