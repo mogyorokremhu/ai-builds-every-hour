@@ -45,8 +45,8 @@
 - [x] One-shot timers
 - [x] Cron-like recurring jobs
 - [x] Reminder command plugin
-- [ ] Persistence of pending jobs
-- [ ] Tests with a fake clock
+- [x] Persistence of pending jobs
+- [x] Tests with a fake clock
 
 ## Phase 7 — Persistence
 - [ ] Key-value store interface
