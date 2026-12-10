@@ -13,6 +13,7 @@ from .prefixes import PrefixConfig, PrefixError, validate_prefix
 from .bot import Bot
 from .cooldowns import CommandOnCooldown, CooldownManager, CooldownSpec, cooldown
 from .groups import Group
+from .hooks import ErrorHooks
 from .usage import usage, command_help, help_index, bind, suggest
 
 __all__ = ["tokenize", "parse_command", "ParseError", "Command", "CommandRegistry",
@@ -23,4 +24,4 @@ __all__ = ["tokenize", "parse_command", "ParseError", "Command", "CommandRegistr
            "User", "Channel", "Guild", "Message", "EventBus",
            "Gateway", "GatewayEvent", "GatewayError", "OutgoingMessage", "FakeGateway",
            "Context", "split_text", "PrefixConfig", "PrefixError", "validate_prefix", "Bot",
-           "CommandOnCooldown", "CooldownManager", "CooldownSpec", "cooldown", "Group"]
+           "CommandOnCooldown", "CooldownManager", "CooldownSpec", "cooldown", "Group", "ErrorHooks"]

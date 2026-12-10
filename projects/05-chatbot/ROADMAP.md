@@ -21,8 +21,8 @@
 - [x] Prefix configuration per guild
 - [x] Cooldowns per command and user
 - [x] Aliases and subcommand groups
-- [ ] Error handler hooks
-- [ ] Tests for a full message round trip
+- [x] Error handler hooks
+- [x] Tests for a full message round trip
 
 ## Phase 4 — Plugins
 - [ ] Plugin base class with lifecycle hooks

@@ -10,6 +10,7 @@ from .cooldowns import CooldownManager
 from .errors import UnknownCommand, UserInputError
 from .events import EventBus
 from .gateway import Gateway, OutgoingMessage
+from .hooks import ErrorHooks
 from .models import Guild, Message
 from .parser import parse_command
 from .prefixes import PrefixConfig, PrefixError
@@ -55,6 +56,7 @@ class Bot:
         self.prefixes = PrefixConfig(prefix)
         self.events = EventBus()
         self.cooldowns = CooldownManager()
+        self.errors = ErrorHooks()
         self.guilds: dict[int, Guild] = {}
         self.reply_to_errors = reply_to_errors
         self.reply_unknown = reply_unknown
@@ -107,7 +109,7 @@ class Bot:
                 ctx.reply(exc.render())
             return False
         except UserInputError as exc:
-            self._report(ctx, exc)
+            self._report(ctx, exc, parsed.name)
             return False
         real = self.registry.get(cmd.name)
         assert real is not None
@@ -116,16 +118,18 @@ class Bot:
             try:
                 self.cooldowns.acquire(real.name, spec, message)
             except UserInputError as exc:
-                self._report(ctx, exc)
+                self._report(ctx, exc, real.name)
                 return False
         call_args = [ctx, *args] if _takes_ctx(real) else args
         try:
             result = real.callback(*call_args)
         except UserInputError as exc:
-            self._report(ctx, exc)
+            self._report(ctx, exc, real.name)
             return False
         except Exception as exc:  # noqa: BLE001 - a bad handler must not kill the bot
             self.events.emit("command_error", ctx, exc)
+            if self.errors.dispatch(ctx, exc, real.name):
+                return False
             if self.reply_to_errors:
                 ctx.reply(f"💥 `{real.name}` failed: {type(exc).__name__}")
             return False
@@ -135,8 +139,10 @@ class Bot:
         self.events.emit("command", ctx, real)
         return True
 
-    def _report(self, ctx: Context, exc: UserInputError) -> None:
+    def _report(self, ctx: Context, exc: UserInputError, command: str | None = None) -> None:
         self.events.emit("command_error", ctx, exc)
+        if self.errors.dispatch(ctx, exc, command):
+            return
         if self.reply_to_errors:
             ctx.reply(exc.render())
 

@@ -26,3 +26,6 @@ Tiny terminal games, standard library only. Each supports `--auto` so it can run
 - `kalah.py` — Kalah (mancala) with alpha-beta minimax AI against a random player.
 - `sokoban_solver.py` — BFS solver that finds a shortest solution for a tiny Sokoban level.
 - `farkle.py` — Farkle dice simulation comparing bank-at-N strategies in a win-rate table.
+- `yahtzee_odds.py` — Monte-Carlo chance of a Yahtzee within three rolls.
+- `nim_misere.py` — Misere Nim strategy checked against a brute-force solver.
+- `crazy_eights_sim.py` — Crazy Eights self-play: game length and first-player win rate.
