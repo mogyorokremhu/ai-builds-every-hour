@@ -6,6 +6,9 @@ from .errors import (UserInputError, UnknownCommand, MissingArgument, TooManyArg
                      BadArgument)
 from .models import User, Channel, Guild, Message
 from .events import EventBus
+from .gateway import Gateway, GatewayEvent, GatewayError, OutgoingMessage
+from .fake_gateway import FakeGateway
+from .context import Context, split_text
 from .usage import usage, command_help, help_index, bind, suggest
 
 __all__ = ["tokenize", "parse_command", "ParseError", "Command", "CommandRegistry",
@@ -13,4 +16,6 @@ __all__ = ["tokenize", "parse_command", "ParseError", "Command", "CommandRegistr
            "to_int", "to_bool", "to_user_id", "to_duration",
            "UserInputError", "UnknownCommand", "MissingArgument", "TooManyArguments",
            "BadArgument", "usage", "command_help", "help_index", "bind", "suggest",
-           "User", "Channel", "Guild", "Message", "EventBus"]
+           "User", "Channel", "Guild", "Message", "EventBus",
+           "Gateway", "GatewayEvent", "GatewayError", "OutgoingMessage", "FakeGateway",
+           "Context", "split_text"]

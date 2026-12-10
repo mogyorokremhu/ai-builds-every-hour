@@ -11,10 +11,10 @@
 ## Phase 2 — Events and models
 - [x] Message, User, Channel, Guild dataclasses
 - [x] Event bus with async-free dispatch
-- [ ] Gateway interface (abstract)
-- [ ] Fake gateway that replays scripted events
-- [ ] Context object with reply helpers
-- [ ] Tests for dispatch order
+- [x] Gateway interface (abstract)
+- [x] Fake gateway that replays scripted events
+- [x] Context object with reply helpers
+- [x] Tests for dispatch order
 
 ## Phase 3 — Core bot loop
 - [ ] Bot class wiring gateway, parser and registry
