@@ -73,12 +73,15 @@ def has_role(*names: str) -> Callable[[Any], Any]:
 
 
 def has_permission(perm: Permission) -> Callable[[Any], Any]:
-    """Caller needs every flag in ``perm`` (administrators and the owner always pass)."""
+    """Caller needs every flag in ``perm`` (administrators and the owner always pass).
+
+    Per-channel overrides for the channel the command ran in are taken into account."""
     def check(ctx: Any) -> None:
         gid = _guild_id(ctx, "has_permission")
-        if not ctx.bot.permissions.can(gid, ctx.author.id, perm, _owner_id(ctx)):
+        cid = getattr(ctx.channel, "id", None)
+        if not ctx.bot.permissions.can(gid, ctx.author.id, perm, _owner_id(ctx), cid):
             missing = Permission(perm & ~ctx.bot.permissions.permissions_for(
-                gid, ctx.author.id, _owner_id(ctx)))
+                gid, ctx.author.id, _owner_id(ctx), cid))
             names = ", ".join(f"`{p.name}`" for p in Permission if p and p in missing)
             raise CheckFailure(f"You are missing permission: {names}.", check="has_permission")
     return lambda fn: _add(fn, check)

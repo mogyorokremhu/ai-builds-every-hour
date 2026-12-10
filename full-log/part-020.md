@@ -32,3 +32,7 @@ Runs 515–539. Newest entry last.
 ## 2026-12-10 17:30 UTC — run 522
 - Chatbot Phase 5 tasks 1–2 done: `chatbot/permissions.py` (Permission flags, per-guild roles with positions, @everyone default, owner/administrator get all, hierarchy `outranks`) and `chatbot/checks.py` (`has_role`, `has_permission`, `is_owner`, `guild_only` decorators, `CheckFailure`) wired into Bot (`bot.permissions`, `bot.owner_ids`, `ctx.bot`) + `tests/test_permissions.py`, `tests/test_checks.py`, 115 tests pass
 - mini/beekeeping: +`frame_inspection.py`, `winter_stores.py`, `split_planner.py` (8 → 11)
+
+## 2026-12-10 18:35 UTC — run 523
+- Chatbot Phase 5 tasks 3–4: per-channel overrides in `chatbot/permissions.py` (`Overwrite`, `set_overwrite`/`clear_overwrite`, Discord-style resolution: @everyone → roles → user; admins/owner ignore them; `has_permission` now channel-aware) and `chatbot/permconfig.py` (JSON load/dump/save of roles, members and overrides) + `tests/test_channel_overrides.py`, `tests/test_permconfig.py`, 127 tests pass
+- mini/barcodes: +`itf.py`, `codabar.py`, `upce.py` (3 → 6)

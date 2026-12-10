@@ -46,11 +46,30 @@ class GuildRoles:
         self.roles.setdefault(EVERYONE, Role(EVERYONE, Permission.SEND_MESSAGES, 0))
 
 
+@dataclass
+class Overwrite:
+    """Allow/deny flags applied on top of base permissions inside one channel."""
+    allow: Permission = Permission.NONE
+    deny: Permission = Permission.NONE
+
+    def __post_init__(self) -> None:
+        self.allow = Permission(self.allow)
+        self.deny = Permission(self.deny)
+        if self.allow & self.deny:
+            raise PermissionError_("a permission cannot be both allowed and denied")
+
+    @property
+    def empty(self) -> bool:
+        return not (self.allow or self.deny)
+
+
 class PermissionManager:
     """Answers "what may this user do in this guild?" for the whole bot."""
 
     def __init__(self) -> None:
         self._guilds: dict[int, GuildRoles] = {}
+        # (guild, channel) -> {("role", name) | ("user", id): Overwrite}
+        self._overwrites: dict[tuple[int, int], dict[tuple[str, object], Overwrite]] = {}
 
     def _g(self, guild_id: int) -> GuildRoles:
         return self._guilds.setdefault(guild_id, GuildRoles())
@@ -108,8 +127,11 @@ class PermissionManager:
         return self.roles_of(guild_id, user_id)[0].position
 
     # -- resolution ----------------------------------------------------------
-    def permissions_for(self, guild_id: int, user_id: int, owner_id: int | None = None) -> Permission:
-        """Union of the member's role permissions; the owner and administrators get everything."""
+    def permissions_for(self, guild_id: int, user_id: int, owner_id: int | None = None,
+                        channel_id: int | None = None) -> Permission:
+        """Union of the member's role permissions, then channel overrides if ``channel_id`` is given.
+
+        The owner and administrators get everything and ignore overrides."""
         if owner_id is not None and user_id == owner_id:
             return ALL
         total = Permission.NONE
@@ -117,10 +139,63 @@ class PermissionManager:
             total |= role.permissions
         if total & Permission.ADMINISTRATOR:
             return ALL
+        if channel_id is not None:
+            total = self._apply_overwrites(total, guild_id, user_id, channel_id)
         return total
 
-    def can(self, guild_id: int, user_id: int, needed: Permission, owner_id: int | None = None) -> bool:
-        return (self.permissions_for(guild_id, user_id, owner_id) & needed) == needed
+    def can(self, guild_id: int, user_id: int, needed: Permission, owner_id: int | None = None,
+            channel_id: int | None = None) -> bool:
+        have = self.permissions_for(guild_id, user_id, owner_id, channel_id)
+        return (have & needed) == needed
+
+    # -- per-channel overrides -----------------------------------------------
+    def set_overwrite(self, guild_id: int, channel_id: int, target: int | str,
+                      allow: Permission = Permission.NONE, deny: Permission = Permission.NONE) -> Overwrite:
+        """Override permissions in one channel for a role (str name) or a user (int id)."""
+        key = self._okey(guild_id, target)
+        ow = Overwrite(allow, deny)
+        table = self._overwrites.setdefault((guild_id, channel_id), {})
+        if ow.empty:
+            table.pop(key, None)
+        else:
+            table[key] = ow
+        return ow
+
+    def clear_overwrite(self, guild_id: int, channel_id: int, target: int | str) -> bool:
+        table = self._overwrites.get((guild_id, channel_id), {})
+        return table.pop(self._okey(guild_id, target), None) is not None
+
+    def overwrites_in(self, guild_id: int, channel_id: int) -> dict[tuple[str, object], Overwrite]:
+        return dict(self._overwrites.get((guild_id, channel_id), {}))
+
+    def _okey(self, guild_id: int, target: int | str) -> tuple[str, object]:
+        if isinstance(target, str):
+            if target not in self._g(guild_id).roles:
+                raise PermissionError_(f"no role {target!r}")
+            return ("role", target)
+        return ("user", target)
+
+    def _apply_overwrites(self, base: Permission, guild_id: int, user_id: int, channel_id: int) -> Permission:
+        """Discord-style order: @everyone, then all held roles (deny first, then allow), then the user."""
+        table = self._overwrites.get((guild_id, channel_id))
+        if not table:
+            return base
+        perms = base
+        ev = table.get(("role", EVERYONE))
+        if ev:
+            perms = (perms & ~ev.deny) | ev.allow
+        held = {r.name for r in self.roles_of(guild_id, user_id)} - {EVERYONE}
+        deny = allow = Permission.NONE
+        for name in held:
+            ow = table.get(("role", name))
+            if ow:
+                deny |= ow.deny
+                allow |= ow.allow
+        perms = (perms & ~deny) | allow
+        mine = table.get(("user", user_id))
+        if mine:
+            perms = (perms & ~mine.deny) | mine.allow
+        return perms
 
     def outranks(self, guild_id: int, actor: int, target: int, owner_id: int | None = None) -> bool:
         """True if ``actor`` may act on ``target`` (owner outranks everyone, nobody outranks owner)."""

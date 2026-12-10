@@ -35,8 +35,8 @@
 ## Phase 5 — Permissions
 - [x] Role and permission model
 - [x] Command checks (has_role, is_owner)
-- [ ] Per-channel overrides
-- [ ] Permission config file
+- [x] Per-channel overrides
+- [x] Permission config file
 - [ ] Audit trail of denied commands
 - [ ] Tests for permission resolution
 
