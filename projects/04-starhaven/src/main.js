@@ -17,10 +17,12 @@ import { mountLayout, PANELS, setActiveTab } from './ui/layout.js';
 import { mountHelp } from './ui/help.js';
 import { mountShortcuts } from './ui/shortcuts.js';
 import { mountSound } from './ui/sound.js';
+import { mountMotion } from './ui/motion.js';
 
 const layoutCtl = mountLayout(document, window, window.localStorage);
 mountHelp(document);
 const sound = mountSound(document, window, window.localStorage);
+const motion = mountMotion(document, window, window.localStorage);
 mountShortcuts(document, layoutCtl, setActiveTab, PANELS);
 const params = new URLSearchParams(location.search);
 const state = loadGame() ?? newGame(params.get('seed') || 'starhaven', { difficulty: params.get('difficulty'), start: params.get('start') });
@@ -48,7 +50,7 @@ const routePanel = mountRoutePanel(document.getElementById('route'), {
     if (!sum) return;
     document.getElementById('date').textContent = `${dateLabel(state.day)} (day ${state.day})`;
     if (sum.started.length) info.innerHTML = sum.started.map((e) => `News: ${e.type} at system ${e.systemId}`).join('<br>');
-    sound.play('jump');
+    sound.play('jump'); motion.play(motion.fx, 'jump');
     beginEncounter(state, p.route.days); encPanel.render();
     target = null; saveGame(state); showRoute(); panel.render(); shipPanel.render(); facPanel.render(); journalPanel.render(); achPanel.render();
   },

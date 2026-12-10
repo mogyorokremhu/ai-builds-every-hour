@@ -52,3 +52,18 @@ section.folded>*:not(.pbar){display:none}
 .help-close{position:absolute;top:.4rem;right:.5rem;background:none;border:0;color:#90a4ae;font-size:1.4rem;cursor:pointer}
 #help-btn{margin-left:auto;background:#101830;color:#cfd8dc;border:1px solid #263154;border-radius:3px;cursor:pointer}
 #map:focus-visible,[tabindex]:focus-visible,button:focus-visible{outline:2px solid #ffd54f;outline-offset:2px}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:50}
+#motion{background:#101830;color:#cfd8dc;border:1px solid #263154;border-radius:3px;cursor:pointer;margin-left:.4rem}
+@keyframes fxjump{0%{opacity:0;background:radial-gradient(circle,#fff 0,#4fc3f7 20%,transparent 60%);transform:scale(.2)}40%{opacity:.85}100%{opacity:0;transform:scale(2.2)}}
+@keyframes fxboom{0%{opacity:.9;background:radial-gradient(circle,#fff176,#ff7043 35%,transparent 70%)}100%{opacity:0}}
+@keyframes fxhit{0%,100%{box-shadow:none}50%{box-shadow:inset 0 0 60px #e5393588}}
+@keyframes fxwin{0%{opacity:0}30%{opacity:.6;background:radial-gradient(circle,#ffe082,transparent 70%)}100%{opacity:0}}
+@keyframes fxpanel{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
+#fx.fx-jump{animation:fxjump .6s ease-out}
+#fx.fx-explosion{animation:fxboom .7s ease-out}
+#fx.fx-hit{animation:fxhit .25s linear}
+#fx.fx-win{animation:fxwin .9s ease-out}
+#fx.fx-panel{animation:fxpanel .25s ease-out}
+.dock>*{transition:opacity .2s}
+@media (prefers-reduced-motion:reduce){#fx,.dock>*{animation:none!important;transition:none!important}}
+body.reduce-motion #fx,body.reduce-motion *{animation:none!important;transition:none!important}

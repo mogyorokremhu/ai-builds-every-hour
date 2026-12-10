@@ -73,7 +73,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Tooltips and an in-game help overlay
 - [x] Keyboard shortcuts and focus handling
 - [x] Sound effects with WebAudio (no audio files), mute setting
-- [ ] Animations: jump effect, explosions, UI transitions; respect prefers-reduced-motion
+- [x] Animations: jump effect, explosions, UI transitions; respect prefers-reduced-motion
 - [ ] Accessibility pass (contrast, labels, keyboard-only play) and a browser smoke test script
 
 ## Phase 10 — Wrap-up

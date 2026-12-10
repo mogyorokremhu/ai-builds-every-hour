@@ -17,3 +17,6 @@ Classic graph algorithms, each self-contained and runnable.
 - `a_star.py` — A* grid pathfinding with Manhattan heuristic.
 - `graph_coloring.py` — greedy Welsh-Powell graph colouring.
 - `floyd_cycle.py` — cycle start/length in a functional graph (tortoise and hare).
+- `max_flow.py` — maximum flow via Edmonds-Karp.
+- `bridges.py` — bridge edges of an undirected graph (low-link DFS).
+- `hopcroft_karp.py` — maximum bipartite matching with Hopcroft-Karp.
