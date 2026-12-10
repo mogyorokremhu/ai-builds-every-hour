@@ -89,6 +89,9 @@ class PluginManager:
             plugin = plugin()
         if plugin.name in self._plugins:
             raise PluginError(f"plugin already loaded: {plugin.name!r}")
+        missing = [r for r in plugin.requires if r not in self._plugins]
+        if missing:
+            raise PluginError(f"{plugin.name}: missing required plugins: {', '.join(missing)}")
         cmds, lsts = plugin._collect()
         added: list[Command] = []
         try:
@@ -118,10 +121,17 @@ class PluginManager:
             plugin.on_ready(self.bot)
         return plugin
 
-    def unload(self, name: str, *, _run_hook: bool = True) -> Plugin:
+    def dependents(self, name: str) -> list[str]:
+        """Names of loaded plugins that directly require ``name``."""
+        return sorted(n for n, p in self._plugins.items() if name in p.requires)
+
+    def unload(self, name: str, *, _run_hook: bool = True, force: bool = False) -> Plugin:
         plugin = self._plugins.get(name)
         if plugin is None:
             raise PluginError(f"plugin not loaded: {name!r}")
+        deps = self.dependents(name)
+        if deps and not force:
+            raise PluginError(f"{name}: required by {', '.join(deps)}")
         if _run_hook:
             plugin.on_unload(self.bot)
         for c in plugin.commands:

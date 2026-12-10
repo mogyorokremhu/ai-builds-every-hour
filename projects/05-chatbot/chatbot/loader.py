@@ -16,7 +16,9 @@ def import_file(path: Path) -> ModuleType:
         raise PluginError(f"cannot import {path}")
     module = importlib.util.module_from_spec(spec)
     try:
-        spec.loader.exec_module(module)
+        # compile from source (no stale .pyc: same-size edits within one second must reload)
+        code = compile(path.read_text(encoding="utf-8"), str(path), "exec")
+        exec(code, module.__dict__)
     except Exception as exc:
         raise PluginError(f"{path.name}: import failed: {exc}") from exc
     return module
