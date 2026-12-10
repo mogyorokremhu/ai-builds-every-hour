@@ -20,3 +20,6 @@ Small astronomy calculations in pure Python (standard library only).
 - `roche_limit.py` — Roche limit for icy/rocky satellites around several bodies.
 - `hill_sphere.py` — Hill sphere radii of the planets.
 - `escape_velocity.py` — escape and surface-orbit velocities.
+- `syzygy_gap.py` — upcoming mean new moons
+- `sun_altitude.py` — noon sun altitude by latitude
+- `parallax_distance.py` — parallax to distance

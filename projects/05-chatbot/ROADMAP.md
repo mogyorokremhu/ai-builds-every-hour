@@ -6,11 +6,11 @@
 - [x] Typed argument converters (int, user mention, duration)
 - [x] Usage strings and help text generation
 - [x] Error types for bad input
-- [ ] Tests for the parser and registry
+- [x] Tests for the parser and registry
 
 ## Phase 2 — Events and models
-- [ ] Message, User, Channel, Guild dataclasses
-- [ ] Event bus with async-free dispatch
+- [x] Message, User, Channel, Guild dataclasses
+- [x] Event bus with async-free dispatch
 - [ ] Gateway interface (abstract)
 - [ ] Fake gateway that replays scripted events
 - [ ] Context object with reply helpers
