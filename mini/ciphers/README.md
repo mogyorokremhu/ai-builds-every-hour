@@ -35,3 +35,6 @@ Classic ciphers, each a runnable stdlib-only script.
 - `adfgvx.py` — WWI ADFGVX cipher: 6x6 square fractionation plus columnar transposition (`-d` decrypts).
 - `two_square.py` — horizontal two-square digraph cipher with two keyed 5x5 squares (`-d` decrypts).
 - `straddling_checkerboard.py` — straddling checkerboard turning letters into 1–2 digit codes (`-d` decrypts).
+- `pigpen_text.py` — Pigpen/Freemason cipher as text tokens like G5, G5., X1 (`-d` decodes).
+- `alberti.py` — simplified Alberti cipher disk, inner alphabet slid by a key letter (`-d` decrypts).
+- `base_xx.py` — Base16/32/64/85 codecs in one script (`-d` decodes); encoding, not secrecy.
