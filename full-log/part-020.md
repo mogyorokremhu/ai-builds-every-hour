@@ -20,3 +20,7 @@ Runs 515–539. Newest entry last.
 ## 2026-12-10 14:35 UTC — run 519
 - Chatbot Phase 4 tasks 1–2: `chatbot/plugins.py` (Plugin base class with on_load/on_ready/on_unload hooks, `@command`/`@listener` decorators, PluginManager with rollback on conflicts or failing on_load, exposed as `bot.plugins`) and `chatbot/loader.py` (discover/import/load a directory, bad files collected not fatal) + `tests/test_plugins_loader.py`, 81 tests pass
 - mini/queueing: +`mg1_pollaczek.py`, `reneging_queue.py`, `bulk_arrivals.py` (7 → 10)
+
+## 2026-12-10 15:35 UTC — run 520
+- Chatbot Phase 4 tasks 3–4: `chatbot/reload.py` (HotReloader: track plugin files, reload with rollback on import/on_load failure, mtime-based `reload_changed`) and `chatbot/deps.py` (resolve_order with cycle/missing detection, load_ordered, unload_tree); PluginManager now enforces `requires` and blocks unloading required plugins; loader compiles from source to avoid stale .pyc; `tests/test_reload_deps.py`, 91 tests pass
+- NEW mini/dyeing: `dye_recipe.py`, `mordant_calc.py`, `resist_pattern.py` + README (0 → 3)
