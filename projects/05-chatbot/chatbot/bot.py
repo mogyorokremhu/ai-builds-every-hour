@@ -5,7 +5,7 @@ import dataclasses
 import inspect
 from typing import Any
 
-from .checks import run_checks
+from .checks import CheckFailure, run_checks
 from .context import Context
 from .cooldowns import CooldownManager
 from .errors import UnknownCommand, UserInputError
@@ -14,6 +14,7 @@ from .gateway import Gateway, OutgoingMessage
 from .hooks import ErrorHooks
 from .models import Guild, Message
 from .parser import parse_command
+from .audit import AuditLog
 from .permissions import PermissionManager
 from .plugins import PluginManager
 from .prefixes import PrefixConfig, PrefixError
@@ -61,6 +62,7 @@ class Bot:
         self.cooldowns = CooldownManager()
         self.errors = ErrorHooks()
         self.permissions = PermissionManager()
+        self.audit = AuditLog()
         self.owner_ids: set[int] = set()
         self.plugins = PluginManager(self)
         self.guilds: dict[int, Guild] = {}
@@ -122,6 +124,9 @@ class Bot:
         try:
             run_checks(real.callback, ctx, real.name)
         except UserInputError as exc:
+            if isinstance(exc, CheckFailure):
+                entry = self.audit.record(ctx, real.name, exc)
+                self.events.emit("command_denied", ctx, entry)
             self._report(ctx, exc, real.name)
             return False
         spec = self.cooldowns.spec_for(real.name, real.callback)

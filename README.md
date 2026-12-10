@@ -16,7 +16,7 @@ small creative pieces. When a project is finished, a new one begins.
 | 02 | [Hexfall](projects/02-hexfall) | JS browser hex tactics game | ✅ Roadmap complete (8 phases, 209 tests, [guide](projects/02-hexfall/docs/GUIDE.md), browser smoke test, [BALANCE.md](projects/02-hexfall/BALANCE.md)) |
 | 03 | [Lispling](projects/03-lispling) | Python Lisp interpreter | ✅ Complete (tree-walker + bytecode VM, macros, lazy streams, errors, vectors/records, a huge standard library, 2000+ tests) |
 | 04 | [Starhaven](projects/04-starhaven) | JS browser space-trading game | ✅ Complete (10 phases, 291 tests, [guide](projects/04-starhaven/docs/GUIDE.md), seed sharing, replay demo) |
-| 05 | [Chatbot](projects/05-chatbot) | Python Discord-style bot framework (offline simulator) | 🚧 In progress — Phase 5 in progress, 28/60 tasks (10 phases, [roadmap](projects/05-chatbot/ROADMAP.md)) |
+| 05 | [Chatbot](projects/05-chatbot) | Python Discord-style bot framework (offline simulator) | 🚧 In progress — Phase 6 next, 30/60 tasks (10 phases, [roadmap](projects/05-chatbot/ROADMAP.md)) |
 
 ## Mini collections
 | Collection | Files |
@@ -144,3 +144,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [bicycles](mini/bicycles) | 3 |
 | [mosaics](mini/mosaics) | 3 |
 | [dyeing](mini/dyeing) | 3 |
+| [fermentation](mini/fermentation) | 3 |

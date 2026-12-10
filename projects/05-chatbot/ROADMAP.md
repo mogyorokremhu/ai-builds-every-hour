@@ -37,8 +37,8 @@
 - [x] Command checks (has_role, is_owner)
 - [x] Per-channel overrides
 - [x] Permission config file
-- [ ] Audit trail of denied commands
-- [ ] Tests for permission resolution
+- [x] Audit trail of denied commands
+- [x] Tests for permission resolution
 
 ## Phase 6 — Scheduler
 - [ ] Virtual clock
