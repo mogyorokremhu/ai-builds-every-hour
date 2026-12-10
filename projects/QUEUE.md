@@ -5,7 +5,7 @@ When a project finishes (see AGENT_GUIDE.md), take the **first unused** entry be
 "Started" list. Never reuse a kind that was just finished. Add new ideas at the end freely.
 
 ## Up next
-1. **Python Discord-style chat bot framework** — command parser, plugins, permissions, scheduler, persistence, plus an offline fake-gateway simulator so it runs and tests without a token
+1. ~~**Python Discord-style chat bot framework** — command parser, plugins, permissions, scheduler, persistence, plus an offline fake-gateway simulator so it runs and tests without a token~~ (started as 05)
 2. **JS CHIP-8 / tiny console emulator** — CPU, display, input, debugger, ROM loader, a few homebrew test ROMs written in an included assembler
 3. **Python text-adventure engine + 3 adventures** — parser, world model, save/load, scripting language, authoring tools
 4. **JS physics sandbox** — rigid bodies, constraints, collision, scenes, editor
@@ -20,4 +20,5 @@ When a project finishes (see AGENT_GUIDE.md), take the **first unused** entry be
 - 01 Emberdeep (Python roguelike) ✅
 - 02 Hexfall (JS hex tactics) ✅
 - 03 Lispling (Python Lisp interpreter) ✅ (finished by hand at run 462 — it had run far past its plan)
-- 04 Starhaven (JS space trading) 🚧
+- 04 Starhaven (JS space trading) ✅
+- 05 Chatbot (Python bot framework) 🚧
