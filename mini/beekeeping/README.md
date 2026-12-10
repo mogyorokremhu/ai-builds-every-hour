@@ -10,3 +10,6 @@ Small honeybee and apiary calculations.
 - `waggle_dance.py` — decode dance angle and duration into bearing, distance and patch coordinates.
 - `nectar_flow.py` — classify days as flow/dearth/neutral from a simulated hive-scale trace.
 - `queen_age.py` — queen marking colour by year and a requeening hint.
+- `frame_inspection.py` — brood pattern score per frame and a hive-level verdict.
+- `winter_stores.py` — honey needed to overwinter and syrup to feed if short.
+- `split_planner.py` — how many nucs a hive can be split into safely.

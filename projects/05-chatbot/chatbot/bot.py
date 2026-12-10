@@ -5,6 +5,7 @@ import dataclasses
 import inspect
 from typing import Any
 
+from .checks import run_checks
 from .context import Context
 from .cooldowns import CooldownManager
 from .errors import UnknownCommand, UserInputError
@@ -13,6 +14,7 @@ from .gateway import Gateway, OutgoingMessage
 from .hooks import ErrorHooks
 from .models import Guild, Message
 from .parser import parse_command
+from .permissions import PermissionManager
 from .plugins import PluginManager
 from .prefixes import PrefixConfig, PrefixError
 from .registry import Command, CommandRegistry
@@ -58,6 +60,8 @@ class Bot:
         self.events = EventBus()
         self.cooldowns = CooldownManager()
         self.errors = ErrorHooks()
+        self.permissions = PermissionManager()
+        self.owner_ids: set[int] = set()
         self.plugins = PluginManager(self)
         self.guilds: dict[int, Guild] = {}
         self.reply_to_errors = reply_to_errors
@@ -102,7 +106,7 @@ class Bot:
         if parsed is None:
             return False
         ctx = Context(message, self.gateway, self.guilds.get(message.channel.guild_id or -1),
-                      prefix, parsed.name, list(parsed.args), dict(parsed.flags))
+                      prefix, parsed.name, list(parsed.args), dict(parsed.flags), self)
         try:
             cmd, args = bind(_CtxView(self.registry), parsed, prefix)  # type: ignore[arg-type]
         except UnknownCommand as exc:
@@ -115,6 +119,11 @@ class Bot:
             return False
         real = self.registry.get(cmd.name)
         assert real is not None
+        try:
+            run_checks(real.callback, ctx, real.name)
+        except UserInputError as exc:
+            self._report(ctx, exc, real.name)
+            return False
         spec = self.cooldowns.spec_for(real.name, real.callback)
         if spec is not None:
             try:

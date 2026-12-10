@@ -38,6 +38,7 @@ class Context:
     command_name: str | None = None
     args: list[str] = field(default_factory=list)
     flags: dict[str, Any] = field(default_factory=dict)
+    bot: Any = None
 
     @property
     def author(self) -> User:

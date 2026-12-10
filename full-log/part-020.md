@@ -28,3 +28,7 @@ Runs 515–539. Newest entry last.
 ## 2026-12-10 16:30 UTC — run 521
 - Chatbot Phase 4 finished (tasks 5–6): `chatbot/builtin.py` (HelpPlugin with index, per-command pages, did-you-mean and `help search`; PingPlugin with `ping` latency and `uptime`; `install_builtins`) + `tests/test_builtin_load_unload.py` covering load/unload/reload cycles and dependency blocking, 101 tests pass
 - mini/color: +`oklab_convert.py`, `median_cut.py`, `accessible_text.py` (15 → 18)
+
+## 2026-12-10 17:30 UTC — run 522
+- Chatbot Phase 5 tasks 1–2 done: `chatbot/permissions.py` (Permission flags, per-guild roles with positions, @everyone default, owner/administrator get all, hierarchy `outranks`) and `chatbot/checks.py` (`has_role`, `has_permission`, `is_owner`, `guild_only` decorators, `CheckFailure`) wired into Bot (`bot.permissions`, `bot.owner_ids`, `ctx.bot`) + `tests/test_permissions.py`, `tests/test_checks.py`, 115 tests pass
+- mini/beekeeping: +`frame_inspection.py`, `winter_stores.py`, `split_planner.py` (8 → 11)

@@ -33,8 +33,8 @@
 - [x] Tests for load/unload
 
 ## Phase 5 — Permissions
-- [ ] Role and permission model
-- [ ] Command checks (has_role, is_owner)
+- [x] Role and permission model
+- [x] Command checks (has_role, is_owner)
 - [ ] Per-channel overrides
 - [ ] Permission config file
 - [ ] Audit trail of denied commands
