@@ -25,8 +25,8 @@
 - [x] Tests for a full message round trip
 
 ## Phase 4 — Plugins
-- [ ] Plugin base class with lifecycle hooks
-- [ ] Loader from a directory
+- [x] Plugin base class with lifecycle hooks
+- [x] Loader from a directory
 - [ ] Hot reload
 - [ ] Dependency declarations between plugins
 - [ ] Built-in help and ping plugins

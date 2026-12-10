@@ -13,6 +13,7 @@ from .gateway import Gateway, OutgoingMessage
 from .hooks import ErrorHooks
 from .models import Guild, Message
 from .parser import parse_command
+from .plugins import PluginManager
 from .prefixes import PrefixConfig, PrefixError
 from .registry import Command, CommandRegistry
 from .usage import bind
@@ -57,6 +58,7 @@ class Bot:
         self.events = EventBus()
         self.cooldowns = CooldownManager()
         self.errors = ErrorHooks()
+        self.plugins = PluginManager(self)
         self.guilds: dict[int, Guild] = {}
         self.reply_to_errors = reply_to_errors
         self.reply_unknown = reply_unknown

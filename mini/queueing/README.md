@@ -8,3 +8,6 @@ Queueing-theory simulations checked against closed-form results. Standard librar
 - `little_law.py` — verifies Little's law L = λW on a simulated M/M/1 queue.
 - `mmc_vs_mm1.py` — one fast server vs. several slow ones: total time in system.
 - `jackson_tandem.py` — two M/M/1 queues in series vs. the Jackson-network formula.
+- `mg1_pollaczek.py` — Pollaczek-Khinchine M/G/1 wait vs. simulation for three service laws.
+- `reneging_queue.py` — impatient customers abandoning an overloaded queue.
+- `bulk_arrivals.py` — batch (bulk) arrivals wait longer at equal utilisation.

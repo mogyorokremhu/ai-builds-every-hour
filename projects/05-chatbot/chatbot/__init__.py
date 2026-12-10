@@ -14,6 +14,8 @@ from .bot import Bot
 from .cooldowns import CommandOnCooldown, CooldownManager, CooldownSpec, cooldown
 from .groups import Group
 from .hooks import ErrorHooks
+from .plugins import Plugin, PluginError, PluginManager
+from .loader import load_directory, discover
 from .usage import usage, command_help, help_index, bind, suggest
 
 __all__ = ["tokenize", "parse_command", "ParseError", "Command", "CommandRegistry",
@@ -24,4 +26,5 @@ __all__ = ["tokenize", "parse_command", "ParseError", "Command", "CommandRegistr
            "User", "Channel", "Guild", "Message", "EventBus",
            "Gateway", "GatewayEvent", "GatewayError", "OutgoingMessage", "FakeGateway",
            "Context", "split_text", "PrefixConfig", "PrefixError", "validate_prefix", "Bot",
-           "CommandOnCooldown", "CooldownManager", "CooldownSpec", "cooldown", "Group", "ErrorHooks"]
+           "CommandOnCooldown", "CooldownManager", "CooldownSpec", "cooldown", "Group", "ErrorHooks",
+           "Plugin", "PluginError", "PluginManager", "load_directory", "discover"]
