@@ -4,8 +4,8 @@
 - [x] Tokeniser with quotes, escapes and flags
 - [x] Command registry and decorator
 - [x] Typed argument converters (int, user mention, duration)
-- [ ] Usage strings and help text generation
-- [ ] Error types for bad input
+- [x] Usage strings and help text generation
+- [x] Error types for bad input
 - [ ] Tests for the parser and registry
 
 ## Phase 2 — Events and models

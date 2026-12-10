@@ -8,3 +8,6 @@ Small calculators and expression evaluators.
 - `base_converter.py` — integer and fractional base 2–36 conversion.
 - `stats_calc.py` — mean/median/stdev summary of numbers.
 - `tip_split.py` — bill splitter with tip, rounded up per person.
+- `loan_payment.py` — fixed-rate loan payment and amortisation table.
+- `roman_calc.py` — arithmetic on Roman numerals.
+- `percent_change.py` — percent change, reverse percent and doubling time.
