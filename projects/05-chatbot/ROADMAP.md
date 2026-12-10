@@ -19,8 +19,8 @@
 ## Phase 3 — Core bot loop
 - [x] Bot class wiring gateway, parser and registry
 - [x] Prefix configuration per guild
-- [ ] Cooldowns per command and user
-- [ ] Aliases and subcommand groups
+- [x] Cooldowns per command and user
+- [x] Aliases and subcommand groups
 - [ ] Error handler hooks
 - [ ] Tests for a full message round trip
 

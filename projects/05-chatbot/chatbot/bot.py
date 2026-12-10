@@ -6,6 +6,7 @@ import inspect
 from typing import Any
 
 from .context import Context
+from .cooldowns import CooldownManager
 from .errors import UnknownCommand, UserInputError
 from .events import EventBus
 from .gateway import Gateway, OutgoingMessage
@@ -53,6 +54,7 @@ class Bot:
         self.registry = registry if registry is not None else CommandRegistry()
         self.prefixes = PrefixConfig(prefix)
         self.events = EventBus()
+        self.cooldowns = CooldownManager()
         self.guilds: dict[int, Guild] = {}
         self.reply_to_errors = reply_to_errors
         self.reply_unknown = reply_unknown
@@ -109,6 +111,13 @@ class Bot:
             return False
         real = self.registry.get(cmd.name)
         assert real is not None
+        spec = self.cooldowns.spec_for(real.name, real.callback)
+        if spec is not None:
+            try:
+                self.cooldowns.acquire(real.name, spec, message)
+            except UserInputError as exc:
+                self._report(ctx, exc)
+                return False
         call_args = [ctx, *args] if _takes_ctx(real) else args
         try:
             result = real.callback(*call_args)
