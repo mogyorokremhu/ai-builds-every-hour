@@ -48,3 +48,7 @@ Runs 515–539. Newest entry last.
 ## 2026-12-10 21:40 UTC — run 526
 - Chatbot Phase 6 task 3: `chatbot/cron.py` (`CronExpr` 5-field parser with lists/ranges/steps/names/aliases and `next_after`, `CronScheduler` re-arming jobs on the TimerWheel) + `tests/test_cron.py`, 161 tests pass
 - mini/baking: +`autolyse.py`, `stretch_fold.py`, `crumb_score.py` (7 → 10)
+
+## 2026-12-10 22:30 UTC — run 527
+- Chatbot Phase 6 task 4: `chatbot/reminders.py` (`ReminderPlugin` with `!remind 1h30m text`, `!reminders`, `!unremind <id>`; per-user cap, 30d limit, fires on the TimerWheel, cancels on unload) + `tests/test_reminders.py`, 168 tests pass
+- mini/game-theory: +`replicator_dynamics.py`, `minimax_tictactoe.py`, `shapley_value.py` (3 → 6)
