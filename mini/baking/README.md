@@ -9,3 +9,6 @@ Small bread-baking calculators (standard library only).
 - `hydration_blend.py` — water needed for a flour blend with thirstier flours at a target hydration.
 - `preferment_split.py` — split a recipe into preferment and final dough.
 - `loaf_yield.py` — number of loaves per batch given bake loss.
+- `autolyse.py` — split flour/water for the autolyse rest and the water held back.
+- `stretch_fold.py` — stretch-and-fold times during bulk fermentation.
+- `crumb_score.py` — rate a loaf and get a hint for the next bake.

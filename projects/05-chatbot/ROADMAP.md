@@ -43,7 +43,7 @@
 ## Phase 6 — Scheduler
 - [x] Virtual clock
 - [x] One-shot timers
-- [ ] Cron-like recurring jobs
+- [x] Cron-like recurring jobs
 - [ ] Reminder command plugin
 - [ ] Persistence of pending jobs
 - [ ] Tests with a fake clock
