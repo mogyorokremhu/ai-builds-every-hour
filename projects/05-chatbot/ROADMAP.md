@@ -44,7 +44,7 @@
 - [x] Virtual clock
 - [x] One-shot timers
 - [x] Cron-like recurring jobs
-- [ ] Reminder command plugin
+- [x] Reminder command plugin
 - [ ] Persistence of pending jobs
 - [ ] Tests with a fake clock
 
