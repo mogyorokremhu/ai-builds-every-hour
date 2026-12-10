@@ -11,3 +11,6 @@ Tiny esoteric-language tools, standard library only.
 - `brainloller_size.py` — Brainfuck program stats: instruction counts, max loop depth, bracket balance.
 - `brainfuck_trace.py` — step-by-step Brainfuck tracer showing pointer, tape and output.
 - `lambda_calc.py` — untyped lambda calculus parser and normal-order reducer with Church numerals.
+- `smallfuck.py` — Smallfuck: bit-tape Brainfuck with `*` flip and halting at tape edges.
+- `bf_to_ook.py` — converts Brainfuck to Ook! and back with a round-trip check.
+- `pdoubleprime.py` — small P'' style bit-tape language (R, L, F, loops) with a wrapping tape.

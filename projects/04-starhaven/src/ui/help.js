@@ -8,6 +8,7 @@ export const TOOLTIPS = {
   reputation: 'Standing with a faction. High reputation unlocks better prices and missions; low invites attacks.',
   mode: 'Route mode: fastest minimises days, safest avoids dangerous lanes, cheapest minimises fuel.',
   difficulty: 'Difficulty changes starting credits, prices spread and enemy strength.',
+  sound: 'Toggle sound effects (shortcut: U). Your choice is remembered.',
   xp: 'Experience points earned from trades, missions and combat. Levels grant skill points.',
   achievements: 'Milestones derived from your game state; progress bars show how close you are.',
 };

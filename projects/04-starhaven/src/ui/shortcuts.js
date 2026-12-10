@@ -7,6 +7,7 @@ export const SHORTCUTS = [
   { key: '5', action: 'panel:journal', label: 'Show Journal panel' },
   { key: '6', action: 'panel:achievements', label: 'Show Achievements panel' },
   { key: 'm', action: 'focus:map', label: 'Focus the galaxy map' },
+  { key: 'u', action: 'sound:toggle', label: 'Toggle sound on/off' },
   { key: 'r', action: 'layout:reset', label: 'Reset panel layout' },
   { key: '.', alt: true, action: 'focus:next-panel', label: 'Focus next panel' },
   { key: ',', alt: true, action: 'focus:prev-panel', label: 'Focus previous panel' },
@@ -83,6 +84,7 @@ export function mountShortcuts(doc, layoutCtl, setActiveTab, PANELS) {
     if (!action) return false;
     if (action.startsWith('panel:')) { showPanel(action.slice(6)); return true; }
     if (action === 'focus:map') { doc.getElementById('map')?.focus(); return true; }
+    if (action === 'sound:toggle') { doc.getElementById('mute')?.click(); return true; }
     if (action === 'layout:reset') { layoutCtl.reset(); return true; }
     if (action === 'focus:next-panel' || action === 'focus:prev-panel') {
       const visible = ids.filter((id) => { const e = doc.getElementById(id); return e && !e.hidden; });
