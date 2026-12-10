@@ -81,5 +81,5 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Full test pass and fix list cleared
 - [x] `docs/GUIDE.md` player guide
 - [x] Seed sharing and a replay/autoplay demo mode
-- [ ] Final README for the project with screenshots-as-text and feature list
-- [ ] Mark ✅ in the top-level `README.md` and hand over to the next project in `projects/QUEUE.md`
+- [x] Final README for the project with screenshots-as-text and feature list
+- [x] Mark ✅ in the top-level `README.md` and hand over to the next project in `projects/QUEUE.md`
