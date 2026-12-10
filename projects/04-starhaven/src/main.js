@@ -19,6 +19,8 @@ import { mountShortcuts } from './ui/shortcuts.js';
 import { mountSound } from './ui/sound.js';
 import { mountMotion } from './ui/motion.js';
 import { mountA11y } from './ui/a11y.js';
+import { optionsFromParams } from './core/share.js';
+import { mountShare } from './ui/share.js';
 
 const layoutCtl = mountLayout(document, window, window.localStorage);
 mountHelp(document);
@@ -26,7 +28,8 @@ const sound = mountSound(document, window, window.localStorage);
 const motion = mountMotion(document, window, window.localStorage);
 mountShortcuts(document, layoutCtl, setActiveTab, PANELS);
 const params = new URLSearchParams(location.search);
-const state = loadGame() ?? newGame(params.get('seed') || 'starhaven', { difficulty: params.get('difficulty'), start: params.get('start') });
+const opts = optionsFromParams(params);
+const state = (opts.fromShare ? null : loadGame()) ?? newGame(opts.seed, { difficulty: opts.difficulty, start: opts.start });
 ensureTradeState(state, createMarkets(state.galaxy));
 const graph = buildJumpGraph(state.galaxy);
 let target = null;
@@ -62,3 +65,4 @@ const journalPanel = mountJournalPanel(document.getElementById('journal'), state
 const achPanel = mountAchievementsPanel(document.getElementById('achievements'), state);
 showRoute();
 mountA11y(document, map, state);
+mountShare(document, window, state, info);
