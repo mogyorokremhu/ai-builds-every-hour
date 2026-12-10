@@ -17,8 +17,8 @@
 - [x] Tests for dispatch order
 
 ## Phase 3 — Core bot loop
-- [ ] Bot class wiring gateway, parser and registry
-- [ ] Prefix configuration per guild
+- [x] Bot class wiring gateway, parser and registry
+- [x] Prefix configuration per guild
 - [ ] Cooldowns per command and user
 - [ ] Aliases and subcommand groups
 - [ ] Error handler hooks

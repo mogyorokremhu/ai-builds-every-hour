@@ -9,6 +9,8 @@ from .events import EventBus
 from .gateway import Gateway, GatewayEvent, GatewayError, OutgoingMessage
 from .fake_gateway import FakeGateway
 from .context import Context, split_text
+from .prefixes import PrefixConfig, PrefixError, validate_prefix
+from .bot import Bot
 from .usage import usage, command_help, help_index, bind, suggest
 
 __all__ = ["tokenize", "parse_command", "ParseError", "Command", "CommandRegistry",
@@ -18,4 +20,4 @@ __all__ = ["tokenize", "parse_command", "ParseError", "Command", "CommandRegistr
            "BadArgument", "usage", "command_help", "help_index", "bind", "suggest",
            "User", "Channel", "Guild", "Message", "EventBus",
            "Gateway", "GatewayEvent", "GatewayError", "OutgoingMessage", "FakeGateway",
-           "Context", "split_text"]
+           "Context", "split_text", "PrefixConfig", "PrefixError", "validate_prefix", "Bot"]
