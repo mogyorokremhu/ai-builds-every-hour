@@ -18,6 +18,7 @@ import { mountHelp } from './ui/help.js';
 import { mountShortcuts } from './ui/shortcuts.js';
 import { mountSound } from './ui/sound.js';
 import { mountMotion } from './ui/motion.js';
+import { mountA11y } from './ui/a11y.js';
 
 const layoutCtl = mountLayout(document, window, window.localStorage);
 mountHelp(document);
@@ -60,3 +61,4 @@ const facPanel = mountFactionPanel(document.getElementById('factions'), state);
 const journalPanel = mountJournalPanel(document.getElementById('journal'), state, () => saveGame(state));
 const achPanel = mountAchievementsPanel(document.getElementById('achievements'), state);
 showRoute();
+mountA11y(document, map, state);

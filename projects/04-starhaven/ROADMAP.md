@@ -74,7 +74,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Keyboard shortcuts and focus handling
 - [x] Sound effects with WebAudio (no audio files), mute setting
 - [x] Animations: jump effect, explosions, UI transitions; respect prefers-reduced-motion
-- [ ] Accessibility pass (contrast, labels, keyboard-only play) and a browser smoke test script
+- [x] Accessibility pass (contrast, labels, keyboard-only play) and a browser smoke test script
 
 ## Phase 10 — Wrap-up
 - [ ] Headless economy simulation over 1000 game days; tune prices until no runaway profits

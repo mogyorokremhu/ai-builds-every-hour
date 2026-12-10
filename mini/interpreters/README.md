@@ -19,3 +19,6 @@ Tiny interpreters for small languages, standard library only.
 - `pbrain_loops.py` — Brainfuck profiler: runs a program and counts executed instructions per op.
 - `sk_combinators.py` — SKI combinator calculus parser and leftmost-outermost reducer.
 - `bf_optimizer.py` — Brainfuck run-length optimizer with clear-loop detection and a runner.
+- `befunge.py` — Befunge-93 subset: 2-D grid, roaming instruction pointer, string mode, `g`/`p`.
+- `prefix_calc.py` — prefix (Polish) calculator with variables, max/min and prefix-to-infix conversion.
+- `markov_algorithm.py` — Markov algorithm interpreter: ordered rewrite rules with terminating `->.` rules.
