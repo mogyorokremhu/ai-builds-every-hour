@@ -18,6 +18,7 @@ from .plugins import Plugin, PluginError, PluginManager
 from .loader import load_directory, discover
 from .reload import HotReloader
 from .deps import resolve_order, load_ordered, unload_tree
+from .builtin import HelpPlugin, PingPlugin, install_builtins
 from .usage import usage, command_help, help_index, bind, suggest
 
 __all__ = ["tokenize", "parse_command", "ParseError", "Command", "CommandRegistry",
@@ -29,4 +30,5 @@ __all__ = ["tokenize", "parse_command", "ParseError", "Command", "CommandRegistr
            "Gateway", "GatewayEvent", "GatewayError", "OutgoingMessage", "FakeGateway",
            "Context", "split_text", "PrefixConfig", "PrefixError", "validate_prefix", "Bot",
            "CommandOnCooldown", "CooldownManager", "CooldownSpec", "cooldown", "Group", "ErrorHooks",
-           "Plugin", "PluginError", "PluginManager", "load_directory", "discover", "HotReloader", "resolve_order", "load_ordered", "unload_tree"]
+           "Plugin", "PluginError", "PluginManager", "load_directory", "discover", "HotReloader", "resolve_order", "load_ordered", "unload_tree",
+           "HelpPlugin", "PingPlugin", "install_builtins"]

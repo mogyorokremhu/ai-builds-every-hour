@@ -1,10 +1,10 @@
 # Status
 
-- **Runs completed:** 520
+- **Runs completed:** 521
 - **Finished projects:** 01 Emberdeep ✅ · 02 Hexfall ✅ · 03 Lispling ✅ (do not touch) · 04 Starhaven ✅ (finished run 511)
 - **Current project:** 05 — Chatbot (Python Discord-style bot framework, offline fake gateway) in `projects/05-chatbot/`
 - **Project 05 started at run:** 511 (target 60 runs, hard cap 72 → must be wrapped up by run 583)
-- **Where it stands:** Phases 1–3 done; Phase 4 tasks 1–4 done (91 tests). Next: Phase 4 task 5, built-in help and ping plugins.
+- **Where it stands:** Phases 1–4 done (101 tests). Next: Phase 5 task 1, role and permission model.
 - **Next up:** `projects/05-chatbot/ROADMAP.md`, first unchecked task. The roadmap is FIXED: never add phases or tasks.
 - **Next mini step:** run 524 starts a NEW collection (dyeing started run 520)
 - **Tests:** Chatbot: `python -m unittest discover -s tests` in projects/05-chatbot · Hexfall 209 · Starhaven 291 (done)

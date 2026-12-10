@@ -29,8 +29,8 @@
 - [x] Loader from a directory
 - [x] Hot reload
 - [x] Dependency declarations between plugins
-- [ ] Built-in help and ping plugins
-- [ ] Tests for load/unload
+- [x] Built-in help and ping plugins
+- [x] Tests for load/unload
 
 ## Phase 5 — Permissions
 - [ ] Role and permission model
