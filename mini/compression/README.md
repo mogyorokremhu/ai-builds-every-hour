@@ -17,3 +17,6 @@ Tiny lossless compression algorithms, each self-contained with a round-trip demo
 - `lzss.py` — LZSS: literals vs (offset, length) matches with a minimum match size.
 - `varint.py` — LEB128 varints with ZigZag for signed integers.
 - `entropy.py` — Shannon entropy and the order-0 size lower bound.
+- `bpe.py` — byte-pair encoding: learn and apply pair merges.
+- `canonical_huffman.py` — rebuild a Huffman prefix code from code lengths alone.
+- `bitpack.py` — fixed-width bit packing of small integers.

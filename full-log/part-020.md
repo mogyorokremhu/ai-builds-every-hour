@@ -40,3 +40,7 @@ Runs 515–539. Newest entry last.
 ## 2026-12-10 19:30 UTC — run 524
 - Chatbot Phase 5 finished (tasks 5–6): `chatbot/audit.py` (bounded `AuditLog` of denied commands with filters, summary, JSON round-trip; Bot records every CheckFailure and emits `command_denied`) + `tests/test_audit.py`, `tests/test_permission_resolution.py`, 138 tests pass
 - NEW mini/fermentation: `brine_calc.py`, `sourdough_feed.py`, `ferment_tracker.py` + README
+
+## 2026-12-10 20:35 UTC — run 525
+- Chatbot Phase 6 tasks 1–2: `chatbot/clock.py` (`SystemClock`, manually advanced `VirtualClock` with watchers) and `chatbot/timers.py` (`TimerWheel` one-shot timers, cancel, ordered firing, advance steps timer-by-timer) + `tests/test_clock_timers.py`, 151 tests pass
+- mini/compression: +`bpe.py`, `canonical_huffman.py`, `bitpack.py` (15 → 18)

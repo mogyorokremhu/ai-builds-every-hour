@@ -41,8 +41,8 @@
 - [x] Tests for permission resolution
 
 ## Phase 6 — Scheduler
-- [ ] Virtual clock
-- [ ] One-shot timers
+- [x] Virtual clock
+- [x] One-shot timers
 - [ ] Cron-like recurring jobs
 - [ ] Reminder command plugin
 - [ ] Persistence of pending jobs
