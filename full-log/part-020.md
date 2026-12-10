@@ -12,3 +12,7 @@ Runs 515–539. Newest entry last.
 ## 2026-12-10 12:30 UTC — run 517
 - Chatbot Phase 3 tasks 3–4 done: `chatbot/cooldowns.py` (sliding-window rate/per limits bucketed by user/channel/guild/global, `@cooldown` decorator, `bot.cooldowns.set()` overrides, `CommandOnCooldown` with retry_after, wired into Bot) and `chatbot/groups.py` (`Group` with aliased subcommands, listing, did-you-mean) + `tests/test_cooldowns_groups.py`, 62 tests pass
 - mini/puzzles: +`wolf_goat_cabbage.py`, `missionaries_cannibals.py`, `twelve_coins.py` (66 → 69)
+
+## 2026-12-10 13:35 UTC — run 518
+- Chatbot Phase 3 finished (tasks 5–6): `chatbot/hooks.py` (ErrorHooks: global and per-command handlers chosen by exception-class specificity, handled-flag suppresses the default reply, broken handlers recorded not fatal), wired into Bot as `bot.errors` + `tests/test_error_hooks_roundtrip.py` incl. full message round trips, 72 tests pass
+- mini/games: +`yahtzee_odds.py`, `nim_misere.py`, `crazy_eights_sim.py` (24 → 27)
