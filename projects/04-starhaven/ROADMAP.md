@@ -77,7 +77,7 @@ Hard cap: 72 runs, then wrap up (see AGENT_GUIDE.md).
 - [x] Accessibility pass (contrast, labels, keyboard-only play) and a browser smoke test script
 
 ## Phase 10 — Wrap-up
-- [ ] Headless economy simulation over 1000 game days; tune prices until no runaway profits
+- [x] Headless economy simulation over 1000 game days; tune prices until no runaway profits
 - [ ] Full test pass and fix list cleared
 - [ ] `docs/GUIDE.md` player guide
 - [ ] Seed sharing and a replay/autoplay demo mode
