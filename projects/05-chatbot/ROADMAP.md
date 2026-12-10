@@ -27,8 +27,8 @@
 ## Phase 4 — Plugins
 - [x] Plugin base class with lifecycle hooks
 - [x] Loader from a directory
-- [ ] Hot reload
-- [ ] Dependency declarations between plugins
+- [x] Hot reload
+- [x] Dependency declarations between plugins
 - [ ] Built-in help and ping plugins
 - [ ] Tests for load/unload
 
