@@ -52,8 +52,8 @@
 - [x] Key-value store interface
 - [x] JSON file backend
 - [x] SQLite backend
-- [ ] Per-guild settings
-- [ ] Migrations
+- [x] Per-guild settings
+- [x] Migrations
 - [ ] Tests for both backends
 
 ## Phase 8 — Content plugins
