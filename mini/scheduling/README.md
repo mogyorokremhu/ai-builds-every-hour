@@ -8,3 +8,6 @@ CPU scheduling algorithm demos, standard library only. Each runs with no args as
 - `fcfs_metrics.py` — first-come-first-served with finish, turnaround and waiting times.
 - `edf.py` — earliest-deadline-first real-time simulation with a utilization check.
 - `mlfq.py` — multi-level feedback queue with growing quanta per level.
+- `lottery.py` — lottery scheduling with a seeded ticket draw per quantum.
+- `stride.py` — deterministic stride scheduling (proportional share by pass values).
+- `gantt.py` — ASCII Gantt chart renderer for any timeline.

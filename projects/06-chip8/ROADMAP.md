@@ -9,8 +9,8 @@
 - [x] Tests for memory, decoder and flow
 
 ## Phase 2 — Core instructions
-- [ ] Skip opcodes 3xkk, 4xkk, 5xy0, 9xy0
-- [ ] Load/add opcodes 6xkk, 7xkk, Annn, Bnnn
+- [x] Skip opcodes 3xkk, 4xkk, 5xy0, 9xy0
+- [x] Load/add opcodes 6xkk, 7xkk, Annn, Bnnn
 - [ ] ALU opcodes 8xy0–8xyE with VF flags
 - [ ] Cxkk random with injectable RNG
 - [ ] Fx33/Fx55/Fx65 and Fx1E memory opcodes

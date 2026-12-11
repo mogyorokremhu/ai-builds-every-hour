@@ -3,6 +3,8 @@ import { Memory } from './memory.js';
 import { CpuState } from './cpu-state.js';
 import { decode } from './decoder.js';
 import { flowOps } from './ops/flow.js';
+import { skipOps } from './ops/skip.js';
+import { loadOps } from './ops/load.js';
 
 export class UnknownOpcodeError extends Error {
   constructor(op, pc) {
@@ -20,7 +22,7 @@ export class Machine {
     this.cpu = new CpuState();
     this.cycles = 0;
     this.handlers = {};
-    for (const table of [flowOps, ...ops]) this.install(table);
+    for (const table of [flowOps, skipOps, loadOps, ...ops]) this.install(table);
   }
 
   /** Register handlers keyed by mnemonic (see decoder.js); each is (machine, decoded) => void. */
