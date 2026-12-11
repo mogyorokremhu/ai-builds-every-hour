@@ -41,3 +41,7 @@ Runs 540–564. Newest entry last.
 ## 2026-12-11 20:30 UTC — run 549
 - Chip8 Phase 1 tasks 4–6 (phase done): `src/machine.js` (`Machine` fetch/decode/execute loop, handler table, `UnknownOpcodeError`, `run(count, until)`) + `src/ops/flow.js` (RET/JP/CALL) + `tests/machine.test.js`, 20 tests pass
 - mini/dominoes: +`draw_probability.py`, `pip_histogram.py`, `train_layout.py` (10 → 13)
+
+## 2026-12-11 21:30 UTC — run 550
+- Chip8 Phase 2 tasks 1–2: `src/ops/skip.js` (3xkk/4xkk/5xy0/9xy0) + `src/ops/load.js` (6xkk/7xkk/Annn/Bnnn) wired into `Machine`, `tests/skip-load.test.js`, 25 tests pass
+- mini/scheduling: +`lottery.py`, `stride.py`, `gantt.py` (6 → 9)
