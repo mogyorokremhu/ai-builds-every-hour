@@ -17,3 +17,6 @@ Byte/text encodings implemented by hand, each with a self-check.
 - `base36_codec.py` — Base36 for integers and bytes (leading-zero safe).
 - `crockford32.py` — Crockford Base32 with check symbol and I/L/O tolerance.
 - `run_length.py` — run-length encoding in text and byte forms.
+- `punycode.py` — Punycode (RFC 3492) with IDNA labels, checked against Python's codec.
+- `bubblebabble.py` — Bubble Babble pronounceable encoding, checked against the spec vectors.
+- `ascii85_z85.py` — Z85 (ZeroMQ) base85 variant with the spec test vector.

@@ -57,7 +57,7 @@
 - [x] Tests for both backends
 
 ## Phase 8 — Content plugins
-- [ ] Dice and polls plugin
+- [x] Dice and polls plugin
 - [ ] Economy/points plugin
 - [ ] Moderation plugin (warn, mute)
 - [ ] Trivia plugin

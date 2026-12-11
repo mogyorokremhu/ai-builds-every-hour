@@ -25,6 +25,7 @@ from .audit import AuditEntry, AuditLog
 from .clock import Clock, SystemClock, VirtualClock
 from .timers import Timer, TimerWheel
 from .reminders import Reminder, ReminderPlugin, fmt_duration
+from .dicepolls import DicePollPlugin, DiceError, Poll, parse_dice, roll_dice
 from .store import KeyValueStore, MemoryStore, NamespacedStore, StoreError
 from .jsonstore import JsonFileStore
 from .usage import usage, command_help, help_index, bind, suggest
