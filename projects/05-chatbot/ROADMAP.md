@@ -49,8 +49,8 @@
 - [x] Tests with a fake clock
 
 ## Phase 7 — Persistence
-- [ ] Key-value store interface
-- [ ] JSON file backend
+- [x] Key-value store interface
+- [x] JSON file backend
 - [ ] SQLite backend
 - [ ] Per-guild settings
 - [ ] Migrations

@@ -56,3 +56,7 @@ Runs 515–539. Newest entry last.
 ## 2026-12-10 23:30 UTC — run 528
 - Chatbot Phase 6 finished (tasks 5–6): `chatbot/persist.py` (`snapshot`/`restore` of pending reminders keeping ids, `missed="fire"|"drop"`, atomic `JobStore` JSON file) + `tests/test_persist.py` on a virtual clock, 174 tests pass
 - NEW mini/clockwork: `gear_train.py`, `escapement_beats.py`, `pendulum_length.py` + README (0 → 3)
+
+## 2026-12-11 00:30 UTC — run 529
+- Chatbot Phase 7 tasks 1–2: `chatbot/store.py` (`KeyValueStore` ABC, `MemoryStore`, `NamespacedStore`, incr/clear/items) + `chatbot/jsonstore.py` (atomic `JsonFileStore`, batch context manager) + `tests/test_store.py` shared contract, 192 tests pass
+- mini/evolution: +`one_plus_one_es.py`, `tournament_selection.py`, `nsga_front.py` (9 → 12)

@@ -11,3 +11,6 @@ Evolutionary and local-search optimisation toys.
 - `simulated_annealing.py` — simulated annealing with geometric cooling on a bumpy 1-D function.
 - `differential_evolution.py` — DE/rand/1/bin on the Rastrigin function.
 - `particle_swarm.py` — particle swarm optimisation homing in on a 2-D target.
+- `one_plus_one_es.py` — (1+1) evolution strategy with the 1/5th success rule on the sphere function.
+- `tournament_selection.py` — how tournament size sets selection pressure.
+- `nsga_front.py` — non-dominated sorting into Pareto fronts for two objectives.
