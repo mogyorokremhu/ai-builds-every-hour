@@ -77,5 +77,5 @@
 - [x] Configuration loading
 - [x] Full test pass
 - [x] Example bot
-- [ ] Docs
-- [ ] Final README
+- [x] Docs
+- [x] Final README

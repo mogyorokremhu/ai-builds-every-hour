@@ -1,0 +1,13 @@
+# Chip8 — a CHIP-8 emulator with assembler, debugger and homebrew ROMs
+
+A JavaScript (ES modules, no build step, no dependencies) CHIP-8 virtual machine: CPU, display, input,
+timers and sound, plus an assembler, a disassembler, a debugger and a few homebrew ROMs written in
+the included assembler.
+
+- **Kind:** JS ES modules; browser front-end in `index.html` (later phases)
+- **Tests:** `node --test "tests/*.test.js"` from this folder
+- **Plan:** [ROADMAP.md](ROADMAP.md) — 10 phases x 6 tasks (fixed). Started at run 547, cap run 619.
+
+## Layout
+- `src/memory.js` — 4 KB memory, built-in hex font, ROM loading
+- `tests/` — `node:test` suites
