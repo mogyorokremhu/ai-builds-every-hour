@@ -20,3 +20,7 @@ Runs 540–564. Newest entry last.
 ## 2026-12-11 15:30 UTC — run 544
 - Chatbot Phase 10 task 1: `chatbot/metrics.py` (level-filtered structured `Logger` with JSONL dump, `Metrics` event-bus listener counting commands/errors/denials/unknown commands/unique users, attach/detach, rendered summary) + `tests/test_metrics.py`, 300 tests pass
 - NEW mini/bagpipes: `scale_frequencies.py`, `drone_beats.py`, `bag_pressure.py` + README (0 → 3)
+
+## 2026-12-11 16:30 UTC — run 545
+- Chatbot Phase 10 task 2: `chatbot/config.py` (JSON/INI loading, `CHATBOT_*` env overrides, validated frozen `BotConfig`, precedence defaults < file < env < overrides) + `tests/test_config.py`, 308 tests pass
+- mini/linguistics: +`ngram_overlap.py`, `lipogram.py`, `consonant_clusters.py` (9 → 12)

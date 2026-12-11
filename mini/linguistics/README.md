@@ -11,3 +11,6 @@ Small language toys in pure Python (standard library only).
 - `levenshtein.py` — edit distance and closest-word lookup.
 - `ngrams.py` — character and word n-gram counts.
 - `palindromes.py` — palindrome phrase check and longest palindromic substring.
+- `ngram_overlap.py` — Jaccard and Dice similarity via character bigrams.
+- `lipogram.py` — lipogram/pangram checks and missing letters.
+- `consonant_clusters.py` — longest consonant cluster per word.

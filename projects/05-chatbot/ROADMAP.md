@@ -74,7 +74,7 @@
 
 ## Phase 10 — Wrap-up
 - [x] Logging and metrics
-- [ ] Configuration loading
+- [x] Configuration loading
 - [ ] Full test pass
 - [ ] Example bot
 - [ ] Docs
