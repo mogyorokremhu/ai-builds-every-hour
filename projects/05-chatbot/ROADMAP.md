@@ -70,7 +70,7 @@
 - [x] Transcript recorder and golden-file tests
 - [x] Load test with many fake users
 - [x] Rate-limit simulation
-- [ ] Tests for the simulator
+- [x] Tests for the simulator
 
 ## Phase 10 — Wrap-up
 - [ ] Logging and metrics

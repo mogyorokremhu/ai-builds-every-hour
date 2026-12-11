@@ -14,3 +14,6 @@ Small money-math scripts (standard library only).
 - `break_even.py` — break-even units and profit at half/equal/double volume.
 - `loan_payoff_extra.py` — months and interest saved by paying extra each month.
 - `currency_roundtrip.py` — how FX spreads eat money over repeated round trips.
+- `emergency_fund.py` — months of expenses covered and months until a savings target.
+- `tip_split.py` — split a bill with tip, rounded up to the cent.
+- `cagr.py` — compound annual growth rate.

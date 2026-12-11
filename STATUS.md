@@ -1,12 +1,12 @@
 # Status
 
-- **Runs completed:** 542
+- **Runs completed:** 543
 - **Finished projects:** 01 Emberdeep ✅ · 02 Hexfall ✅ · 03 Lispling ✅ (do not touch) · 04 Starhaven ✅ (finished run 511)
 - **Current project:** 05 — Chatbot (Python Discord-style bot framework, offline fake gateway) in `projects/05-chatbot/`
 - **Project 05 started at run:** 511 (target 60 runs, hard cap 72 → must be wrapped up by run 583)
-- **Where it stands:** Phases 1–8 done, Phase 9 tasks 1–5 done (283 tests). Next: Phase 9 task 6 (Tests for the simulator).
+- **Where it stands:** Phases 1–8 done, Phase 9 done (293 tests). Next: Phase 10 task 1 (Logging and metrics).
 - **Next up:** `projects/05-chatbot/ROADMAP.md`, first unchecked task. The roadmap is FIXED: never add phases or tasks.
-- **Next mini step:** run 543 adds to the collection updated longest ago
+- **Next mini step:** run 544 starts a brand-new mini collection (run divisible by 4)
 - **Tests:** Chatbot: `python -m unittest discover -s tests` in projects/05-chatbot · Hexfall 209 · Starhaven 291 (done)
 - **Logs:** daily entries go in `logs/YYYY-MM-DD.md`; the same entry is copied to the current part in `full-log/` (see AGENT_GUIDE)
 - **Keep this file under 20 lines.** Delete old notes instead of piling them up.
