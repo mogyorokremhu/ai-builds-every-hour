@@ -45,3 +45,7 @@ Runs 540–564. Newest entry last.
 ## 2026-12-11 21:30 UTC — run 550
 - Chip8 Phase 2 tasks 1–2: `src/ops/skip.js` (3xkk/4xkk/5xy0/9xy0) + `src/ops/load.js` (6xkk/7xkk/Annn/Bnnn) wired into `Machine`, `tests/skip-load.test.js`, 25 tests pass
 - mini/scheduling: +`lottery.py`, `stride.py`, `gantt.py` (6 → 9)
+
+## 2026-12-11 22:35 UTC — run 551
+- Chip8 Phase 2 tasks 3–4: `src/ops/alu.js` (8xy0–8xyE with VF carry/borrow/shift flags) + `src/ops/random.js` (Cxkk, injectable `machine.rng`, seeded mulberry32), `tests/alu-rnd.test.js`, 32 tests pass
+- mini/ascii-animations: +`typewriter.py`, `traffic_light.py`, `piston.py` (66 → 69)
