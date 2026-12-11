@@ -13,8 +13,8 @@
 - [x] Load/add opcodes 6xkk, 7xkk, Annn, Bnnn
 - [x] ALU opcodes 8xy0–8xyE with VF flags
 - [x] Cxkk random with injectable RNG
-- [ ] Fx33/Fx55/Fx65 and Fx1E memory opcodes
-- [ ] Opcode-by-opcode tests
+- [x] Fx33/Fx55/Fx65 and Fx1E memory opcodes
+- [x] Opcode-by-opcode tests
 
 ## Phase 3 — Display
 - [ ] 64x32 frame buffer and 00E0 clear
