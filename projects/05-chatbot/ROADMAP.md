@@ -61,7 +61,7 @@
 - [x] Economy/points plugin
 - [x] Moderation plugin (warn, mute)
 - [x] Trivia plugin
-- [ ] Welcome messages
+- [x] Welcome messages
 - [ ] Tests for each plugin
 
 ## Phase 9 — Simulator

@@ -28,6 +28,7 @@ from .reminders import Reminder, ReminderPlugin, fmt_duration
 from .dicepolls import DicePollPlugin, DiceError, Poll, parse_dice, roll_dice
 from .moderation import ModerationPlugin, ModStore
 from .trivia import TriviaPlugin
+from .welcome import WelcomePlugin, WelcomeConfig
 from .store import KeyValueStore, MemoryStore, NamespacedStore, StoreError
 from .jsonstore import JsonFileStore
 from .usage import usage, command_help, help_index, bind, suggest

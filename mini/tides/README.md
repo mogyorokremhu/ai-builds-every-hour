@@ -11,3 +11,6 @@ Tide and lunar-cycle arithmetic, standard library only.
 - `tide_range.py` — classify tidal range as micro/meso/macro/mega-tidal (Davies).
 - `tide_height_at.py` — cosine interpolation of height between a low and high water, and time-to-height.
 - `anchor_depth.py` — depth under the keel, grounding check at low water, and anchor scope length.
+- `tidal_stream.py` — tidal stream rate profile by hour after slack, spring/neap interpolation, set distance.
+- `tide_gauge_filter.py` — despike plus moving-average filter for a noisy synthetic tide-gauge series.
+- `tidal_energy.py` — barrage energy and mean power from basin area and tidal range.
