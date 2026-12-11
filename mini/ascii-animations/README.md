@@ -72,6 +72,9 @@ or for a fixed number of frames with `--frames N`. Most accept `--fps`, `--width
 | [meteor_shower.py](meteor_shower.py) | Meteors streak across a starry sky with fading tails (`--seed`) |
 | [jellyfish.py](jellyfish.py) | Pulsing jellyfish drift upward trailing wavy tentacles (`--count`) |
 | [pinwheel.py](pinwheel.py) | A pinwheel spins with gusting wind |
+| [typewriter.py](typewriter.py) | A typewriter types lines with typos, backspaces and a carriage-return ding (`--typos`) |
+| [traffic_light.py](traffic_light.py) | Traffic light cycle with a walk-signal countdown (`--speed`) |
+| [piston.py](piston.py) | Crank-slider engine: connecting-rod geometry drives the piston (`--rpm`) |
 
 ```bash
 python fire.py
