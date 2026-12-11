@@ -54,7 +54,7 @@
 - [x] SQLite backend
 - [x] Per-guild settings
 - [x] Migrations
-- [ ] Tests for both backends
+- [x] Tests for both backends
 
 ## Phase 8 — Content plugins
 - [ ] Dice and polls plugin

@@ -68,3 +68,7 @@ Runs 515–539. Newest entry last.
 ## 2026-12-11 02:30 UTC — run 531
 - Chatbot Phase 7 tasks 4–5: `chatbot/settings.py` (typed per-guild `GuildSettings` with validators, defaults not stored) + `chatbot/migrations.py` (versioned `Migrator`, resumable, two built-in migrations) + `tests/test_settings_migrations.py`, 211 tests pass
 - mini/tools: +`duration.py`, `diffnums.py`, `pairup.py` (60 → 63)
+
+## 2026-12-11 03:30 UTC — run 532
+- Chatbot Phase 7 task 6 (phase done): `tests/test_backends_equivalence.py` — seeded random op sequences must agree across Memory/JSON/SQLite, reopen durability, settings + migrations on every backend, 214 tests pass
+- NEW mini/heraldry: `tinctures.py`, `ordinaries.py`, `blazon_svg.py` + README (0 → 3)
