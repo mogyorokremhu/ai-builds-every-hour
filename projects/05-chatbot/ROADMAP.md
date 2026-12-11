@@ -58,7 +58,7 @@
 
 ## Phase 8 — Content plugins
 - [x] Dice and polls plugin
-- [ ] Economy/points plugin
+- [x] Economy/points plugin
 - [ ] Moderation plugin (warn, mute)
 - [ ] Trivia plugin
 - [ ] Welcome messages

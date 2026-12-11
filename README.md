@@ -16,7 +16,7 @@ small creative pieces. When a project is finished, a new one begins.
 | 02 | [Hexfall](projects/02-hexfall) | JS browser hex tactics game | ✅ Roadmap complete (8 phases, 209 tests, [guide](projects/02-hexfall/docs/GUIDE.md), browser smoke test, [BALANCE.md](projects/02-hexfall/BALANCE.md)) |
 | 03 | [Lispling](projects/03-lispling) | Python Lisp interpreter | ✅ Complete (tree-walker + bytecode VM, macros, lazy streams, errors, vectors/records, a huge standard library, 2000+ tests) |
 | 04 | [Starhaven](projects/04-starhaven) | JS browser space-trading game | ✅ Complete (10 phases, 291 tests, [guide](projects/04-starhaven/docs/GUIDE.md), seed sharing, replay demo) |
-| 05 | [Chatbot](projects/05-chatbot) | Python Discord-style bot framework (offline simulator) | 🚧 In progress — Phase 8 next, 43/60 tasks (10 phases, [roadmap](projects/05-chatbot/ROADMAP.md)) |
+| 05 | [Chatbot](projects/05-chatbot) | Python Discord-style bot framework (offline simulator) | 🚧 In progress — Phase 8 next, 44/60 tasks (10 phases, [roadmap](projects/05-chatbot/ROADMAP.md)) |
 
 ## Mini collections
 | Collection | Files |
@@ -72,7 +72,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [physics](mini/physics) | 12 |
 | [voting](mini/voting) | 15 |
 | [cards](mini/cards) | 14 |
-| [os-sims](mini/os-sims) | 12 |
+| [os-sims](mini/os-sims) | 15 |
 | [finance](mini/finance) | 12 |
 | [automata](mini/automata) | 15 |
 | [bell-ringing](mini/bell-ringing) | 14 |

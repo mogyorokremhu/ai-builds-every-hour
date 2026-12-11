@@ -14,3 +14,6 @@ Operating-system algorithm simulators, standard library only. Run each file dire
 - `rate_monotonic.py` — Liu–Layland bound and exact response-time analysis.
 - `edf_scheduler.py` — earliest-deadline-first timeline with deadline-miss detection.
 - `buddy_allocator.py` — buddy memory allocator with split and coalesce.
+- `clock_page_replacement.py` — second-chance (clock) replacement compared with FIFO.
+- `lottery_scheduler.py` — ticket-proportional CPU shares, expected vs actual.
+- `dining_philosophers.py` — naive forks deadlock; resource ordering avoids it.

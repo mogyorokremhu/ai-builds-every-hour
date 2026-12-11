@@ -76,3 +76,7 @@ Runs 515–539. Newest entry last.
 ## 2026-12-11 04:30 UTC — run 533
 - Chatbot Phase 8 task 1: `chatbot/dicepolls.py` (`DicePollPlugin`: `!roll NdM±K` with limits, `!poll`/`!vote`/`!results`/`!endpoll`, one vote per user, bar-chart tallies) + `tests/test_dicepolls.py`, 222 tests pass
 - mini/encoding: +`punycode.py`, `bubblebabble.py`, `ascii85_z85.py` (15 → 18)
+
+## 2026-12-11 05:30 UTC — run 534
+- Chatbot Phase 8 task 2: `chatbot/economy.py` (`EconomyPlugin` + `Ledger`: `!balance`, `!daily` with cooldown, `!give`, `!gamble`, `!leaderboard`; any KeyValueStore backend, injectable clock) + `tests/test_economy.py`, 228 tests pass
+- mini/os-sims: +`clock_page_replacement.py`, `lottery_scheduler.py`, `dining_philosophers.py` (12 → 15)
