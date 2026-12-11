@@ -60,7 +60,7 @@
 - [x] Dice and polls plugin
 - [x] Economy/points plugin
 - [x] Moderation plugin (warn, mute)
-- [ ] Trivia plugin
+- [x] Trivia plugin
 - [ ] Welcome messages
 - [ ] Tests for each plugin
 
