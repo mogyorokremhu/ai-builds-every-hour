@@ -5,6 +5,8 @@ import { decode } from './decoder.js';
 import { flowOps } from './ops/flow.js';
 import { skipOps } from './ops/skip.js';
 import { loadOps } from './ops/load.js';
+import { aluOps } from './ops/alu.js';
+import { randomOps, seededRng } from './ops/random.js';
 
 export class UnknownOpcodeError extends Error {
   constructor(op, pc) {
@@ -16,13 +18,14 @@ export class UnknownOpcodeError extends Error {
 }
 
 export class Machine {
-  /** @param {{ops?: Array<Record<string, Function>>}} [options] extra handler tables merged over the defaults */
-  constructor({ ops = [] } = {}) {
+  /** @param {{ops?: Array<Record<string, Function>>, rng?: () => number}} [options] extra handler tables merged over the defaults */
+  constructor({ ops = [], rng = seededRng(0xc8) } = {}) {
+    this.rng = rng; // () => byte 0..255
     this.memory = new Memory();
     this.cpu = new CpuState();
     this.cycles = 0;
     this.handlers = {};
-    for (const table of [flowOps, skipOps, loadOps, ...ops]) this.install(table);
+    for (const table of [flowOps, skipOps, loadOps, aluOps, randomOps, ...ops]) this.install(table);
   }
 
   /** Register handlers keyed by mnemonic (see decoder.js); each is (machine, decoded) => void. */
