@@ -14,3 +14,6 @@ Small hand-written parsers, each with a built-in self-check.
 - `pratt_parser.py` — Pratt precedence-climbing parser (unary minus, right-assoc `^`, function calls) to AST and value.
 - `duration_parser.py` — '1h30m', '2 days', '1:02:03' and ISO `PT1H5M` durations to seconds and back.
 - `cron_parser.py` — 5-field cron parser (ranges, steps, names) with next-run computation.
+- `semver_parser.py` — semver 2.0.0 parse, precedence ordering, bumping and ^ ~ range matching.
+- `ebnf_checker.py` — tiny EBNF-style grammar interpreter that recognises strings by backtracking.
+- `indent_tree_parser.py` — indentation outline to nested tree, dump and leaf paths.

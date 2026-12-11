@@ -62,7 +62,7 @@
 - [x] Moderation plugin (warn, mute)
 - [x] Trivia plugin
 - [x] Welcome messages
-- [ ] Tests for each plugin
+- [x] Tests for each plugin
 
 ## Phase 9 — Simulator
 - [ ] Scripted conversation files

@@ -92,3 +92,7 @@ Runs 515–539. Newest entry last.
 ## 2026-12-11 08:30 UTC — run 537
 - Chatbot Phase 8 task 5: `chatbot/welcome.py` (`WelcomePlugin`: `member_join`/`member_leave` listeners, `{user}/{mention}/{server}/{count}` templates, `!welcome show|channel|message|goodbye|on|off|test|reset`, MANAGE_GUILD-gated, per-guild store config) + `tests/test_welcome.py`, 245 tests pass
 - mini/tides: +`tidal_stream.py`, `tide_gauge_filter.py`, `tidal_energy.py` (9 → 12)
+
+## 2026-12-11 09:30 UTC — run 538
+- Chatbot Phase 8 task 6 (phase done): `tests/test_all_plugins.py` — all content plugins load together without collisions, unload restoring the registry, survive repeated load/unload cycles, have descriptions and show up in `!help`; 252 tests pass
+- mini/parsers: +`semver_parser.py`, `ebnf_checker.py`, `indent_tree_parser.py` (12 → 15)
