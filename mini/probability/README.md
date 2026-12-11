@@ -14,3 +14,6 @@ Probability puzzles checked by simulation, each self-contained with a built-in c
 - `expected_max.py` — expected maximum of n dice: closed form vs. simulation.
 - `geometric_wait.py` — waiting time for the first success (mean 1/p) vs. simulation.
 - `poker_hands.py` — one-pair and flush odds by counting vs. simulated deals.
+- `two_envelopes.py` — two-envelope paradox: keep vs. switch vs. a threshold strategy.
+- `bertrand_box.py` — Bertrand's box paradox: exact 2/3 vs. simulated draws.
+- `runs_in_flips.py` — chance of a run of k heads in n flips: DP vs. simulation.
