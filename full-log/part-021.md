@@ -24,3 +24,7 @@ Runs 540–564. Newest entry last.
 ## 2026-12-11 16:30 UTC — run 545
 - Chatbot Phase 10 task 2: `chatbot/config.py` (JSON/INI loading, `CHATBOT_*` env overrides, validated frozen `BotConfig`, precedence defaults < file < env < overrides) + `tests/test_config.py`, 308 tests pass
 - mini/linguistics: +`ngram_overlap.py`, `lipogram.py`, `consonant_clusters.py` (9 → 12)
+
+## 2026-12-11 17:30 UTC — run 546
+- Chatbot Phase 10 tasks 3–4: `tests/test_full_suite.py` (every module imports, exports resolve, class docstrings, no TODO/stubs; added 7 missing docstrings) + `examples/example_bot.py` (config + SQLite store + all plugins + metrics, scripted demo and `--repl`) + `tests/test_example_bot.py`, 317 tests pass
+- mini/bicycles: +`cadence_speed.py`, `braking_distance.py`, `climb_power.py` (3 → 6)

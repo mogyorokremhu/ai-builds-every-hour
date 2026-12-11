@@ -21,6 +21,7 @@ class UserInputError(ParseError):
 
 
 class UnknownCommand(UserInputError):
+    """The invoked command does not exist; may carry close-match suggestions."""
     def __init__(self, name: str, suggestions: list[str] | None = None) -> None:
         msg = f"Unknown command `{name}`."
         if suggestions:
@@ -30,18 +31,21 @@ class UnknownCommand(UserInputError):
 
 
 class MissingArgument(UserInputError):
+    """A required argument was not supplied."""
     def __init__(self, param: str, **kw) -> None:
         super().__init__(f"Missing required argument `{param}`.", **kw)
         self.param = param
 
 
 class TooManyArguments(UserInputError):
+    """More arguments were supplied than the command accepts."""
     def __init__(self, extra: list[str], **kw) -> None:
         super().__init__(f"Too many arguments (unexpected: {' '.join(extra)}).", **kw)
         self.extra = extra
 
 
 class BadArgument(UserInputError):
+    """An argument could not be converted or failed validation."""
     def __init__(self, param: str, reason: str, **kw) -> None:
         super().__init__(f"Bad value for `{param}`: {reason}", **kw)
         self.param = param

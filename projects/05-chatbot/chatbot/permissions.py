@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 
 
 class Permission(enum.IntFlag):
+    """Bit flags for what a member may do."""
     NONE = 0
     SEND_MESSAGES = enum.auto()
     MANAGE_MESSAGES = enum.auto()

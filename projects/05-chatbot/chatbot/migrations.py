@@ -19,6 +19,7 @@ class MigrationError(StoreError):
 
 
 class Migrator:
+    """Applies versioned migration steps in order, resumable after a failure."""
     def __init__(self) -> None:
         self._steps: dict[int, tuple[str, Migration]] = {}
 

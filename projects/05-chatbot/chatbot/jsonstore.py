@@ -18,6 +18,7 @@ VERSION = 1
 
 
 class JsonFileStore(KeyValueStore):
+    """Key-value store persisted atomically to a JSON file."""
     def __init__(self, path: str, autosave: bool = True) -> None:
         self.path = path
         self.autosave = autosave
