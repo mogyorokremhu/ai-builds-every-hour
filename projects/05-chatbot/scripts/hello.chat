@@ -1,0 +1,11 @@
+# A tiny conversation with the built-in plugins.
+@user alice 1
+@user bob 2
+@channel general 10 5
+
+alice: !ping
+~ pong
+bob: just chatting
+! no reply
+alice: !help
+~ ping

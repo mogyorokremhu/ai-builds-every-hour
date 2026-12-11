@@ -8,3 +8,6 @@ Tiny sports maths and scoring.
 - `pythagorean.py` — Pythagorean win expectation from points scored/allowed.
 - `round_robin.py` — circle-method round-robin schedule generator.
 - `golf_handicap.py` — simplified World Handicap System index from score differentials.
+- `elo_margin.py` — Elo that scales updates by goal margin with a log damper.
+- `fantasy_points.py` — fantasy-football points from a configurable scoring table.
+- `swiss_pairing.py` — Swiss-system pairing by score without rematches.

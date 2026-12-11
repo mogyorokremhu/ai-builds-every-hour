@@ -65,8 +65,8 @@
 - [x] Tests for each plugin
 
 ## Phase 9 — Simulator
-- [ ] Scripted conversation files
-- [ ] Interactive REPL simulator
+- [x] Scripted conversation files
+- [x] Interactive REPL simulator
 - [ ] Transcript recorder and golden-file tests
 - [ ] Load test with many fake users
 - [ ] Rate-limit simulation
