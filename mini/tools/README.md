@@ -65,6 +65,9 @@ Small, dependency-free command-line utilities. Each runs with `python <file>.py`
 | `movavg.py` | Moving average over numbers (`-w N`) |
 | `nthline.py` | Print every Nth line with optional offset |
 | `bracketchk.py` | Find the first unbalanced bracket with line:col |
+| `duration.py` | Parse `1h30m`/`2d 4h` to seconds and format seconds back (`-f`) |
+| `diffnums.py` | Differences between consecutive numbers on stdin (`-p` for percent change) |
+| `pairup.py` | Join two files line by line like `paste`, with `-d` delimiter and padding |
 
 (The three "twins" come from two parallel runs in hour 7 that built the same ideas independently.)
 
