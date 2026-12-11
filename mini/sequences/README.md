@@ -14,3 +14,6 @@ Famous integer sequences, each self-contained with built-in asserts.
 - `padovan.py` — Padovan and Perrin sequences, plastic number, Perrin primality check.
 - `golomb.py` — Golomb's self-describing sequence.
 - `van_eck.py` — Van Eck's distance-since-last-seen sequence.
+- `hofstadter.py` — Hofstadter Q-sequence and Female/Male mutual recursion.
+- `ulam_numbers.py` — Ulam numbers (unique sums of two distinct earlier terms).
+- `farey.py` — Farey sequences via the next-term recurrence, neighbour determinant check.
