@@ -51,7 +51,7 @@
 ## Phase 7 — Persistence
 - [x] Key-value store interface
 - [x] JSON file backend
-- [ ] SQLite backend
+- [x] SQLite backend
 - [ ] Per-guild settings
 - [ ] Migrations
 - [ ] Tests for both backends

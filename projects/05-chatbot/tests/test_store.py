@@ -4,6 +4,7 @@ import tempfile
 import unittest
 
 from chatbot.jsonstore import JsonFileStore
+from chatbot.sqlitestore import SqliteStore
 from chatbot.store import MemoryStore, StoreError
 
 
@@ -118,6 +119,48 @@ class JsonStoreTests(StoreContract, unittest.TestCase):
             json.dump({"version": 99, "data": {}}, fh)
         with self.assertRaises(StoreError):
             JsonFileStore(self.path)
+
+
+class SqliteStoreTests(StoreContract, unittest.TestCase):
+    def make(self):
+        return SqliteStore(":memory:")
+
+    def test_persists_across_connections(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "db.sqlite")
+            a = SqliteStore(path)
+            a.set("g:1", {"p": "!"})
+            a.close()
+            b = SqliteStore(path)
+            self.assertEqual(b.get("g:1"), {"p": "!"})
+            b.close()
+
+    def test_transaction_rollback(self):
+        s = self.make()
+        s.set("a", 1)
+        with self.assertRaises(RuntimeError):
+            with s:
+                s.set("a", 2)
+                s.set("b", 3)
+                raise RuntimeError
+        self.assertEqual(s.get("a"), 1)
+        self.assertFalse(s.has("b"))
+
+    def test_nested_transaction_commits_once(self):
+        s = self.make()
+        with s:
+            with s:
+                s.set("x", 1)
+            s.set("y", 2)
+        self.assertEqual(s.keys(), ["x", "y"])
+
+    def test_prefix_with_sql_wildcards(self):
+        s = self.make()
+        s.set("a%b", 1)
+        s.set("axb", 2)
+        s.set("a_b", 3)
+        self.assertEqual(s.keys("a%"), ["a%b"])
+        self.assertEqual(s.keys("a_"), ["a_b"])
 
 
 if __name__ == "__main__":

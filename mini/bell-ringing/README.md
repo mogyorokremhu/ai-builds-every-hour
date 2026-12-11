@@ -13,3 +13,6 @@ Change ringing: permutations of bells rung in sequence.
 - `touch_length.py` — number of changes for plain hunt on n bells to come round.
 - `row_order.py` — cycle structure and order of a row (times rung to return to rounds).
 - `cyclic_rows.py` — queens, kings, tittums and cyclic rotation rows on n bells.
+- `composition_score.py` — counts rounds, queens, kings, tittums and rollups in a touch.
+- `hunting_positions.py` — place of a chosen bell in every row of plain hunt.
+- `blue_line.py` — ASCII blue line of one bell through a touch.
