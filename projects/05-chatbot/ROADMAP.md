@@ -73,7 +73,7 @@
 - [x] Tests for the simulator
 
 ## Phase 10 — Wrap-up
-- [ ] Logging and metrics
+- [x] Logging and metrics
 - [ ] Configuration loading
 - [ ] Full test pass
 - [ ] Example bot
