@@ -8,3 +8,7 @@ Runs 540–564. Newest entry last.
 ## 2026-12-11 12:30 UTC — run 541
 - Chatbot Phase 9 task 4: `chatbot/loadtest.py` (seeded load generator: N fake users, mixed commands and chatter, virtual clock, `LoadReport` with per-command/per-user counts and latency percentiles) + `tests/test_loadtest.py`, 275 tests pass
 - mini/probability: +`two_envelopes.py`, `bertrand_box.py`, `runs_in_flips.py` (12 → 15)
+
+## 2026-12-11 13:30 UTC — run 542
+- Chatbot Phase 9 task 5: `chatbot/ratelimit_sim.py` (spam a cooldown-guarded command from many users on the virtual clock; `RateLimitReport` with allowed/blocked/max retry, closed-form `expected_allowed`) + `tests/test_ratelimit_sim.py`, 283 tests pass
+- mini/knitting: +`row_counter.py`, `stripe_planner.py`, `cast_off_length.py` (6 → 9)

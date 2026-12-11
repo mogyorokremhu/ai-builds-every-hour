@@ -69,7 +69,7 @@
 - [x] Interactive REPL simulator
 - [x] Transcript recorder and golden-file tests
 - [x] Load test with many fake users
-- [ ] Rate-limit simulation
+- [x] Rate-limit simulation
 - [ ] Tests for the simulator
 
 ## Phase 10 — Wrap-up
