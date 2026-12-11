@@ -10,4 +10,7 @@ the included assembler.
 
 ## Layout
 - `src/memory.js` — 4 KB memory, built-in hex font, ROM loading
+- `src/cpu-state.js`, `src/decoder.js` — registers/stack and opcode field decoder
+- `src/machine.js` — `Machine` fetch/decode/execute loop with an installable handler table
+- `src/ops/flow.js` — RET, JP, CALL
 - `tests/` — `node:test` suites

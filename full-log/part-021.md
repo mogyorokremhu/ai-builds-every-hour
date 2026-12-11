@@ -37,3 +37,7 @@ Runs 540–564. Newest entry last.
 ## 2026-12-11 19:35 UTC — run 548
 - Chip8 Phase 1 tasks 2–3: `src/cpu-state.js` (V0–VF, I, PC, 16-deep stack with over/underflow checks) + `src/decoder.js` (nibble/x/y/n/kk/nnn fields and mnemonics) with tests, 11 pass
 - NEW mini/aquariums: `nitrogen_cycle.py`, `stocking_calc.py`, `water_change.py` + README (0 → 3)
+
+## 2026-12-11 20:30 UTC — run 549
+- Chip8 Phase 1 tasks 4–6 (phase done): `src/machine.js` (`Machine` fetch/decode/execute loop, handler table, `UnknownOpcodeError`, `run(count, until)`) + `src/ops/flow.js` (RET/JP/CALL) + `tests/machine.test.js`, 20 tests pass
+- mini/dominoes: +`draw_probability.py`, `pip_histogram.py`, `train_layout.py` (10 → 13)

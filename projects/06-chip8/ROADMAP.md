@@ -4,9 +4,9 @@
 - [x] Memory, built-in font and ROM loading
 - [x] Registers, stack, program counter, index register
 - [x] Opcode decoder (nibbles, nnn, kk, x, y)
-- [ ] Fetch/decode/execute loop skeleton
-- [ ] Flow opcodes: 00EE, 1nnn, 2nnn
-- [ ] Tests for memory, decoder and flow
+- [x] Fetch/decode/execute loop skeleton
+- [x] Flow opcodes: 00EE, 1nnn, 2nnn
+- [x] Tests for memory, decoder and flow
 
 ## Phase 2 — Core instructions
 - [ ] Skip opcodes 3xkk, 4xkk, 5xy0, 9xy0

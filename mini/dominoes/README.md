@@ -12,3 +12,6 @@ Domino tile tools, standard library only. Each runs with no args as a demo + sel
 - `tile_counter.py` — tile counts by property with closed-form checks.
 - `bridge_count.py` — tiles playable on an open end; connectable pair counts.
 - `domino_tiling.py` — count domino tilings of an m x n board with broken-profile DP (8x8 = 12988816).
+- `draw_probability.py` — boneyard draw odds for a wanted pip with exact fractions.
+- `pip_histogram.py` — pip-total histogram of a double-n set with a text bar chart.
+- `train_layout.py` — Mexican Train longest train from a hand by backtracking.

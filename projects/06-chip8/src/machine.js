@@ -1,0 +1,73 @@
+// The machine: memory + CPU state + a fetch/decode/execute loop driven by a handler table.
+import { Memory } from './memory.js';
+import { CpuState } from './cpu-state.js';
+import { decode } from './decoder.js';
+import { flowOps } from './ops/flow.js';
+
+export class UnknownOpcodeError extends Error {
+  constructor(op, pc) {
+    super(`unknown opcode 0x${op.toString(16).padStart(4, '0')} at 0x${pc.toString(16).padStart(3, '0')}`);
+    this.name = 'UnknownOpcodeError';
+    this.op = op;
+    this.pc = pc;
+  }
+}
+
+export class Machine {
+  /** @param {{ops?: Array<Record<string, Function>>}} [options] extra handler tables merged over the defaults */
+  constructor({ ops = [] } = {}) {
+    this.memory = new Memory();
+    this.cpu = new CpuState();
+    this.cycles = 0;
+    this.handlers = {};
+    for (const table of [flowOps, ...ops]) this.install(table);
+  }
+
+  /** Register handlers keyed by mnemonic (see decoder.js); each is (machine, decoded) => void. */
+  install(table) {
+    Object.assign(this.handlers, table);
+  }
+
+  reset() {
+    this.memory.reset();
+    this.cpu.reset();
+    this.cycles = 0;
+  }
+
+  loadRom(rom) {
+    return this.memory.loadRom(rom);
+  }
+
+  /** Read the opcode at PC and move PC past it. Returns the raw word. */
+  fetch() {
+    const op = this.memory.readWord(this.cpu.pc);
+    this.cpu.advance();
+    return op;
+  }
+
+  /** Run one instruction. Returns the decoded instruction that was executed. */
+  step() {
+    const at = this.cpu.pc;
+    const op = this.fetch();
+    const d = decode(op);
+    const handler = this.handlers[d.name];
+    if (!handler) {
+      this.cpu.setPc(at);
+      throw new UnknownOpcodeError(op, at);
+    }
+    handler(this, d);
+    this.cycles++;
+    return d;
+  }
+
+  /** Run up to `count` instructions; stops early (returning how many ran) when `until(machine)` is true. */
+  run(count, until = null) {
+    let ran = 0;
+    while (ran < count) {
+      if (until && until(this)) break;
+      this.step();
+      ran++;
+    }
+    return ran;
+  }
+}
