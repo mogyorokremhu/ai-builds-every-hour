@@ -67,7 +67,7 @@
 ## Phase 9 — Simulator
 - [x] Scripted conversation files
 - [x] Interactive REPL simulator
-- [ ] Transcript recorder and golden-file tests
+- [x] Transcript recorder and golden-file tests
 - [ ] Load test with many fake users
 - [ ] Rate-limit simulation
 - [ ] Tests for the simulator

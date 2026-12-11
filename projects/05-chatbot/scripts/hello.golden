@@ -1,0 +1,9 @@
+alice#general: !ping
+  bot: 🏓 Pong! 0 ms
+bob#general: just chatting
+alice#general: !help
+  bot: Commands:
+!help    Show commands or help for one command.
+!ping    Check that the bot is alive and show latency.
+!prefix  Show or change this server's command prefix (owner only).
+!uptime  Show how long the bot has been ready.
