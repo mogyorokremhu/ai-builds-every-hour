@@ -1,0 +1,49 @@
+// Opcode decoder: splits a 16-bit word into its fields and names the instruction.
+export function decode(op) {
+  op &= 0xffff;
+  return {
+    op,
+    nibble: op >> 12,
+    x: (op >> 8) & 0xf,
+    y: (op >> 4) & 0xf,
+    n: op & 0xf,
+    kk: op & 0xff,
+    nnn: op & 0xfff,
+    name: mnemonic(op),
+  };
+}
+
+/** Identify the instruction by name, or 'UNKNOWN'. */
+export function mnemonic(op) {
+  const hi = op >> 12;
+  const n = op & 0xf;
+  const kk = op & 0xff;
+  switch (hi) {
+    case 0x0:
+      if (op === 0x00e0) return 'CLS';
+      if (op === 0x00ee) return 'RET';
+      return 'SYS';
+    case 0x1: return 'JP';
+    case 0x2: return 'CALL';
+    case 0x3: return 'SE_BYTE';
+    case 0x4: return 'SNE_BYTE';
+    case 0x5: return n === 0 ? 'SE_REG' : 'UNKNOWN';
+    case 0x6: return 'LD_BYTE';
+    case 0x7: return 'ADD_BYTE';
+    case 0x8: {
+      const names = { 0: 'LD_REG', 1: 'OR', 2: 'AND', 3: 'XOR', 4: 'ADD_REG', 5: 'SUB', 6: 'SHR', 7: 'SUBN', 0xe: 'SHL' };
+      return names[n] ?? 'UNKNOWN';
+    }
+    case 0x9: return n === 0 ? 'SNE_REG' : 'UNKNOWN';
+    case 0xa: return 'LD_I';
+    case 0xb: return 'JP_V0';
+    case 0xc: return 'RND';
+    case 0xd: return 'DRW';
+    case 0xe: return kk === 0x9e ? 'SKP' : kk === 0xa1 ? 'SKNP' : 'UNKNOWN';
+    case 0xf: {
+      const names = { 0x07: 'LD_VX_DT', 0x0a: 'LD_KEY', 0x15: 'LD_DT', 0x18: 'LD_ST', 0x1e: 'ADD_I', 0x29: 'LD_FONT', 0x33: 'LD_BCD', 0x55: 'LD_MEM_STORE', 0x65: 'LD_MEM_LOAD' };
+      return names[kk] ?? 'UNKNOWN';
+    }
+    default: return 'UNKNOWN';
+  }
+}

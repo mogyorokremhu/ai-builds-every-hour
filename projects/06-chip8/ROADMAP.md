@@ -2,8 +2,8 @@
 
 ## Phase 1 — Machine state
 - [x] Memory, built-in font and ROM loading
-- [ ] Registers, stack, program counter, index register
-- [ ] Opcode decoder (nibbles, nnn, kk, x, y)
+- [x] Registers, stack, program counter, index register
+- [x] Opcode decoder (nibbles, nnn, kk, x, y)
 - [ ] Fetch/decode/execute loop skeleton
 - [ ] Flow opcodes: 00EE, 1nnn, 2nnn
 - [ ] Tests for memory, decoder and flow
