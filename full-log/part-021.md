@@ -28,3 +28,8 @@ Runs 540–564. Newest entry last.
 ## 2026-12-11 17:30 UTC — run 546
 - Chatbot Phase 10 tasks 3–4: `tests/test_full_suite.py` (every module imports, exports resolve, class docstrings, no TODO/stubs; added 7 missing docstrings) + `examples/example_bot.py` (config + SQLite store + all plugins + metrics, scripted demo and `--repl`) + `tests/test_example_bot.py`, 317 tests pass
 - mini/bicycles: +`cadence_speed.py`, `braking_distance.py`, `climb_power.py` (3 → 6)
+
+## 2026-12-11 18:35 UTC — run 547
+- Chatbot Phase 10 tasks 5–6: `docs/GUIDE.md` (concepts, plugin how-to, testing) + final README; ROADMAP complete — **project 05 Chatbot ✅ finished** (317 tests)
+- Started project 06 Chip8 (JS CHIP-8 emulator): README, fixed 10-phase roadmap, `src/memory.js` (4 KB memory, hex font, ROM loader) + `tests/memory.test.js` (Phase 1 task 1)
+- mini/cartography: +`contour_interval.py`, `great_circle.py` (3 → 5); mini/caves: +`cave_echo.py` (3 → 4)
