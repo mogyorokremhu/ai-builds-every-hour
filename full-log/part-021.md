@@ -65,3 +65,7 @@ Runs 540–564. Newest entry last.
 ## 2026-12-12 02:40 UTC — run 555
 - Chip8 Phase 3 tasks 5–6: `src/ascii.js` (full-block, half-block, framed terminal renderers) + `tests/ascii.test.js`; Phase 3 complete, 59 tests pass
 - mini/bingo: +`pattern_odds.py`, `free_space.py`, `card_uniqueness.py` (6 → 9)
+
+## 2026-12-12 03:35 UTC — run 556
+- Chip8 Phase 4 tasks 1–2: `src/keypad.js` (16-key state, mask) and `src/ops/input-ops.js` (Ex9E/ExA1 skips) wired into Machine; `tests/keypad.test.js`, 64 tests pass
+- NEW mini/paper-airplanes: `glide_ratio.py`, `wing_loading.py`, `fold_count.py` + README
