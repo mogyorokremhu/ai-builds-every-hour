@@ -44,3 +44,7 @@ Runs 565–589. Newest entry last.
 ## 2026-12-12 22:30 UTC — run 575
 - Chip8 Phase 9 task 2: `src/homebrew/pong.js` — one-player Pong in assembly (keys 1/4, throttled AI paddle, DRW-collision paddle bounces, scoreboard, first to 5), registered as built-in "pong"; `tests/pong.test.js`, 200 tests pass
 - mini/ascii-animations: +`escalator.py`, `drawbridge.py`, `seesaw.py` (69 → 72)
+
+## 2026-12-12 23:30 UTC — run 576
+- Chip8 Phase 9 task 3: `src/homebrew/snake.js` — Snake in assembly (2x2 cells, ring-buffer body, keys 2/8/4/6, DRW-collision self/apple detection, win at 15 apples), registered as built-in "snake"; `tests/snake.test.js`, 208 tests pass
+- mini/bonsai (new): `watering_interval.py`, `branch_wire.py`, `trunk_taper.py` + README

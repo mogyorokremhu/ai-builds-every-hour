@@ -2,6 +2,7 @@
 import { assembleToBytes } from './asm/index.js';
 import { BOUNCE_SOURCE } from './homebrew/bounce.js';
 import { PONG_SOURCE } from './homebrew/pong.js';
+import { SNAKE_SOURCE } from './homebrew/snake.js';
 
 export const MAX_ROM_SIZE = 4096 - 0x200;
 
@@ -35,6 +36,7 @@ export const BUILTIN_ROMS = {
   'draw digit': 'start: ld v0, 28\n ld v1, 13\n ld v2, 7\n ld f, v2\n drw v0, v1, 5\nhalt: jp halt\n',
   'bounce': BOUNCE_SOURCE,
   'pong': PONG_SOURCE,
+  'snake': SNAKE_SOURCE,
   'counter': 'ld v3, 0\nloop: add v3, 1\n ld v0, 10\n ld v1, 10\n ld f, v3\n cls\n drw v0, v1, 5\n jp loop\n',
 };
 
