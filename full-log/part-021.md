@@ -69,3 +69,7 @@ Runs 540–564. Newest entry last.
 ## 2026-12-12 03:35 UTC — run 556
 - Chip8 Phase 4 tasks 1–2: `src/keypad.js` (16-key state, mask) and `src/ops/input-ops.js` (Ex9E/ExA1 skips) wired into Machine; `tests/keypad.test.js`, 64 tests pass
 - NEW mini/paper-airplanes: `glide_ratio.py`, `wing_loading.py`, `fold_count.py` + README
+
+## 2026-12-12 04:40 UTC — run 557
+- Chip8 Phase 4 tasks 3–4: Fx0A wait-for-key (PC rewinds until a key is down) and 60 Hz delay/sound timers (`src/timers.js`, `src/ops/timer-ops.js`: Fx07/Fx15/Fx18) wired into Machine; `tests/timers.test.js`, 70 tests pass
+- mini/bio: +`tm_wallace.py`, `cpg_islands.py`, `poly_run_finder.py` (15 → 18)

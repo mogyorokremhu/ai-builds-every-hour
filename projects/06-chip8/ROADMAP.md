@@ -27,8 +27,8 @@
 ## Phase 4 — Input, timers and sound
 - [x] 16-key keypad state
 - [x] Ex9E / ExA1 key skips
-- [ ] Fx0A wait-for-key
-- [ ] Delay and sound timers at 60 Hz
+- [x] Fx0A wait-for-key
+- [x] Delay and sound timers at 60 Hz
 - [ ] Beeper abstraction (square-wave Web Audio plus a silent stub)
 - [ ] Timing and input tests
 

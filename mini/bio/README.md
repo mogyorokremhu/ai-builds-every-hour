@@ -17,3 +17,6 @@ Tiny bioinformatics helpers, each self-contained with a built-in check.
 - `reverse_complement.py` — reverse complement with IUPAC ambiguity codes (DNA/RNA).
 - `nucleotide_entropy.py` — Shannon entropy of a sequence and sliding windows.
 - `mutation_sim.py` — point-mutation simulator with transition/transversion bias.
+- `tm_wallace.py` — Wallace-rule primer melting temperature and primer-pair Tm gap.
+- `cpg_islands.py` — sliding-window CpG island finder (GC and obs/exp CpG).
+- `poly_run_finder.py` — homopolymer runs of a minimum length.
