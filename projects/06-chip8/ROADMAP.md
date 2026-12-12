@@ -59,8 +59,8 @@
 ## Phase 8 — Browser front-end
 - [x] Canvas renderer and index.html
 - [x] Keyboard mapping and on-screen keypad
-- [ ] ROM picker and drag-and-drop load
-- [ ] Speed, pause and step controls
+- [x] ROM picker and drag-and-drop load
+- [x] Speed, pause and step controls
 - [ ] Debugger panel
 - [ ] Front-end smoke tests
 

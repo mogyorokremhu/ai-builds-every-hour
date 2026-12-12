@@ -16,6 +16,8 @@
 <body>
 <h1>Chip8</h1>
 <canvas id="screen" width="640" height="320"></canvas>
+<div><select id="rom"><option value="">built-in ROM…</option></select> <input type="file" id="file" accept=".ch8,.c8,.rom,application/octet-stream"> <span>or drop a ROM on the page</span></div>
+<div><button id="pause">Pause</button> <button id="step">Step</button> <button id="slower">Slower</button> <button id="faster">Faster</button> <span id="speed"></span></div>
 <label>Theme <select id="theme"></select></label>
 <div id="keypad"></div>
 <div id="status"></div>

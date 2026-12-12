@@ -11,3 +11,6 @@ Small music-theory helpers, standard library only. Run from this folder.
 - `diatonic_chords.py` — diatonic triads of a major key and Roman-numeral analysis.
 - `nashville.py` — Nashville number system conversion between keys.
 - `voice_leading.py` — smooth voicings that minimize total semitone movement.
+- `key_detection.py` — guess the major key of a melody by scale-fit scoring.
+- `modes_of_key.py` — the seven modes sharing one major scale's notes.
+- `chord_inversions.py` — triad inversions with slash-chord names.
