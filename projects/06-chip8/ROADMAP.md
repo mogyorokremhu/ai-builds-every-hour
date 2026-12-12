@@ -1,4 +1,4 @@
-# Roadmap (FIXED: 10 phases x 6 tasks, never extend)
+# Roadmap (FIXED: 20 phases, never extend)
 
 ## Phase 1 — Machine state
 - [x] Memory, built-in font and ROM loading
@@ -72,10 +72,90 @@
 - [ ] Hex-digit clock using timers
 - [ ] ROM build script and golden-frame tests
 
-## Phase 10 — Wrap-up
-- [ ] Save states
+## Phase 10 — Save states and tooling
+- [ ] Save states (serialize and restore the whole machine)
 - [ ] Instruction-per-second benchmark
-- [ ] Full test pass
+- [ ] Rewind buffer
+- [ ] Screenshot and animated-frame export
+- [ ] ROM metadata database (title, author, recommended quirks)
+- [ ] Tooling tests
+
+## Phase 11 — SUPER-CHIP
+- [ ] 128x64 high-resolution mode (00FF / 00FE)
+- [ ] Scroll opcodes 00Cn, 00FB, 00FC
+- [ ] 00FD exit and 16x16 sprites
+- [ ] Big font Fx30
+- [ ] Fx75 / Fx85 persistent flag registers
+- [ ] SUPER-CHIP tests
+
+## Phase 12 — XO-CHIP
+- [ ] Bitplane selection Fn01 and two-plane drawing
+- [ ] Register-range opcodes 5xy2 / 5xy3
+- [ ] F000 long index load
+- [ ] Audio pattern buffer and pitch (Fx3A)
+- [ ] Four-colour palette rendering
+- [ ] XO-CHIP tests
+
+## Phase 13 — Assembler v2
+- [ ] Expression evaluator (arithmetic in operands)
+- [ ] Macros with parameters
+- [ ] Conditional assembly (if / else / endif)
+- [ ] Include files and simple modules
+- [ ] Listing and symbol-table output
+- [ ] Assembler v2 tests
+
+## Phase 14 — Analysis tools
+- [ ] Control-flow graph from a ROM
+- [ ] Label inference for the disassembler
+- [ ] Code versus data separation
+- [ ] Sprite viewer for data regions
+- [ ] Memory heat map of reads and writes
+- [ ] Analysis tests
+
+## Phase 15 — Debugger v2
+- [ ] Conditional breakpoints (expressions)
+- [ ] Expression watches in the panel
+- [ ] Reverse stepping using the trace
+- [ ] Call-stack view
+- [ ] Scriptable debugger commands
+- [ ] Debugger v2 tests
+
+## Phase 16 — Compatibility lab
+- [ ] Community-style test-ROM suite runner
+- [ ] Automatic quirk detection per ROM
+- [ ] Per-ROM config profiles
+- [ ] Compatibility report page
+- [ ] Random-opcode fuzzer
+- [ ] Lab tests
+
+## Phase 17 — More homebrew ROMs
+- [ ] Breakout
+- [ ] Tetris-style falling blocks
+- [ ] Maze generator
+- [ ] Game of Life
+- [ ] Chip tune player demo
+- [ ] Golden-frame tests for the new ROMs
+
+## Phase 18 — Front-end polish
+- [ ] Colour themes and palettes
+- [ ] CRT scanline / glow effect
+- [ ] Touch controls for phones
+- [ ] Settings persistence (in memory fallback)
+- [ ] ROM library browser UI
+- [ ] Front-end polish smoke tests
+
+## Phase 19 — Performance and reliability
+- [ ] Basic-block decode cache
+- [ ] Benchmark suite with reports
+- [ ] Property-based tests for the ALU
+- [ ] Deterministic input recording and replay
+- [ ] Headless CLI runner
+- [ ] Reliability tests
+
+## Phase 20 — Wrap-up
+- [ ] Full test pass and fixes
 - [ ] Example session script
-- [ ] Docs
+- [ ] Architecture guide
+- [ ] User docs
+- [ ] Release notes
 - [ ] Final README

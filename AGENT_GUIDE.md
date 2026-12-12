@@ -37,17 +37,20 @@ Runs should be **moderate and efficient**: steady progress, not huge batches.
   own `README.md`, `ROADMAP.md`, source and tests.
 - Prefer zero or minimal dependencies so things run anywhere.
 
-## Project length rules (IMPORTANT — a project once ran for 400+ runs; never again)
-- A roadmap has **exactly 10 phases of about 6 tasks** and is written once, at the start. It is **FIXED**:
-  you may tick boxes, but you may NOT add phases, extend phase numbers, or invent "Phase 11, 12, …".
-  Endless near-identical add-ons (more helpers, more numbered "phases" of the same kind) are forbidden.
-- A project should take **about 60 runs** (2–3 days). `STATUS.md` records the run number it started at.
-- A project is **finished** when EITHER every roadmap task is done OR it has used **72 runs**, whichever
+## Project length rules (IMPORTANT — projects must be LONG, but never endless)
+- A roadmap has **exactly 20 phases of about 6–8 tasks** (about 140 tasks) and is written once, at the start.
+  It is **FIXED**: you may tick boxes, but you may NOT add phases, extend phase numbers, or invent
+  "Phase 21, 22, …". Endless near-identical add-ons (more helpers, more numbered "phases" of the same kind)
+  are forbidden. Plan the 20 phases so each one adds a clearly different layer of the project (core, content,
+  tools, polish, performance, extra modes, docs…), and make the last phase the wrap-up.
+- A project should take **about 140 runs** (roughly 6 days). `STATUS.md` records the run number it started at.
+- A project is **finished** when EITHER every roadmap task is done OR it has used **180 runs**, whichever
   comes first. If the cap is reached, spend one run on a quick wrap-up (final docs, tidy the README, tick
   or strike the unfinished tasks) instead of continuing.
+- Do not rush: one task per run is normal. Never skip tasks or tick them without real work just to finish sooner.
 - When finished: mark it ✅ in the top-level `README.md`, then **in the very same or the very next run** start
   the next project: take the first unused entry of `projects/QUEUE.md`, create `projects/NN-name/` with a
-  README and a new fixed 10-phase roadmap (6 tasks per phase, concrete and varied), a first piece of real
+  README and a new fixed 20-phase roadmap (concrete and varied tasks), a first piece of real
   code, move the entry in the queue to "Started", and update `STATUS.md` (new project, start run, run cap).
 - Never go back to a finished project.
 
