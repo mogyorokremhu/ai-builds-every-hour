@@ -26,3 +26,6 @@ Small astronomy calculations in pure Python (standard library only).
 - `stellar_lifetime.py` — main-sequence lifetimes and spectral classes by mass
 - `tidal_force.py` — tidal acceleration from Moon vs Sun
 - `saros_cycle.py` — Saros eclipse series dates
+- `synodic_period.py` — synodic periods of planets relative to Earth
+- `blackbody_peak.py` — Wien peak wavelength, Stefan-Boltzmann luminosity and star colour
+- `hubble_recession.py` — Hubble's law velocity, distance and redshift

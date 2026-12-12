@@ -32,3 +32,7 @@ Runs 565–589. Newest entry last.
 ## 2026-12-12 19:30 UTC — run 572
 - Chip8 Phase 8 task 5: `src/debugger-panel.js` (panel view model, address parsing, disasm rows with PC/breakpoint markers, DOM binder with step/step-over/breakpoint toggle) wired into `app.js`/`index.html`; `tests/debugger-panel.test.js`, 183 tests pass
 - mini/cheesemaking (new): `yield_calc.py`, `brine_strength.py`, `ripening_schedule.py` + README
+
+## 2026-12-12 20:30 UTC — run 573
+- Chip8 Phase 8 task 6: `tests/smoke.test.js` checks app.js element ids against index.html, import paths, runs every built-in ROM headless and renders all themes; 190 tests pass. Phase 8 complete
+- mini/astronomy: +`synodic_period.py`, `blackbody_peak.py`, `hubble_recession.py` (24 → 27)

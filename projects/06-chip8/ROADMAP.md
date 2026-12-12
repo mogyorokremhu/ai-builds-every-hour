@@ -62,7 +62,7 @@
 - [x] ROM picker and drag-and-drop load
 - [x] Speed, pause and step controls
 - [x] Debugger panel
-- [ ] Front-end smoke tests
+- [x] Front-end smoke tests
 
 ## Phase 9 — Homebrew ROMs
 - [ ] Bouncing ball demo (assembly)
