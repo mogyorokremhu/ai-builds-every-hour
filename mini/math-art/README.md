@@ -20,3 +20,6 @@ Pictures from maths. Pure standard library, each file runnable on its own.
 - `apollonian_ascii.py` — greedy circle packing drawn as ASCII circles.
 - `truchet_ascii.py` — Truchet diagonal tiles forming flowing patterns.
 - `maurer_rose_svg.py` — Maurer rose (rose curve with fixed angle steps) as SVG.
+- `spirograph_ascii.py` — hypotrochoid spirograph curves (R, r, d) as ASCII.
+- `sierpinski_carpet_ascii.py` — Sierpinski carpet from base-3 digits.
+- `cantor_dust_ascii.py` — the Cantor set, one row per removal level.

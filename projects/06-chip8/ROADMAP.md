@@ -37,8 +37,8 @@
 - [x] Quirk presets for COSMAC VIP, SUPER-CHIP and modern
 - [x] Display-wait quirk
 - [x] Test-ROM runner harness
-- [ ] Known opcode test ROM expectations
-- [ ] Quirk tests
+- [x] Known opcode test ROM expectations
+- [x] Quirk tests
 
 ## Phase 6 — Assembler
 - [ ] Tokenizer and mnemonic table
