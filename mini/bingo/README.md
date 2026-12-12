@@ -8,3 +8,6 @@
 - `odds.py` — exact probability a single line is complete after n balls.
 - `caller.py` — ball caller that draws without replacement and announces B-12 style.
 - `cards_needed.py` — Monte Carlo: how many cards make a line by ball N likely.
+- `pattern_odds.py` — Monte Carlo median ball for four corners, X and postage stamp.
+- `free_space.py` — how much the free centre helps a line.
+- `card_uniqueness.py` — how many distinct cards exist and collision odds.

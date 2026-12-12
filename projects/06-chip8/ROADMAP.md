@@ -21,8 +21,8 @@
 - [x] Dxyn sprite draw with XOR and collision flag
 - [x] Wrapping versus clipping quirk
 - [x] Fx29 font sprite lookup
-- [ ] ASCII renderer for terminals
-- [ ] Display tests
+- [x] ASCII renderer for terminals
+- [x] Display tests
 
 ## Phase 4 — Input, timers and sound
 - [ ] 16-key keypad state
