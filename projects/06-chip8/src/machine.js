@@ -38,6 +38,7 @@ export class Machine {
     this.keypad = new Keypad();
     this.timers = new Timers();
     this.waitingForKey = false;
+    this.vblank = false; // set by advanceTime on each 60 Hz tick; consumed by Dxyn under displayWait
     this.cycles = 0;
     this.handlers = {};
     for (const table of [flowOps, skipOps, loadOps, aluOps, randomOps, memoryOps, displayOps, inputOps, timerOps, ...ops]) this.install(table);
@@ -62,6 +63,7 @@ export class Machine {
     this.timers.reset();
     this.beeper.stop();
     this.waitingForKey = false;
+    this.vblank = false;
     this.cycles = 0;
   }
 
@@ -94,6 +96,7 @@ export class Machine {
   /** Advance the 60 Hz timers by `ms` of wall-clock time and sync the beeper. Returns ticks run. */
   advanceTime(ms) {
     const ticks = this.timers.advance(ms);
+    if (ticks > 0) this.vblank = true;
     this.beeper.set(this.timers.beeping);
     return ticks;
   }
