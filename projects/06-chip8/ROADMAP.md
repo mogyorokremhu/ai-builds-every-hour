@@ -42,8 +42,8 @@
 
 ## Phase 6 — Assembler
 - [x] Tokenizer and mnemonic table
-- [ ] Two-pass label resolution
-- [ ] Directives: db, dw, org, equ
+- [x] Two-pass label resolution
+- [x] Directives: db, dw, org, equ
 - [ ] Error messages with line numbers
 - [ ] Assemble-to-bytes API and CLI
 - [ ] Assembler tests
