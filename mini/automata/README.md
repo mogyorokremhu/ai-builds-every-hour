@@ -17,3 +17,6 @@ Finite and pushdown automata demos, standard library only. Run from this folder.
 - `dfa_union_words.py` — counts accepted words per length with DP over state distributions.
 - `nfa_reverse.py` — NFA reversal (flip edges, swap start/accept) with a check.
 - `dfa_dot.py` — exports a DFA as Graphviz DOT text.
+- `nfa_union.py` — NFA union with a fresh epsilon-start, cross-checked against both inputs.
+- `dfa_reachable.py` — reachable vs dead states of a DFA.
+- `pumping_check.py` — brute-force pumping-lemma split search (regular vs a^n b^n).

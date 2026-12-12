@@ -14,6 +14,7 @@ import { Keypad } from './keypad.js';
 import { inputOps } from './ops/input-ops.js';
 import { Timers } from './timers.js';
 import { timerOps } from './ops/timer-ops.js';
+import { SilentBeeper } from './beeper.js';
 
 export class UnknownOpcodeError extends Error {
   constructor(op, pc) {
@@ -25,8 +26,9 @@ export class UnknownOpcodeError extends Error {
 }
 
 export class Machine {
-  /** @param {{ops?: Array<Record<string, Function>>, rng?: () => number}} [options] extra handler tables merged over the defaults */
-  constructor({ ops = [], rng = seededRng(0xc8) } = {}) {
+  /** @param {{ops?: Array<Record<string, Function>>, rng?: () => number, beeper?: object}} [options] extra handler tables merged over the defaults */
+  constructor({ ops = [], rng = seededRng(0xc8), beeper = new SilentBeeper() } = {}) {
+    this.beeper = beeper;
     this.rng = rng; // () => byte 0..255
     this.memory = new Memory();
     this.cpu = new CpuState();
@@ -50,6 +52,7 @@ export class Machine {
     this.display.clear();
     this.keypad.clear();
     this.timers.reset();
+    this.beeper.stop();
     this.waitingForKey = false;
     this.cycles = 0;
   }
@@ -78,6 +81,13 @@ export class Machine {
     handler(this, d);
     this.cycles++;
     return d;
+  }
+
+  /** Advance the 60 Hz timers by `ms` of wall-clock time and sync the beeper. Returns ticks run. */
+  advanceTime(ms) {
+    const ticks = this.timers.advance(ms);
+    this.beeper.set(this.timers.beeping);
+    return ticks;
   }
 
   /** Run up to `count` instructions; stops early (returning how many ran) when `until(machine)` is true. */

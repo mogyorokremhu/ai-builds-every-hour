@@ -29,8 +29,8 @@
 - [x] Ex9E / ExA1 key skips
 - [x] Fx0A wait-for-key
 - [x] Delay and sound timers at 60 Hz
-- [ ] Beeper abstraction (square-wave Web Audio plus a silent stub)
-- [ ] Timing and input tests
+- [x] Beeper abstraction (square-wave Web Audio plus a silent stub)
+- [x] Timing and input tests
 
 ## Phase 5 — Quirks and compatibility
 - [ ] Quirk flags (shift, load/store increment, jump with offset)
