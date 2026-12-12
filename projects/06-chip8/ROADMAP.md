@@ -50,7 +50,7 @@
 
 ## Phase 7 — Disassembler and debugger
 - [x] Disassembler for every opcode
-- [ ] Breakpoints and single-step
+- [x] Breakpoints and single-step
 - [ ] Register and memory inspector
 - [ ] Watchpoints on registers and addresses
 - [ ] Execution trace ring buffer
