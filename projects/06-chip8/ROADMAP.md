@@ -52,9 +52,9 @@
 - [x] Disassembler for every opcode
 - [x] Breakpoints and single-step
 - [x] Register and memory inspector
-- [ ] Watchpoints on registers and addresses
-- [ ] Execution trace ring buffer
-- [ ] Debugger tests
+- [x] Watchpoints on registers and addresses
+- [x] Execution trace ring buffer
+- [x] Debugger tests
 
 ## Phase 8 — Browser front-end
 - [ ] Canvas renderer and index.html

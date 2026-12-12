@@ -8,3 +8,6 @@ Small garden-planning scripts (standard library only).
 - `seed_germination.py` — how many seeds to sow to reach a target seedling count with 90% confidence.
 - `plant_spacing.py` — plants per bed for square vs triangular spacing.
 - `compost_ratio.py` — carbon:nitrogen ratio of a compost mix.
+- `soil_ph.py` — lime needed to raise soil pH by soil type and bed area.
+- `growing_degree_days.py` — growing degree days and days to maturity from daily temperatures.
+- `succession_sowing.py` — repeated sowing dates across a season.

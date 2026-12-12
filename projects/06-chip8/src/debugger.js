@@ -1,5 +1,7 @@
 // Debugger: breakpoints and single-step control on top of a Machine.
 import { disasmOp } from './disasm.js';
+import { Watchpoints } from './watchpoints.js';
+import { TraceBuffer } from './trace.js';
 
 /** Reasons a debugger run can stop. */
 export const StopReason = Object.freeze({
@@ -7,6 +9,7 @@ export const StopReason = Object.freeze({
   STEP: 'step',
   LIMIT: 'limit',
   ERROR: 'error',
+  WATCH: 'watch',
 });
 
 export class Debugger {
@@ -14,6 +17,8 @@ export class Debugger {
   constructor(machine) {
     this.machine = machine;
     this.breakpoints = new Map(); // address -> { enabled, condition }
+    this.watch = new Watchpoints(machine);
+    this.trace = null; // set with enableTrace()
   }
 
   /** Add (or replace) a breakpoint at `addr`; optional `condition(machine)` must be true to stop. */
@@ -53,12 +58,24 @@ export class Debugger {
     return !!bp && bp.enabled && (!bp.condition || !!bp.condition(this.machine));
   }
 
+  /** Start recording the last `capacity` executed instructions. */
+  enableTrace(capacity = 64) {
+    this.trace = new TraceBuffer(this.machine, capacity);
+    return this.trace;
+  }
+
+  /** One machine step with trace recording. */
+  #exec() {
+    if (this.trace) this.trace.record();
+    this.machine.step();
+  }
+
   /** Execute exactly one instruction (ignores breakpoints). Returns a description of it. */
   step() {
     const m = this.machine;
     const pc = m.cpu.pc;
     const op = m.memory.readWord(pc);
-    m.step();
+    this.#exec();
     return { pc, op, text: disasmOp(op), reason: StopReason.STEP };
   }
 
@@ -74,7 +91,7 @@ export class Debugger {
     let ran = 0;
     while (m.cpu.sp >= depth && ran < limit) {
       if (this.atBreakpoint()) return { ...first, reason: StopReason.BREAKPOINT, stoppedAt: m.cpu.pc };
-      m.step();
+      this.#exec();
       ran++;
     }
     return { ...first, reason: ran >= limit ? StopReason.LIMIT : StopReason.STEP };
@@ -89,11 +106,18 @@ export class Debugger {
     const m = this.machine;
     let ran = 0;
     try {
-      if (limit > 0) { m.step(); ran++; }
+      this.watch.check(); // reset baselines
+      if (limit > 0) {
+        this.#exec(); ran++;
+        const w = this.watch.check();
+        if (w.length) return { reason: StopReason.WATCH, ran, pc: m.cpu.pc, changes: w };
+      }
       while (ran < limit) {
         if (this.atBreakpoint()) return { reason: StopReason.BREAKPOINT, ran, pc: m.cpu.pc };
-        m.step();
+        this.#exec();
         ran++;
+        const w = this.watch.check();
+        if (w.length) return { reason: StopReason.WATCH, ran, pc: m.cpu.pc, changes: w };
       }
     } catch (error) {
       return { reason: StopReason.ERROR, ran, pc: m.cpu.pc, error };
