@@ -1,0 +1,103 @@
+// Debugger: breakpoints and single-step control on top of a Machine.
+import { disasmOp } from './disasm.js';
+
+/** Reasons a debugger run can stop. */
+export const StopReason = Object.freeze({
+  BREAKPOINT: 'breakpoint',
+  STEP: 'step',
+  LIMIT: 'limit',
+  ERROR: 'error',
+});
+
+export class Debugger {
+  /** @param {import('./machine.js').Machine} machine */
+  constructor(machine) {
+    this.machine = machine;
+    this.breakpoints = new Map(); // address -> { enabled, condition }
+  }
+
+  /** Add (or replace) a breakpoint at `addr`; optional `condition(machine)` must be true to stop. */
+  addBreakpoint(addr, condition = null) {
+    this.breakpoints.set(addr & 0xfff, { enabled: true, condition });
+  }
+
+  removeBreakpoint(addr) {
+    return this.breakpoints.delete(addr & 0xfff);
+  }
+
+  toggleBreakpoint(addr) {
+    addr &= 0xfff;
+    if (this.breakpoints.has(addr)) this.breakpoints.delete(addr);
+    else this.addBreakpoint(addr);
+    return this.breakpoints.has(addr);
+  }
+
+  setEnabled(addr, enabled) {
+    const bp = this.breakpoints.get(addr & 0xfff);
+    if (bp) bp.enabled = !!enabled;
+    return !!bp;
+  }
+
+  clearBreakpoints() {
+    this.breakpoints.clear();
+  }
+
+  /** Sorted list of breakpoint addresses. */
+  listBreakpoints() {
+    return [...this.breakpoints.keys()].sort((a, b) => a - b);
+  }
+
+  /** True when an enabled breakpoint at the current PC wants to stop. */
+  atBreakpoint() {
+    const bp = this.breakpoints.get(this.machine.cpu.pc);
+    return !!bp && bp.enabled && (!bp.condition || !!bp.condition(this.machine));
+  }
+
+  /** Execute exactly one instruction (ignores breakpoints). Returns a description of it. */
+  step() {
+    const m = this.machine;
+    const pc = m.cpu.pc;
+    const op = m.memory.readWord(pc);
+    m.step();
+    return { pc, op, text: disasmOp(op), reason: StopReason.STEP };
+  }
+
+  /**
+   * Step over: like step(), but a CALL runs until the subroutine returns
+   * (stack depth back to the starting level), a breakpoint hits, or `limit` instructions run.
+   */
+  stepOver(limit = 100000) {
+    const m = this.machine;
+    const first = this.step();
+    if (first.op >> 12 !== 0x2) return first;
+    const depth = m.cpu.sp; // depth after the CALL pushed its return address
+    let ran = 0;
+    while (m.cpu.sp >= depth && ran < limit) {
+      if (this.atBreakpoint()) return { ...first, reason: StopReason.BREAKPOINT, stoppedAt: m.cpu.pc };
+      m.step();
+      ran++;
+    }
+    return { ...first, reason: ran >= limit ? StopReason.LIMIT : StopReason.STEP };
+  }
+
+  /**
+   * Run until a breakpoint or `limit` instructions. The instruction sitting on a breakpoint at
+   * the start is executed first so "continue" moves off it.
+   * Returns { reason, ran, pc, error? }.
+   */
+  run(limit = 100000) {
+    const m = this.machine;
+    let ran = 0;
+    try {
+      if (limit > 0) { m.step(); ran++; }
+      while (ran < limit) {
+        if (this.atBreakpoint()) return { reason: StopReason.BREAKPOINT, ran, pc: m.cpu.pc };
+        m.step();
+        ran++;
+      }
+    } catch (error) {
+      return { reason: StopReason.ERROR, ran, pc: m.cpu.pc, error };
+    }
+    return { reason: StopReason.LIMIT, ran, pc: m.cpu.pc };
+  }
+}
