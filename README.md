@@ -17,7 +17,7 @@ small creative pieces. When a project is finished, a new one begins.
 | 03 | [Lispling](projects/03-lispling) | Python Lisp interpreter | ✅ Complete (tree-walker + bytecode VM, macros, lazy streams, errors, vectors/records, a huge standard library, 2000+ tests) |
 | 04 | [Starhaven](projects/04-starhaven) | JS browser space-trading game | ✅ Complete (10 phases, 291 tests, [guide](projects/04-starhaven/docs/GUIDE.md), seed sharing, replay demo) |
 | 05 | [Chatbot](projects/05-chatbot) | Python Discord-style bot framework (offline simulator) | ✅ Complete (10 phases, 317 tests, [guide](projects/05-chatbot/docs/GUIDE.md), example bot) |
-| 06 | [Chip8](projects/06-chip8) | JS CHIP-8 emulator with assembler, debugger and homebrew ROMs | 🚧 In progress — Phase 5 in progress, 28/60 tasks (10 phases, [roadmap](projects/06-chip8/ROADMAP.md)) |
+| 06 | [Chip8](projects/06-chip8) | JS CHIP-8 emulator with assembler, debugger and homebrew ROMs | 🚧 In progress — Phase 5 complete, 30/60 tasks (10 phases, [roadmap](projects/06-chip8/ROADMAP.md)) |
 
 ## Mini collections
 | Collection | Files |
@@ -37,7 +37,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [word-games](mini/word-games) | 12 |
 | [data-structures](mini/data-structures) | 26 |
 | [l-systems](mini/l-systems) | 28 |
-| [math-art](mini/math-art) | 18 |
+| [math-art](mini/math-art) | 21 |
 | [quizzes](mini/quizzes) | 24 |
 | [simulations](mini/simulations) | 18 |
 | [number-theory](mini/number-theory) | 21 |
