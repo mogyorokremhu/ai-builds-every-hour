@@ -44,8 +44,8 @@
 - [x] Tokenizer and mnemonic table
 - [x] Two-pass label resolution
 - [x] Directives: db, dw, org, equ
-- [ ] Error messages with line numbers
-- [ ] Assemble-to-bytes API and CLI
+- [x] Error messages with line numbers
+- [x] Assemble-to-bytes API and CLI
 - [ ] Assembler tests
 
 ## Phase 7 — Disassembler and debugger
