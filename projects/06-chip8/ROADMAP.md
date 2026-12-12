@@ -65,7 +65,7 @@
 - [x] Front-end smoke tests
 
 ## Phase 9 — Homebrew ROMs
-- [ ] Bouncing ball demo (assembly)
+- [x] Bouncing ball demo (assembly)
 - [ ] Pong clone
 - [ ] Snake
 - [ ] Lights-out puzzle

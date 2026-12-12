@@ -8,3 +8,6 @@ Fishkeeping maths, standard library only.
 - `ph_buffer.py` — pH from KH and CO2, and the reverse.
 - `heater_size.py` — heater wattage for a tank and temperature lift.
 - `evaporation.py` — weekly evaporation loss and salinity creep.
+- `lighting_hours.py` — lumens target and ramped photoperiod schedule.
+- `salt_mix.py` — grams of marine salt mix and specific gravity for a target salinity.
+- `feeding_plan.py` — daily food mass from biomass and the ammonia it adds.

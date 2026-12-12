@@ -20,4 +20,5 @@ the included assembler.
 - `src/display.js` — 64x32 frame buffer, XOR sprite drawing
 - `src/ops/display-ops.js` — 00E0, Dxyn
 - `src/asm/` — assembler; `src/disasm.js` — disassembler (`disassemble()`, `formatDisasm()`)
+- `src/homebrew/bounce.js` — bouncing-ball homebrew ROM source (also the "bounce" built-in)
 - `src/inspector.js` — register/memory inspector (`formatRegisters`, `hexDump`, `spriteView`, `diffRegisters`, `nearPc`)
