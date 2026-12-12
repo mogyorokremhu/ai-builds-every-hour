@@ -41,7 +41,7 @@
 - [x] Quirk tests
 
 ## Phase 6 — Assembler
-- [ ] Tokenizer and mnemonic table
+- [x] Tokenizer and mnemonic table
 - [ ] Two-pass label resolution
 - [ ] Directives: db, dw, org, equ
 - [ ] Error messages with line numbers
