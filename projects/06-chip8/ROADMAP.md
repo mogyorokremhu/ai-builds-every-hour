@@ -66,7 +66,7 @@
 
 ## Phase 9 — Homebrew ROMs
 - [x] Bouncing ball demo (assembly)
-- [ ] Pong clone
+- [x] Pong clone
 - [ ] Snake
 - [ ] Lights-out puzzle
 - [ ] Hex-digit clock using timers
