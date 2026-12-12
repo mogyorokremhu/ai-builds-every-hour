@@ -8,6 +8,8 @@ import { loadOps } from './ops/load.js';
 import { aluOps } from './ops/alu.js';
 import { randomOps, seededRng } from './ops/random.js';
 import { memoryOps } from './ops/memory-ops.js';
+import { Display } from './display.js';
+import { displayOps } from './ops/display-ops.js';
 
 export class UnknownOpcodeError extends Error {
   constructor(op, pc) {
@@ -24,9 +26,10 @@ export class Machine {
     this.rng = rng; // () => byte 0..255
     this.memory = new Memory();
     this.cpu = new CpuState();
+    this.display = new Display();
     this.cycles = 0;
     this.handlers = {};
-    for (const table of [flowOps, skipOps, loadOps, aluOps, randomOps, memoryOps, ...ops]) this.install(table);
+    for (const table of [flowOps, skipOps, loadOps, aluOps, randomOps, memoryOps, displayOps, ...ops]) this.install(table);
   }
 
   /** Register handlers keyed by mnemonic (see decoder.js); each is (machine, decoded) => void. */
@@ -37,6 +40,7 @@ export class Machine {
   reset() {
     this.memory.reset();
     this.cpu.reset();
+    this.display.clear();
     this.cycles = 0;
   }
 

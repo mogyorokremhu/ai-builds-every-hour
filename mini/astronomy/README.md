@@ -23,3 +23,6 @@ Small astronomy calculations in pure Python (standard library only).
 - `syzygy_gap.py` — upcoming mean new moons
 - `sun_altitude.py` — noon sun altitude by latitude
 - `parallax_distance.py` — parallax to distance
+- `stellar_lifetime.py` — main-sequence lifetimes and spectral classes by mass
+- `tidal_force.py` — tidal acceleration from Moon vs Sun
+- `saros_cycle.py` — Saros eclipse series dates

@@ -17,8 +17,8 @@
 - [x] Opcode-by-opcode tests
 
 ## Phase 3 — Display
-- [ ] 64x32 frame buffer and 00E0 clear
-- [ ] Dxyn sprite draw with XOR and collision flag
+- [x] 64x32 frame buffer and 00E0 clear
+- [x] Dxyn sprite draw with XOR and collision flag
 - [ ] Wrapping versus clipping quirk
 - [ ] Fx29 font sprite lookup
 - [ ] ASCII renderer for terminals

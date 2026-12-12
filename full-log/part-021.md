@@ -53,3 +53,7 @@ Runs 540–564. Newest entry last.
 ## 2026-12-11 23:35 UTC — run 552
 - Chip8 Phase 2 tasks 5–6 (phase done): `src/ops/memory-ops.js` (Fx1E, Fx33 BCD, Fx55, Fx65) wired into `Machine`, `tests/memory-ops.test.js` incl. opcode-table coverage; 41 tests pass
 - NEW mini/kaleidoscopes (3 files + README): `mirror_wedge.py`, `rotation_count.py`, `bead_tumble.py`
+
+## 2026-12-12 00:40 UTC — run 553
+- Chip8 Phase 3 tasks 1–2: `src/display.js` (64x32 `Display`, XOR `drawSprite` with collision, edge clipping) + `src/ops/display-ops.js` (00E0, Dxyn) wired into `Machine`, `tests/display.test.js`, 48 tests pass
+- mini/astronomy: +`stellar_lifetime.py`, `tidal_force.py`, `saros_cycle.py` (21 → 24)
