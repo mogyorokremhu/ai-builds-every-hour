@@ -75,6 +75,9 @@ or for a fixed number of frames with `--frames N`. Most accept `--fps`, `--width
 | [typewriter.py](typewriter.py) | A typewriter types lines with typos, backspaces and a carriage-return ding (`--typos`) |
 | [traffic_light.py](traffic_light.py) | Traffic light cycle with a walk-signal countdown (`--speed`) |
 | [piston.py](piston.py) | Crank-slider engine: connecting-rod geometry drives the piston (`--rpm`) |
+| [escalator.py](escalator.py) | Passengers ride a scrolling diagonal escalator belt (`--seed`) |
+| [drawbridge.py](drawbridge.py) | A drawbridge lifts to let a sailboat pass, then lowers |
+| [seesaw.py](seesaw.py) | A seesaw tilts by the kids' weights (`--left`, `--right`) |
 
 ```bash
 python fire.py
