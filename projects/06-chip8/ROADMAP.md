@@ -61,7 +61,7 @@
 - [x] Keyboard mapping and on-screen keypad
 - [x] ROM picker and drag-and-drop load
 - [x] Speed, pause and step controls
-- [ ] Debugger panel
+- [x] Debugger panel
 - [ ] Front-end smoke tests
 
 ## Phase 9 — Homebrew ROMs

@@ -10,6 +10,7 @@
   #keypad { display: grid; grid-template-columns: repeat(4, 56px); gap: 6px; }
   #keypad button { height: 48px; font-size: 18px; background: #222; color: #ddd; border: 1px solid #555; border-radius: 6px; touch-action: none; }
   #keypad button:active { background: #3a6; }
+  #dbg { background: #181818; border: 1px solid #444; padding: 8px; font: 12px monospace; min-width: 440px; margin: 0; }
   #status { color: #f88; min-height: 1.2em; }
 </style>
 </head>
@@ -20,6 +21,7 @@
 <div><button id="pause">Pause</button> <button id="step">Step</button> <button id="slower">Slower</button> <button id="faster">Faster</button> <span id="speed"></span></div>
 <label>Theme <select id="theme"></select></label>
 <div id="keypad"></div>
+<details open><summary>Debugger</summary><div><input id="bp" size="5" placeholder="200"> <button id="bp-toggle">Toggle breakpoint</button> <button id="dbg-step">Step</button> <button id="dbg-over">Step over</button></div><pre id="dbg"></pre></details>
 <div id="status"></div>
 <p>Keys 1234 / QWER / ASDF / ZXCV map to the hex keypad.</p>
 <script type="module" src="src/app.js"></script>

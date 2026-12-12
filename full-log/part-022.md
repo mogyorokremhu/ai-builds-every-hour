@@ -28,3 +28,7 @@ Runs 565–589. Newest entry last.
 ## 2026-12-12 18:30 UTC — run 571
 - Chip8 Phase 8 tasks 3–4: `src/rom-loader.js` (validation, File/drop loading, built-in ROM catalog) and `src/run-controls.js` (speed ladder, pause, single-step); wired into `app.js`/`index.html`; `tests/rom-controls.test.js`, 179 tests pass
 - mini/music-theory: +`key_detection.py`, `modes_of_key.py`, `chord_inversions.py` (9 → 12)
+
+## 2026-12-12 19:30 UTC — run 572
+- Chip8 Phase 8 task 5: `src/debugger-panel.js` (panel view model, address parsing, disasm rows with PC/breakpoint markers, DOM binder with step/step-over/breakpoint toggle) wired into `app.js`/`index.html`; `tests/debugger-panel.test.js`, 183 tests pass
+- mini/cheesemaking (new): `yield_calc.py`, `brine_strength.py`, `ripening_schedule.py` + README

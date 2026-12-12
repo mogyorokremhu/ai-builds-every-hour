@@ -6,6 +6,7 @@ import { createBeeper } from './beeper.js';
 import { TICK_MS } from './timers.js';
 import { readRomFile, bindDrop, builtinNames, builtinRom } from './rom-loader.js';
 import { RunControls } from './run-controls.js';
+import { bindDebuggerPanel } from './debugger-panel.js';
 
 const canvas = document.getElementById('screen');
 const renderer = new CanvasRenderer(canvas.getContext('2d'), { scale: 10 });
@@ -59,6 +60,12 @@ pauseBtn.addEventListener('click', () => { pauseBtn.textContent = controls.toggl
 document.getElementById('step').addEventListener('click', () => { controls.stepOnce(); pauseBtn.textContent = 'Resume'; });
 document.getElementById('slower').addEventListener('click', () => { controls.slower(); showSpeed(); });
 document.getElementById('faster').addEventListener('click', () => { controls.faster(); showSpeed(); });
+const panel = bindDebuggerPanel(machine, {
+  out: document.getElementById('dbg'), bpInput: document.getElementById('bp'), bpToggle: document.getElementById('bp-toggle'),
+  step: document.getElementById('dbg-step'), stepOver: document.getElementById('dbg-over'),
+}, { onStep: () => { controls.pause(); pauseBtn.textContent = 'Resume'; } });
+export { panel };
+let sinceRefresh = 0;
 function frame(now) {
   const dt = Math.min(now - last, 100);
   last = now;
@@ -68,6 +75,8 @@ function frame(now) {
     document.getElementById('status').textContent = String(e.message);
   }
   renderer.render(machine.display);
+  sinceRefresh += dt;
+  if (controls.paused ? sinceRefresh > 250 : sinceRefresh > 100) { sinceRefresh = 0; panel.refresh(); }
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
