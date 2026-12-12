@@ -57,3 +57,7 @@ Runs 540–564. Newest entry last.
 ## 2026-12-12 00:40 UTC — run 553
 - Chip8 Phase 3 tasks 1–2: `src/display.js` (64x32 `Display`, XOR `drawSprite` with collision, edge clipping) + `src/ops/display-ops.js` (00E0, Dxyn) wired into `Machine`, `tests/display.test.js`, 48 tests pass
 - mini/astronomy: +`stellar_lifetime.py`, `tidal_force.py`, `saros_cycle.py` (21 → 24)
+
+## 2026-12-12 01:45 UTC — run 554
+- Chip8 Phase 3 tasks 3–4: `Display({wrap})` wrap-vs-clip quirk and Fx29 `LD_FONT` in `src/ops/display-ops.js`, `tests/wrap-font.test.js`; 53 tests pass
+- mini/aquariums: +`ph_buffer.py`, `heater_size.py`, `evaporation.py` (3 → 6)

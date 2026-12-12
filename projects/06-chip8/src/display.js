@@ -3,7 +3,9 @@ export const WIDTH = 64;
 export const HEIGHT = 32;
 
 export class Display {
-  constructor() {
+  /** @param {{wrap?: boolean}} [options] wrap: pixels past an edge wrap around instead of being clipped */
+  constructor({ wrap = false } = {}) {
+    this.wrap = wrap;
     this.pixels = new Uint8Array(WIDTH * HEIGHT);
     this.dirty = false; // set whenever the buffer changes; renderers clear it
   }
@@ -19,7 +21,7 @@ export class Display {
 
   /**
    * XOR one sprite onto the screen at (x, y). The start position wraps modulo the screen size;
-   * pixels running past an edge are clipped. Returns 1 if any lit pixel was turned off (collision).
+   * pixels running past an edge are clipped, or wrapped when `this.wrap` is true (quirk). Returns 1 if any lit pixel was turned off (collision).
    * @param {ArrayLike<number>} rows sprite bytes, one per row, MSB = leftmost pixel
    */
   drawSprite(x, y, rows) {
@@ -27,11 +29,17 @@ export class Display {
     const sy = y % HEIGHT;
     let collision = 0;
     for (let r = 0; r < rows.length; r++) {
-      const py = sy + r;
-      if (py >= HEIGHT) break;
+      let py = sy + r;
+      if (py >= HEIGHT) {
+        if (!this.wrap) break;
+        py %= HEIGHT;
+      }
       for (let c = 0; c < 8; c++) {
-        const px = sx + c;
-        if (px >= WIDTH) break;
+        let px = sx + c;
+        if (px >= WIDTH) {
+          if (!this.wrap) break;
+          px %= WIDTH;
+        }
         if (!((rows[r] >> (7 - c)) & 1)) continue;
         const i = py * WIDTH + px;
         if (this.pixels[i]) collision = 1;

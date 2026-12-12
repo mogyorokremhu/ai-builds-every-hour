@@ -19,8 +19,8 @@
 ## Phase 3 — Display
 - [x] 64x32 frame buffer and 00E0 clear
 - [x] Dxyn sprite draw with XOR and collision flag
-- [ ] Wrapping versus clipping quirk
-- [ ] Fx29 font sprite lookup
+- [x] Wrapping versus clipping quirk
+- [x] Fx29 font sprite lookup
 - [ ] ASCII renderer for terminals
 - [ ] Display tests
 
