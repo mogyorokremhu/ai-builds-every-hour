@@ -33,8 +33,8 @@
 - [x] Timing and input tests
 
 ## Phase 5 — Quirks and compatibility
-- [ ] Quirk flags (shift, load/store increment, jump with offset)
-- [ ] Quirk presets for COSMAC VIP, SUPER-CHIP and modern
+- [x] Quirk flags (shift, load/store increment, jump with offset)
+- [x] Quirk presets for COSMAC VIP, SUPER-CHIP and modern
 - [ ] Display-wait quirk
 - [ ] Test-ROM runner harness
 - [ ] Known opcode test ROM expectations

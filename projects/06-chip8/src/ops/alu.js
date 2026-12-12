@@ -30,9 +30,9 @@ export const aluOps = {
     m.cpu.setV(d.x, (a - b) & 0xff);
     flag(m, a >= b);
   },
-  /** 8xy6: Vx = Vy >> 1 (modern: Vx >> 1 via quirk later), VF = shifted-out bit. */
+  /** 8xy6: Vx = Vy >> 1 (quirk shiftUsesVy off: Vx >> 1), VF = shifted-out bit. */
   SHR(m, d) {
-    const src = m.cpu.getV(d.y);
+    const src = m.cpu.getV(m.quirks.shiftUsesVy ? d.y : d.x);
     m.cpu.setV(d.x, src >> 1);
     flag(m, src & 1);
   },
@@ -42,9 +42,9 @@ export const aluOps = {
     m.cpu.setV(d.x, (b - a) & 0xff);
     flag(m, b >= a);
   },
-  /** 8xyE: Vx = Vy << 1, VF = shifted-out bit. */
+  /** 8xyE: Vx = Vy << 1 (quirk shiftUsesVy off: Vx << 1), VF = shifted-out bit. */
   SHL(m, d) {
-    const src = m.cpu.getV(d.y);
+    const src = m.cpu.getV(m.quirks.shiftUsesVy ? d.y : d.x);
     m.cpu.setV(d.x, (src << 1) & 0xff);
     flag(m, src & 0x80);
   },

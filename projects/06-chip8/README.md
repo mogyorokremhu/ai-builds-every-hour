@@ -14,5 +14,6 @@ the included assembler.
 - `src/machine.js` — `Machine` fetch/decode/execute loop with an installable handler table
 - `src/ops/flow.js` — RET, JP, CALL
 - `tests/` — `node:test` suites
+- `src/quirks.js` — quirk flags and presets (default, cosmac, superchip, modern)
 - `src/display.js` — 64x32 frame buffer, XOR sprite drawing
 - `src/ops/display-ops.js` — 00E0, Dxyn

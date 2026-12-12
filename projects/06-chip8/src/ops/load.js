@@ -12,8 +12,8 @@ export const loadOps = {
   LD_I(m, d) {
     m.cpu.setI(d.nnn);
   },
-  /** Bnnn: jump to nnn + V0. */
+  /** Bnnn: jump to nnn + V0 (quirk jumpWithVx: Bxnn jumps to xnn + Vx). */
   JP_V0(m, d) {
-    m.cpu.setPc(d.nnn + m.cpu.getV(0));
+    m.cpu.setPc(d.nnn + m.cpu.getV(m.quirks.jumpWithVx ? d.x : 0));
   },
 };

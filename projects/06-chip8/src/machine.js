@@ -15,6 +15,7 @@ import { inputOps } from './ops/input-ops.js';
 import { Timers } from './timers.js';
 import { timerOps } from './ops/timer-ops.js';
 import { SilentBeeper } from './beeper.js';
+import { makeQuirks } from './quirks.js';
 
 export class UnknownOpcodeError extends Error {
   constructor(op, pc) {
@@ -26,13 +27,14 @@ export class UnknownOpcodeError extends Error {
 }
 
 export class Machine {
-  /** @param {{ops?: Array<Record<string, Function>>, rng?: () => number, beeper?: object}} [options] extra handler tables merged over the defaults */
-  constructor({ ops = [], rng = seededRng(0xc8), beeper = new SilentBeeper() } = {}) {
+  /** @param {{ops?: Array<Record<string, Function>>, rng?: () => number, beeper?: object, quirks?: string|object}} [options] extra handler tables merged over the defaults */
+  constructor({ ops = [], rng = seededRng(0xc8), beeper = new SilentBeeper(), quirks = 'default' } = {}) {
+    this.quirks = makeQuirks(quirks);
     this.beeper = beeper;
     this.rng = rng; // () => byte 0..255
     this.memory = new Memory();
     this.cpu = new CpuState();
-    this.display = new Display();
+    this.display = new Display({ wrap: this.quirks.wrapSprites });
     this.keypad = new Keypad();
     this.timers = new Timers();
     this.waitingForKey = false;
@@ -44,6 +46,12 @@ export class Machine {
   /** Register handlers keyed by mnemonic (see decoder.js); each is (machine, decoded) => void. */
   install(table) {
     Object.assign(this.handlers, table);
+  }
+
+  /** Switch quirk set at runtime (preset name or overrides object); sprite wrapping follows. */
+  setQuirks(spec, overrides) {
+    this.quirks = makeQuirks(spec, overrides);
+    this.display.wrap = this.quirks.wrapSprites;
   }
 
   reset() {
