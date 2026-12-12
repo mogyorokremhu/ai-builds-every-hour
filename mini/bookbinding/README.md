@@ -8,3 +8,6 @@ Small bookbinding helpers (standard library only).
 - `endpaper_cut.py` — endpaper cut size from book block dimensions.
 - `headband_length.py` — headband wraps and thread length for a spine.
 - `paste_estimate.py` — paste quantity to cover boards.
+- `thread_tension.py` — linen thread length for sewing a block.
+- `grain_direction.py` — check paper grain follows the spine after folding.
+- `board_sizes.py` — cover board size from the block with squares and joint.

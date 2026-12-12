@@ -19,3 +19,4 @@ the included assembler.
 - `src/test-roms.js` — known opcode/quirk test ROMs with expected state, `checkTestRom()`
 - `src/display.js` — 64x32 frame buffer, XOR sprite drawing
 - `src/ops/display-ops.js` — 00E0, Dxyn
+- `src/asm/` — assembler; `src/disasm.js` — disassembler (`disassemble()`, `formatDisasm()`)

@@ -49,7 +49,7 @@
 - [x] Assembler tests
 
 ## Phase 7 — Disassembler and debugger
-- [ ] Disassembler for every opcode
+- [x] Disassembler for every opcode
 - [ ] Breakpoints and single-step
 - [ ] Register and memory inspector
 - [ ] Watchpoints on registers and addresses
