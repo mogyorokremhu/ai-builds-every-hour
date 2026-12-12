@@ -57,8 +57,8 @@
 - [x] Debugger tests
 
 ## Phase 8 — Browser front-end
-- [ ] Canvas renderer and index.html
-- [ ] Keyboard mapping and on-screen keypad
+- [x] Canvas renderer and index.html
+- [x] Keyboard mapping and on-screen keypad
 - [ ] ROM picker and drag-and-drop load
 - [ ] Speed, pause and step controls
 - [ ] Debugger panel

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chip8</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: system-ui, sans-serif; background: #111; color: #ddd; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 16px; }
+  canvas { border: 2px solid #444; image-rendering: pixelated; max-width: 100%; }
+  #keypad { display: grid; grid-template-columns: repeat(4, 56px); gap: 6px; }
+  #keypad button { height: 48px; font-size: 18px; background: #222; color: #ddd; border: 1px solid #555; border-radius: 6px; touch-action: none; }
+  #keypad button:active { background: #3a6; }
+  #status { color: #f88; min-height: 1.2em; }
+</style>
+</head>
+<body>
+<h1>Chip8</h1>
+<canvas id="screen" width="640" height="320"></canvas>
+<label>Theme <select id="theme"></select></label>
+<div id="keypad"></div>
+<div id="status"></div>
+<p>Keys 1234 / QWER / ASDF / ZXCV map to the hex keypad.</p>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

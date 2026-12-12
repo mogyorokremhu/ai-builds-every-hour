@@ -20,3 +20,7 @@ Runs 565–589. Newest entry last.
 ## 2026-12-12 16:30 UTC — run 569
 - Chip8 Phase 7 tasks 4–5: `src/watchpoints.js` (register/memory watches with equals filter, wired into the debugger run loop) and `src/trace.js` (ring buffer of recent instructions, `enableTrace`); `tests/watch-trace.test.js`, 165 tests pass
 - mini/gardening: +`soil_ph.py`, `growing_degree_days.py`, `succession_sowing.py` (6 → 9)
+
+## 2026-12-12 17:30 UTC — run 570
+- Chip8 Phase 8 tasks 1–2: `src/canvas-renderer.js` (run-merged fillRect painter, 4 themes), `src/key-map.js` (QWERTY→hex keypad, `bindKeyboard`, on-screen layout), `index.html` + `src/app.js` browser entry; `tests/frontend.test.js`, 171 tests pass
+- mini/lotteries: +`pick_sum_distribution.py`, `gamblers_ruin.py`, `syndicate_split.py` (9 → 12)

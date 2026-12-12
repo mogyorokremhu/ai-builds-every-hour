@@ -9,3 +9,6 @@
 - `prize_tiers.py` — probability table of match-plus-bonus prize tiers.
 - `wheel_system.py` — greedy abbreviated wheel covering all t-subsets.
 - `ticket_checker.py` — checks tickets against a draw and bonus ball.
+- `pick_sum_distribution.py` — exact distribution of the sum of a k-of-n draw.
+- `gamblers_ruin.py` — how long a bankroll lasts buying tickets (simulation).
+- `syndicate_split.py` — largest-remainder split of a syndicate win by contribution.
