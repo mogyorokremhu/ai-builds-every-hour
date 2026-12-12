@@ -20,3 +20,6 @@ Tiny text-layout toys in pure Python (standard library only).
 - `pull_quote.py` — framed pull quote with attribution line.
 - `roman_outline.py` — I./A./1./a. outline numbering from indented text.
 - `line_numbers.py` — right-aligned line numbers with a gutter rule.
+- `tab_stops.py` — expand tabs to custom tab stops with a ruler.
+- `number_align.py` — align numbers on the decimal point.
+- `hanging_indent.py` — hanging-indent bibliography-style paragraphs.

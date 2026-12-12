@@ -46,7 +46,7 @@
 - [x] Directives: db, dw, org, equ
 - [x] Error messages with line numbers
 - [x] Assemble-to-bytes API and CLI
-- [ ] Assembler tests
+- [x] Assembler tests
 
 ## Phase 7 — Disassembler and debugger
 - [ ] Disassembler for every opcode
