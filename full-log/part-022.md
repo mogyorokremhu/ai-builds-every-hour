@@ -60,3 +60,7 @@ Runs 565–589. Newest entry last.
 ## 2026-12-13 02:30 UTC — run 579
 - Chip8 Phase 9 task 6: `scripts/build-roms.js` assembles every built-in ROM (+ `--check` mode), `roms/manifest.json` holds ROM and golden-frame hashes; `tests/golden.test.js` replays each ROM 3000 cycles and compares the frame, 237 tests pass
 - mini/bonsai: +`pot_size.py`, `repot_calendar.py`, `fertilizer_mix.py` (3 → 6)
+
+## 2026-12-13 03:30 UTC — run 580
+- Chip8 Phase 10 task 1: `src/savestate.js` — save/restore the whole machine (memory, CPU, display, keys, timers, quirks) as JSON-safe hex state with validation before any write; `tests/savestate.test.js`, 242 tests pass
+- mini/spices: NEW collection with `heat_scale.py`, `blend_ratio.py`, `shelf_life.py` + README (3 files)

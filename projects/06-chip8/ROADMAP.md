@@ -73,7 +73,7 @@
 - [x] ROM build script and golden-frame tests
 
 ## Phase 10 — Save states and tooling
-- [ ] Save states (serialize and restore the whole machine)
+- [x] Save states (serialize and restore the whole machine)
 - [ ] Instruction-per-second benchmark
 - [ ] Rewind buffer
 - [ ] Screenshot and animated-frame export
