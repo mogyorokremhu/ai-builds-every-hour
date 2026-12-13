@@ -78,7 +78,7 @@
 - [x] Rewind buffer
 - [x] Screenshot and animated-frame export
 - [x] ROM metadata database (title, author, recommended quirks)
-- [ ] Tooling tests
+- [x] Tooling tests
 
 ## Phase 11 — SUPER-CHIP
 - [ ] 128x64 high-resolution mode (00FF / 00FE)
