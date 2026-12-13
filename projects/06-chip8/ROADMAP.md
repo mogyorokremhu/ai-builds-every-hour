@@ -82,7 +82,7 @@
 
 ## Phase 11 — SUPER-CHIP
 - [x] 128x64 high-resolution mode (00FF / 00FE)
-- [ ] Scroll opcodes 00Cn, 00FB, 00FC
+- [x] Scroll opcodes 00Cn, 00FB, 00FC
 - [ ] 00FD exit and 16x16 sprites
 - [ ] Big font Fx30
 - [ ] Fx75 / Fx85 persistent flag registers
