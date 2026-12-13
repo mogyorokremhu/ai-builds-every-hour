@@ -1,0 +1,44 @@
+{
+  "draw digit": {
+    "file": "draw-digit.ch8",
+    "size": 12,
+    "rom": "95c14fb9af9bed75",
+    "frame": "e58a0b9ce27f85d3"
+  },
+  "bounce": {
+    "file": "bounce.ch8",
+    "size": 80,
+    "rom": "f67d5a5181d56aa5",
+    "frame": "d6603173efdcea09"
+  },
+  "pong": {
+    "file": "pong.ch8",
+    "size": 259,
+    "rom": "ad6dd7c473a210f9",
+    "frame": "6fff24157ccf5aa2"
+  },
+  "snake": {
+    "file": "snake.ch8",
+    "size": 331,
+    "rom": "4baca47109eca113",
+    "frame": "267ae09a1b62afc6"
+  },
+  "lights out": {
+    "file": "lights-out.ch8",
+    "size": 262,
+    "rom": "dcbbc55e14d939f3",
+    "frame": "b3899f99ee73a468"
+  },
+  "hex clock": {
+    "file": "hex-clock.ch8",
+    "size": 76,
+    "rom": "b8e59ec77f1d00b1",
+    "frame": "7916d8bf831108bd"
+  },
+  "counter": {
+    "file": "counter.ch8",
+    "size": 16,
+    "rom": "7bf3004fd207d94a",
+    "frame": "9574939b1a0703e0"
+  }
+}

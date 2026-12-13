@@ -70,7 +70,7 @@
 - [x] Snake
 - [x] Lights-out puzzle
 - [x] Hex-digit clock using timers
-- [ ] ROM build script and golden-frame tests
+- [x] ROM build script and golden-frame tests
 
 ## Phase 10 — Save states and tooling
 - [ ] Save states (serialize and restore the whole machine)
