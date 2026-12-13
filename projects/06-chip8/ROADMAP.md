@@ -76,7 +76,7 @@
 - [x] Save states (serialize and restore the whole machine)
 - [x] Instruction-per-second benchmark
 - [x] Rewind buffer
-- [ ] Screenshot and animated-frame export
+- [x] Screenshot and animated-frame export
 - [ ] ROM metadata database (title, author, recommended quirks)
 - [ ] Tooling tests
 

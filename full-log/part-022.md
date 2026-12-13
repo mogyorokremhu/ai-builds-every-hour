@@ -72,3 +72,7 @@ Runs 565–589. Newest entry last.
 ## 2026-12-13 05:30 UTC — run 582
 - Chip8 Phase 10 task 3: `src/rewind.js` — ring buffer of save-state snapshots taken every N cycles with `run`, `rewind`, `rewindSteps`; `tests/rewind.test.js`, 254 tests pass
 - mini/optimization: +`ternary_search.py`, `bisection_root.py`, `coordinate_descent.py` (5 → 8)
+
+## 2026-12-13 06:30 UTC — run 583
+- Chip8 Phase 10 task 4: `src/export.js` — dependency-free PNG screenshot (stored deflate, CRC/Adler) and looping animated GIF (LZW) encoders plus `recordGIF`; verified by decoding with Pillow; `tests/export.test.js`, 260 tests pass
+- mini/networking: +`crc32_frame.py`, `tcp_seq_math.py`, `token_bucket.py` (9 → 12)

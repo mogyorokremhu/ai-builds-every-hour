@@ -17,6 +17,7 @@ the included assembler.
 - `src/quirks.js` — quirk flags and presets (default, cosmac, superchip, modern), incl. `displayWait`
 - `src/rom-runner.js` — headless `runRom()` harness (halt/until/limit/error, scripted keys)
 - `src/test-roms.js` — known opcode/quirk test ROMs with expected state, `checkTestRom()`
+- `src/export.js` — PNG screenshot and animated GIF encoders (no dependencies), `recordGIF`
 - `src/display.js` — 64x32 frame buffer, XOR sprite drawing
 - `src/ops/display-ops.js` — 00E0, Dxyn
 - `src/asm/` — assembler; `src/disasm.js` — disassembler (`disassemble()`, `formatDisasm()`)

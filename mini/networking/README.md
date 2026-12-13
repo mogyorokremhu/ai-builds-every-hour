@@ -11,3 +11,6 @@ Small networking utilities, standard library only. Each runs with no args as a d
 - `ip_range_to_cidr.py` — minimal CIDR cover for an inclusive IPv4 range.
 - `supernet_aggregator.py` — drop covered prefixes and merge sibling prefixes into supernets.
 - `port_lookup.py` — well-known port names and IANA range classification.
+- `crc32_frame.py` — Ethernet FCS: bitwise CRC-32, frame builder and verifier.
+- `tcp_seq_math.py` — TCP sequence numbers with 32-bit wraparound, windows, cumulative ACKs.
+- `token_bucket.py` — token-bucket shaper with injectable clock and a drop simulation.
