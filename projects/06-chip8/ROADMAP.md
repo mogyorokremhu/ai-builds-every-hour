@@ -75,7 +75,7 @@
 ## Phase 10 — Save states and tooling
 - [x] Save states (serialize and restore the whole machine)
 - [x] Instruction-per-second benchmark
-- [ ] Rewind buffer
+- [x] Rewind buffer
 - [ ] Screenshot and animated-frame export
 - [ ] ROM metadata database (title, author, recommended quirks)
 - [ ] Tooling tests
