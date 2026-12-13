@@ -52,3 +52,7 @@ Runs 565–589. Newest entry last.
 ## 2026-12-13 00:30 UTC — run 577
 - Chip8 Phase 9 task 4: `src/homebrew/lightsout.js` — 4x4 Lights-out in assembly (keys 0-F are the cells, random-press scramble so it is always solvable, XOR-drawn cells, move count on win), registered as built-in "lights out"; `tests/lightsout.test.js`, 214 tests pass
 - mini/tools: +`revlines.py`, `tally.py`, `foldcols.py` (63 → 66)
+
+## 2026-12-13 01:30 UTC — run 578
+- Chip8 Phase 9 task 5: `src/homebrew/clock.js` — hex-digit seconds clock in assembly (DT-driven, two hex digits via Fx29, blinking dot every half second), registered as built-in "hex clock"; `tests/clock.test.js`, 219 tests pass
+- mini/generators: +`mushroom_name.py`, `bus_route.py`, `board_game.py` (30 → 33)

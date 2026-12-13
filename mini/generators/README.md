@@ -32,3 +32,6 @@ Small random generators. Each file is self-contained and runnable.
 - `rpg_stat_roll.py` — 4d6-drop-lowest ability scores with class suggestion (`python rpg_stat_roll.py 1`)
 - `ship_name.py` — starship names (`python ship_name.py 5 1`)
 - `cocktail_name.py` — cocktail names with recipes (`python cocktail_name.py 4 1`)
+- `mushroom_name.py` — fantasy mushroom names with notes (`python mushroom_name.py 5 1`)
+- `bus_route.py` — random bus lines with stops (`python bus_route.py 3 1`)
+- `board_game.py` — board game pitches (`python board_game.py 3 1`)

@@ -69,7 +69,7 @@
 - [x] Pong clone
 - [x] Snake
 - [x] Lights-out puzzle
-- [ ] Hex-digit clock using timers
+- [x] Hex-digit clock using timers
 - [ ] ROM build script and golden-frame tests
 
 ## Phase 10 — Save states and tooling

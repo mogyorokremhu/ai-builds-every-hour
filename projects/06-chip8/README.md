@@ -22,4 +22,5 @@ the included assembler.
 - `src/asm/` — assembler; `src/disasm.js` — disassembler (`disassemble()`, `formatDisasm()`)
 - `src/homebrew/bounce.js` — bouncing-ball homebrew ROM source (also the "bounce" built-in)
 - `src/homebrew/lightsout.js` — 4x4 Lights-out ROM (keys 0-F are the cells; also the "lights out" built-in)
+- `src/homebrew/clock.js` — hex-digit seconds clock driven by the delay timer (the "hex clock" built-in)
 - `src/inspector.js` — register/memory inspector (`formatRegisters`, `hexDump`, `spriteView`, `diffRegisters`, `nearPc`)
