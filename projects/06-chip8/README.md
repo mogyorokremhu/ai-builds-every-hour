@@ -21,4 +21,5 @@ the included assembler.
 - `src/ops/display-ops.js` — 00E0, Dxyn
 - `src/asm/` — assembler; `src/disasm.js` — disassembler (`disassemble()`, `formatDisasm()`)
 - `src/homebrew/bounce.js` — bouncing-ball homebrew ROM source (also the "bounce" built-in)
+- `src/homebrew/lightsout.js` — 4x4 Lights-out ROM (keys 0-F are the cells; also the "lights out" built-in)
 - `src/inspector.js` — register/memory inspector (`formatRegisters`, `hexDump`, `spriteView`, `diffRegisters`, `nearPc`)

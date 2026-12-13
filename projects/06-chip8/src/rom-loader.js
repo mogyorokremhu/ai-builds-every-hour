@@ -60,3 +60,5 @@ export function bindDrop(target, onRom, onError = () => {}) {
     const file = firstDroppedFile(e.dataTransfer);
     if (!file) return;
     try { onRom(await readRomFile(file)); } catch (err) { onError(err); }
+  });
+}

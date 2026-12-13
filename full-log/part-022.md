@@ -48,3 +48,7 @@ Runs 565–589. Newest entry last.
 ## 2026-12-12 23:30 UTC — run 576
 - Chip8 Phase 9 task 3: `src/homebrew/snake.js` — Snake in assembly (2x2 cells, ring-buffer body, keys 2/8/4/6, DRW-collision self/apple detection, win at 15 apples), registered as built-in "snake"; `tests/snake.test.js`, 208 tests pass
 - mini/bonsai (new): `watering_interval.py`, `branch_wire.py`, `trunk_taper.py` + README
+
+## 2026-12-13 00:30 UTC — run 577
+- Chip8 Phase 9 task 4: `src/homebrew/lightsout.js` — 4x4 Lights-out in assembly (keys 0-F are the cells, random-press scramble so it is always solvable, XOR-drawn cells, move count on win), registered as built-in "lights out"; `tests/lightsout.test.js`, 214 tests pass
+- mini/tools: +`revlines.py`, `tally.py`, `foldcols.py` (63 → 66)

@@ -68,7 +68,7 @@
 - [x] Bouncing ball demo (assembly)
 - [x] Pong clone
 - [x] Snake
-- [ ] Lights-out puzzle
+- [x] Lights-out puzzle
 - [ ] Hex-digit clock using timers
 - [ ] ROM build script and golden-frame tests
 

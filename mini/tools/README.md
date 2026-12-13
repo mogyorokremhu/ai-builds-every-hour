@@ -68,6 +68,9 @@ Small, dependency-free command-line utilities. Each runs with `python <file>.py`
 | `duration.py` | Parse `1h30m`/`2d 4h` to seconds and format seconds back (`-f`) |
 | `diffnums.py` | Differences between consecutive numbers on stdin (`-p` for percent change) |
 | `pairup.py` | Join two files line by line like `paste`, with `-d` delimiter and padding |
+| `revlines.py` | Reverse line order (like tac) or characters per line with `-c` |
+| `tally.py` | Count identical lines, most frequent first, `-n` top and `-i` ignore case |
+| `foldcols.py` | Lay lines out in N columns, filling down first |
 
 (The three "twins" come from two parallel runs in hour 7 that built the same ideas independently.)
 
