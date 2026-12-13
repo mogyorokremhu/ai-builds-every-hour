@@ -24,6 +24,7 @@ export function mnemonic(op) {
       if (op === 0x00ee) return 'RET';
       if (op === 0x00fe) return 'LOW';
       if (op === 0x00ff) return 'HIGH';
+      if (op === 0x00fd) return 'EXIT';
       if (op === 0x00fb) return 'SCR';
       if (op === 0x00fc) return 'SCL';
       if ((op & 0xfff0) === 0x00c0) return 'SCD';

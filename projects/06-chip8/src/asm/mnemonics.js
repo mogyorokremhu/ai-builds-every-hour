@@ -11,6 +11,7 @@ export const MNEMONICS = {
   RET: [form([], () => 0x00ee)],
   LOW: [form([], () => 0x00fe)],
   HIGH: [form([], () => 0x00ff)],
+  EXIT: [form([], () => 0x00fd)],
   SCR: [form([], () => 0x00fb)],
   SCL: [form([], () => 0x00fc)],
   SCD: [form(['val'], ([n]) => 0x00c0 | (n & 0xf))],

@@ -36,9 +36,10 @@ export class Display {
   /**
    * XOR one sprite onto the screen at (x, y). The start position wraps modulo the screen size;
    * pixels running past an edge are clipped, or wrapped when `this.wrap` is true (quirk). Returns 1 if any lit pixel was turned off (collision).
-   * @param {ArrayLike<number>} rows sprite bytes, one per row, MSB = leftmost pixel
+   * @param {ArrayLike<number>} rows sprite rows (bytes, or 16-bit words when width is 16), MSB = leftmost pixel
+   * @param {number} [width] sprite width in pixels: 8 (default) or 16 (SUPER-CHIP big sprite)
    */
-  drawSprite(x, y, rows) {
+  drawSprite(x, y, rows, width = 8) {
     const sx = x % this.width;
     const sy = y % this.height;
     let collision = 0;
@@ -48,13 +49,13 @@ export class Display {
         if (!this.wrap) break;
         py %= this.height;
       }
-      for (let c = 0; c < 8; c++) {
+      for (let c = 0; c < width; c++) {
         let px = sx + c;
         if (px >= this.width) {
           if (!this.wrap) break;
           px %= this.width;
         }
-        if (!((rows[r] >> (7 - c)) & 1)) continue;
+        if (!((rows[r] >> (width - 1 - c)) & 1)) continue;
         const i = py * this.width + px;
         if (this.pixels[i]) collision = 1;
         this.pixels[i] ^= 1;

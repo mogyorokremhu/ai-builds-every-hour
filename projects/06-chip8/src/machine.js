@@ -40,6 +40,7 @@ export class Machine {
     this.waitingForKey = false;
     this.vblank = false; // set by advanceTime on each 60 Hz tick; consumed by Dxyn under displayWait
     this.cycles = 0;
+    this.halted = false; // set by 00FD (EXIT); step() does nothing while halted
     this.handlers = {};
     for (const table of [flowOps, skipOps, loadOps, aluOps, randomOps, memoryOps, displayOps, inputOps, timerOps, ...ops]) this.install(table);
   }
@@ -65,6 +66,7 @@ export class Machine {
     this.beeper.stop();
     this.waitingForKey = false;
     this.vblank = false;
+    this.halted = false;
     this.cycles = 0;
   }
 
@@ -81,6 +83,7 @@ export class Machine {
 
   /** Run one instruction. Returns the decoded instruction that was executed. */
   step() {
+    if (this.halted) return decode(this.memory.readWord(this.cpu.pc));
     const at = this.cpu.pc;
     const op = this.fetch();
     const d = decode(op);
@@ -106,7 +109,7 @@ export class Machine {
   run(count, until = null) {
     let ran = 0;
     while (ran < count) {
-      if (until && until(this)) break;
+      if (this.halted || (until && until(this))) break;
       this.step();
       ran++;
     }

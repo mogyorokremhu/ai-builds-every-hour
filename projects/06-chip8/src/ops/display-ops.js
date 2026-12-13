@@ -26,11 +26,22 @@ export const displayOps = {
   SCL(m) {
     m.display.scrollLeft(4);
   },
-  /** Dxyn: draw n-byte sprite from memory[I] at (Vx, Vy); VF = collision. */
+  /** 00FD: stop the interpreter (SUPER-CHIP). The machine stays halted until reset. */
+  EXIT(m) {
+    m.halted = true;
+    m.cpu.setPc(m.cpu.pc - 2); // keep PC on the EXIT so a debugger shows where it stopped
+  },
+  /** Dxyn: draw n-byte sprite from memory[I] at (Vx, Vy); VF = collision. Dxy0 in hi-res draws 16x16. */
   DRW(m, d) {
     if (m.quirks.displayWait) {
       if (!m.vblank) { m.cpu.setPc(m.cpu.pc - 2); return; } // stall: retry this Dxyn next cycle
       m.vblank = false;
+    }
+    if (d.n === 0 && m.display.hires) { // SUPER-CHIP: Dxy0 in hi-res draws a 16x16 sprite (32 bytes)
+      const words = [];
+      for (let r = 0; r < 16; r++) words.push((m.memory.read(m.cpu.I + 2 * r) << 8) | m.memory.read(m.cpu.I + 2 * r + 1));
+      m.cpu.setV(0xf, m.display.drawSprite(m.cpu.getV(d.x), m.cpu.getV(d.y), words, 16));
+      return;
     }
     const rows = [];
     for (let r = 0; r < d.n; r++) rows.push(m.memory.read(m.cpu.I + r));
