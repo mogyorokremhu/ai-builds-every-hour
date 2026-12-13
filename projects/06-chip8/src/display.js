@@ -64,6 +64,38 @@ export class Display {
     return collision;
   }
 
+  /** Scroll the screen down by n rows (SCD); vacated rows are blank. */
+  scrollDown(n) {
+    const w = this.width, h = this.height;
+    n = Math.min(n, h);
+    if (n <= 0) return;
+    this.pixels.copyWithin(n * w, 0, (h - n) * w);
+    this.pixels.fill(0, 0, n * w);
+    this.dirty = true;
+  }
+
+  /** Scroll the screen right by `n` pixels (SCR uses 4); vacated columns are blank. */
+  scrollRight(n = 4) {
+    const w = this.width;
+    for (let y = 0; y < this.height; y++) {
+      const row = y * w;
+      this.pixels.copyWithin(row + n, row, row + w - n);
+      this.pixels.fill(0, row, row + n);
+    }
+    this.dirty = true;
+  }
+
+  /** Scroll the screen left by `n` pixels (SCL uses 4); vacated columns are blank. */
+  scrollLeft(n = 4) {
+    const w = this.width;
+    for (let y = 0; y < this.height; y++) {
+      const row = y * w;
+      this.pixels.copyWithin(row, row + n, row + w);
+      this.pixels.fill(0, row + w - n, row + w);
+    }
+    this.dirty = true;
+  }
+
   /** Number of lit pixels. */
   count() {
     let n = 0;

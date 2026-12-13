@@ -14,6 +14,18 @@ export const displayOps = {
   LOW(m) {
     m.display.setHires(false);
   },
+  /** 00Cn: scroll the display down n rows (SUPER-CHIP). */
+  SCD(m, d) {
+    m.display.scrollDown(d.n);
+  },
+  /** 00FB: scroll the display right 4 pixels (SUPER-CHIP). */
+  SCR(m) {
+    m.display.scrollRight(4);
+  },
+  /** 00FC: scroll the display left 4 pixels (SUPER-CHIP). */
+  SCL(m) {
+    m.display.scrollLeft(4);
+  },
   /** Dxyn: draw n-byte sprite from memory[I] at (Vx, Vy); VF = collision. */
   DRW(m, d) {
     if (m.quirks.displayWait) {
