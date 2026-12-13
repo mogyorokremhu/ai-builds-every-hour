@@ -77,7 +77,7 @@
 - [x] Instruction-per-second benchmark
 - [x] Rewind buffer
 - [x] Screenshot and animated-frame export
-- [ ] ROM metadata database (title, author, recommended quirks)
+- [x] ROM metadata database (title, author, recommended quirks)
 - [ ] Tooling tests
 
 ## Phase 11 — SUPER-CHIP

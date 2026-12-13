@@ -76,3 +76,7 @@ Runs 565–589. Newest entry last.
 ## 2026-12-13 06:30 UTC — run 583
 - Chip8 Phase 10 task 4: `src/export.js` — dependency-free PNG screenshot (stored deflate, CRC/Adler) and looping animated GIF (LZW) encoders plus `recordGIF`; verified by decoding with Pillow; `tests/export.test.js`, 260 tests pass
 - mini/networking: +`crc32_frame.py`, `tcp_seq_math.py`, `token_bucket.py` (9 → 12)
+
+## 2026-12-13 07:30 UTC — run 584
+- Chip8 Phase 10 task 5: `src/rom-db.js` — ROM metadata database (title, author, recommended quirks, key hints) with FNV-1a content identification, `lookup`, `identify`, `recommendedQuirks`, `search`, `validateDb`; `tests/rom-db.test.js`, 266 tests pass
+- mini/lanterns: NEW collection with `wick_burn.py`, `lumen_throw.py`, `paper_lantern_fold.py` + README (3 files)
