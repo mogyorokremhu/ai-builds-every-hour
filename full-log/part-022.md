@@ -80,3 +80,7 @@ Runs 565–589. Newest entry last.
 ## 2026-12-13 07:30 UTC — run 584
 - Chip8 Phase 10 task 5: `src/rom-db.js` — ROM metadata database (title, author, recommended quirks, key hints) with FNV-1a content identification, `lookup`, `identify`, `recommendedQuirks`, `search`, `validateDb`; `tests/rom-db.test.js`, 266 tests pass
 - mini/lanterns: NEW collection with `wick_burn.py`, `lumen_throw.py`, `paper_lantern_fold.py` + README (3 files)
+
+## 2026-12-13 08:30 UTC — run 585
+- Chip8 Phase 10 task 6 (phase complete): `tests/tooling.test.js` — cross-module tests for save state JSON round trips on every built-in ROM, rewind-then-replay determinism, exporters fed from restored states, ROM DB quirks, injected-clock benchmark; 272 tests pass (note: the RNG closure is not part of a save state)
+- mini/windmills: +`capacity_factor.py`, `wake_spacing.py`, `yaw_error.py` (3 → 6)
