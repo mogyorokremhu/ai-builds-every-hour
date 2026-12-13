@@ -18,9 +18,9 @@ export function renderAscii(display, { style = 'block', on, off } = {}) {
   const onCh = on ?? s.on;
   const offCh = off ?? s.off;
   const lines = [];
-  for (let y = 0; y < HEIGHT; y++) {
+  for (let y = 0; y < display.height; y++) {
     let line = '';
-    for (let x = 0; x < WIDTH; x++) line += display.get(x, y) ? onCh : offCh;
+    for (let x = 0; x < display.width; x++) line += display.get(x, y) ? onCh : offCh;
     lines.push(line);
   }
   return lines.join('\n');
@@ -30,9 +30,9 @@ export function renderAscii(display, { style = 'block', on, off } = {}) {
 export function renderHalfBlock(display) {
   const glyph = [' ', '▄', '▀', '█']; // index = top*2 + bottom
   const lines = [];
-  for (let y = 0; y < HEIGHT; y += 2) {
+  for (let y = 0; y < display.height; y += 2) {
     let line = '';
-    for (let x = 0; x < WIDTH; x++) line += glyph[display.get(x, y) * 2 + display.get(x, y + 1)];
+    for (let x = 0; x < display.width; x++) line += glyph[display.get(x, y) * 2 + display.get(x, y + 1)];
     lines.push(line);
   }
   return lines.join('\n');

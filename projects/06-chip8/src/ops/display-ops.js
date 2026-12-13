@@ -6,6 +6,14 @@ export const displayOps = {
   CLS(m) {
     m.display.clear();
   },
+  /** 00FF: enable the 128x64 SUPER-CHIP high-resolution mode (clears the screen). */
+  HIGH(m) {
+    m.display.setHires(true);
+  },
+  /** 00FE: return to the 64x32 low-resolution mode (clears the screen). */
+  LOW(m) {
+    m.display.setHires(false);
+  },
   /** Dxyn: draw n-byte sprite from memory[I] at (Vx, Vy); VF = collision. */
   DRW(m, d) {
     if (m.quirks.displayWait) {

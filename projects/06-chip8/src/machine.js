@@ -58,6 +58,7 @@ export class Machine {
   reset() {
     this.memory.reset();
     this.cpu.reset();
+    if (this.display.hires) this.display.setHires(false);
     this.display.clear();
     this.keypad.clear();
     this.timers.reset();

@@ -1,11 +1,16 @@
 // 64x32 monochrome frame buffer with XOR sprite drawing.
 export const WIDTH = 64;
 export const HEIGHT = 32;
+export const HIRES_WIDTH = 128;
+export const HIRES_HEIGHT = 64;
 
 export class Display {
   /** @param {{wrap?: boolean}} [options] wrap: pixels past an edge wrap around instead of being clipped */
   constructor({ wrap = false } = {}) {
     this.wrap = wrap;
+    this.width = WIDTH;
+    this.height = HEIGHT;
+    this.hires = false; // SUPER-CHIP 128x64 mode (00FF on, 00FE off)
     this.pixels = new Uint8Array(WIDTH * HEIGHT);
     this.dirty = false; // set whenever the buffer changes; renderers clear it
   }
@@ -15,8 +20,17 @@ export class Display {
     this.dirty = true;
   }
 
+  /** Switch between 64x32 and 128x64. Reallocates and clears the frame buffer. */
+  setHires(on) {
+    this.hires = !!on;
+    this.width = this.hires ? HIRES_WIDTH : WIDTH;
+    this.height = this.hires ? HIRES_HEIGHT : HEIGHT;
+    this.pixels = new Uint8Array(this.width * this.height);
+    this.dirty = true;
+  }
+
   get(x, y) {
-    return this.pixels[y * WIDTH + x];
+    return this.pixels[y * this.width + x];
   }
 
   /**
@@ -25,23 +39,23 @@ export class Display {
    * @param {ArrayLike<number>} rows sprite bytes, one per row, MSB = leftmost pixel
    */
   drawSprite(x, y, rows) {
-    const sx = x % WIDTH;
-    const sy = y % HEIGHT;
+    const sx = x % this.width;
+    const sy = y % this.height;
     let collision = 0;
     for (let r = 0; r < rows.length; r++) {
       let py = sy + r;
-      if (py >= HEIGHT) {
+      if (py >= this.height) {
         if (!this.wrap) break;
-        py %= HEIGHT;
+        py %= this.height;
       }
       for (let c = 0; c < 8; c++) {
         let px = sx + c;
-        if (px >= WIDTH) {
+        if (px >= this.width) {
           if (!this.wrap) break;
-          px %= WIDTH;
+          px %= this.width;
         }
         if (!((rows[r] >> (7 - c)) & 1)) continue;
-        const i = py * WIDTH + px;
+        const i = py * this.width + px;
         if (this.pixels[i]) collision = 1;
         this.pixels[i] ^= 1;
       }

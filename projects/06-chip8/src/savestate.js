@@ -1,7 +1,7 @@
 // Save states: serialize the whole machine to a compact JSON-safe object and restore it later.
 import { MEMORY_SIZE } from './memory.js';
 import { STACK_DEPTH } from './cpu-state.js';
-import { WIDTH, HEIGHT } from './display.js';
+import { WIDTH, HEIGHT, HIRES_WIDTH, HIRES_HEIGHT } from './display.js';
 
 export const SAVE_VERSION = 1;
 
@@ -20,6 +20,7 @@ export function saveState(machine) {
     version: SAVE_VERSION,
     memory: toHex(machine.memory.bytes),
     cpu: { V: Array.from(cpu.V), I: cpu.I, pc: cpu.pc, sp: cpu.sp, stack: Array.from(cpu.stack) },
+    hires: display.hires,
     display: toHex(display.pixels),
     keys: keypad.mask(),
     timers: { delay: timers.delay, sound: timers.sound, carryMs: timers.carryMs },
@@ -35,7 +36,7 @@ export function validateState(s) {
   if (!s || typeof s !== 'object') throw new Error('save state: not an object');
   if (s.version !== SAVE_VERSION) throw new Error(`save state: unsupported version ${s.version}`);
   const mem = fromHex(s.memory, MEMORY_SIZE, 'memory');
-  const px = fromHex(s.display, WIDTH * HEIGHT, 'display');
+  const px = fromHex(s.display, s.hires ? HIRES_WIDTH * HIRES_HEIGHT : WIDTH * HEIGHT, 'display');
   const c = s.cpu;
   if (!c || !Array.isArray(c.V) || c.V.length !== 16 || !Array.isArray(c.stack) || c.stack.length !== STACK_DEPTH) throw new Error('save state: bad cpu');
   if (!(c.sp >= 0 && c.sp <= STACK_DEPTH) || !(c.pc >= 0 && c.pc < MEMORY_SIZE) || !(c.I >= 0 && c.I < MEMORY_SIZE)) throw new Error('save state: bad cpu');
@@ -52,6 +53,7 @@ export function loadState(machine, s) {
   machine.cpu.pc = s.cpu.pc;
   machine.cpu.sp = s.cpu.sp;
   machine.cpu.stack.set(s.cpu.stack);
+  if (machine.display.hires !== !!s.hires) machine.display.setHires(!!s.hires);
   machine.display.pixels.set(px);
   machine.display.dirty = true;
   machine.keypad.clear();

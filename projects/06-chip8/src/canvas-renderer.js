@@ -12,12 +12,12 @@ export const THEMES = {
 /** Horizontal runs of lit pixels: [{x, y, w}] — fewer fillRect calls than one per pixel. */
 export function litRuns(display) {
   const runs = [];
-  for (let y = 0; y < HEIGHT; y++) {
+  for (let y = 0; y < display.height; y++) {
     let x = 0;
-    while (x < WIDTH) {
-      if (!display.pixels[y * WIDTH + x]) { x++; continue; }
+    while (x < display.width) {
+      if (!display.pixels[y * display.width + x]) { x++; continue; }
       const start = x;
-      while (x < WIDTH && display.pixels[y * WIDTH + x]) x++;
+      while (x < display.width && display.pixels[y * display.width + x]) x++;
       runs.push({ x: start, y, w: x - start });
     }
   }
@@ -40,12 +40,14 @@ export class CanvasRenderer {
     this.forceNext = true;
   }
 
-  get width() { return WIDTH * this.scale; }
-  get height() { return HEIGHT * this.scale; }
+  get width() { return (this.cols ?? WIDTH) * this.scale; }
+  get height() { return (this.rows ?? HEIGHT) * this.scale; }
 
   /** Paint the display if it changed (or `force`). Returns true when something was drawn. */
   render(display, force = false) {
     if (!display.dirty && !force && !this.forceNext) return false;
+    this.cols = display.width;
+    this.rows = display.height;
     const { ctx, scale } = this;
     ctx.fillStyle = this.colors.off;
     ctx.fillRect(0, 0, this.width, this.height);

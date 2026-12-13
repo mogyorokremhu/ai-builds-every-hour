@@ -11,6 +11,8 @@ export function disasmOp(op) {
     case 0x0:
       if (op === 0x00e0) return 'CLS';
       if (op === 0x00ee) return 'RET';
+      if (op === 0x00fe) return 'LOW';
+      if (op === 0x00ff) return 'HIGH';
       return `SYS ${h(nnn, 3)}`;
     case 0x1: return `JP ${h(nnn, 3)}`;
     case 0x2: return `CALL ${h(nnn, 3)}`;

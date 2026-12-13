@@ -9,6 +9,8 @@ const y = (r) => r << 4;
 export const MNEMONICS = {
   CLS: [form([], () => 0x00e0)],
   RET: [form([], () => 0x00ee)],
+  LOW: [form([], () => 0x00fe)],
+  HIGH: [form([], () => 0x00ff)],
   SYS: [form(['val'], ([a]) => a & 0xfff)],
   JP: [
     form(['val'], ([a]) => 0x1000 | a),

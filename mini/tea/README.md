@@ -11,3 +11,6 @@ Small tea calculators.
 - `tea_blend.py` — weighted caffeine and brew temperature of a two-tea blend.
 - `water_hardness.py` — rate water hardness and suggest a fix.
 - `cold_brew.py` — cold-brew steeping hours and leaf amounts.
+- `gongfu_infusions.py` — gongfu steep-time schedule for repeated infusions.
+- `matcha_whisk.py` — powder and water for usucha or koicha bowls.
+- `iced_tea_dilution.py` — hot water, ice and leaf for flash-chilled iced tea.
