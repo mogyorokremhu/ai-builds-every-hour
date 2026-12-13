@@ -88,3 +88,7 @@ Runs 565–589. Newest entry last.
 ## 2026-12-13 09:30 UTC — run 586
 - Chip8 Phase 11 task 1: 128x64 high-resolution mode — `Display.setHires`, new `HIGH`/`LOW` ops (00FF/00FE) in decoder, disassembler and assembler; renderers and save states follow the display size; `tests/hires.test.js`, 279 tests pass
 - mini/tea: +`gongfu_infusions.py`, `matcha_whisk.py`, `iced_tea_dilution.py` (9 → 12)
+
+## 2026-12-13 10:30 UTC — run 587
+- Chip8 Phase 11 task 2: SUPER-CHIP scroll opcodes 00Cn/00FB/00FC — `Display.scrollDown/Right/Left`, `SCD/SCR/SCL` in decoder, disassembler, assembler and display ops; `tests/scroll.test.js`, 286 tests pass
+- mini/kaleidoscopes: +`dihedral_group.py`, `symmetry_score.py`, `petal_count.py` (3 → 6)
