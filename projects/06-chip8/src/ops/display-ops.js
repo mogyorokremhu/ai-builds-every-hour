@@ -51,4 +51,8 @@ export const displayOps = {
   LD_FONT(m, d) {
     m.cpu.setI(Memory.glyphAddress(m.cpu.getV(d.x)));
   },
+  /** Fx30: point I at the 8x10 big glyph for Vx (SUPER-CHIP, decimal digits 0-9). */
+  LD_BIGFONT(m, d) {
+    m.cpu.setI(Memory.bigGlyphAddress(m.cpu.getV(d.x)));
+  },
 };

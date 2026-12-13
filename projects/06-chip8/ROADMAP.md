@@ -84,7 +84,7 @@
 - [x] 128x64 high-resolution mode (00FF / 00FE)
 - [x] Scroll opcodes 00Cn, 00FB, 00FC
 - [x] 00FD exit and 16x16 sprites
-- [ ] Big font Fx30
+- [x] Big font Fx30
 - [ ] Fx75 / Fx85 persistent flag registers
 - [ ] SUPER-CHIP tests
 

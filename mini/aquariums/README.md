@@ -11,3 +11,6 @@ Fishkeeping maths, standard library only.
 - `lighting_hours.py` — lumens target and ramped photoperiod schedule.
 - `salt_mix.py` — grams of marine salt mix and specific gravity for a target salinity.
 - `feeding_plan.py` — daily food mass from biomass and the ammonia it adds.
+- `co2_drop_checker.py` — CO2 ppm from pH/KH and the expected drop-checker colour.
+- `tank_turnover.py` — filter turnover per hour, effective flow after head and clogging.
+- `dosing_ratio.py` — fertiliser ppm per dose and the dose for a target step.

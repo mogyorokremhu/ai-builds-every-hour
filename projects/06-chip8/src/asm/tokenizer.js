@@ -7,7 +7,7 @@ export class AsmError extends Error {
   }
 }
 
-const SPECIALS = new Set(['I', 'DT', 'ST', 'K', 'F', 'B']);
+const SPECIALS = new Set(['I', 'DT', 'ST', 'K', 'F', 'HF', 'B']);
 
 /** Parse a number literal: 123, 0x1F, $1F, 0b101, %101. Returns null if not numeric. */
 export function parseNumber(text) {

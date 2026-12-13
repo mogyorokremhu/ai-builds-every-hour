@@ -57,7 +57,7 @@ test('out-of-range store throws RangeError', () => {
 });
 
 test('unsupported Fx opcode still raises UnknownOpcodeError', () => {
-  assert.throws(() => run([0xf030]), UnknownOpcodeError);
+  assert.throws(() => run([0xf0ff]), UnknownOpcodeError);
 });
 
 test('opcode table coverage: every Phase 2 mnemonic has a handler', () => {
