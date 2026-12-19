@@ -86,7 +86,7 @@
 - [x] 00FD exit and 16x16 sprites
 - [x] Big font Fx30
 - [x] Fx75 / Fx85 persistent flag registers
-- [ ] SUPER-CHIP tests
+- [x] SUPER-CHIP tests
 
 ## Phase 12 — XO-CHIP
 - [ ] Bitplane selection Fn01 and two-plane drawing

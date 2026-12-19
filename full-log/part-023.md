@@ -5,3 +5,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-19 19:30 UTC — run 590
 - Chip8 Phase 11 task 5: SUPER-CHIP persistent flag registers — `Fx75`/`Fx85` (`LD R, Vx` / `LD Vx, R`) in decoder, disassembler, assembler (new `R` special) with `machine.flags` surviving reset and save states; `ops/flag-ops.js`, `tests/flags.test.js`, 301 tests pass
 - mini/recursion: +`sierpinski_text.py`, `power_set_sum.py`, `palindrome_partitions.py` (9 → 12)
+
+## 2026-12-19 20:30 UTC — run 591
+- Chip8 Phase 11 task 6: SUPER-CHIP tests — `tests/superchip.test.js` (assembled hi-res/big-sprite/scroll/flags/exit program, big font, SCL); fixed save states to keep the EXIT `halted` flag; 306 tests pass. Phase 11 complete
+- mini/noise: +`cloud_layer.py`, `white_vs_perlin.py`, `terrain_slice.py` (9 → 12)
