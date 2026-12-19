@@ -14,3 +14,6 @@ Fishkeeping maths, standard library only.
 - `co2_drop_checker.py` — CO2 ppm from pH/KH and the expected drop-checker colour.
 - `tank_turnover.py` — filter turnover per hour, effective flow after head and clogging.
 - `dosing_ratio.py` — fertiliser ppm per dose and the dose for a target step.
+- `bioload_index.py` — fish-length cubed load against filter capacity, overstocking flag.
+- `acclimation_drip.py` — drip acclimation doublings, timing and tank-water fraction.
+- `algae_light_balance.py` — NO3:PO4 ratio and light-vs-CO2 algae risk notes.

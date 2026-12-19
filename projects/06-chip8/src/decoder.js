@@ -33,7 +33,7 @@ export function mnemonic(op) {
     case 0x2: return 'CALL';
     case 0x3: return 'SE_BYTE';
     case 0x4: return 'SNE_BYTE';
-    case 0x5: return n === 0 ? 'SE_REG' : 'UNKNOWN';
+    case 0x5: return n === 0 ? 'SE_REG' : n === 2 ? 'LD_RANGE_STORE' : n === 3 ? 'LD_RANGE_LOAD' : 'UNKNOWN';
     case 0x6: return 'LD_BYTE';
     case 0x7: return 'ADD_BYTE';
     case 0x8: {

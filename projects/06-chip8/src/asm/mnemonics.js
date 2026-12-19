@@ -60,6 +60,8 @@ export const MNEMONICS = {
   SHL: [form(['reg'], ([a]) => 0x800e | x(a) | y(a)), form(['reg', 'reg'], ([a, b]) => 0x800e | x(a) | y(b))],
   RND: [form(['reg', 'val'], ([r, k]) => 0xc000 | x(r) | k)],
   DRW: [form(['reg', 'reg', 'val'], ([a, b, n]) => 0xd000 | x(a) | y(b) | n)],
+  SAVE: [form(['reg', 'reg'], ([a, b]) => 0x5002 | x(a) | y(b))],
+  LOAD: [form(['reg', 'reg'], ([a, b]) => 0x5003 | x(a) | y(b))],
   SKP: [form(['reg'], ([a]) => 0xe09e | x(a))],
   SKNP: [form(['reg'], ([a]) => 0xe0a1 | x(a))],
 };

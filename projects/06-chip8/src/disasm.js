@@ -22,7 +22,7 @@ export function disasmOp(op) {
     case 0x2: return `CALL ${h(nnn, 3)}`;
     case 0x3: return `SE ${V(x)}, ${h(kk)}`;
     case 0x4: return `SNE ${V(x)}, ${h(kk)}`;
-    case 0x5: return n === 0 ? `SE ${V(x)}, ${V(y)}` : unk;
+    case 0x5: return n === 0 ? `SE ${V(x)}, ${V(y)}` : n === 2 ? `SAVE ${V(x)}, ${V(y)}` : n === 3 ? `LOAD ${V(x)}, ${V(y)}` : unk;
     case 0x6: return `LD ${V(x)}, ${h(kk)}`;
     case 0x7: return `ADD ${V(x)}, ${h(kk)}`;
     case 0x8: {

@@ -13,3 +13,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-19 21:30 UTC — run 592
 - Chip8 Phase 12 task 1: XO-CHIP bitplane selection `Fn01` (`PLANE n`) — two display planes with a mask, Dxyn reads plane 0 then plane 1 sprite data, per-plane clear/scroll, colour index helper, plane state in save states; `tests/bitplanes.test.js`, 311 tests pass
 - new mini/glaciers: `flow_profile.py`, `mass_balance.py`, `crevasse_depth.py` + README (0 → 3)
+
+## 2026-12-19 22:30 UTC — run 593
+- Chip8 Phase 12 task 2: XO-CHIP register-range opcodes `5xy2` / `5xy3` (`SAVE Vx, Vy` / `LOAD Vx, Vy`) — ascending or descending ranges, I untouched; decoder, disassembler, assembler, `ops/range-ops.js`, `tests/range-ops.test.js`, 316 tests pass
+- mini/aquariums: +`bioload_index.py`, `acclimation_drip.py`, `algae_light_balance.py` (12 → 15)
