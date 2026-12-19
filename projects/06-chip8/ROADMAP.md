@@ -91,7 +91,7 @@
 ## Phase 12 — XO-CHIP
 - [x] Bitplane selection Fn01 and two-plane drawing
 - [x] Register-range opcodes 5xy2 / 5xy3
-- [ ] F000 long index load
+- [x] F000 long index load
 - [ ] Audio pattern buffer and pitch (Fx3A)
 - [ ] Four-colour palette rendering
 - [ ] XO-CHIP tests

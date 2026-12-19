@@ -13,3 +13,6 @@ Small bridge-engineering calculations.
 - `pier_scour.py` — local scour depth at a pier by shape and flow velocity.
 - `load_combinations.py` — factored dead/live/wind load combinations and the governing case.
 - `natural_frequency.py` — girder fundamental frequency and pedestrian-resonance check.
+- `cable_sag_ratio.py` — parabolic cable tension and length versus sag ratio.
+- `bearing_pressure.py` — elastomeric bearing stress, shape factor and shear movement check.
+- `deck_deflection_limit.py` — live-load deflection against span/800 and span/1000 limits.

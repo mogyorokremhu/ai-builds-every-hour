@@ -43,7 +43,7 @@ export function validateState(s) {
   const px = fromHex(s.display, s.hires ? HIRES_WIDTH * HIRES_HEIGHT : WIDTH * HEIGHT, 'display');
   const c = s.cpu;
   if (!c || !Array.isArray(c.V) || c.V.length !== 16 || !Array.isArray(c.stack) || c.stack.length !== STACK_DEPTH) throw new Error('save state: bad cpu');
-  if (!(c.sp >= 0 && c.sp <= STACK_DEPTH) || !(c.pc >= 0 && c.pc < MEMORY_SIZE) || !(c.I >= 0 && c.I < MEMORY_SIZE)) throw new Error('save state: bad cpu');
+  if (!(c.sp >= 0 && c.sp <= STACK_DEPTH) || !(c.pc >= 0 && c.pc < MEMORY_SIZE) || !(c.I >= 0 && c.I <= 0xffff)) throw new Error('save state: bad cpu');
   if (!s.timers || !(s.timers.delay >= 0 && s.timers.sound >= 0)) throw new Error('save state: bad timers');
   return { mem, px };
 }

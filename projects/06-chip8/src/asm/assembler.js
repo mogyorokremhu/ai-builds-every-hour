@@ -109,8 +109,9 @@ export function assemble(source, { origin = DEFAULT_ORIGIN } = {}) {
         pc += size;
       }
     } else {
-      placed.push({ t, addr: pc, size: INSTRUCTION_SIZE });
-      pc += INSTRUCTION_SIZE;
+      const size = t.name === 'LDL' ? 2 * INSTRUCTION_SIZE : INSTRUCTION_SIZE;
+      placed.push({ t, addr: pc, size });
+      pc += size;
     }
     if (pc > MEMORY_SIZE) throw new AsmError('program does not fit in 4 KiB memory', t.line);
   }
@@ -141,6 +142,10 @@ function encodeInstruction(t, symbols) {
     }
     return 0;
   });
+  if (t.name === 'LDL') {
+    if (args[1] < 0 || args[1] > 0xffff) throw new AsmError(`value ${args[1]} out of range for LDL (max 65535)`, t.line);
+    return [0xf0, 0x00, (args[1] >> 8) & 0xff, args[1] & 0xff];
+  }
   const vals = f.pattern.map((a, i) => (a === 'val' ? args[i] : null));
   const limit = maxValue(f.encode(args.map((a, i) => (vals[i] === null ? a : 0))) ?? 0);
   vals.forEach((v) => {

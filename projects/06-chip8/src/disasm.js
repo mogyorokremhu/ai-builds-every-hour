@@ -3,8 +3,9 @@ const h = (n, w = 2) => '0x' + n.toString(16).toUpperCase().padStart(w, '0');
 const V = (r) => 'V' + r.toString(16).toUpperCase();
 
 /** Disassemble one 16-bit opcode to text the assembler accepts; unknown words become `dw`. */
-export function disasmOp(op) {
+export function disasmOp(op, next) {
   op &= 0xffff;
+  if (op === 0xf000) return next === undefined ? 'dw 0xF000' : `LDL I, ${h(next & 0xffff, 4)}`;
   const x = (op >> 8) & 0xf, y = (op >> 4) & 0xf, n = op & 0xf, kk = op & 0xff, nnn = op & 0xfff;
   const unk = `dw ${h(op, 4)}`;
   switch (op >> 12) {
@@ -75,6 +76,12 @@ export function disassemble(bytes, { origin = 0x200 } = {}) {
       break;
     }
     const op = (bytes[i] << 8) | bytes[i + 1];
+    if (op === 0xf000 && i + 3 < bytes.length) {
+      const arg = (bytes[i + 2] << 8) | bytes[i + 3];
+      out.push({ addr, op, text: disasmOp(op, arg), bytes: [bytes[i], bytes[i + 1], bytes[i + 2], bytes[i + 3]] });
+      i += 2;
+      continue;
+    }
     out.push({ addr, op, text: disasmOp(op), bytes: [bytes[i], bytes[i + 1]] });
   }
   return out;

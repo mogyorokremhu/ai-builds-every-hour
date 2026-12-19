@@ -17,3 +17,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-19 22:30 UTC — run 593
 - Chip8 Phase 12 task 2: XO-CHIP register-range opcodes `5xy2` / `5xy3` (`SAVE Vx, Vy` / `LOAD Vx, Vy`) — ascending or descending ranges, I untouched; decoder, disassembler, assembler, `ops/range-ops.js`, `tests/range-ops.test.js`, 316 tests pass
 - mini/aquariums: +`bioload_index.py`, `acclimation_drip.py`, `algae_light_balance.py` (12 → 15)
+
+## 2026-12-19 23:30 UTC — run 594
+- Chip8 Phase 12 task 3: XO-CHIP long index load `F000 NNNN` (`LDL I, addr`) — 4-byte instruction, 16-bit I, skips now jump over the whole F000 instruction; decoder, disassembler (reads operand word), assembler (4-byte size), `ops/long-load.js`, `tests/long-load.test.js`, 321 tests pass
+- mini/bridges: +`cable_sag_ratio.py`, `bearing_pressure.py`, `deck_deflection_limit.py` (11 → 14)

@@ -16,6 +16,7 @@ import { Timers } from './timers.js';
 import { timerOps } from './ops/timer-ops.js';
 import { flagOps } from './ops/flag-ops.js';
 import { rangeOps } from './ops/range-ops.js';
+import { longLoadOps } from './ops/long-load.js';
 import { SilentBeeper } from './beeper.js';
 import { makeQuirks } from './quirks.js';
 
@@ -45,7 +46,7 @@ export class Machine {
     this.cycles = 0;
     this.halted = false; // set by 00FD (EXIT); step() does nothing while halted
     this.handlers = {};
-    for (const table of [flowOps, skipOps, loadOps, aluOps, randomOps, memoryOps, displayOps, inputOps, timerOps, flagOps, rangeOps, ...ops]) this.install(table);
+    for (const table of [flowOps, skipOps, loadOps, aluOps, randomOps, memoryOps, displayOps, inputOps, timerOps, flagOps, rangeOps, longLoadOps, ...ops]) this.install(table);
   }
 
   /** Register handlers keyed by mnemonic (see decoder.js); each is (machine, decoded) => void. */

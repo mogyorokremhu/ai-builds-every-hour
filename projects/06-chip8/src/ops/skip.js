@@ -1,6 +1,9 @@
 // Conditional-skip opcodes: 3xkk, 4xkk, 5xy0, 9xy0.
+// A skip jumps over the whole next instruction: XO-CHIP's F000 NNNN is 4 bytes long.
 const skipIf = (m, cond) => {
-  if (cond) m.cpu.advance();
+  if (!cond) return;
+  const long = m.memory.readWord(m.cpu.pc) === 0xf000;
+  m.cpu.advance(long ? 2 : 1);
 };
 
 export const skipOps = {

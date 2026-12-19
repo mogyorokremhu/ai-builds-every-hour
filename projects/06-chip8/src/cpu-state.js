@@ -42,6 +42,11 @@ export class CpuState {
     this.I = value & 0xfff;
   }
 
+  /** XO-CHIP long load: keeps all 16 bits of I (memory accesses above 4 KiB still throw). */
+  setILong(value) {
+    this.I = value & 0xffff;
+  }
+
   setPc(addr) {
     this.pc = addr & 0xfff;
   }
