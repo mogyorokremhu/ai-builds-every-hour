@@ -37,15 +37,26 @@ export const displayOps = {
       if (!m.vblank) { m.cpu.setPc(m.cpu.pc - 2); return; } // stall: retry this Dxyn next cycle
       m.vblank = false;
     }
-    if (d.n === 0 && m.display.hires) { // SUPER-CHIP: Dxy0 in hi-res draws a 16x16 sprite (32 bytes)
-      const words = [];
-      for (let r = 0; r < 16; r++) words.push((m.memory.read(m.cpu.I + 2 * r) << 8) | m.memory.read(m.cpu.I + 2 * r + 1));
-      m.cpu.setV(0xf, m.display.drawSprite(m.cpu.getV(d.x), m.cpu.getV(d.y), words, 16));
-      return;
+    const planes = m.display.selected();
+    const vx = m.cpu.getV(d.x), vy = m.cpu.getV(d.y);
+    let collision = 0, addr = m.cpu.I;
+    const big = d.n === 0 && m.display.hires; // SUPER-CHIP: Dxy0 in hi-res draws a 16x16 sprite (32 bytes)
+    for (const p of planes) { // XO-CHIP: with two planes selected, plane 0 data comes first, then plane 1 data
+      const rows = [];
+      if (big) {
+        for (let r = 0; r < 16; r++) rows.push((m.memory.read(addr + 2 * r) << 8) | m.memory.read(addr + 2 * r + 1));
+        addr += 32;
+      } else {
+        for (let r = 0; r < d.n; r++) rows.push(m.memory.read(addr + r));
+        addr += d.n;
+      }
+      collision |= m.display.drawSprite(vx, vy, rows, big ? 16 : 8, p);
     }
-    const rows = [];
-    for (let r = 0; r < d.n; r++) rows.push(m.memory.read(m.cpu.I + r));
-    m.cpu.setV(0xf, m.display.drawSprite(m.cpu.getV(d.x), m.cpu.getV(d.y), rows));
+    m.cpu.setV(0xf, collision);
+  },
+  /** Fn01: select the drawing bitplanes (XO-CHIP). n = 0 none, 1 plane 0, 2 plane 1, 3 both. */
+  PLANE(m, d) {
+    m.display.setPlane(d.x);
   },
   /** Fx29: point I at the built-in glyph for the low nibble of Vx. */
   LD_FONT(m, d) {

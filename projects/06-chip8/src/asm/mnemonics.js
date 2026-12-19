@@ -14,6 +14,7 @@ export const MNEMONICS = {
   EXIT: [form([], () => 0x00fd)],
   SCR: [form([], () => 0x00fb)],
   SCL: [form([], () => 0x00fc)],
+  PLANE: [form(['val'], ([n]) => 0xf001 | ((n & 0xf) << 8))],
   SCD: [form(['val'], ([n]) => 0x00c0 | (n & 0xf))],
   SYS: [form(['val'], ([a]) => a & 0xfff)],
   JP: [

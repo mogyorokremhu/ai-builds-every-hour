@@ -42,6 +42,7 @@ export function disasmOp(op) {
       return unk;
     case 0xf:
       switch (kk) {
+        case 0x01: return `PLANE ${x}`;
         case 0x07: return `LD ${V(x)}, DT`;
         case 0x0a: return `LD ${V(x)}, K`;
         case 0x15: return `LD DT, ${V(x)}`;

@@ -89,7 +89,7 @@
 - [x] SUPER-CHIP tests
 
 ## Phase 12 — XO-CHIP
-- [ ] Bitplane selection Fn01 and two-plane drawing
+- [x] Bitplane selection Fn01 and two-plane drawing
 - [ ] Register-range opcodes 5xy2 / 5xy3
 - [ ] F000 long index load
 - [ ] Audio pattern buffer and pitch (Fx3A)

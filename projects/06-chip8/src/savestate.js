@@ -22,6 +22,8 @@ export function saveState(machine) {
     cpu: { V: Array.from(cpu.V), I: cpu.I, pc: cpu.pc, sp: cpu.sp, stack: Array.from(cpu.stack) },
     hires: display.hires,
     display: toHex(display.pixels),
+    plane1: toHex(display.planes[1]),
+    planeMask: display.plane,
     keys: keypad.mask(),
     flags: Array.from(machine.flags),
     halted: !!machine.halted,
@@ -57,6 +59,9 @@ export function loadState(machine, s) {
   machine.cpu.stack.set(s.cpu.stack);
   if (machine.display.hires !== !!s.hires) machine.display.setHires(!!s.hires);
   machine.display.pixels.set(px);
+  machine.display.planes[1].fill(0);
+  if (typeof s.plane1 === 'string' && s.plane1.length === px.length * 2) machine.display.planes[1].set(fromHex(s.plane1, px.length, 'plane1'));
+  machine.display.plane = Number.isInteger(s.planeMask) ? s.planeMask & 3 : 1;
   machine.display.dirty = true;
   if (Array.isArray(s.flags) && s.flags.length === 16) machine.flags.set(s.flags);
   machine.halted = !!s.halted;
