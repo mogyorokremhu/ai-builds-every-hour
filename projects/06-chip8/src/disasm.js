@@ -52,6 +52,8 @@ export function disasmOp(op) {
         case 0x33: return `LD B, ${V(x)}`;
         case 0x55: return `LD [I], ${V(x)}`;
         case 0x65: return `LD ${V(x)}, [I]`;
+        case 0x75: return `LD R, ${V(x)}`;
+        case 0x85: return `LD ${V(x)}, R`;
         default: return unk;
       }
     default: return unk;

@@ -1,6 +1,6 @@
 // Mnemonic table: each mnemonic has forms (operand-kind patterns) and an encoder.
 // Pattern atoms: 'reg', 'val' (num or ident, resolved later), 'indirect',
-// or a literal special like 'I', 'DT', 'ST', 'K', 'F', 'HF', 'B'.
+// or a literal special like 'I', 'DT', 'ST', 'K', 'F', 'HF', 'B', 'R'.
 // encode(args) gets the numeric values of the operands in order.
 const form = (pattern, encode) => ({ pattern, encode });
 const x = (r) => r << 8;
@@ -40,6 +40,8 @@ export const MNEMONICS = {
     form(['B', 'reg'], ([, r]) => 0xf033 | x(r)),
     form(['indirect', 'reg'], ([, r]) => 0xf055 | x(r)),
     form(['reg', 'indirect'], ([r]) => 0xf065 | x(r)),
+    form(['R', 'reg'], ([, r]) => 0xf075 | x(r)),
+    form(['reg', 'R'], ([r]) => 0xf085 | x(r)),
     form(['reg', 'reg'], ([a, b]) => 0x8000 | x(a) | y(b)),
     form(['reg', 'val'], ([r, k]) => 0x6000 | x(r) | k),
   ],

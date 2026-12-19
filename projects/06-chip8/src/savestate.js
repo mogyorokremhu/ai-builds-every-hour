@@ -23,6 +23,7 @@ export function saveState(machine) {
     hires: display.hires,
     display: toHex(display.pixels),
     keys: keypad.mask(),
+    flags: Array.from(machine.flags),
     timers: { delay: timers.delay, sound: timers.sound, carryMs: timers.carryMs },
     waitingForKey: machine.waitingForKey,
     vblank: machine.vblank,
@@ -56,6 +57,7 @@ export function loadState(machine, s) {
   if (machine.display.hires !== !!s.hires) machine.display.setHires(!!s.hires);
   machine.display.pixels.set(px);
   machine.display.dirty = true;
+  if (Array.isArray(s.flags) && s.flags.length === 16) machine.flags.set(s.flags);
   machine.keypad.clear();
   for (let k = 0; k < 16; k++) if (s.keys & (1 << k)) machine.keypad.press(k);
   Object.assign(machine.timers, { delay: s.timers.delay, sound: s.timers.sound, carryMs: s.timers.carryMs || 0 });

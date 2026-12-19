@@ -14,6 +14,7 @@ import { Keypad } from './keypad.js';
 import { inputOps } from './ops/input-ops.js';
 import { Timers } from './timers.js';
 import { timerOps } from './ops/timer-ops.js';
+import { flagOps } from './ops/flag-ops.js';
 import { SilentBeeper } from './beeper.js';
 import { makeQuirks } from './quirks.js';
 
@@ -37,12 +38,13 @@ export class Machine {
     this.display = new Display({ wrap: this.quirks.wrapSprites });
     this.keypad = new Keypad();
     this.timers = new Timers();
+    this.flags = new Uint8Array(16); // SUPER-CHIP persistent flag registers; survive reset()
     this.waitingForKey = false;
     this.vblank = false; // set by advanceTime on each 60 Hz tick; consumed by Dxyn under displayWait
     this.cycles = 0;
     this.halted = false; // set by 00FD (EXIT); step() does nothing while halted
     this.handlers = {};
-    for (const table of [flowOps, skipOps, loadOps, aluOps, randomOps, memoryOps, displayOps, inputOps, timerOps, ...ops]) this.install(table);
+    for (const table of [flowOps, skipOps, loadOps, aluOps, randomOps, memoryOps, displayOps, inputOps, timerOps, flagOps, ...ops]) this.install(table);
   }
 
   /** Register handlers keyed by mnemonic (see decoder.js); each is (machine, decoded) => void. */

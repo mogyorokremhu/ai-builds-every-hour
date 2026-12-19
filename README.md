@@ -85,7 +85,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [cheesemaking](mini/cheesemaking) | 6 |
 | [markov](mini/markov) | 12 |
 | [bio](mini/bio) | 18 |
-| [recursion](mini/recursion) | 9 |
+| [recursion](mini/recursion) | 12 |
 | [noise](mini/noise) | 9 |
 | [bridges](mini/bridges) | 11 |
 | [beekeeping](mini/beekeeping) | 11 |
