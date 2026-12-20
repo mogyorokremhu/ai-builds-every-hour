@@ -73,3 +73,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-20 12:30 UTC — run 607
 - Chip8 Phase 14 task 4: sprite viewer for data regions — `src/analysis/spriteview.js` (sprite heights from the DRW that follows each `LD I`, 8xN and 16x16 SCHIP decoding, ASCII sprite sheet with load addresses); `tests/analysis-spriteview.test.js`, 402 tests pass
 - mini/heraldry: +`charges.py`, `divisions.py`, `marshalling.py` (3 → 6)
+
+## 2026-12-20 13:30 UTC — run 608
+- Chip8 Phase 14 task 5: memory heat map — `src/analysis/heatmap.js` (counts opcode fetches, data reads and writes per address, `blocks`, `hottest`, shaded ASCII `formatHeatmap`, `detach`); `tests/analysis-heatmap.test.js`, 406 tests pass
+- mini/compasses (new): `magnetic_declination.py`, `compass_rose.py`, `dead_reckoning.py` + README (3 files)

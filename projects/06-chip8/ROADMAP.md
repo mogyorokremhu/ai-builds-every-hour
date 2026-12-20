@@ -109,7 +109,7 @@
 - [x] Label inference for the disassembler
 - [x] Code versus data separation
 - [x] Sprite viewer for data regions
-- [ ] Memory heat map of reads and writes
+- [x] Memory heat map of reads and writes
 - [ ] Analysis tests
 
 ## Phase 15 — Debugger v2
