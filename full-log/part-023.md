@@ -25,3 +25,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-20 00:30 UTC — run 595
 - Chip8 Phase 12 task 4: XO-CHIP audio — `F002` (`AUDIO`) loads the 16-byte pattern at I, `Fx3A` (`PITCH Vx`) sets pitch (rate 4000·2^((v-64)/48) Hz); `audio-pattern.js` with bit order + sample renderer, `ops/audio-ops.js`, decoder/disasm/assembler, save states; `tests/audio-pattern.test.js`, 327 tests pass
 - mini/bagpipes: +`drone_tuning_slide.py`, `bag_moisture_drift.py`, `piobaireachd_ground_timing.py` (6 → 9)
+
+## 2026-12-20 01:30 UTC — run 596
+- Chip8 Phase 12 task 5: four-colour XO-CHIP palette rendering — `palette.js` (4 named palettes, validation, per-colour runs, histogram), `CanvasRenderer.setPalette()`; `tests/palette.test.js`, 331 tests pass
+- new mini/fossils: `half_life_dating.py`, `index_fossil_range.py`, `preservation_odds.py` + README (0 → 3)

@@ -93,7 +93,7 @@
 - [x] Register-range opcodes 5xy2 / 5xy3
 - [x] F000 long index load
 - [x] Audio pattern buffer and pitch (Fx3A)
-- [ ] Four-colour palette rendering
+- [x] Four-colour palette rendering
 - [ ] XO-CHIP tests
 
 ## Phase 13 — Assembler v2
