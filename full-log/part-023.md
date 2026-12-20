@@ -81,3 +81,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-20 14:30 UTC — run 609
 - Chip8 Phase 14 task 6: analysis integration tests (`tests/analysis-integration.test.js`) — over bounce/clock/lights ROMs: contiguous byte classification, labelled disassembly reassembles identically, CFG/DOT sanity, executed addresses are all code, sprite viewer vs heat-map writes; 420 tests pass, Phase 14 done
 - mini/braille: +`braille_circle.py`, `braille_gradient.py`, `braille_table.py` (13 → 16)
+
+## 2026-12-20 15:30 UTC — run 610
+- Chip8 Phase 15 task 1: conditional breakpoints — `src/debugger-expr.js` (tokenizer, precedence parser, V0-VF/I/PC/SP/DT/ST and `[addr]` memory reads, compile-time name checks), `Debugger.addConditionalBreakpoint`/`conditionOf`; `tests/debugger-expr.test.js`, 426 tests pass
+- mini/stamps: +`postage_combos.py`, `stamp_catalog_value.py`, `watermark_check.py` (3 → 6)

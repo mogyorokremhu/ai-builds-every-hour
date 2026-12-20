@@ -2,6 +2,7 @@
 import { disasmOp } from './disasm.js';
 import { Watchpoints } from './watchpoints.js';
 import { TraceBuffer } from './trace.js';
+import { compileCondition } from './debugger-expr.js';
 
 /** Reasons a debugger run can stop. */
 export const StopReason = Object.freeze({
@@ -24,6 +25,17 @@ export class Debugger {
   /** Add (or replace) a breakpoint at `addr`; optional `condition(machine)` must be true to stop. */
   addBreakpoint(addr, condition = null) {
     this.breakpoints.set(addr & 0xfff, { enabled: true, condition });
+  }
+
+  /** Add a breakpoint that stops only when the expression text is true, e.g. `V3 == 0x10 && [I] > 2`. */
+  addConditionalBreakpoint(addr, text) {
+    this.addBreakpoint(addr, compileCondition(text));
+  }
+
+  /** Condition source text of the breakpoint at `addr` (null when unconditional or absent). */
+  conditionOf(addr) {
+    const bp = this.breakpoints.get(addr & 0xfff);
+    return bp && bp.condition ? bp.condition.source ?? '(function)' : null;
   }
 
   removeBreakpoint(addr) {

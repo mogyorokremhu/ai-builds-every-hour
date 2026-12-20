@@ -113,7 +113,7 @@
 - [x] Analysis tests
 
 ## Phase 15 — Debugger v2
-- [ ] Conditional breakpoints (expressions)
+- [x] Conditional breakpoints (expressions)
 - [ ] Expression watches in the panel
 - [ ] Reverse stepping using the trace
 - [ ] Call-stack view
