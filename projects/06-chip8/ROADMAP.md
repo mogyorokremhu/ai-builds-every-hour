@@ -105,7 +105,7 @@
 - [x] Assembler v2 tests
 
 ## Phase 14 — Analysis tools
-- [ ] Control-flow graph from a ROM
+- [x] Control-flow graph from a ROM
 - [ ] Label inference for the disassembler
 - [ ] Code versus data separation
 - [ ] Sprite viewer for data regions
