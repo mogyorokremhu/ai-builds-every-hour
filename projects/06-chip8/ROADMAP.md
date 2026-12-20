@@ -114,7 +114,7 @@
 
 ## Phase 15 — Debugger v2
 - [x] Conditional breakpoints (expressions)
-- [ ] Expression watches in the panel
+- [x] Expression watches in the panel
 - [ ] Reverse stepping using the trace
 - [ ] Call-stack view
 - [ ] Scriptable debugger commands

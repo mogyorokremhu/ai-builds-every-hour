@@ -2,6 +2,7 @@
 import { Debugger } from './debugger.js';
 import { registerSnapshot, hexDump } from './inspector.js';
 import { disasmOp } from './disasm.js';
+import { formatWatches } from './watches.js';
 
 const hex = (n, w) => n.toString(16).toUpperCase().padStart(w, '0');
 
@@ -26,7 +27,7 @@ export function disasmRows(machine, dbg, before = 3, after = 6) {
 }
 
 /** Everything the panel shows, as plain data. */
-export function panelModel(machine, dbg, { memStart = machine.cpu.I, memLength = 64 } = {}) {
+export function panelModel(machine, dbg, { memStart = machine.cpu.I, memLength = 64, watches = null } = {}) {
   const snap = registerSnapshot(machine);
   return {
     registers: snap.V.map((v, i) => ({ name: `V${hex(i, 1)}`, value: hex(v, 2) })),
@@ -35,6 +36,7 @@ export function panelModel(machine, dbg, { memStart = machine.cpu.I, memLength =
     disasm: disasmRows(machine, dbg),
     breakpoints: dbg.listBreakpoints().map((a) => hex(a, 3)),
     memory: hexDump(machine, memStart & 0xfff, memLength),
+    watches: watches ? watches.evaluate(machine) : [],
   };
 }
 
@@ -46,6 +48,7 @@ export function renderPanelText(model) {
   for (const r of model.disasm) {
     lines.push(`${r.breakpoint ? '*' : ' '}${r.current ? '>' : ' '} ${hex(r.addr, 3)}: ${hex(r.op, 4)}  ${r.text}`);
   }
+  if (model.watches && model.watches.length) lines.push('', 'watches:', formatWatches(model.watches));
   lines.push('', model.memory);
   return lines.join('\n');
 }
