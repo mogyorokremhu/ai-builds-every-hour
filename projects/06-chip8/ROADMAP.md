@@ -123,7 +123,7 @@
 ## Phase 16 — Compatibility lab
 - [x] Community-style test-ROM suite runner
 - [x] Automatic quirk detection per ROM
-- [ ] Per-ROM config profiles
+- [x] Per-ROM config profiles
 - [ ] Compatibility report page
 - [ ] Random-opcode fuzzer
 - [ ] Lab tests

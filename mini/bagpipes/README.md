@@ -14,3 +14,6 @@ Highland bagpipe physics and tuning, standard library only.
 - `reed_strength_grades.py` — reed strength grade to cutoff pressure and pitch sharpness.
 - `bagpipe_tune_checklist.py` — compare measured pitches to targets with correction advice.
 - `march_tempo_chart.py` — BPM ranges per tune type and step timing.
+- `drone_harmonics.py` — drone harmonic series and nearest harmonic to each chanter note.
+- `blowing_stamina.py` — fatigue and sustainable set length by effort level.
+- `tune_bar_counter.py` — tune duration from time signature, bars, tempo and repeats.
