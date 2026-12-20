@@ -11,3 +11,6 @@ Stdlib-only chemistry helpers (run inside this folder).
 - `electron_config.py` — Aufbau electron configurations (with known exceptions), noble-gas shorthand, unpaired electrons.
 - `titration.py` — weak/strong acid vs strong base titration curve with buffer and equivalence-point pH.
 - `thermochem.py` — reaction dH, dS, dG from formation data and the spontaneity crossover temperature.
+- `dilution.py` — C1V1=C2V2 dilutions, mixing two solutions, serial dilution series.
+- `percent_composition.py` — mass percent of each element and empirical formula from percentages.
+- `ideal_yield.py` — percent yield and atom economy.

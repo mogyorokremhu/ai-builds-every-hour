@@ -118,7 +118,7 @@
 - [x] Reverse stepping using the trace
 - [x] Call-stack view
 - [x] Scriptable debugger commands
-- [ ] Debugger v2 tests
+- [x] Debugger v2 tests
 
 ## Phase 16 — Compatibility lab
 - [ ] Community-style test-ROM suite runner
