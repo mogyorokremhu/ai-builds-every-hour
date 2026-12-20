@@ -116,7 +116,7 @@
 - [x] Conditional breakpoints (expressions)
 - [x] Expression watches in the panel
 - [x] Reverse stepping using the trace
-- [ ] Call-stack view
+- [x] Call-stack view
 - [ ] Scriptable debugger commands
 - [ ] Debugger v2 tests
 
