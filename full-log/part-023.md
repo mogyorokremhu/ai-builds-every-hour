@@ -49,3 +49,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-20 06:30 UTC — run 601
 - Chip8 Phase 13 task 4: include files and modules — `src/asm/includes.js` (`include "f.asm"` via files map/callback with circular/missing errors, `module NAME … endmodule` makes `_labels` private); `assemble(src,{files})`; `tests/asm-includes.test.js`, 368 tests pass
 - mini/bit-tricks: +`bit_carryless.py`, `bit_branchless.py` (30 → 32)
+
+## 2026-12-20 07:30 UTC — run 602
+- Chip8 Phase 13 task 5: listing and symbol-table output — `src/asm/listing.js` (`formatFullListing` with line/addr/bytes/source and wrapped data, `symbolTable`/`formatSymbols` labels vs equ constants sorted by name or value, `memoryMap`, `assembleWithReport`); `tests/asm-listing.test.js`, 373 tests pass
+- mini/rhythm: +`swing_timing.py`, `tempo_tap.py` (3 → 5)

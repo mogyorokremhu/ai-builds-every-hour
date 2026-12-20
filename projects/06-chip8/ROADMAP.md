@@ -101,7 +101,7 @@
 - [x] Macros with parameters
 - [x] Conditional assembly (if / else / endif)
 - [x] Include files and simple modules
-- [ ] Listing and symbol-table output
+- [x] Listing and symbol-table output
 - [ ] Assembler v2 tests
 
 ## Phase 14 — Analysis tools

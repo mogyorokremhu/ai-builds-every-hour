@@ -5,6 +5,7 @@ export { assemble, evalExpr, DEFAULT_ORIGIN } from './assembler.js';
 export { expandMacros } from './macros.js';
 export { resolveConditionals, evalCondition } from './conditional.js';
 export { resolveIncludes, applyModules, linkSource } from './includes.js';
+export { symbolTable, formatSymbols, formatFullListing, memoryMap, assembleWithReport, constantNames } from './listing.js';
 export { AsmError } from './tokenizer.js';
 export { diagnose, formatDiagnostic, formatReport, suggest } from './diagnostics.js';
 
