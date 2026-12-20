@@ -15,3 +15,6 @@ Unicode braille (U+2800 block) toys, standard library only.
 - `braille_dither.py` — Floyd-Steinberg dithering of a generated image into braille.
 - `braille_scroll.py` — scrolling braille text banner frames.
 - `braille_spiral.py` — Archimedean spiral drawn with braille dots.
+- `braille_circle.py` — midpoint circle and ellipse outlines in braille dots.
+- `braille_gradient.py` — ordered-dither gradient bar in braille.
+- `braille_table.py` — dot patterns for letters a-j and digits.

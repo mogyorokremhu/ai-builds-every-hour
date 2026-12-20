@@ -110,7 +110,7 @@
 - [x] Code versus data separation
 - [x] Sprite viewer for data regions
 - [x] Memory heat map of reads and writes
-- [ ] Analysis tests
+- [x] Analysis tests
 
 ## Phase 15 — Debugger v2
 - [ ] Conditional breakpoints (expressions)

@@ -77,3 +77,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-20 13:30 UTC — run 608
 - Chip8 Phase 14 task 5: memory heat map — `src/analysis/heatmap.js` (counts opcode fetches, data reads and writes per address, `blocks`, `hottest`, shaded ASCII `formatHeatmap`, `detach`); `tests/analysis-heatmap.test.js`, 406 tests pass
 - mini/compasses (new): `magnetic_declination.py`, `compass_rose.py`, `dead_reckoning.py` + README (3 files)
+
+## 2026-12-20 14:30 UTC — run 609
+- Chip8 Phase 14 task 6: analysis integration tests (`tests/analysis-integration.test.js`) — over bounce/clock/lights ROMs: contiguous byte classification, labelled disassembly reassembles identically, CFG/DOT sanity, executed addresses are all code, sprite viewer vs heat-map writes; 420 tests pass, Phase 14 done
+- mini/braille: +`braille_circle.py`, `braille_gradient.py`, `braille_table.py` (13 → 16)
