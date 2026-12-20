@@ -30,6 +30,8 @@ export const MNEMONICS = {
     form(['reg', 'reg'], ([a, b]) => 0x9000 | x(a) | y(b)),
     form(['reg', 'val'], ([a, k]) => 0x4000 | x(a) | k),
   ],
+  AUDIO: [form([], () => 0xf002)],
+  PITCH: [form(['reg'], ([r]) => 0xf03a | x(r))],
   LDL: [form(['I', 'val'], () => 0xf000)],
   LD: [
     form(['I', 'val'], ([, a]) => 0xa000 | a),

@@ -42,7 +42,9 @@ export function disasmOp(op, next) {
       if (kk === 0xa1) return `SKNP ${V(x)}`;
       return unk;
     case 0xf:
+      if (op === 0xf002) return 'AUDIO';
       switch (kk) {
+        case 0x3a: return `PITCH ${V(x)}`;
         case 0x01: return `PLANE ${x}`;
         case 0x07: return `LD ${V(x)}, DT`;
         case 0x0a: return `LD ${V(x)}, K`;

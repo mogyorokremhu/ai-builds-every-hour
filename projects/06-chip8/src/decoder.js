@@ -48,7 +48,8 @@ export function mnemonic(op) {
     case 0xe: return kk === 0x9e ? 'SKP' : kk === 0xa1 ? 'SKNP' : 'UNKNOWN';
     case 0xf: {
       if (op === 0xf000) return 'LD_I_LONG';
-      const names = { 0x01: 'PLANE', 0x07: 'LD_VX_DT', 0x0a: 'LD_KEY', 0x15: 'LD_DT', 0x18: 'LD_ST', 0x1e: 'ADD_I', 0x29: 'LD_FONT', 0x30: 'LD_BIGFONT', 0x33: 'LD_BCD', 0x75: 'LD_FLAGS_STORE', 0x85: 'LD_FLAGS_LOAD', 0x55: 'LD_MEM_STORE', 0x65: 'LD_MEM_LOAD' };
+      if (op === 0xf002) return 'AUDIO_PATTERN';
+      const names = { 0x01: 'PLANE', 0x07: 'LD_VX_DT', 0x0a: 'LD_KEY', 0x15: 'LD_DT', 0x18: 'LD_ST', 0x1e: 'ADD_I', 0x29: 'LD_FONT', 0x30: 'LD_BIGFONT', 0x33: 'LD_BCD', 0x3a: 'PITCH', 0x75: 'LD_FLAGS_STORE', 0x85: 'LD_FLAGS_LOAD', 0x55: 'LD_MEM_STORE', 0x65: 'LD_MEM_LOAD' };
       return names[kk] ?? 'UNKNOWN';
     }
     default: return 'UNKNOWN';

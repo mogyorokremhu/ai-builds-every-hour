@@ -8,3 +8,6 @@ Highland bagpipe physics and tuning, standard library only.
 - `reed_cutoff.py` — toy model of the pressure at which a chanter reed starts to sound.
 - `grace_note_timing.py` — gracenote durations by style and tempo.
 - `chanter_hole_positions.py` — finger-hole positions along the chanter from semitone ratios.
+- `drone_tuning_slide.py` — slide travel needed to raise a flat drone to target pitch.
+- `bag_moisture_drift.py` — reed pitch drift as moisture builds during a session.
+- `piobaireachd_ground_timing.py` — scale pibroch phrase note lengths to a total duration.

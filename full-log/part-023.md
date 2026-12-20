@@ -21,3 +21,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-19 23:30 UTC — run 594
 - Chip8 Phase 12 task 3: XO-CHIP long index load `F000 NNNN` (`LDL I, addr`) — 4-byte instruction, 16-bit I, skips now jump over the whole F000 instruction; decoder, disassembler (reads operand word), assembler (4-byte size), `ops/long-load.js`, `tests/long-load.test.js`, 321 tests pass
 - mini/bridges: +`cable_sag_ratio.py`, `bearing_pressure.py`, `deck_deflection_limit.py` (11 → 14)
+
+## 2026-12-20 00:30 UTC — run 595
+- Chip8 Phase 12 task 4: XO-CHIP audio — `F002` (`AUDIO`) loads the 16-byte pattern at I, `Fx3A` (`PITCH Vx`) sets pitch (rate 4000·2^((v-64)/48) Hz); `audio-pattern.js` with bit order + sample renderer, `ops/audio-ops.js`, decoder/disasm/assembler, save states; `tests/audio-pattern.test.js`, 327 tests pass
+- mini/bagpipes: +`drone_tuning_slide.py`, `bag_moisture_drift.py`, `piobaireachd_ground_timing.py` (6 → 9)
