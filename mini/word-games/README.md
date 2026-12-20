@@ -14,3 +14,6 @@ Word-puzzle helpers with tiny embedded word lists. Standard library only; each r
 - `word_chain.py` — longest chain where each word starts with the previous word's last letter.
 - `letter_frequency_score.py` — rank words by rarity of their letters.
 - `crossword_slots.py` — find across/down slots in a crossword grid.
+- `word_square.py` — build n×n word squares (rows equal columns) by prefix backtracking.
+- `vowel_patterns.py` — group words by consonant/vowel shape and find vowelless oddities.
+- `doublet_score.py` — score words by doubled letters and repeated-letter ratio.

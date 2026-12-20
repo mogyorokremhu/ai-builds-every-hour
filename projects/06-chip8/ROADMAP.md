@@ -102,7 +102,7 @@
 - [x] Conditional assembly (if / else / endif)
 - [x] Include files and simple modules
 - [x] Listing and symbol-table output
-- [ ] Assembler v2 tests
+- [x] Assembler v2 tests
 
 ## Phase 14 — Analysis tools
 - [ ] Control-flow graph from a ROM
