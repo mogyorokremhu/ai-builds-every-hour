@@ -108,7 +108,7 @@
 - [x] Control-flow graph from a ROM
 - [x] Label inference for the disassembler
 - [x] Code versus data separation
-- [ ] Sprite viewer for data regions
+- [x] Sprite viewer for data regions
 - [ ] Memory heat map of reads and writes
 - [ ] Analysis tests
 
