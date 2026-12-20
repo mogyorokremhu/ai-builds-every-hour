@@ -89,3 +89,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-20 16:30 UTC — run 611
 - Chip8 Phase 15 task 2: expression watches — `src/watches.js` (`WatchList` with validated expressions, hex/dec/bin formats, change tracking with previous value, `formatWatches`), debugger panel shows a `watches:` section; `tests/watches.test.js`, 430 tests pass
 - mini/brewing: +`water_chloride_sulfate.py`, `priming_sugar.py`, `yeast_pitch_rate.py` (3 → 6)
+
+## 2026-12-20 17:30 UTC — run 612
+- Chip8 Phase 15 task 3: reverse stepping — `src/reverse.js` (`ReverseStepper` journals per-instruction undo records: CPU/timers/flags plus only changed memory bytes and pixels, hires toggles; `stepBack`, `back(n)`, `backUntil`), `Debugger.enableReverse()`/`stepBack(n)` keeping the trace in sync; `tests/reverse.test.js`, 437 tests pass
+- mini/clouds (new): `cloud_base_height.py`, `cloud_genus.py`, `cloud_sky_cover.py` + README (3 files)

@@ -3,6 +3,7 @@ import { disasmOp } from './disasm.js';
 import { Watchpoints } from './watchpoints.js';
 import { TraceBuffer } from './trace.js';
 import { compileCondition } from './debugger-expr.js';
+import { ReverseStepper } from './reverse.js';
 
 /** Reasons a debugger run can stop. */
 export const StopReason = Object.freeze({
@@ -20,6 +21,7 @@ export class Debugger {
     this.breakpoints = new Map(); // address -> { enabled, condition }
     this.watch = new Watchpoints(machine);
     this.trace = null; // set with enableTrace()
+    this.reverse = null; // set with enableReverse()
   }
 
   /** Add (or replace) a breakpoint at `addr`; optional `condition(machine)` must be true to stop. */
@@ -79,7 +81,22 @@ export class Debugger {
   /** One machine step with trace recording. */
   #exec() {
     if (this.trace) this.trace.record();
-    this.machine.step();
+    if (this.reverse) this.reverse.step();
+    else this.machine.step();
+  }
+
+  /** Journal executed instructions so stepBack() can undo up to `capacity` of them. */
+  enableReverse(capacity = 256) {
+    this.reverse = new ReverseStepper(this.machine, capacity);
+    return this.reverse;
+  }
+
+  /** Undo `n` instructions (needs enableReverse()). Trace entries are dropped to match. Returns how many were undone. */
+  stepBack(n = 1) {
+    if (!this.reverse) throw new Error('reverse stepping is not enabled (call enableReverse())');
+    const k = this.reverse.back(n);
+    if (this.trace) this.trace.count = Math.max(0, this.trace.count - k);
+    return k;
   }
 
   /** Execute exactly one instruction (ignores breakpoints). Returns a description of it. */
