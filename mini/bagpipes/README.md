@@ -11,3 +11,6 @@ Highland bagpipe physics and tuning, standard library only.
 - `drone_tuning_slide.py` — slide travel needed to raise a flat drone to target pitch.
 - `bag_moisture_drift.py` — reed pitch drift as moisture builds during a session.
 - `piobaireachd_ground_timing.py` — scale pibroch phrase note lengths to a total duration.
+- `reed_strength_grades.py` — reed strength grade to cutoff pressure and pitch sharpness.
+- `bagpipe_tune_checklist.py` — compare measured pitches to targets with correction advice.
+- `march_tempo_chart.py` — BPM ranges per tune type and step timing.
