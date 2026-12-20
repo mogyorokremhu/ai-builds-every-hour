@@ -15,3 +15,6 @@ Siteswap juggling patterns, standard library only.
 - `transition_finder.py` — search short transitions between two siteswaps.
 - `prime_patterns.py` — list prime siteswaps (no repeated state) by period, max throw and ball count.
 - `average_check.py` — averaging-theorem and landing-clash validity check with a reason.
+- `orbit_finder.py` — the cycle of juggling states a siteswap visits.
+- `hand_load.py` — per-hand throw count and average height for alternating hands.
+- `beat_flash.py` — beat-by-beat catch/throw/rest sheet for a siteswap.
