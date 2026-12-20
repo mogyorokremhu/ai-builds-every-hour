@@ -121,7 +121,7 @@
 - [x] Debugger v2 tests
 
 ## Phase 16 — Compatibility lab
-- [ ] Community-style test-ROM suite runner
+- [x] Community-style test-ROM suite runner
 - [ ] Automatic quirk detection per ROM
 - [ ] Per-ROM config profiles
 - [ ] Compatibility report page
