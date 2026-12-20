@@ -32,3 +32,5 @@ Bit manipulation toys, standard library only.
 - `bit_lsb_dp.py` — Held-Karp TSP over bitmask subsets, checked against brute force.
 - `bit_trie_xor.py` — binary trie for the maximum XOR pair.
 - `bit_gf2_solve.py` — GF(2) Gaussian elimination with rows packed into ints.
+- `bit_carryless.py` — carry-less GF(2) multiply, polynomial remainder, CRC-8 and the AES field product.
+- `bit_branchless.py` — branchless min/max/select/sign on 32-bit values, checked on random pairs.

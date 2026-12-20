@@ -3,6 +3,7 @@ import { tokenizeLine, parseNumber, AsmError } from './tokenizer.js';
 import { evaluate } from './expr.js';
 import { expandMacros } from './macros.js';
 import { resolveConditionals } from './conditional.js';
+import { linkSource } from './includes.js';
 import { findForm, INSTRUCTION_SIZE } from './mnemonics.js';
 
 export const DEFAULT_ORIGIN = 0x200;
@@ -62,7 +63,8 @@ function maxValue(base) {
  * Assemble source text.
  * @returns {{origin:number, bytes:Uint8Array, symbols:Map<string,number>, listing:object[]}}
  */
-export function assemble(source, { origin = DEFAULT_ORIGIN, defines = {} } = {}) {
+export function assemble(source, { origin = DEFAULT_ORIGIN, defines = {}, files = null } = {}) {
+  if (files) source = linkSource(source, files).source;
   const expanded = expandMacros(resolveConditionals(source, defines).source);
   const lines = expanded.source.split(/\r?\n/).map((l, i) => tokenizeLine(normalizeEqu(l), expanded.lineMap[i]));
   const symbols = new Map();

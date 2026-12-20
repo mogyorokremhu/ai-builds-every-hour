@@ -100,7 +100,7 @@
 - [x] Expression evaluator (arithmetic in operands)
 - [x] Macros with parameters
 - [x] Conditional assembly (if / else / endif)
-- [ ] Include files and simple modules
+- [x] Include files and simple modules
 - [ ] Listing and symbol-table output
 - [ ] Assembler v2 tests
 
