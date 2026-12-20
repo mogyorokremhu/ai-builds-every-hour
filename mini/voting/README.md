@@ -17,3 +17,6 @@ Voting-system demos on random ranked ballots, standard library only. Run from th
 - `copeland.py` — Copeland pairwise wins-minus-losses ranking.
 - `nanson.py` — Nanson method: eliminate below-average Borda scores each round.
 - `condorcet_cycle.py` — finds a Condorcet cycle (voting paradox).
+- `baldwin.py` — Baldwin method: eliminate the lowest Borda score each round.
+- `ranked_pairs.py` — Tideman ranked pairs: lock strongest majorities without cycles.
+- `spoiler_effect.py` — measures how often dropping a loser flips the plurality winner.

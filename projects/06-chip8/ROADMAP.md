@@ -94,7 +94,7 @@
 - [x] F000 long index load
 - [x] Audio pattern buffer and pitch (Fx3A)
 - [x] Four-colour palette rendering
-- [ ] XO-CHIP tests
+- [x] XO-CHIP tests
 
 ## Phase 13 — Assembler v2
 - [ ] Expression evaluator (arithmetic in operands)
