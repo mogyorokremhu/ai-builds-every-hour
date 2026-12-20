@@ -17,3 +17,6 @@ Fishkeeping maths, standard library only.
 - `bioload_index.py` — fish-length cubed load against filter capacity, overstocking flag.
 - `acclimation_drip.py` — drip acclimation doublings, timing and tank-water fraction.
 - `algae_light_balance.py` — NO3:PO4 ratio and light-vs-CO2 algae risk notes.
+- `quarantine_timer.py` — day-by-day quarantine calendar with treatment days and release date.
+- `glass_thickness.py` — rough front-pane glass thickness from tank length and height.
+- `stocking_timeline.py` — staged fish additions spaced for the biofilter to catch up.

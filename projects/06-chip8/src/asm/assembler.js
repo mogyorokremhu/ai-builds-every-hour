@@ -1,6 +1,7 @@
 // Two-pass CHIP-8 assembler core: label resolution plus db / dw / org / equ directives.
 import { tokenizeLine, parseNumber, AsmError } from './tokenizer.js';
 import { evaluate } from './expr.js';
+import { expandMacros } from './macros.js';
 import { findForm, INSTRUCTION_SIZE } from './mnemonics.js';
 
 export const DEFAULT_ORIGIN = 0x200;
@@ -61,7 +62,8 @@ function maxValue(base) {
  * @returns {{origin:number, bytes:Uint8Array, symbols:Map<string,number>, listing:object[]}}
  */
 export function assemble(source, { origin = DEFAULT_ORIGIN } = {}) {
-  const lines = source.split(/\r?\n/).map((l, i) => tokenizeLine(normalizeEqu(l), i + 1));
+  const expanded = expandMacros(source);
+  const lines = expanded.source.split(/\r?\n/).map((l, i) => tokenizeLine(normalizeEqu(l), expanded.lineMap[i]));
   const symbols = new Map();
   const define = (name, value, line) => {
     if (symbols.has(name)) throw new AsmError(`duplicate symbol "${name}"`, line);
