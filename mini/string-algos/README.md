@@ -11,3 +11,6 @@ Classic linear-time string algorithms, standard library only. Run from this fold
 - `lcs_dp.py` — longest common subsequence and substring by DP.
 - `edit_distance.py` — Levenshtein distance with the edit script.
 - `burrows_wheeler.py` — Burrows-Wheeler transform and inverse.
+- `lyndon.py` — Duval's Lyndon factorization and minimal rotation.
+- `trie_autocomplete.py` — trie with prefix counts and top-k completion.
+- `palindromic_tree.py` — eertree counting distinct palindromic substrings.

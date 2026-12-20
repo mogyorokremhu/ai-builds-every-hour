@@ -106,7 +106,7 @@
 
 ## Phase 14 — Analysis tools
 - [x] Control-flow graph from a ROM
-- [ ] Label inference for the disassembler
+- [x] Label inference for the disassembler
 - [ ] Code versus data separation
 - [ ] Sprite viewer for data regions
 - [ ] Memory heat map of reads and writes
