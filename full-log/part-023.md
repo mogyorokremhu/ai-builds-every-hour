@@ -41,3 +41,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-20 04:30 UTC — run 599
 - Chip8 Phase 13 task 2: assembler macros — `src/asm/macros.js` (`macro NAME a, b … endm`, parameter substitution, nested calls, unique `\@` labels, recursion/arity/endm errors, original call-site line numbers); `tests/asm-macros.test.js`, 354 tests pass
 - mini/aquariums: +`quarantine_timer.py`, `glass_thickness.py`, `stocking_timeline.py` (15 → 18)
+
+## 2026-12-20 05:30 UTC — run 600
+- Chip8 Phase 13 task 3: conditional assembly — `src/asm/conditional.js` (`if`/`ifdef`/`ifndef`/`elif`/`else`/`endif`, `define`/`undef`, comparisons and `&&`/`||`/`!`, `assemble(src, {defines})`); inactive lines blanked so line numbers stay aligned; `tests/asm-conditional.test.js`, 361 tests pass
+- new mini/hourglasses: `sand_flow.py`, `glass_volume.py`, `timer_sizes.py` + README (0 → 3)
