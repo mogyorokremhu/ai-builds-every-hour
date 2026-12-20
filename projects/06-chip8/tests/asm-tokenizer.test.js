@@ -17,7 +17,8 @@ test('parseOperand classifies operands', () => {
   assert.deepEqual(parseOperand('dt', 1), { kind: 'special', value: 'DT' });
   assert.deepEqual(parseOperand('[I]', 1), { kind: 'indirect', value: 'I' });
   assert.deepEqual(parseOperand('loop', 1), { kind: 'ident', value: 'loop' });
-  assert.throws(() => parseOperand('1+', 3), AsmError);
+  assert.deepEqual(parseOperand('1+2', 3), { kind: 'expr', value: '1+2' });
+  assert.throws(() => parseOperand('@@', 3), AsmError);
 });
 
 test('tokenizeLine splits label, mnemonic and operands', () => {

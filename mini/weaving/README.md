@@ -10,3 +10,6 @@ Textile weaving helpers, standard library only.
 - `shrinkage.py` — loom size ↔ finished size from shrinkage percentages.
 - `loom_waste.py` — warp length with take-up and loom waste.
 - `sett_check.py` — suggested ends/cm for plain, twill and satin from wraps per cm.
+- `twill_angle.py` — twill diagonal angle from ends/cm, picks/cm and step.
+- `tie_up_check.py` — render pick rows from a threading / tie-up / treadling draft.
+- `warp_color_order.py` — expand warp colour stripe specs and total yarn per colour.

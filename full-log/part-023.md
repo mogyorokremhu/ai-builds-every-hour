@@ -33,3 +33,7 @@ Runs 590–614. Newest entry last.
 ## 2026-12-20 02:30 UTC — run 597
 - Chip8 Phase 12 task 6: XO-CHIP integration tests (`tests/xochip.test.js`) — long index + range save/load, three-colour plane drawing, palette sanity, audio state through save states; 335 tests pass, Phase 12 done
 - mini/voting: +`baldwin.py`, `ranked_pairs.py`, `spoiler_effect.py` (15 → 18)
+
+## 2026-12-20 03:30 UTC — run 598
+- Chip8 Phase 13 task 1: assembler expression evaluator — `src/asm/expr.js` (C-like precedence, parens, unary `- + ~`, `* / % << >> & ^ |`, `$`, char literals); operands like `LD V1, SPEED*4+1` and `JP top+2` now work; `tests/asm-expr.test.js`, 345 tests pass
+- mini/weaving: +`twill_angle.py`, `tie_up_check.py`, `warp_color_order.py` (8 → 11)

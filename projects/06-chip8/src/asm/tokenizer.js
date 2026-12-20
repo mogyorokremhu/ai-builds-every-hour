@@ -7,6 +7,8 @@ export class AsmError extends Error {
   }
 }
 
+import { looksLikeExpression } from './expr.js';
+
 const SPECIALS = new Set(['I', 'DT', 'ST', 'K', 'F', 'HF', 'B', 'R']);
 
 /** Parse a number literal: 123, 0x1F, $1F, 0b101, %101. Returns null if not numeric. */
@@ -29,6 +31,7 @@ export function parseOperand(text, line) {
   const n = parseNumber(t);
   if (n !== null) return { kind: 'num', value: n };
   if (/^[A-Za-z_.][\w.]*$/.test(t)) return { kind: 'ident', value: t };
+  if (t === '$' || looksLikeExpression(t)) return { kind: 'expr', value: t };
   throw new AsmError(`bad operand "${t}"`, line);
 }
 

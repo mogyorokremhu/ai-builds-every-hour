@@ -97,7 +97,7 @@
 - [x] XO-CHIP tests
 
 ## Phase 13 — Assembler v2
-- [ ] Expression evaluator (arithmetic in operands)
+- [x] Expression evaluator (arithmetic in operands)
 - [ ] Macros with parameters
 - [ ] Conditional assembly (if / else / endif)
 - [ ] Include files and simple modules

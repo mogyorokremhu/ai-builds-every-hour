@@ -72,7 +72,7 @@ export const MNEMONICS = {
 /** Does an operand (from tokenizeLine) match a pattern atom? */
 export function matchAtom(atom, op) {
   if (atom === 'reg') return op.kind === 'reg';
-  if (atom === 'val') return op.kind === 'num' || op.kind === 'ident';
+  if (atom === 'val') return op.kind === 'num' || op.kind === 'ident' || op.kind === 'expr';
   if (atom === 'indirect') return op.kind === 'indirect';
   return op.kind === 'special' && op.value === atom;
 }

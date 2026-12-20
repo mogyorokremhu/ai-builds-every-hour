@@ -1,5 +1,6 @@
 // Two-pass CHIP-8 assembler core: label resolution plus db / dw / org / equ directives.
 import { tokenizeLine, parseNumber, AsmError } from './tokenizer.js';
+import { evaluate } from './expr.js';
 import { findForm, INSTRUCTION_SIZE } from './mnemonics.js';
 
 export const DEFAULT_ORIGIN = 0x200;
@@ -11,23 +12,9 @@ function normalizeEqu(src) {
   return m ? `${m[1]}: EQU ${m[2]}` : src;
 }
 
-/** Evaluate `term (+|- term)*` where a term is a number, a symbol or `$` (current address). */
+/** Evaluate an operand expression (see expr.js for the grammar). */
 export function evalExpr(text, symbols, line, here = 0) {
-  const parts = text.trim().match(/[+-]?\s*[^+-]+/g);
-  if (!parts) throw new AsmError('empty expression', line);
-  let total = 0;
-  for (const [i, part] of parts.entries()) {
-    const sign = part.trim().startsWith('-') ? -1 : 1;
-    const term = part.replace(/^[+-]\s*/, '').trim();
-    if (i > 0 && !/^[+-]/.test(part.trim())) throw new AsmError(`bad expression "${text}"`, line);
-    let v = term === '$' ? here : parseNumber(term);
-    if (v === null) {
-      if (!symbols.has(term)) throw new AsmError(`undefined symbol "${term}"`, line);
-      v = symbols.get(term);
-    }
-    total += sign * v;
-  }
-  return total;
+  return evaluate(text, symbols, line, here);
 }
 
 /** Bytes produced by a db/dw item list (strings expand to one byte per character). */
@@ -123,19 +110,20 @@ export function assemble(source, { origin = DEFAULT_ORIGIN } = {}) {
     let emitted;
     if (pad) emitted = new Array(size).fill(0);
     else if (t.directive) emitted = dataBytes(t.name, t.raw, symbols, t.line, addr);
-    else emitted = [...encodeInstruction(t, symbols)];
+    else emitted = [...encodeInstruction(t, symbols, addr)];
     bytes.set(emitted, addr - origin);
     listing.push({ line: t.line, addr, bytes: emitted, text: t.name + (t.raw.length ? ' ' + t.raw.join(', ') : '') });
   }
   return { origin, bytes, symbols, listing };
 }
 
-function encodeInstruction(t, symbols) {
+function encodeInstruction(t, symbols, addr) {
   const f = findForm(t.name, t.operands);
   if (!f) throw new AsmError(`no form of ${t.name} matches these operands`, t.line);
   const args = t.operands.map((op) => {
     if (op.kind === 'reg') return op.value;
     if (op.kind === 'num') return op.value;
+    if (op.kind === 'expr') return evaluate(op.value, symbols, t.line, addr);
     if (op.kind === 'ident') {
       if (!symbols.has(op.value)) throw new AsmError(`undefined symbol "${op.value}"`, t.line);
       return symbols.get(op.value);
