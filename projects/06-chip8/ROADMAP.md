@@ -126,7 +126,7 @@
 - [x] Per-ROM config profiles
 - [x] Compatibility report page
 - [x] Random-opcode fuzzer
-- [ ] Lab tests
+- [x] Lab tests
 
 ## Phase 17 — More homebrew ROMs
 - [ ] Breakout

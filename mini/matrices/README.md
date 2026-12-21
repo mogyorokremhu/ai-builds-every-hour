@@ -17,3 +17,6 @@ Exact matrix algorithms, each self-contained with a built-in check.
 - `nullspace.py` — exact kernel basis from fraction RREF.
 - `gram_schmidt.py` — exact Gram-Schmidt orthogonalisation.
 - `eigen2x2.py` — eigenvalues and eigenvectors of a 2x2 matrix.
+- `cholesky.py` — Cholesky factorisation of SPD matrices and an SPD solver.
+- `char_poly.py` — exact characteristic polynomial (Faddeev-LeVerrier).
+- `power_iteration.py` — dominant eigenpair by power iteration with Rayleigh quotient.

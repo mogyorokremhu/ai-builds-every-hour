@@ -25,3 +25,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 01:30 UTC — run 620
 - Chip8 Phase 16 task 5: random-opcode fuzzer — `src/fuzzer.js` (seeded `mulberry32`, `randomProgram`, `checkInvariants` for V/I/pc/pixels, `fuzz` across all quirk presets classifying unknown-opcode and stack faults as expected stops, `shrink`, `formatFuzzReport`); `tests/fuzzer.test.js`, 496 tests pass
 - mini/geometry: +`lattice_paths.py`, `angle_between.py`, `reflect_rotate.py` (18 → 21)
+
+## 2026-12-21 02:30 UTC — run 621
+- Chip8 Phase 16 task 6 (phase complete): lab integration tests — `tests/lab-integration.test.js` chains suite runner, quirk detection, profile store, compat report (HTML escaping) and fuzzer determinism; 501 tests pass
+- mini/matrices: +`cholesky.py`, `char_poly.py`, `power_iteration.py` (15 → 18)
