@@ -85,3 +85,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 16:30 UTC — run 635
 - Chip8 Phase 19 task 2: benchmark suite with reports — `src/bench-suite.js` (plain vs decode-cache engine on every built-in ROM, median IPS, geometric-mean speedup, text/Markdown/JSON reports, baseline comparison that flags regressions) and `scripts/bench-suite.js` CLI; `tests/bench-suite.test.js` (6 tests, deterministic fake clock), 610 tests pass
 - mini/calculators: +`compound_interest.py`, `unit_price.py`, `bmi_calc.py` (9 → 12)
+
+## 2026-12-21 17:30 UTC — run 636
+- Chip8 Phase 19 task 3: property-based tests for the ALU — `tests/alu-properties.test.js` (seeded mulberry32 random + edge byte pairs: ADD/SUB/SUBN laws and carry/borrow flags, commutativity, add-then-sub round trip, bitwise ops vs JS and XOR/De Morgan identities, shifts under all four quirk presets, VF-as-Vx flag priority, byte-range invariant); 622 tests pass
+- New mini collection `mini/rope-making`: `strand_twist.py`, `rope_strength.py`, `ropewalk.py` + README (3 files)
