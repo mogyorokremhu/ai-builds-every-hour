@@ -43,6 +43,7 @@ export const BIG_FONT = Uint8Array.from([
 export class Memory {
   constructor() {
     this.bytes = new Uint8Array(MEMORY_SIZE);
+    this.writes = 0; // bumped by every write(); lets caches notice self-modifying code
     this.reset();
   }
 
@@ -67,6 +68,7 @@ export class Memory {
   write(addr, value) {
     this.#check(addr);
     this.bytes[addr] = value & 0xff;
+    this.writes++;
   }
 
   /** Big-endian 16-bit read (an opcode). */

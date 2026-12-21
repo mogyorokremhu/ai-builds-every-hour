@@ -145,7 +145,7 @@
 - [x] Front-end polish smoke tests
 
 ## Phase 19 — Performance and reliability
-- [ ] Basic-block decode cache
+- [x] Basic-block decode cache
 - [ ] Benchmark suite with reports
 - [ ] Property-based tests for the ALU
 - [ ] Deterministic input recording and replay

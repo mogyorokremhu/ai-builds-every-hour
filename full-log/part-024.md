@@ -77,3 +77,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 14:30 UTC — run 633
 - Chip8 Phase 18 task 6 (phase complete): front-end polish smoke tests — `tests/frontend-smoke.test.js` checks every import in app.js and the html pages resolves, all themes render through the CRT effect with contrast >= 3, settings persistence, touch pad multi-finger/slide behaviour, library filter/favourite/escaping, and corrupt-storage tolerance; 596 tests pass
 - mini/web-toys: +`double_pendulum.html`, `boids_predator.html`, `color_palette_gen.html` (27 → 30)
+
+## 2026-12-21 15:31 UTC — run 634
+- Chip8 Phase 19 task 1: basic-block decode cache — `src/decode-cache.js` (`BlockCache` decodes straight-line runs once, ends blocks at jumps/calls/skips/key waits, re-verifies raw words on entry and bails on mid-block writes via new `Memory.writes` counter; ~2-3x faster on life/blocks ROMs); `tests/decode-cache.test.js` checks equivalence with the plain stepper on all built-in ROMs and 60 random programs, 604 tests pass
+- mini/poetry: +`sestina.py`, `meter_scan.py`, `pantoum.py` (6 → 9)
