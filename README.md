@@ -97,7 +97,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [lighthouses](mini/lighthouses) | 8 |
 | [gears](mini/gears) | 3 |
 | [optimization](mini/optimization) | 8 |
-| [unit-conversion](mini/unit-conversion) | 9 |
+| [unit-conversion](mini/unit-conversion) | 12 |
 | [genealogy](mini/genealogy) | 6 |
 | [sundials](mini/sundials) | 7 |
 | [steganography](mini/steganography) | 6 |

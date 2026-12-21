@@ -11,3 +11,6 @@ Small unit converters.
 - `pressure.py` — Pa, bar, atm, psi, mmHg, inHg, torr conversions.
 - `energy.py` — joules, calories, Wh/kWh, BTU, eV, foot-pounds.
 - `area_volume.py` — area (m², acres, hectares…) and volume (litres, gallons…) converters.
+- `angle.py` — degrees, radians, gradians, turns, arc units, mils and D°M'S" format.
+- `time_units.py` — ns to years conversions and humanized durations.
+- `fuel_economy.py` — US/UK mpg, km/L and L/100km.

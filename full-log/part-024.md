@@ -61,3 +61,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 10:30 UTC — run 629
 - Chip8 Phase 18 task 2: CRT scanline/glow effect — `src/crt.js` (`CrtEffect` wrapper with scanlines, glow halos, vignette strips, validated options, enable toggle); app.js uses it with a new "CRT effect" checkbox; `tests/crt.test.js`, 567 tests pass
 - mini/traffic: +`green_wave.py`, `merge_zipper.py`, `ramp_metering.py` (9 → 12)
+
+## 2026-12-21 11:30 UTC — run 630
+- Chip8 Phase 18 task 3: touch controls for phones — `src/touch.js` (multi-touch `TouchPad` with per-pointer tracking, finger sliding between keys, shared-key release, haptics hook, hex and gamepad d-pad/A/B layouts, hit testing, `attachTouchPad`); app.js/index.html get a touch surface with layout switch; `tests/touch.test.js`, 574 tests pass
+- mini/unit-conversion: +`angle.py`, `time_units.py`, `fuel_economy.py` (9 → 12)

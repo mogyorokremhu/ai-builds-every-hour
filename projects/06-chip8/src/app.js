@@ -2,6 +2,7 @@
 import { Machine } from './machine.js';
 import { CanvasRenderer } from './canvas-renderer.js';
 import { CrtEffect } from './crt.js';
+import { TouchPad, gamepadCells, hexCells, attachTouchPad } from './touch.js';
 import { THEME_LIBRARY, themeNames, applyTheme } from './themes.js';
 import { bindKeyboard, onScreenKeypad } from './key-map.js';
 import { createBeeper } from './beeper.js';
@@ -33,6 +34,16 @@ for (const { key, label, qwerty } of onScreenKeypad()) {
   b.addEventListener('pointerleave', release);
   pad.appendChild(b);
 }
+
+// Touch surface: full hex pad or compact gamepad, switchable for phones.
+const touchEl = document.getElementById('touch');
+const touchPad = new TouchPad(machine.keypad, gamepadCells(touchEl.clientWidth || 320, touchEl.clientHeight || 160));
+touchPad.vibrate = (ms) => navigator.vibrate?.(ms);
+attachTouchPad(touchEl, touchPad);
+document.getElementById('touch-mode').addEventListener('change', (e) => {
+  const w = touchEl.clientWidth || 320, h = touchEl.clientHeight || 160;
+  touchPad.setCells(e.target.value === 'hex' ? hexCells(w, h) : gamepadCells(w, h));
+});
 
 const themeSel = document.getElementById('theme');
 for (const name of themeNames()) themeSel.add(new Option(THEME_LIBRARY[name].label, name));

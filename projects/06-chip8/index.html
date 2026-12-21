@@ -10,6 +10,7 @@
   #keypad { display: grid; grid-template-columns: repeat(4, 56px); gap: 6px; }
   #keypad button { height: 48px; font-size: 18px; background: #222; color: #ddd; border: 1px solid #555; border-radius: 6px; touch-action: none; }
   #keypad button:active { background: #3a6; }
+  #touch { width: min(100%, 420px); height: 180px; background: #1a1a1a; border: 1px solid #444; border-radius: 10px; }
   #dbg { background: #181818; border: 1px solid #444; padding: 8px; font: 12px monospace; min-width: 440px; margin: 0; }
   #status { color: #f88; min-height: 1.2em; }
 </style>
@@ -22,6 +23,8 @@
 <label>Theme <select id="theme"></select></label>
 <label><input type="checkbox" id="crt" checked> CRT effect</label>
 <div id="keypad"></div>
+<label>Touch pad <select id="touch-mode"><option value="gamepad">gamepad</option><option value="hex">hex</option></select></label>
+<div id="touch"></div>
 <details open><summary>Debugger</summary><div><input id="bp" size="5" placeholder="200"> <button id="bp-toggle">Toggle breakpoint</button> <button id="dbg-step">Step</button> <button id="dbg-over">Step over</button></div><pre id="dbg"></pre></details>
 <div id="status"></div>
 <p>Keys 1234 / QWER / ASDF / ZXCV map to the hex keypad.</p>
