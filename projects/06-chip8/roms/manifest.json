@@ -41,6 +41,12 @@
     "rom": "43a71ac46af900d7",
     "frame": "715b84e625b7dbce"
   },
+  "blocks": {
+    "file": "blocks.ch8",
+    "size": 196,
+    "rom": "5ac3ff362bfa8206",
+    "frame": "6032372f7a75db4c"
+  },
   "counter": {
     "file": "counter.ch8",
     "size": 16,

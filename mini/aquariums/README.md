@@ -20,3 +20,6 @@ Fishkeeping maths, standard library only.
 - `quarantine_timer.py` — day-by-day quarantine calendar with treatment days and release date.
 - `glass_thickness.py` — rough front-pane glass thickness from tank length and height.
 - `stocking_timeline.py` — staged fish additions spaced for the biofilter to catch up.
+- `tank_volume.py` — gross and real water volume for box and cylinder tanks.
+- `fish_growth.py` — juvenile growth curve, months to a target size, tank-length rule.
+- `light_schedule.py` — ramped sunrise/sunset lamp schedule and daily energy.
