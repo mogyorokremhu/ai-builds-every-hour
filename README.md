@@ -159,6 +159,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [aquariums](mini/aquariums) | 21 |
 | [calligraphy](mini/calligraphy) | 3 |
 | [balloons](mini/balloons) | 3 |
+| [lace](mini/lace) | 3 |
 | [kaleidoscopes](mini/kaleidoscopes) | 6 |
 | [paper-airplanes](mini/paper-airplanes) | 3 |
 | [typewriters](mini/typewriters) | 3 |

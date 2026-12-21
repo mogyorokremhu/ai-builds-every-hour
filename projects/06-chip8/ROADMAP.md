@@ -141,7 +141,7 @@
 - [x] CRT scanline / glow effect
 - [x] Touch controls for phones
 - [x] Settings persistence (in memory fallback)
-- [ ] ROM library browser UI
+- [x] ROM library browser UI
 - [ ] Front-end polish smoke tests
 
 ## Phase 19 — Performance and reliability

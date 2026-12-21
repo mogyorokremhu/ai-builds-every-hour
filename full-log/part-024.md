@@ -69,3 +69,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 12:30 UTC — run 631
 - Chip8 Phase 18 task 4: settings persistence — `src/settings.js` (validated schema, v1→v2 migration, `SettingsStore` using localStorage with automatic in-memory fallback, change listeners, reset); app.js now remembers theme and CRT toggle; `tests/settings.test.js`, 8 tests pass
 - mini/weather: +`cloud_base.py`, `visibility_fog.py`, `wind_components.py` (12 → 15)
+
+## 2026-12-21 13:30 UTC — run 632
+- Chip8 Phase 18 task 5: ROM library browser UI — `src/library-view.js` (tag counts, text/tag/favourites filtering, title/year/size/favourites sorting, `LibraryState` favourites and recent list with storage fallback, escaped card HTML) and `library.html`; `tests/library-view.test.js`, 8 tests pass
+- New mini collection `mini/lace`: `pattern_repeat.py`, `bobbin_count.py`, `stitch_grid.py` + README (3 files)

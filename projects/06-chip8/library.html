@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chip8 ROM library</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: system-ui, sans-serif; background: #111; color: #ddd; padding: 16px; }
+  .card { border: 1px solid #444; border-radius: 6px; padding: 8px 12px; margin: 8px 0; max-width: 560px; }
+  .tag { background: #333; border-radius: 8px; padding: 1px 8px; font-size: 12px; }
+  .meta, .keys { color: #999; font-size: 13px; margin: 2px 0; }
+  .chip.on { background: #286; }
+</style>
+</head>
+<body>
+<h1>ROM library</h1>
+<input id="q" placeholder="search…"> <select id="sort"><option>title</option><option>year</option><option>size</option><option>favourites</option></select>
+<label><input type="checkbox" id="favs"> favourites only</label>
+<div id="tags"></div>
+<p id="recent"></p>
+<div id="grid"></div>
+<p><a href="index.html">Back to the emulator</a></p>
+<script type="module">
+import { browse, renderGrid, tagCounts, LibraryState, esc } from './src/library-view.js';
+import { builtinRom } from './src/rom-loader.js';
+let storage = null; try { storage = window.localStorage; } catch {}
+const state = new LibraryState(storage);
+const active = new Set();
+const sizeOf = (n) => builtinRom(n).bytes.length;
+const $ = (id) => document.getElementById(id);
+function draw() {
+  $('tags').innerHTML = tagCounts().map((t) => `<button class="chip ${active.has(t.tag) ? 'on' : ''}" data-tag="${esc(t.tag)}">${esc(t.tag)} (${t.count})</button>`).join(' ');
+  $('recent').textContent = state.recent.length ? 'Recently played: ' + state.recent.join(', ') : '';
+  $('grid').innerHTML = renderGrid(browse({ text: $('q').value, tags: [...active], favouritesOnly: $('favs').checked, sort: $('sort').value }, state, sizeOf));
+}
+document.addEventListener('click', (e) => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.dataset.tag) { active.has(t.dataset.tag) ? active.delete(t.dataset.tag) : active.add(t.dataset.tag); draw(); }
+  else if (t.dataset.fav) { state.toggleFavourite(t.dataset.fav); draw(); }
+  else if (t.dataset.play) { state.played(t.dataset.play); location.href = 'index.html?rom=' + encodeURIComponent(t.dataset.play); }
+});
+for (const id of ['q', 'sort', 'favs']) $(id).addEventListener('input', draw);
+draw();
+</script>
+</body>
+</html>
