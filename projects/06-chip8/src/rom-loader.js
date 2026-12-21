@@ -5,6 +5,7 @@ import { PONG_SOURCE } from './homebrew/pong.js';
 import { SNAKE_SOURCE } from './homebrew/snake.js';
 import { LIGHTS_SOURCE } from './homebrew/lightsout.js';
 import { CLOCK_SOURCE } from './homebrew/clock.js';
+import { BREAKOUT_SOURCE } from './homebrew/breakout.js';
 
 export const MAX_ROM_SIZE = 4096 - 0x200;
 
@@ -41,6 +42,7 @@ export const BUILTIN_ROMS = {
   'snake': SNAKE_SOURCE,
   'lights out': LIGHTS_SOURCE,
   'hex clock': CLOCK_SOURCE,
+  'breakout': BREAKOUT_SOURCE,
   'counter': 'ld v3, 0\nloop: add v3, 1\n ld v0, 10\n ld v1, 10\n ld f, v3\n cls\n drw v0, v1, 5\n jp loop\n',
 };
 

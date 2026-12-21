@@ -34,7 +34,7 @@ test('recommended quirks resolve to presets', () => {
 
 test('search matches title, tags and description', () => {
   assert.deepEqual(search('puzzle').map((r) => r.name), ['lights out']);
-  assert.ok(search('GAME').length === 3);
+  assert.ok(search('GAME').length === 4);
   assert.equal(search('').length, Object.keys(ROM_DB).length);
   assert.deepEqual(search('zzz'), []);
 });

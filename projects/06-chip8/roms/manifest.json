@@ -35,6 +35,12 @@
     "rom": "b8e59ec77f1d00b1",
     "frame": "7916d8bf831108bd"
   },
+  "breakout": {
+    "file": "breakout.ch8",
+    "size": 259,
+    "rom": "43a71ac46af900d7",
+    "frame": "715b84e625b7dbce"
+  },
   "counter": {
     "file": "counter.ch8",
     "size": 16,

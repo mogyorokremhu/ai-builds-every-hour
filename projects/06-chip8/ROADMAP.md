@@ -129,7 +129,7 @@
 - [x] Lab tests
 
 ## Phase 17 — More homebrew ROMs
-- [ ] Breakout
+- [x] Breakout
 - [ ] Tetris-style falling blocks
 - [ ] Maze generator
 - [ ] Game of Life

@@ -29,3 +29,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 02:30 UTC — run 621
 - Chip8 Phase 16 task 6 (phase complete): lab integration tests — `tests/lab-integration.test.js` chains suite runner, quirk detection, profile store, compat report (HTML escaping) and fuzzer determinism; 501 tests pass
 - mini/matrices: +`cholesky.py`, `char_poly.py`, `power_iteration.py` (15 → 18)
+
+## 2026-12-21 03:30 UTC — run 622
+- Chip8 Phase 17 task 1: Breakout homebrew ROM — `src/homebrew/breakout.js` (24 bricks erased via DRW collision + grid-aligned XOR, paddle-side bounce, BCD score screen), registered in rom-loader and rom-db, manifest rebuilt; `tests/breakout.test.js`, 508 tests pass
+- mini/manual-computing: +`counting_rods.py`, `pascaline.py`, `tally_marks.py` (3 → 6)
