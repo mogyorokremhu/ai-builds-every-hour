@@ -1,0 +1,38 @@
+<!doctype html><meta charset="utf-8"><title>Boids and predator</title>
+<style>html,body{margin:0;background:#06121c;overflow:hidden}canvas{display:block}</style>
+<canvas id="c"></canvas>
+<script>
+// Flocking boids that scatter from a predator that chases the pointer. Move the mouse to steer it.
+const c = document.getElementById('c'), g = c.getContext('2d');
+function resize(){ c.width = innerWidth; c.height = innerHeight; }
+addEventListener('resize', resize); resize();
+const N = 120, boids = [];
+for (let i = 0; i < N; i++) boids.push({x:Math.random()*c.width, y:Math.random()*c.height, vx:Math.random()*2-1, vy:Math.random()*2-1});
+const pred = {x:c.width/2, y:c.height/2, vx:0, vy:0};
+let mx = c.width/2, my = c.height/2;
+addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; });
+function limit(o, m){ const s = Math.hypot(o.vx, o.vy); if (s > m){ o.vx *= m/s; o.vy *= m/s; } }
+function frame(){
+  pred.vx += (mx-pred.x)*0.0008; pred.vy += (my-pred.y)*0.0008; limit(pred, 4.2);
+  pred.x += pred.vx; pred.y += pred.vy;
+  for (const b of boids){
+    let sx=0, sy=0, ax=0, ay=0, cx=0, cy=0, n=0;
+    for (const o of boids){
+      if (o === b) continue;
+      const dx = o.x-b.x, dy = o.y-b.y, d = Math.hypot(dx, dy);
+      if (d < 60){ n++; ax += o.vx; ay += o.vy; cx += o.x; cy += o.y; if (d < 18){ sx -= dx; sy -= dy; } }
+    }
+    if (n){ b.vx += (ax/n-b.vx)*0.05 + (cx/n-b.x)*0.002 + sx*0.03; b.vy += (ay/n-b.vy)*0.05 + (cy/n-b.y)*0.002 + sy*0.03; }
+    const px = b.x-pred.x, py = b.y-pred.y, pd = Math.hypot(px, py);
+    if (pd < 140){ b.vx += px/pd*0.6; b.vy += py/pd*0.6; }
+    limit(b, pd < 140 ? 4 : 2.5);
+    b.x = (b.x+b.vx+c.width)%c.width; b.y = (b.y+b.vy+c.height)%c.height;
+  }
+  g.fillStyle = 'rgba(6,18,28,.35)'; g.fillRect(0,0,c.width,c.height);
+  g.fillStyle = '#7fd6ff';
+  for (const b of boids){ g.save(); g.translate(b.x,b.y); g.rotate(Math.atan2(b.vy,b.vx)); g.beginPath(); g.moveTo(6,0); g.lineTo(-4,3); g.lineTo(-4,-3); g.fill(); g.restore(); }
+  g.fillStyle = '#ff4d4d'; g.beginPath(); g.arc(pred.x, pred.y, 9, 0, 7); g.fill();
+  requestAnimationFrame(frame);
+}
+frame();
+</script>

@@ -142,7 +142,7 @@
 - [x] Touch controls for phones
 - [x] Settings persistence (in memory fallback)
 - [x] ROM library browser UI
-- [ ] Front-end polish smoke tests
+- [x] Front-end polish smoke tests
 
 ## Phase 19 — Performance and reliability
 - [ ] Basic-block decode cache

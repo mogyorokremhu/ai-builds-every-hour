@@ -1,0 +1,40 @@
+<!doctype html><meta charset="utf-8"><title>Double pendulum</title>
+<style>html,body{margin:0;background:#0b0b14;overflow:hidden}canvas{display:block}</style>
+<canvas id="c"></canvas>
+<script>
+// Chaotic double pendulum with a fading trail. Click to restart from a new angle.
+const c = document.getElementById('c'), g = c.getContext('2d');
+function resize(){ c.width = innerWidth; c.height = innerHeight; }
+addEventListener('resize', resize); resize();
+const G = 9.81, L1 = 1, L2 = 1, M1 = 1, M2 = 1;
+let a1, a2, w1, w2, hue = 0;
+function reset(x, y){
+  a1 = x === undefined ? Math.PI * 0.75 : Math.atan2(x - c.width/2, y - c.height/3);
+  a2 = a1 + (Math.random()-.5)*0.2; w1 = w2 = 0; g.fillStyle = '#0b0b14'; g.fillRect(0,0,c.width,c.height);
+}
+function accel(a1, a2, w1, w2){
+  const d = a1 - a2, den = 2*M1 + M2 - M2*Math.cos(2*d);
+  const A1 = (-G*(2*M1+M2)*Math.sin(a1) - M2*G*Math.sin(a1-2*a2) - 2*Math.sin(d)*M2*(w2*w2*L2 + w1*w1*L1*Math.cos(d))) / (L1*den);
+  const A2 = (2*Math.sin(d)*(w1*w1*L1*(M1+M2) + G*(M1+M2)*Math.cos(a1) + w2*w2*L2*M2*Math.cos(d))) / (L2*den);
+  return [A1, A2];
+}
+c.addEventListener('pointerdown', e => reset(e.clientX, e.clientY));
+reset();
+let px, py;
+function frame(){
+  const dt = 0.004;
+  for (let i = 0; i < 4; i++){
+    const [A1, A2] = accel(a1, a2, w1, w2);
+    w1 += A1*dt; w2 += A2*dt; a1 += w1*dt; a2 += w2*dt;
+  }
+  const s = Math.min(c.width, c.height) / 5, ox = c.width/2, oy = c.height/3;
+  const x1 = ox + s*L1*Math.sin(a1), y1 = oy + s*L1*Math.cos(a1);
+  const x2 = x1 + s*L2*Math.sin(a2), y2 = y1 + s*L2*Math.cos(a2);
+  g.fillStyle = 'rgba(11,11,20,.04)'; g.fillRect(0,0,c.width,c.height);
+  if (px !== undefined){ g.strokeStyle = `hsl(${hue=(hue+.5)%360},90%,60%)`; g.lineWidth = 2; g.beginPath(); g.moveTo(px,py); g.lineTo(x2,y2); g.stroke(); }
+  px = x2; py = y2;
+  g.strokeStyle = '#ccd'; g.lineWidth = 1; g.beginPath(); g.moveTo(ox,oy); g.lineTo(x1,y1); g.lineTo(x2,y2); g.stroke();
+  requestAnimationFrame(frame);
+}
+frame();
+</script>
