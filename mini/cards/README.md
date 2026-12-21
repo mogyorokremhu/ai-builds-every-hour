@@ -16,3 +16,6 @@ Playing-card demos, standard library only. Run from this folder.
 - `rummy_meld.py` — best meld split of a rummy hand, minimal deadwood.
 - `pinochle_count.py` — pinochle card-point counter.
 - `gap_odds.py` — ten-value draw probabilities.
+- `blackjack_dealer_bust.py` — exact dealer bust odds per up-card.
+- `canasta_points.py` — canasta meld, bonus and going-out scorer.
+- `deck_cut_stats.py` — where a random cut sends the top card.

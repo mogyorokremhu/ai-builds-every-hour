@@ -150,7 +150,7 @@
 - [x] Property-based tests for the ALU
 - [x] Deterministic input recording and replay
 - [x] Headless CLI runner
-- [ ] Reliability tests
+- [x] Reliability tests
 
 ## Phase 20 — Wrap-up
 - [ ] Full test pass and fixes
