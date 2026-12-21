@@ -53,3 +53,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 08:30 UTC — run 627
 - Chip8 Phase 17 task 6 (phase complete): golden-frame tests for the new ROMs — `tests/golden-homebrew.test.js` pins lit-pixel count, first/last lit row and frame hashes at 500/1500/3000 cycles for breakout, blocks, maze, life and tune, plus uniqueness and seeded-determinism checks; 553 tests pass
 - mini/tilings: +`tromino_tiling.py`, `lozenge_count.py`, `wang_tiles.py` (12 → 15)
+
+## 2026-12-21 09:30 UTC — run 628
+- Chip8 Phase 18 task 1: colour themes and palettes — `src/themes.js` (10-theme library with two-colour and four-colour XO-CHIP palettes, WCAG `contrastRatio`, `mix`, `paletteFor`, validated `addCustomTheme`, `applyTheme`, `rankByContrast`); app.js theme picker now uses it; `tests/themes.test.js`
+- New mini collection `mini/balloons`: `lift_calc.py`, `burn_planner.py`, `wind_drift.py` + README (3 files)

@@ -137,7 +137,7 @@
 - [x] Golden-frame tests for the new ROMs
 
 ## Phase 18 — Front-end polish
-- [ ] Colour themes and palettes
+- [x] Colour themes and palettes
 - [ ] CRT scanline / glow effect
 - [ ] Touch controls for phones
 - [ ] Settings persistence (in memory fallback)

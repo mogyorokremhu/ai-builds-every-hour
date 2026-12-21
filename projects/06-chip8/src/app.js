@@ -1,6 +1,7 @@
 // Browser entry point: wires Machine + CanvasRenderer + keyboard + on-screen keypad together.
 import { Machine } from './machine.js';
-import { CanvasRenderer, THEMES } from './canvas-renderer.js';
+import { CanvasRenderer } from './canvas-renderer.js';
+import { THEME_LIBRARY, themeNames, applyTheme } from './themes.js';
 import { bindKeyboard, onScreenKeypad } from './key-map.js';
 import { createBeeper } from './beeper.js';
 import { TICK_MS } from './timers.js';
@@ -32,8 +33,8 @@ for (const { key, label, qwerty } of onScreenKeypad()) {
 }
 
 const themeSel = document.getElementById('theme');
-for (const name of Object.keys(THEMES)) themeSel.add(new Option(name, name));
-themeSel.addEventListener('change', () => renderer.setTheme(themeSel.value));
+for (const name of themeNames()) themeSel.add(new Option(THEME_LIBRARY[name].label, name));
+themeSel.addEventListener('change', () => applyTheme(renderer, themeSel.value, THEME_LIBRARY[themeSel.value].palette ? 'palette' : 'mono'));
 
 let last = performance.now();
 const controls = new RunControls(machine);
