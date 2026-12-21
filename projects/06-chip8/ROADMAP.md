@@ -134,7 +134,7 @@
 - [x] Maze generator
 - [x] Game of Life
 - [x] Chip tune player demo
-- [ ] Golden-frame tests for the new ROMs
+- [x] Golden-frame tests for the new ROMs
 
 ## Phase 18 — Front-end polish
 - [ ] Colour themes and palettes

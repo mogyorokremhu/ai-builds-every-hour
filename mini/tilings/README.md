@@ -14,3 +14,6 @@ Tilings and subdivisions, each self-contained with a built-in check.
 - `ammann_beenker.py` — Ammann-Beenker inflation matrix; rhomb/square ratio tends to 1/√2, silver ratio.
 - `spiral_tiling.py` — Fibonacci squares spiral into a gap-free rectangle (89 x 55 for 10 squares).
 - `wallpaper_groups.py` — the 17 wallpaper groups by lattice; orbifold cost check (all equal 2).
+- `tromino_tiling.py` — L-tromino tiling of a 2^n board with one hole by divide and conquer.
+- `lozenge_count.py` — MacMahon's formula for hexagon lozenge tilings, checked against plane-partition brute force.
+- `wang_tiles.py` — backtracking fill of a grid with Wang tiles, edge-match verifier and ASCII render.

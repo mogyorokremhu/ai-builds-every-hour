@@ -49,3 +49,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 07:30 UTC — run 626
 - Chip8 Phase 17 task 5: Chip tune player demo ROM — `src/homebrew/tune.js` (XO-CHIP square-wave pattern via F002, per-note pitch via Fx3A, sound timer holds the note while the delay timer times it, Ode to Joy with one dot per note, any key replays a semitone higher), registered in rom-loader and rom-db, manifest rebuilt; `tests/tune.test.js`, 536 tests pass
 - mini/signaling: +`smoke_signals.py`, `beacon_chain.py`, `lamp_flash_codes.py` (6 → 9)
+
+## 2026-12-21 08:30 UTC — run 627
+- Chip8 Phase 17 task 6 (phase complete): golden-frame tests for the new ROMs — `tests/golden-homebrew.test.js` pins lit-pixel count, first/last lit row and frame hashes at 500/1500/3000 cycles for breakout, blocks, maze, life and tune, plus uniqueness and seeded-determinism checks; 553 tests pass
+- mini/tilings: +`tromino_tiling.py`, `lozenge_count.py`, `wang_tiles.py` (12 → 15)
