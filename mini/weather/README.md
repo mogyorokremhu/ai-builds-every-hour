@@ -14,3 +14,6 @@ Small weather-formula helpers, each self-contained with a built-in check.
 - `saturation_vapor.py` — Tetens saturation vapor pressure and mixing ratio.
 - `rain_intensity.py` — rain-rate categories and accumulation from samples.
 - `degree_days.py` — heating/cooling degree days from daily min/max.
+- `cloud_base.py` — cloud base height from temperature/dew-point spread.
+- `visibility_fog.py` — fog risk rating from spread, wind and humidity.
+- `wind_components.py` — wind speed/direction to u/v components and back.

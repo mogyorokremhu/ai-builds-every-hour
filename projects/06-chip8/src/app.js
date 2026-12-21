@@ -2,6 +2,7 @@
 import { Machine } from './machine.js';
 import { CanvasRenderer } from './canvas-renderer.js';
 import { CrtEffect } from './crt.js';
+import { SettingsStore, detectBackend } from './settings.js';
 import { TouchPad, gamepadCells, hexCells, attachTouchPad } from './touch.js';
 import { THEME_LIBRARY, themeNames, applyTheme } from './themes.js';
 import { bindKeyboard, onScreenKeypad } from './key-map.js';
@@ -47,10 +48,14 @@ document.getElementById('touch-mode').addEventListener('change', (e) => {
 
 const themeSel = document.getElementById('theme');
 for (const name of themeNames()) themeSel.add(new Option(THEME_LIBRARY[name].label, name));
-themeSel.addEventListener('change', () => applyTheme(renderer, themeSel.value, THEME_LIBRARY[themeSel.value].palette ? 'palette' : 'mono'));
+const settings = new SettingsStore(detectBackend());
+const applyThemeName = (n) => applyTheme(renderer, n, THEME_LIBRARY[n].palette ? 'palette' : 'mono');
+if (THEME_LIBRARY[settings.get('theme')]) { themeSel.value = settings.get('theme'); applyThemeName(themeSel.value); }
+themeSel.addEventListener('change', () => { applyThemeName(themeSel.value); settings.set('theme', themeSel.value); });
 
 const crtBox = document.getElementById('crt');
-crtBox.addEventListener('change', () => crt.setEnabled(crtBox.checked));
+crtBox.checked = settings.get('crt');
+crtBox.addEventListener('change', () => { crt.setEnabled(crtBox.checked); settings.set('crt', crtBox.checked); });
 crt.setEnabled(crtBox.checked);
 
 let last = performance.now();

@@ -140,7 +140,7 @@
 - [x] Colour themes and palettes
 - [x] CRT scanline / glow effect
 - [x] Touch controls for phones
-- [ ] Settings persistence (in memory fallback)
+- [x] Settings persistence (in memory fallback)
 - [ ] ROM library browser UI
 - [ ] Front-end polish smoke tests
 
