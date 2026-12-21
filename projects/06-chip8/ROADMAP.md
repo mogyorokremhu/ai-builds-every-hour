@@ -146,7 +146,7 @@
 
 ## Phase 19 — Performance and reliability
 - [x] Basic-block decode cache
-- [ ] Benchmark suite with reports
+- [x] Benchmark suite with reports
 - [ ] Property-based tests for the ALU
 - [ ] Deterministic input recording and replay
 - [ ] Headless CLI runner
