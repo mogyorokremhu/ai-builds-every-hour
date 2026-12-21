@@ -89,3 +89,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 17:30 UTC — run 636
 - Chip8 Phase 19 task 3: property-based tests for the ALU — `tests/alu-properties.test.js` (seeded mulberry32 random + edge byte pairs: ADD/SUB/SUBN laws and carry/borrow flags, commutativity, add-then-sub round trip, bitwise ops vs JS and XOR/De Morgan identities, shifts under all four quirk presets, VF-as-Vx flag priority, byte-range invariant); 622 tests pass
 - New mini collection `mini/rope-making`: `strand_twist.py`, `rope_strength.py`, `ropewalk.py` + README (3 files)
+
+## 2026-12-21 18:30 UTC — run 637
+- Chip8 Phase 19 task 4: deterministic input recording and replay — `src/input-replay.js` (`InputRecorder` stores keypad mask changes per frame, compact `CH8REPLAY` text format with parser/validator, `InputPlayer`, `recordRun`/`replay` with an FNV state hash to verify the replay reproduces the exact final state); `tests/input-replay.test.js` (7 tests, all built-in ROMs round-trip), 629 tests pass
+- mini/sorting: +`selection_sort.py`, `weak_heap_sort.py`, `sort_race.py` (18 → 21)

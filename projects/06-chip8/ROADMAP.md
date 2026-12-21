@@ -148,7 +148,7 @@
 - [x] Basic-block decode cache
 - [x] Benchmark suite with reports
 - [x] Property-based tests for the ALU
-- [ ] Deterministic input recording and replay
+- [x] Deterministic input recording and replay
 - [ ] Headless CLI runner
 - [ ] Reliability tests
 

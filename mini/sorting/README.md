@@ -20,3 +20,6 @@ Classic sorting algorithms, each self-contained with a self-checking demo.
 - `cycle_sort.py` — cycle sort that minimises writes and reports the write count.
 - `tree_sort.py` — binary-search-tree sort with duplicate counters and iterative in-order walk.
 - `stooge_sort.py` — deliberately slow recursive stooge sort that counts calls.
+- `selection_sort.py` — selection sort plus a double-ended variant, with swap counts.
+- `weak_heap_sort.py` — weak-heap sort (reverse bits) that reports its comparison count.
+- `sort_race.py` — times several of the sorts on the same input and prints a ranked table.
