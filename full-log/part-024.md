@@ -93,3 +93,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 18:30 UTC — run 637
 - Chip8 Phase 19 task 4: deterministic input recording and replay — `src/input-replay.js` (`InputRecorder` stores keypad mask changes per frame, compact `CH8REPLAY` text format with parser/validator, `InputPlayer`, `recordRun`/`replay` with an FNV state hash to verify the replay reproduces the exact final state); `tests/input-replay.test.js` (7 tests, all built-in ROMs round-trip), 629 tests pass
 - mini/sorting: +`selection_sort.py`, `weak_heap_sort.py`, `sort_race.py` (18 → 21)
+
+## 2026-12-21 19:30 UTC — run 638
+- Chip8 Phase 19 task 5: headless CLI runner — `src/headless-cli.js` (arg parser, key-schedule spec like `3:5,10:5+2,20:-`, loads built-in names/.ch8/.asm, ASCII/half-block screen, state hash, JSON summary, `--save`, `--record`, `--replay` with hash verification, exit codes) and `scripts/headless.js`; `tests/headless-cli.test.js` (8 tests)
+- mini/calendar: +`zeller.py`, `age_calc.py`, `month_grid.py` (18 → 21)

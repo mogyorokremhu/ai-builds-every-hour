@@ -16,6 +16,7 @@ the included assembler.
 - `tests/` — `node:test` suites
 - `src/quirks.js` — quirk flags and presets (default, cosmac, superchip, modern), incl. `displayWait`
 - `src/rom-runner.js` — headless `runRom()` harness (halt/until/limit/error, scripted keys)
+- `src/headless-cli.js` + `scripts/headless.js` — headless CLI: run built-in/.ch8/.asm ROMs, scripted keys, ASCII screen, state hash, save, record/replay verify
 - `src/test-roms.js` — known opcode/quirk test ROMs with expected state, `checkTestRom()`
 - `src/suite.js` — community-style suite runner: self-checking ROM writes result bytes, run under every quirk preset (`runSuites`, `formatSuiteReport`)
 - `src/export.js` — PNG screenshot and animated GIF encoders (no dependencies), `recordGIF`
