@@ -153,7 +153,7 @@
 - [x] Reliability tests
 
 ## Phase 20 — Wrap-up
-- [ ] Full test pass and fixes
+- [x] Full test pass and fixes
 - [ ] Example session script
 - [ ] Architecture guide
 - [ ] User docs
