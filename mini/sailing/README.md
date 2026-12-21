@@ -7,3 +7,6 @@ Small sailing calculators (standard library only).
 - `beaufort.py` — Beaufort force, description and sail advice for wind speeds in knots.
 - `knots_ms.py` — speed conversions between knots, m/s, km/h and mph, plus passage ETA.
 - `tide_gate.py` — passage time through a tidal stream by departure hour (fair vs foul tide).
+- `reefing.py` — recommended reef count from true wind speed for racer, cruiser and heavy boats.
+- `sail_area.py` — triangular main and jib areas plus the sail-area/displacement ratio.
+- `wind_shift.py` — classify a wind shift as a lift or header on each tack.

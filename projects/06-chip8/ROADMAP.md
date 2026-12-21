@@ -154,7 +154,7 @@
 
 ## Phase 20 — Wrap-up
 - [x] Full test pass and fixes
-- [ ] Example session script
+- [x] Example session script
 - [ ] Architecture guide
 - [ ] User docs
 - [ ] Release notes
