@@ -132,7 +132,7 @@
 - [x] Breakout
 - [x] Tetris-style falling blocks
 - [x] Maze generator
-- [ ] Game of Life
+- [x] Game of Life
 - [ ] Chip tune player demo
 - [ ] Golden-frame tests for the new ROMs
 

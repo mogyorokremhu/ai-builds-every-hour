@@ -41,3 +41,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 05:30 UTC — run 624
 - Chip8 Phase 17 task 3: Maze generator homebrew ROM — `src/homebrew/maze.js` (44 bytes, 16x8 grid of random 4x4 diagonal tiles, any key grows a new maze), registered in rom-loader and rom-db, manifest rebuilt; `tests/maze.test.js`, 523 tests pass
 - New mini collection `mini/calligraphy`: `x_height.py`, `ruling_sheet.py`, `slant_angles.py` + README (3 files)
+
+## 2026-12-21 06:32 UTC — run 625
+- Chip8 Phase 17 task 4: Game of Life homebrew ROM — `src/homebrew/life.js` (256 bytes, 8x8 board with dead edges in a padded 10x10 memory array, branch-free row-sum neighbour counts, XOR redraw of only changed cells, glider start, random soup on key A or when the board settles), registered in rom-loader and rom-db, manifest rebuilt; `tests/life.test.js` checks memory and screen against a JS reference for 4 generations, 530 tests pass
+- mini/origami: +`crane_steps.py`, `kirigami_cuts.py`, `sheet_grain.py` (9 → 12)

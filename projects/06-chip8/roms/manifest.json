@@ -53,6 +53,12 @@
     "rom": "81bbbd2bf6cdec60",
     "frame": "ab2ef53afa8d27a0"
   },
+  "life": {
+    "file": "life.ch8",
+    "size": 256,
+    "rom": "a02b1ec3e6da2e20",
+    "frame": "a802612fd23ceb6e"
+  },
   "counter": {
     "file": "counter.ch8",
     "size": 16,

@@ -11,3 +11,6 @@ Small origami-math scripts (standard library only).
 - `fold_in_half_area.py` — dimensions, area and layer count after n half-folds.
 - `flat_vertex_count.py` — Maekawa M/V assignment count, formula vs brute force.
 - `square_diagonal_fold.py` — triangle geometry of diagonal folds of a square.
+- `crane_steps.py` — crane fold sequence as a crease and layer table.
+- `kirigami_cuts.py` — fold-and-cut: 2**n copies and unfolding a cut by mirrors.
+- `sheet_grain.py` — paper grain fold direction and squares cut from a sheet.
