@@ -133,7 +133,7 @@
 - [x] Tetris-style falling blocks
 - [x] Maze generator
 - [x] Game of Life
-- [ ] Chip tune player demo
+- [x] Chip tune player demo
 - [ ] Golden-frame tests for the new ROMs
 
 ## Phase 18 — Front-end polish

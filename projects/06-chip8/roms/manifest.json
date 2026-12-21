@@ -59,6 +59,12 @@
     "rom": "a02b1ec3e6da2e20",
     "frame": "a802612fd23ceb6e"
   },
+  "tune": {
+    "file": "tune.ch8",
+    "size": 127,
+    "rom": "d3dd126001361b40",
+    "frame": "2d4106dfd8ab58f8"
+  },
   "counter": {
     "file": "counter.ch8",
     "size": 16,
