@@ -125,7 +125,7 @@
 - [x] Automatic quirk detection per ROM
 - [x] Per-ROM config profiles
 - [x] Compatibility report page
-- [ ] Random-opcode fuzzer
+- [x] Random-opcode fuzzer
 - [ ] Lab tests
 
 ## Phase 17 — More homebrew ROMs

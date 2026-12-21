@@ -20,3 +20,6 @@ Computational geometry basics, standard library only.
 - `pick_theorem.py` — Pick's theorem: interior and boundary lattice points.
 - `segment_distance.py` — point-to-segment and segment-to-segment distance.
 - `graham_scan.py` — Graham scan convex hull with randomized checks.
+- `lattice_paths.py` — lattice points on segments, visible points, Gauss circle count.
+- `angle_between.py` — unsigned/signed angles between vectors and turn direction.
+- `reflect_rotate.py` — rotate about a centre and reflect across a line.
