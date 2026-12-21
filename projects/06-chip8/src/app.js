@@ -1,6 +1,7 @@
 // Browser entry point: wires Machine + CanvasRenderer + keyboard + on-screen keypad together.
 import { Machine } from './machine.js';
 import { CanvasRenderer } from './canvas-renderer.js';
+import { CrtEffect } from './crt.js';
 import { THEME_LIBRARY, themeNames, applyTheme } from './themes.js';
 import { bindKeyboard, onScreenKeypad } from './key-map.js';
 import { createBeeper } from './beeper.js';
@@ -11,6 +12,7 @@ import { bindDebuggerPanel } from './debugger-panel.js';
 
 const canvas = document.getElementById('screen');
 const renderer = new CanvasRenderer(canvas.getContext('2d'), { scale: 10 });
+const crt = new CrtEffect(renderer);
 canvas.width = renderer.width;
 canvas.height = renderer.height;
 
@@ -35,6 +37,10 @@ for (const { key, label, qwerty } of onScreenKeypad()) {
 const themeSel = document.getElementById('theme');
 for (const name of themeNames()) themeSel.add(new Option(THEME_LIBRARY[name].label, name));
 themeSel.addEventListener('change', () => applyTheme(renderer, themeSel.value, THEME_LIBRARY[themeSel.value].palette ? 'palette' : 'mono'));
+
+const crtBox = document.getElementById('crt');
+crtBox.addEventListener('change', () => crt.setEnabled(crtBox.checked));
+crt.setEnabled(crtBox.checked);
 
 let last = performance.now();
 const controls = new RunControls(machine);
@@ -75,7 +81,7 @@ function frame(now) {
   } catch (e) {
     document.getElementById('status').textContent = String(e.message);
   }
-  renderer.render(machine.display);
+  crt.render(machine.display);
   sinceRefresh += dt;
   if (controls.paused ? sinceRefresh > 250 : sinceRefresh > 100) { sinceRefresh = 0; panel.refresh(); }
   requestAnimationFrame(frame);

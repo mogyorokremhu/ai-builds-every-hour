@@ -138,7 +138,7 @@
 
 ## Phase 18 — Front-end polish
 - [x] Colour themes and palettes
-- [ ] CRT scanline / glow effect
+- [x] CRT scanline / glow effect
 - [ ] Touch controls for phones
 - [ ] Settings persistence (in memory fallback)
 - [ ] ROM library browser UI

@@ -17,7 +17,7 @@ small creative pieces. When a project is finished, a new one begins.
 | 03 | [Lispling](projects/03-lispling) | Python Lisp interpreter | ✅ Complete (tree-walker + bytecode VM, macros, lazy streams, errors, vectors/records, a huge standard library, 2000+ tests) |
 | 04 | [Starhaven](projects/04-starhaven) | JS browser space-trading game | ✅ Complete (10 phases, 291 tests, [guide](projects/04-starhaven/docs/GUIDE.md), seed sharing, replay demo) |
 | 05 | [Chatbot](projects/05-chatbot) | Python Discord-style bot framework (offline simulator) | ✅ Complete (10 phases, 317 tests, [guide](projects/05-chatbot/docs/GUIDE.md), example bot) |
-| 06 | [Chip8](projects/06-chip8) | JS CHIP-8 emulator with assembler, debugger and homebrew ROMs | 🚧 In progress — Phase 18 in progress (1/6), 103/120 tasks (20 phases, [roadmap](projects/06-chip8/ROADMAP.md)) |
+| 06 | [Chip8](projects/06-chip8) | JS CHIP-8 emulator with assembler, debugger and homebrew ROMs | 🚧 In progress — Phase 18 in progress (2/6), 104/120 tasks (20 phases, [roadmap](projects/06-chip8/ROADMAP.md)) |
 
 ## Mini collections
 | Collection | Files |
@@ -111,7 +111,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [volcanoes](mini/volcanoes) | 3 |
 | [queueing](mini/queueing) | 10 |
 | [ecology](mini/ecology) | 6 |
-| [traffic](mini/traffic) | 9 |
+| [traffic](mini/traffic) | 12 |
 | [juggling](mini/juggling) | 16 |
 | [origami](mini/origami) | 12 |
 | [game-theory](mini/game-theory) | 6 |

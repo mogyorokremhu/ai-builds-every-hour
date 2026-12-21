@@ -11,3 +11,6 @@ Road traffic models, standard library only.
 - `flow_conservation.py` — flow = density x speed and bottleneck queue growth.
 - `mm1_toll_booth.py` — M/M/1 toll booth utilisation, queue length and wait.
 - `roundabout_capacity.py` — single-lane roundabout entry capacity vs circulating flow.
+- `green_wave.py` — signal offsets that let a platoon at a set speed hit successive greens.
+- `merge_zipper.py` — zipper vs early merge throughput in a simple lane-merge simulation.
+- `ramp_metering.py` — on-ramp release rate from spare freeway capacity.
