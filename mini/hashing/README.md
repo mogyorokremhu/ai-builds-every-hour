@@ -17,3 +17,6 @@ Small hash-based algorithms, each self-contained (run from this folder, e.g. `py
 - `xxhash32.py` — xxHash32 with published empty-input vectors.
 - `bit_avalanche.py` — avalanche test comparing CRC32, FNV-1a and xxHash32.
 - `collision_count.py` — birthday-collision counts on truncated hashes vs theory.
+- `sha256.py` — SHA-256 from scratch verified against hashlib.
+- `crc16_ccitt.py` — CRC-16/CCITT-FALSE bitwise and table-driven with the standard check value.
+- `rolling_hash.py` — Rabin-Karp rolling hash substring search vs `str.find`.

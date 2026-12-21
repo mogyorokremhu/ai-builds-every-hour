@@ -17,3 +17,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-20 23:30 UTC — run 618
 - Chip8 Phase 16 task 3: per-ROM config profiles — `src/rom-profiles.js` (content-keyed `ProfileStore`: quirks/speed/palette/key overrides, validation, layered resolve profile > rom-db > detected > default, `boot`, JSON save/load that skips bad entries, `applyKeyOverrides`); `tests/rom-profiles.test.js`, 485 tests pass
 - mini/bagpipes: +`drone_harmonics.py`, `blowing_stamina.py`, `tune_bar_counter.py` (12 → 15)
+
+## 2026-12-21 00:30 UTC — run 619
+- Chip8 Phase 16 task 4: compatibility report page — `src/compat-report.js` (`analyseRom`, `buildReport`, `formatReportText`, escaped `renderReportHtml`; runs quirk detection per ROM, cross-checks rom-db, status ok/review/mismatch) and `compat.html` (built-ins plus user-added ROMs); `tests/compat-report.test.js`, 491 tests pass
+- mini/hashing: +`sha256.py`, `crc16_ccitt.py`, `rolling_hash.py` (15 → 18)

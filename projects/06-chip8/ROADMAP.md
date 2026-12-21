@@ -124,7 +124,7 @@
 - [x] Community-style test-ROM suite runner
 - [x] Automatic quirk detection per ROM
 - [x] Per-ROM config profiles
-- [ ] Compatibility report page
+- [x] Compatibility report page
 - [ ] Random-opcode fuzzer
 - [ ] Lab tests
 
