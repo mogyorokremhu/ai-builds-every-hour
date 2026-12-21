@@ -47,6 +47,12 @@
     "rom": "5ac3ff362bfa8206",
     "frame": "6032372f7a75db4c"
   },
+  "maze": {
+    "file": "maze.ch8",
+    "size": 44,
+    "rom": "81bbbd2bf6cdec60",
+    "frame": "ab2ef53afa8d27a0"
+  },
   "counter": {
     "file": "counter.ch8",
     "size": 16,

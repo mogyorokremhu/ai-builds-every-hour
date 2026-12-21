@@ -131,7 +131,7 @@
 ## Phase 17 — More homebrew ROMs
 - [x] Breakout
 - [x] Tetris-style falling blocks
-- [ ] Maze generator
+- [x] Maze generator
 - [ ] Game of Life
 - [ ] Chip tune player demo
 - [ ] Golden-frame tests for the new ROMs

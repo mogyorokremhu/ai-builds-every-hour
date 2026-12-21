@@ -37,3 +37,7 @@ Runs 615–639. Newest entry last.
 ## 2026-12-21 04:30 UTC — run 623
 - Chip8 Phase 17 task 2: Blocks (Tetris-style) homebrew ROM — `src/homebrew/blocks.js` (4 shapes, move/shape-swap keys, gravity, landing and undo via DRW collision, game over with pieces-placed score), registered in rom-loader and rom-db, manifest rebuilt; `tests/blocks.test.js`, 516 tests pass
 - mini/aquariums: +`tank_volume.py`, `fish_growth.py`, `light_schedule.py` (18 → 21)
+
+## 2026-12-21 05:30 UTC — run 624
+- Chip8 Phase 17 task 3: Maze generator homebrew ROM — `src/homebrew/maze.js` (44 bytes, 16x8 grid of random 4x4 diagonal tiles, any key grows a new maze), registered in rom-loader and rom-db, manifest rebuilt; `tests/maze.test.js`, 523 tests pass
+- New mini collection `mini/calligraphy`: `x_height.py`, `ruling_sheet.py`, `slant_angles.py` + README (3 files)

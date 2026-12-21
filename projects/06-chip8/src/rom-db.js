@@ -13,6 +13,7 @@ export const ROM_DB = {
   'snake': { title: 'Snake', author: 'Chip8 project', year: 2026, description: 'Eat pellets, grow longer, avoid yourself.', quirks: 'default', keys: '2/4/6/8 steer', tags: ['game', 'one-player'] },
   'breakout': { title: 'Breakout', author: 'Chip8 project', year: 2026, description: 'Bounce the ball off the paddle and clear 24 bricks.', quirks: 'default', keys: '4/6 move paddle', tags: ['game', 'one-player'] },
   'blocks': { title: 'Blocks', author: 'Chip8 project', year: 2026, description: 'Tetris-style falling blocks: stack pieces until the top is reached.', quirks: 'default', keys: '4/6 move, 5 change shape', tags: ['game', 'one-player'] },
+  'maze': { title: 'Maze', author: 'Chip8 project', year: 2026, description: 'Random diagonal-tile maze generator; every key press grows a new maze.', quirks: 'default', keys: 'any key = new maze', tags: ['demo', 'generator'] },
   'lights out': { title: 'Lights Out', author: 'Chip8 project', year: 2026, description: 'Toggle a cell and its neighbours until every light is off.', quirks: 'default', keys: 'hex keypad selects a cell', tags: ['game', 'puzzle'] },
   'hex clock': { title: 'Hex Clock', author: 'Chip8 project', year: 2026, description: 'A counter-driven clock rendered with the hex font.', quirks: 'default', keys: 'none', tags: ['demo', 'timers'] },
   'counter': { title: 'Counter', author: 'Chip8 project', year: 2026, description: 'Counts up through the hex digits forever.', quirks: 'default', keys: 'none', tags: ['demo', 'tiny'] },
