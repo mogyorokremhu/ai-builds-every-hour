@@ -22,6 +22,9 @@ def _take_one(ctx: Context, item) -> str:
 @registry.register("take")
 def take(ctx: Context, cmd: Command) -> str:
     """'take key' picks up one item; 'take all' picks up every portable loose item."""
+    if cmd.prep == "from" and cmd.indirect:
+        from .verbs_containers import take_from_command
+        return take_from_command(ctx, cmd)
     noun = cmd.noun.strip().lower()
     if noun in ALL_WORDS:
         loose = [i for i in ctx.world.items_in(ctx.player.location) if i.portable]

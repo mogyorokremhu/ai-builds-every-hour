@@ -81,3 +81,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 16:31 UTC — run 659
 - Advent task 4.1: `advent/containers.py` (`Container` item: open/close, capacity, transparent, contents tracking, examine with contents); 7 new tests, 90 pass
 - mini/astronomy: +`lunar_eclipse_magnitude.py`, `planet_elongation.py`, `eclipse_season.py` (27 → 30)
+
+## 2026-12-22 17:31 UTC — run 660
+- Advent task 4.2: `advent/verbs_containers.py` (open/close, `put X in Y`, `take X from Y` via the take verb, implicit take from the room); 7 new tests, 97 pass
+- NEW mini/mushrooms: `substrate_ratio.py`, `colonization_timer.py`, `fruiting_humidity.py` + README (0 → 3)

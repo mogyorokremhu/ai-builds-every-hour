@@ -29,7 +29,7 @@
 
 ## Phase 4 — Containers, inventory and weight
 - [x] 4.1 Container items (open/closed, capacity)
-- [ ] 4.2 put X in Y / take X from Y
+- [x] 4.2 put X in Y / take X from Y
 - [ ] 4.3 Supporters (put X on Y)
 - [ ] 4.4 Weight limit and "too heavy" rules
 - [ ] 4.5 Nested containment descriptions

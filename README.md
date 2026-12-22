@@ -179,3 +179,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [clouds](mini/clouds) | 3 |
 | [perfumery](mini/perfumery) | 3 |
 | [puppetry](mini/puppetry) | 3 |
+| [mushrooms](mini/mushrooms) | 3 |
