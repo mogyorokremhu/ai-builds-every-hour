@@ -28,3 +28,7 @@ the included assembler.
 - `src/homebrew/clock.js` — hex-digit seconds clock driven by the delay timer (the "hex clock" built-in)
 - `src/homebrew/tune.js` — chip tune player (Ode to Joy on XO-CHIP audio pattern and pitch; the "tune" built-in)
 - `src/inspector.js` — register/memory inspector (`formatRegisters`, `hexDump`, `spriteView`, `diffRegisters`, `nearPc`)
+
+## Docs
+- [docs/USER_GUIDE.md](docs/USER_GUIDE.md) — playing, keys, debugger, quirks, CLI tools, writing ROMs
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — how the modules fit together

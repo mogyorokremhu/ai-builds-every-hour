@@ -156,6 +156,6 @@
 - [x] Full test pass and fixes
 - [x] Example session script
 - [x] Architecture guide
-- [ ] User docs
+- [x] User docs
 - [ ] Release notes
 - [ ] Final README

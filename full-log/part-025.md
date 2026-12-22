@@ -13,3 +13,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-21 23:30 UTC — run 642
 - Chip8 Phase 20 task 3: architecture guide — `projects/06-chip8/docs/ARCHITECTURE.md` (machine core, handler tables, determinism, ROM running, tooling layers, browser wiring, quality gates, design rules); file references checked against the tree
 - mini/abacus: +`rod_value.py`, `subtract_borrow.py`, `complement_method.py` (3 → 6)
+
+## 2026-12-22 00:30 UTC — run 643
+- Chip8 Phase 20 task 4: user guide — `projects/06-chip8/docs/USER_GUIDE.md` (browser play, keypad map, debugger, quirk presets, CLI command table, first ROM walkthrough, troubleshooting); example commands verified; linked from the project README
+- mini/compasses: +`star_altitude.py`, `great_circle.py`, `compass_error.py` (3 → 6)
