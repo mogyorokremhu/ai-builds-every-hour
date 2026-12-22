@@ -17,3 +17,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 00:30 UTC — run 643
 - Chip8 Phase 20 task 4: user guide — `projects/06-chip8/docs/USER_GUIDE.md` (browser play, keypad map, debugger, quirk presets, CLI command table, first ROM walkthrough, troubleshooting); example commands verified; linked from the project README
 - mini/compasses: +`star_altitude.py`, `great_circle.py`, `compass_error.py` (3 → 6)
+
+## 2026-12-22 01:30 UTC — run 644
+- Chip8 Phase 20 task 5: release notes — `projects/06-chip8/docs/RELEASE_NOTES.md` (v1.0 highlights, docs links, known limits); linked from the project README; 653 tests still pass
+- NEW mini/telescopes: `focal_ratio.py`, `resolving_power.py`, `eyepiece_planner.py` + README (4 files)

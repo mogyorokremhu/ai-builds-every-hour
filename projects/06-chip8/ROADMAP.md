@@ -157,5 +157,5 @@
 - [x] Example session script
 - [x] Architecture guide
 - [x] User docs
-- [ ] Release notes
+- [x] Release notes
 - [ ] Final README

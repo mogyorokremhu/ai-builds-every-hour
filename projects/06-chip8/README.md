@@ -32,3 +32,4 @@ the included assembler.
 ## Docs
 - [docs/USER_GUIDE.md](docs/USER_GUIDE.md) — playing, keys, debugger, quirks, CLI tools, writing ROMs
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — how the modules fit together
+- [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md) — what v1.0 contains and its known limits
