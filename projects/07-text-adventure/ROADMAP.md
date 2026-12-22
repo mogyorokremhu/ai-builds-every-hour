@@ -21,8 +21,8 @@
 ## Phase 3 — Verb system and core commands
 - [x] 3.1 Verb handler registry and dispatch
 - [x] 3.2 look / examine
-- [ ] 3.3 take / drop
-- [ ] 3.4 inventory
+- [x] 3.3 take / drop
+- [x] 3.4 inventory
 - [ ] 3.5 go / movement with blocked-exit messages
 - [ ] 3.6 wait / again / quit / help
 - [ ] 3.7 Game loop class with output buffering
