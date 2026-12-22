@@ -53,3 +53,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 09:30 UTC — run 652
 - Advent tasks 2.4-2.5: `advent/synonyms.py` (verb synonym table, canonical_verb) and `advent/shortcuts.py` (n / go north / walk up -> go <dir>, parse_normalized); 7 new tests, 48 pass
 - New mini collection mini/puppetry: `string_marionette.py`, `shadow_puppet.py`, `hand_puppet_cues.py` + README
+
+## 2026-12-22 10:30 UTC — run 653
+- Advent tasks 2.6-2.7: `advent/errors.py` (unknown verb/noun, missing object and missing indirect messages, `check_command`) and a parser phrase-table test; "about" is now a protected preposition (ask X about Y); 6 new tests, 54 pass
+- mini/fishing: +`tide_window.py`, `lure_depth.py`, `catch_log.py` (3 → 6)

@@ -15,8 +15,8 @@
 - [x] 2.3 Verb–noun parse into a Command object
 - [x] 2.4 Verb synonym table (take/get/grab…)
 - [x] 2.5 Direction shortcuts ("n", "go north")
-- [ ] 2.6 Error messages for unknown verbs and nouns
-- [ ] 2.7 Parser tests with a table of phrases
+- [x] 2.6 Error messages for unknown verbs and nouns
+- [x] 2.7 Parser tests with a table of phrases
 
 ## Phase 3 — Verb system and core commands
 - [ ] 3.1 Verb handler registry and dispatch

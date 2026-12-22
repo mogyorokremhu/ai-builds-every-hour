@@ -6,7 +6,7 @@ from .tokenizer import Token
 ARTICLES = frozenset({"a", "an", "the", "some", "my", "your"})
 FILLER = frozenset({"please", "kindly", "then", "just", "now", "to", "at", "with", "of"})
 # Words that look like filler but carry meaning for some verbs; never stripped.
-PROTECTED = frozenset({"in", "on", "into", "onto", "from", "under", "with"})
+PROTECTED = frozenset({"in", "on", "into", "onto", "from", "under", "with", "about"})
 
 
 def strip_stopwords(tokens: list[Token], keep_prepositions: bool = True) -> list[Token]:
