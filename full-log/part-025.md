@@ -41,3 +41,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 06:30 UTC — run 649
 - Advent Phase 1 finished: tasks 1.6-1.7 — `advent/player.py` (Player: inventory, pick_up/drop, score, moves, rank) and `advent/textwrap_utils.py` (wrap, bullet_list, sentence_list, banner); 6 new tests, 22 pass
 - mini/clocks: +`leap_year.py`, `easter.py`, `time_zones_offset.py` (12 → 15)
+
+## 2026-12-22 07:30 UTC — run 650
+- Advent Phase 2 tasks 2.1-2.2: `advent/tokenizer.py` (lowercase words, punctuation stripping, quoted strings as one token) and `advent/stopwords.py` (article/filler stripping, keeps "with"/prepositions); 9 new tests, 31 pass
+- mini/mountaineering: +`grade_convert.py`, `summit_window.py`, `crevasse_bridge.py` (3 → 6)

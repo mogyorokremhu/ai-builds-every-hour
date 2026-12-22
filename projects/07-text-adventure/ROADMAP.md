@@ -10,8 +10,8 @@
 - [x] 1.7 Pretty text wrapping for room/item output
 
 ## Phase 2 — Tokenizer and basic parser
-- [ ] 2.1 Tokenizer (lowercase, punctuation, quoted strings)
-- [ ] 2.2 Stop-word / article stripping
+- [x] 2.1 Tokenizer (lowercase, punctuation, quoted strings)
+- [x] 2.2 Stop-word / article stripping
 - [ ] 2.3 Verb–noun parse into a Command object
 - [ ] 2.4 Verb synonym table (take/get/grab…)
 - [ ] 2.5 Direction shortcuts ("n", "go north")
