@@ -80,7 +80,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [cards](mini/cards) | 17 |
 | [os-sims](mini/os-sims) | 15 |
 | [finance](mini/finance) | 15 |
-| [automata](mini/automata) | 18 |
+| [automata](mini/automata) | 21 |
 | [bell-ringing](mini/bell-ringing) | 14 |
 | [music-theory](mini/music-theory) | 12 |
 | [string-algos](mini/string-algos) | 12 |

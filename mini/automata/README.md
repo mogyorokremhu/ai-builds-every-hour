@@ -20,3 +20,6 @@ Finite and pushdown automata demos, standard library only. Run from this folder.
 - `nfa_union.py` — NFA union with a fresh epsilon-start, cross-checked against both inputs.
 - `dfa_reachable.py` — reachable vs dead states of a DFA.
 - `pumping_check.py` — brute-force pumping-lemma split search (regular vs a^n b^n).
+- `nfa_concat.py` — NFA concatenation with epsilon links and an acceptance check.
+- `nfa_star.py` — Kleene star construction, verified on (ab)*.
+- `dfa_shortest_word.py` — BFS for the shortest accepted word of a DFA.

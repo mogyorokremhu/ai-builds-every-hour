@@ -22,6 +22,8 @@ class Context:
 
     world: World
     player: Player
+    last_line: str = ""  # last real command line, for 'again'
+    quit_requested: bool = False
 
 
 Handler = Callable[[Context, Command], str]
@@ -55,6 +57,8 @@ class Registry:
             cmd = parse_normalized(line)
         except ParseError as e:
             return str(e)
+        if cmd.verb != "again":
+            ctx.last_line = line
         return self.dispatch(ctx, cmd)
 
     def dispatch(self, ctx: Context, cmd: Command) -> str:

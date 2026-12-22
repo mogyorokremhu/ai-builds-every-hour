@@ -24,7 +24,7 @@
 - [x] 3.3 take / drop
 - [x] 3.4 inventory
 - [x] 3.5 go / movement with blocked-exit messages
-- [ ] 3.6 wait / again / quit / help
+- [x] 3.6 wait / again / quit / help
 - [ ] 3.7 Game loop class with output buffering
 
 ## Phase 4 — Containers, inventory and weight
