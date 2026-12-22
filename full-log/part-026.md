@@ -5,3 +5,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-22 22:30 UTC — run 665
 - Advent task 5.1: `advent/doors.py` (`Door` item with open/locked state, `attach_door`, `door_of`, `passage_block`) wired into movement so closed/locked doors refuse passage; 9 new tests, 127 pass
 - mini/abacus: +`multiply_partial.py`, `bead_moves.py`, `division_quotient_digits.py` (6 → 9)
+
+## 2026-12-22 23:30 UTC — run 666
+- Advent task 5.2: `open`/`close` now work on doors (`open_door`, `close_door`, `find_door` in `advent/doors.py`; by name or direction, from either side; locked doors refuse); 7 new tests, 134 pass
+- mini/calligraphy: +`nib_width_ladder.py`, `ink_dilution.py`, `letter_spacing.py` (3 → 6)

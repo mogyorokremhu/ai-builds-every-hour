@@ -161,7 +161,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [windmills](mini/windmills) | 6 |
 | [bonsai](mini/bonsai) | 6 |
 | [aquariums](mini/aquariums) | 24 |
-| [calligraphy](mini/calligraphy) | 3 |
+| [calligraphy](mini/calligraphy) | 6 |
 | [balloons](mini/balloons) | 6 |
 | [lace](mini/lace) | 3 |
 | [rope-making](mini/rope-making) | 3 |

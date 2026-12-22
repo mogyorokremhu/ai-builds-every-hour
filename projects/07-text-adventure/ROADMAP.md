@@ -37,7 +37,7 @@
 
 ## Phase 5 — Doors, locks and keys
 - [x] 5.1 Door items attached to exits
-- [ ] 5.2 open / close
+- [x] 5.2 open / close
 - [ ] 5.3 lock / unlock with keys
 - [ ] 5.4 Auto-open on movement option
 - [ ] 5.5 Hidden and one-way exits

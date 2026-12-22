@@ -71,6 +71,11 @@ def take_from(ctx: Context, item: Item, box: Container) -> str:
 @registry.register("open")
 def open_(ctx: Context, cmd: Command) -> str:
     item = find_visible(ctx, cmd.noun)
+    if item is None or not _is_container(item):
+        from .doors import find_door, open_door
+        door = find_door(ctx.world, ctx.player.location, cmd.noun)
+        if door is not None:
+            return open_door(door)
     if item is None:
         return unknown_noun_message(cmd.noun)
     if not _is_container(item):
@@ -81,6 +86,11 @@ def open_(ctx: Context, cmd: Command) -> str:
 @registry.register("close")
 def close(ctx: Context, cmd: Command) -> str:
     item = find_visible(ctx, cmd.noun)
+    if item is None or not _is_container(item):
+        from .doors import close_door, find_door
+        door = find_door(ctx.world, ctx.player.location, cmd.noun)
+        if door is not None:
+            return close_door(door)
     if item is None:
         return unknown_noun_message(cmd.noun)
     if not _is_container(item):

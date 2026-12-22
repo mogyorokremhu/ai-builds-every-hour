@@ -82,3 +82,45 @@ def passage_block(world: World, room_id: str, direction: Direction) -> str | Non
     if door.locked:
         return f"The {door.name} is locked."
     return f"The {door.name} is closed."
+
+
+def open_door(door: Door) -> str:
+    """Open `door` if it is closed and unlocked; return the message to show."""
+    if door.is_open:
+        return f"The {door.name} is already open."
+    if door.locked:
+        return f"The {door.name} is locked."
+    door.is_open = True
+    return f"You open the {door.name}."
+
+
+def close_door(door: Door) -> str:
+    """Close an open door; return the message to show."""
+    if not door.is_open:
+        return f"The {door.name} is already closed."
+    door.is_open = False
+    return f"You close the {door.name}."
+
+
+def find_door(world: World, room_id: str, phrase: str) -> Door | None:
+    """Find a door on the exits of `room_id` by name, alias or direction word.
+
+    Works from either side of a two-way door (the item itself only lives in one room).
+    """
+    phrase = phrase.strip().lower()
+    if not phrase:
+        return None
+    pairs = doors_in_room(world, room_id)
+    try:
+        wanted = Direction.parse(phrase.split()[0])
+    except ValueError:
+        wanted = None
+    for d, door in pairs:
+        if phrase == door.name.lower() or phrase in door.aliases or door.matches(phrase):
+            return door
+    for d, door in pairs:
+        if d is wanted:
+            return door
+    if phrase in ("door", "gate"):
+        return pairs[0][1] if pairs else None
+    return None

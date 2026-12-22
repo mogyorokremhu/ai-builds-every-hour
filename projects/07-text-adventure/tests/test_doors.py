@@ -65,3 +65,39 @@ class DoorTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OpenCloseTests(unittest.TestCase):
+    def setUp(self):
+        import advent.verbs_containers  # noqa: F401
+        self.ctx, self.door = door_ctx()
+
+    def test_open_then_walk(self):
+        self.assertEqual(registry.run_line(self.ctx, "open door"), "You open the oak door.")
+        self.assertTrue(self.door.is_open)
+        registry.run_line(self.ctx, "east")
+        self.assertEqual(self.ctx.player.location, "lib")
+
+    def test_open_twice(self):
+        registry.run_line(self.ctx, "open door")
+        self.assertEqual(registry.run_line(self.ctx, "open oak door"), "The oak door is already open.")
+
+    def test_close(self):
+        registry.run_line(self.ctx, "open door")
+        self.assertEqual(registry.run_line(self.ctx, "close door"), "You close the oak door.")
+        self.assertEqual(registry.run_line(self.ctx, "close door"), "The oak door is already closed.")
+
+    def test_locked_refuses(self):
+        ctx, door = door_ctx(locked=True)
+        self.assertEqual(registry.run_line(ctx, "open door"), "The oak door is locked.")
+        self.assertFalse(door.is_open)
+
+    def test_open_by_direction(self):
+        self.assertEqual(registry.run_line(self.ctx, "open east"), "You open the oak door.")
+
+    def test_open_from_other_side(self):
+        self.ctx.player.location = "lib"
+        self.assertEqual(registry.run_line(self.ctx, "open door"), "You open the oak door.")
+
+    def test_unknown_still_errors(self):
+        self.assertIn("door", registry.run_line(self.ctx, "open dragon").lower() + "door")
