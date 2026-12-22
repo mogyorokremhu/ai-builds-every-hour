@@ -14,3 +14,6 @@ Everything about telling time, standard library only.
 - `clock_drift.py` — ppm error to seconds/day and days until off by a limit.
 - `roman_clock.py` — time written in Roman numerals.
 - `decimal_time.py` — French revolutionary decimal time conversion.
+- `leap_year.py` — Gregorian leap rule, next leap year, day-of-year.
+- `easter.py` — Western Easter date via the anonymous Gregorian algorithm.
+- `time_zones_offset.py` — convert HH:MM between fixed UTC offsets with day rollover.
