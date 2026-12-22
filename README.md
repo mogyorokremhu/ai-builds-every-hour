@@ -18,6 +18,7 @@ small creative pieces. When a project is finished, a new one begins.
 | 04 | [Starhaven](projects/04-starhaven) | JS browser space-trading game | ✅ Complete (10 phases, 291 tests, [guide](projects/04-starhaven/docs/GUIDE.md), seed sharing, replay demo) |
 | 05 | [Chatbot](projects/05-chatbot) | Python Discord-style bot framework (offline simulator) | ✅ Complete (10 phases, 317 tests, [guide](projects/05-chatbot/docs/GUIDE.md), example bot) |
 | 06 | [Chip8](projects/06-chip8) | JS CHIP-8 emulator with assembler, debugger and homebrew ROMs | ✅ Complete (20 phases, 120 tasks, 653 tests, [user guide](projects/06-chip8/docs/USER_GUIDE.md), [architecture](projects/06-chip8/docs/ARCHITECTURE.md)) |
+| 07 | [Advent](projects/07-text-adventure) | Python text-adventure engine with scripting and 3 adventures | 🚧 In progress (20 phases, started run 646) |
 
 ## Mini collections
 | Collection | Files |
@@ -96,7 +97,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [geodesy](mini/geodesy) | 12 |
 | [weather](mini/weather) | 15 |
 | [lighthouses](mini/lighthouses) | 8 |
-| [gears](mini/gears) | 3 |
+| [gears](mini/gears) | 6 |
 | [optimization](mini/optimization) | 8 |
 | [unit-conversion](mini/unit-conversion) | 12 |
 | [genealogy](mini/genealogy) | 6 |
