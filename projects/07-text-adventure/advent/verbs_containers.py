@@ -6,6 +6,7 @@ container's `contents` list is the source of truth for where they are.
 from __future__ import annotations
 
 from .containers import Container
+from .supporters import Supporter
 from .errors import unknown_noun_message
 from .item_lookup import find_visible
 from .items import Item
@@ -85,7 +86,10 @@ def close(ctx: Context, cmd: Command) -> str:
 
 @registry.register("put")
 def put(ctx: Context, cmd: Command) -> str:
-    """'put key in box'. Other prepositions (on/under) are handled by later tasks."""
+    """'put key in box' / 'put key on table'. Other prepositions (under) are refused."""
+    if cmd.prep in ("on", "onto", "upon"):
+        from .verbs_supporters import put_on_command
+        return put_on_command(ctx, cmd)
     if cmd.prep and cmd.prep not in IN_WORDS:
         return f"You can't put things {cmd.prep} that."
     item = find_visible(ctx, cmd.noun)
@@ -101,6 +105,10 @@ def put(ctx: Context, cmd: Command) -> str:
 
 def take_from_command(ctx: Context, cmd: Command) -> str:
     """Handler body for 'take X from Y' (called by the take verb)."""
+    surface = find_visible(ctx, cmd.indirect)
+    if isinstance(surface, Supporter):
+        from .verbs_supporters import take_from_supporter
+        return take_from_supporter(ctx, surface, cmd)
     box, err = _locate_container(ctx, cmd.indirect)
     if box is None:
         return err

@@ -23,3 +23,6 @@ Fishkeeping maths, standard library only.
 - `tank_volume.py` — gross and real water volume for box and cylinder tanks.
 - `fish_growth.py` — juvenile growth curve, months to a target size, tank-length rule.
 - `light_schedule.py` — ramped sunrise/sunset lamp schedule and daily energy.
+- `hardness_convert.py` — dGH, ppm, mmol/L and French-degree conversion, hardness class, tap/RO blend.
+- `fishless_cycle_dose.py` — ammonia mL for a target ppm, top-up dose and cycle-complete check.
+- `plant_mass_doubling.py` — plant mass by doubling time, days to a target and trim schedule.
