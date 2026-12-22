@@ -29,3 +29,6 @@ Small astronomy calculations in pure Python (standard library only).
 - `synodic_period.py` — synodic periods of planets relative to Earth
 - `blackbody_peak.py` — Wien peak wavelength, Stefan-Boltzmann luminosity and star colour
 - `hubble_recession.py` — Hubble's law velocity, distance and redshift
+- `lunar_eclipse_magnitude.py` — umbral magnitude and eclipse type from shadow-axis separation
+- `planet_elongation.py` — Sun-Earth-planet elongation and maximum elongation of inner planets
+- `eclipse_season.py` — mid-dates of upcoming eclipse seasons from the eclipse year

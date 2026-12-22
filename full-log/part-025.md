@@ -77,3 +77,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 15:30 UTC — run 658
 - Advent task 3.7: `advent/game.py` (`Game` class: output buffer with emit/flush, start/submit/run_script, injectable-IO `play` loop, stops after quit); 6 new tests, 83 pass
 - mini/ascii-animations: +`sunrise.py`, `satellite_pass.py`, `snow_globe.py` (72 → 75)
+
+## 2026-12-22 16:31 UTC — run 659
+- Advent task 4.1: `advent/containers.py` (`Container` item: open/close, capacity, transparent, contents tracking, examine with contents); 7 new tests, 90 pass
+- mini/astronomy: +`lunar_eclipse_magnitude.py`, `planet_elongation.py`, `eclipse_season.py` (27 → 30)

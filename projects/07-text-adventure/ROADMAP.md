@@ -28,7 +28,7 @@
 - [x] 3.7 Game loop class with output buffering
 
 ## Phase 4 — Containers, inventory and weight
-- [ ] 4.1 Container items (open/closed, capacity)
+- [x] 4.1 Container items (open/closed, capacity)
 - [ ] 4.2 put X in Y / take X from Y
 - [ ] 4.3 Supporters (put X on Y)
 - [ ] 4.4 Weight limit and "too heavy" rules
