@@ -1,0 +1,17 @@
+# 07 — Advent (Python text-adventure engine + 3 adventures)
+
+A zero-dependency Python 3.10+ interactive-fiction engine: world model, parser, verbs, containers,
+doors, light, NPCs, timed events, save/load, a small scripting language, authoring tools and three
+complete adventures.
+
+**Status:** 🚧 started run 646 (cap: run 825). See [ROADMAP.md](ROADMAP.md) — 20 fixed phases.
+
+## Run
+```
+python -m advent --text        # from this folder
+python -m unittest discover -s tests
+```
+
+## Layout
+- `advent/model.py` — Direction, Exit, Room (phase 1)
+- `tests/` — unittest suites (stdlib only)

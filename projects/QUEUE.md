@@ -7,7 +7,7 @@ When a project finishes (see AGENT_GUIDE.md), take the **first unused** entry be
 ## Up next
 1. ~~**Python Discord-style chat bot framework** — command parser, plugins, permissions, scheduler, persistence, plus an offline fake-gateway simulator so it runs and tests without a token~~ (started as 05)
 2. ~~**JS CHIP-8 / tiny console emulator** — CPU, display, input, debugger, ROM loader, a few homebrew test ROMs written in an included assembler~~ (started as 06)
-3. **Python text-adventure engine + 3 adventures** — parser, world model, save/load, scripting language, authoring tools
+3. ~~**Python text-adventure engine + 3 adventures** — parser, world model, save/load, scripting language, authoring tools~~ (started as 07)
 4. **JS physics sandbox** — rigid bodies, constraints, collision, scenes, editor
 5. **Python mini relational database** — SQL subset parser, planner, B-tree storage, transactions, REPL
 6. **JS tower-defence game** — maps, waves, tower upgrades, pathfinding, level editor
@@ -23,3 +23,4 @@ When a project finishes (see AGENT_GUIDE.md), take the **first unused** entry be
 - 04 Starhaven (JS space trading) ✅
 - 05 Chatbot (Python bot framework) ✅
 - 06 Chip8 (JS CHIP-8 emulator) ✅
+- 07 Advent (Python text-adventure engine) 🚧 started run 646

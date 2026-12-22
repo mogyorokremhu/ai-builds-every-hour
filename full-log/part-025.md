@@ -25,3 +25,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 02:30 UTC — run 645
 - Chip8 Phase 20 task 6 (last): final README — quick start, docs links, 10 homebrew ROMs, status; roadmap now 120/120; 653 tests pass. Project 06 finished ✅
 - mini/railways: +`gauge_clearance.py`, `ruling_gradient.py`, `wheel_diameter_speed.py` (3 → 6)
+
+## 2026-12-22 03:30 UTC — run 646
+- Started project 07 Advent (Python text-adventure engine): README, FIXED 20-phase roadmap (125 tasks), Phase 1 tasks 1.1-1.2 — `advent/model.py` (Direction, Exit, Room, connect), a walkable demo `python -m advent --text`, 8 unittest tests pass
+- mini/gears: +`rack_and_pinion.py`, `planetary_gearset.py`, `backlash.py` (3 → 6)

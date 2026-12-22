@@ -1,0 +1,166 @@
+# Roadmap — Advent (FIXED: 20 phases, never add phases)
+
+## Phase 1 — World model
+- [x] 1.1 Direction enum with short names, opposites and parsing
+- [x] 1.2 Exit and Room dataclasses, `connect()`, room description rendering
+- [ ] 1.3 Item dataclass (name, aliases, description, portable, weight)
+- [ ] 1.4 World container: rooms/items registries, lookups by id
+- [ ] 1.5 `World.validate()` — dangling exits, duplicate ids, unreachable rooms
+- [ ] 1.6 Player state: location, inventory list, score, moves
+- [ ] 1.7 Pretty text wrapping for room/item output
+
+## Phase 2 — Tokenizer and basic parser
+- [ ] 2.1 Tokenizer (lowercase, punctuation, quoted strings)
+- [ ] 2.2 Stop-word / article stripping
+- [ ] 2.3 Verb–noun parse into a Command object
+- [ ] 2.4 Verb synonym table (take/get/grab…)
+- [ ] 2.5 Direction shortcuts ("n", "go north")
+- [ ] 2.6 Error messages for unknown verbs and nouns
+- [ ] 2.7 Parser tests with a table of phrases
+
+## Phase 3 — Verb system and core commands
+- [ ] 3.1 Verb handler registry and dispatch
+- [ ] 3.2 look / examine
+- [ ] 3.3 take / drop
+- [ ] 3.4 inventory
+- [ ] 3.5 go / movement with blocked-exit messages
+- [ ] 3.6 wait / again / quit / help
+- [ ] 3.7 Game loop class with output buffering
+
+## Phase 4 — Containers, inventory and weight
+- [ ] 4.1 Container items (open/closed, capacity)
+- [ ] 4.2 put X in Y / take X from Y
+- [ ] 4.3 Supporters (put X on Y)
+- [ ] 4.4 Weight limit and "too heavy" rules
+- [ ] 4.5 Nested containment descriptions
+- [ ] 4.6 Worn items (wear/remove)
+
+## Phase 5 — Doors, locks and keys
+- [ ] 5.1 Door items attached to exits
+- [ ] 5.2 open / close
+- [ ] 5.3 lock / unlock with keys
+- [ ] 5.4 Auto-open on movement option
+- [ ] 5.5 Hidden and one-way exits
+- [ ] 5.6 Door/lock tests
+
+## Phase 6 — Light, darkness and senses
+- [ ] 6.1 Light sources (lamp, torch with fuel)
+- [ ] 6.2 Dark rooms hide descriptions
+- [ ] 6.3 listen / smell / touch verbs
+- [ ] 6.4 Room sound and smell properties
+- [ ] 6.5 Grue-style darkness danger rule
+- [ ] 6.6 Fuel burn-down events
+
+## Phase 7 — NPCs and dialogue
+- [ ] 7.1 Actor model and placement
+- [ ] 7.2 talk to / ask about
+- [ ] 7.3 Topic-based dialogue trees
+- [ ] 7.4 Give / show items to NPCs
+- [ ] 7.5 NPC idle movement along routes
+- [ ] 7.6 NPC reactions to player actions
+- [ ] 7.7 Dialogue tests
+
+## Phase 8 — Time, turns and events
+- [ ] 8.1 Turn counter and clock
+- [ ] 8.2 Scheduled events (fire at turn N)
+- [ ] 8.3 Recurring daemons
+- [ ] 8.4 Day/night cycle text
+- [ ] 8.5 Event queue ordering rules
+- [ ] 8.6 Timed-puzzle helper
+
+## Phase 9 — Save and load
+- [ ] 9.1 Serialize world state to JSON
+- [ ] 9.2 save / restore commands
+- [ ] 9.3 Multiple save slots
+- [ ] 9.4 Version stamp and migration check
+- [ ] 9.5 undo (one-step snapshot)
+- [ ] 9.6 Round-trip tests
+
+## Phase 10 — World file format
+- [ ] 10.1 Design the `.adv` text format
+- [ ] 10.2 Section lexer (rooms, items, actors)
+- [ ] 10.3 Parser into model objects
+- [ ] 10.4 Property blocks and multi-line descriptions
+- [ ] 10.5 Include files
+- [ ] 10.6 Loader error messages with line numbers
+- [ ] 10.7 Format tests
+
+## Phase 11 — Scripting language: front end
+- [ ] 11.1 Language spec (conditions, actions, variables)
+- [ ] 11.2 Lexer
+- [ ] 11.3 Expression parser
+- [ ] 11.4 Statement parser (if/else, set, say)
+- [ ] 11.5 Rule blocks (`on take lamp: …`)
+- [ ] 11.6 Syntax error reporting
+
+## Phase 12 — Scripting language: runtime
+- [ ] 12.1 Interpreter core and variable store
+- [ ] 12.2 Built-ins (move, give, say, score)
+- [ ] 12.3 Hook triggers into verbs
+- [ ] 12.4 Before/after/instead rules
+- [ ] 12.5 Sandboxing and step limits
+- [ ] 12.6 Script tests
+
+## Phase 13 — Advanced parser
+- [ ] 13.1 Multi-word noun matching with adjectives
+- [ ] 13.2 Disambiguation questions
+- [ ] 13.3 Pronouns (it, them)
+- [ ] 13.4 "take all" / "drop all except"
+- [ ] 13.5 Command chaining ("take lamp then go north")
+- [ ] 13.6 Typo suggestions ("did you mean…")
+
+## Phase 14 — Puzzles and game systems
+- [ ] 14.1 Scoring and ranks
+- [ ] 14.2 Combination locks and codes
+- [ ] 14.3 Levers and switch networks
+- [ ] 14.4 Mixing/crafting recipes
+- [ ] 14.5 Simple combat/hazard model
+- [ ] 14.6 Hint system (progressive hints)
+
+## Phase 15 — Adventure 1: The Lighthouse Keeper
+- [ ] 15.1 Design doc and map
+- [ ] 15.2 Rooms and items file
+- [ ] 15.3 Puzzles and scripts
+- [ ] 15.4 NPC dialogue
+- [ ] 15.5 Endings
+- [ ] 15.6 Walkthrough test
+
+## Phase 16 — Adventure 2: Clockwork Manor
+- [ ] 16.1 Design doc and map
+- [ ] 16.2 Rooms and items file
+- [ ] 16.3 Gear/lever puzzle chain
+- [ ] 16.4 Timed event sequence
+- [ ] 16.5 Endings
+- [ ] 16.6 Walkthrough test
+
+## Phase 17 — Adventure 3: The Sunken Library
+- [ ] 17.1 Design doc and map
+- [ ] 17.2 Rooms and items file
+- [ ] 17.3 Light and darkness puzzles
+- [ ] 17.4 Ghost NPC dialogue
+- [ ] 17.5 Endings
+- [ ] 17.6 Walkthrough test
+
+## Phase 18 — Authoring tools
+- [ ] 18.1 World linter CLI
+- [ ] 18.2 ASCII map generator
+- [ ] 18.3 Reachability / softlock analyser
+- [ ] 18.4 Graphviz export
+- [ ] 18.5 Vocabulary report
+- [ ] 18.6 Scaffold generator for new adventures
+
+## Phase 19 — Testing and polish
+- [ ] 19.1 Transcript recorder
+- [ ] 19.2 Transcript replay tests
+- [ ] 19.3 Random-command fuzzer
+- [ ] 19.4 Performance check on big worlds
+- [ ] 19.5 Output formatting and colour option
+- [ ] 19.6 Adventure picker menu
+
+## Phase 20 — Docs and wrap-up
+- [ ] 20.1 Architecture doc
+- [ ] 20.2 Authoring guide
+- [ ] 20.3 Scripting reference
+- [ ] 20.4 Player guide
+- [ ] 20.5 Release notes
+- [ ] 20.6 Final README and roadmap audit
