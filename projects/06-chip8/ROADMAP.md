@@ -158,4 +158,4 @@
 - [x] Architecture guide
 - [x] User docs
 - [x] Release notes
-- [ ] Final README
+- [x] Final README

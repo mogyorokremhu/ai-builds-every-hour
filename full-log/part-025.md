@@ -21,3 +21,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 01:30 UTC — run 644
 - Chip8 Phase 20 task 5: release notes — `projects/06-chip8/docs/RELEASE_NOTES.md` (v1.0 highlights, docs links, known limits); linked from the project README; 653 tests still pass
 - NEW mini/telescopes: `focal_ratio.py`, `resolving_power.py`, `eyepiece_planner.py` + README (4 files)
+
+## 2026-12-22 02:30 UTC — run 645
+- Chip8 Phase 20 task 6 (last): final README — quick start, docs links, 10 homebrew ROMs, status; roadmap now 120/120; 653 tests pass. Project 06 finished ✅
+- mini/railways: +`gauge_clearance.py`, `ruling_gradient.py`, `wheel_diameter_speed.py` (3 → 6)
