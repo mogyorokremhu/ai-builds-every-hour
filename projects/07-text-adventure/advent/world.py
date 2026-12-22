@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from .items import Item
-from .model import Room
+from .model import Direction, Room
 
 
 class World:
@@ -12,6 +12,15 @@ class World:
         self.rooms: dict[str, Room] = {}
         self.items: dict[str, Item] = {}
         self.item_location: dict[str, str | None] = {}
+        # (room_id, Direction) -> message shown when the player tries that exit
+        self.blocked: dict[tuple[str, Direction], str] = {}
+
+    def block_exit(self, room_id: str, direction: Direction, message: str) -> None:
+        """Make an exit impassable with a custom message (use `unblock_exit` to undo)."""
+        self.blocked[(room_id, direction)] = message
+
+    def unblock_exit(self, room_id: str, direction: Direction) -> None:
+        self.blocked.pop((room_id, direction), None)
 
     def add_room(self, room: Room) -> Room:
         if room.id in self.rooms:

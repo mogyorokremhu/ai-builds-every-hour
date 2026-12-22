@@ -69,6 +69,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [hashing](mini/hashing) | 18 |
 | [sequences](mini/sequences) | 15 |
 | [fireworks](mini/fireworks) | 9 |
+| [glassblowing](mini/glassblowing) | 3 |
 | [signaling](mini/signaling) | 9 |
 | [parsers](mini/parsers) | 15 |
 | [dice](mini/dice) | 20 |

@@ -65,3 +65,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 12:30 UTC — run 655
 - Advent tasks 3.3-3.4: `advent/verbs_take.py` (take/drop incl. "all"/"everything", fixed-item and already-carried messages, inventory with total weight); 5 new tests, 69 pass
 - mini/fireworks: +`wind_drift.py`, `star_burn_time.py`, `shell_count.py` (6 → 9)
+
+## 2026-12-22 13:30 UTC — run 656
+- Advent task 3.5: `advent/verbs_go.py` (go/movement, full text on first visit then brief, `World.block_exit/unblock_exit` for blocked-exit messages, "can't go that way"); 4 new tests, 73 pass
+- NEW mini/glassblowing: `gather_volume.py`, `annealing_schedule.py`, `colour_oxides.py` + README
