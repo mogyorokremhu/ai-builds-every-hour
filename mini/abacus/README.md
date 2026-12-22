@@ -8,3 +8,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_value.py` — decode heaven/earth bead positions to digits and whole numbers.
 - `subtract_borrow.py` — rod-by-rod subtraction with borrows and a move log.
 - `complement_method.py` — subtraction by adding the 10's complement.
+- `multiply_partial.py` — multiplication by partial products, one pass per multiplier digit.
+- `bead_moves.py` — bead-move counts for setting a number or changing between two numbers.
+- `division_quotient_digits.py` — digit-by-digit division by repeated subtraction with a log.
