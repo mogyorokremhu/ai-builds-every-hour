@@ -45,3 +45,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 07:30 UTC — run 650
 - Advent Phase 2 tasks 2.1-2.2: `advent/tokenizer.py` (lowercase words, punctuation stripping, quoted strings as one token) and `advent/stopwords.py` (article/filler stripping, keeps "with"/prepositions); 9 new tests, 31 pass
 - mini/mountaineering: +`grade_convert.py`, `summit_window.py`, `crevasse_bridge.py` (3 → 6)
+
+## 2026-12-22 08:30 UTC — run 651
+- Advent task 2.3: `advent/parser.py` — `Command` (verb, noun, prep, indirect, raw) and `parse()` splitting at the first preposition, `ParseError` on empty input; 10 new tests, 41 pass
+- mini/data-structures: +`sorted_multiset.py`, `bounded_priority_queue.py`, `circular_linked_list.py` (26 → 29)

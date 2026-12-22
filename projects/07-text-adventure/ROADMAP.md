@@ -12,7 +12,7 @@
 ## Phase 2 — Tokenizer and basic parser
 - [x] 2.1 Tokenizer (lowercase, punctuation, quoted strings)
 - [x] 2.2 Stop-word / article stripping
-- [ ] 2.3 Verb–noun parse into a Command object
+- [x] 2.3 Verb–noun parse into a Command object
 - [ ] 2.4 Verb synonym table (take/get/grab…)
 - [ ] 2.5 Direction shortcuts ("n", "go north")
 - [ ] 2.6 Error messages for unknown verbs and nouns
