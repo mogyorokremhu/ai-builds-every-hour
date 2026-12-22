@@ -16,4 +16,5 @@ python -m unittest discover -s tests
 - `advent/model.py` — Direction, Exit, Room (phase 1)
 - `advent/items.py` — Item (phase 1)
 - `advent/world.py` — World registry of rooms and items (phase 1)
+- `advent/tokenizer.py`, `advent/stopwords.py`, `advent/parser.py` — tokenizing and verb-noun parsing (phase 2)
 - `tests/` — unittest suites (stdlib only)

@@ -28,3 +28,6 @@ Classic data structures from scratch, standard library only. Each file runs a sm
 - `van_emde_boas.py` — van Emde Boas tree with O(log log U) insert, membership and successor.
 - `pairing_heap.py` — pairing heap with O(1) push/merge, checked against sorting.
 - `disjoint_interval_set.py` — integer set kept as merged intervals with range add/remove.
+- `sorted_multiset.py` — bisect-backed sorted multiset with count, rank and kth.
+- `bounded_priority_queue.py` — top-k tracker using a size-k heap, checked against sorting.
+- `circular_linked_list.py` — circular list with rotate and Josephus elimination.
