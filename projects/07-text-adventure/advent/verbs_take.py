@@ -6,6 +6,7 @@ from .item_lookup import find_visible
 from .parser import Command
 from .textwrap_utils import bullet_list, wrap
 from .verbs import Context, registry
+from .weight import weight_refusal
 
 ALL_WORDS = ("all", "everything")
 
@@ -15,6 +16,9 @@ def _take_one(ctx: Context, item) -> str:
         return f"You already have the {item.name}."
     if not item.portable:
         return f"The {item.name} is fixed in place."
+    refusal = weight_refusal(ctx, item)
+    if refusal:
+        return refusal
     ctx.player.pick_up(ctx.world, item.id)
     return f"Taken: {item.name}."
 

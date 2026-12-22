@@ -59,6 +59,10 @@ def take_from(ctx: Context, item: Item, box: Container) -> str:
     """Move an item out of `box` into the inventory."""
     if not box.is_open:
         return f"The {box.name} is closed."
+    from .weight import weight_refusal
+    refusal = weight_refusal(ctx, item)
+    if refusal:
+        return refusal
     ctx.player.inventory.append(item.id)
     box.remove(item.id)
     return f"You take the {item.name} from the {box.name}."

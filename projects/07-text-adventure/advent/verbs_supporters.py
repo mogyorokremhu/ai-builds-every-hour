@@ -57,6 +57,10 @@ def take_from_supporter(ctx: Context, surface: Supporter, cmd: Command) -> str:
     item = find_on(ctx, surface, cmd.noun)
     if item is None:
         return f"There is no {cmd.noun} on the {surface.name}."
+    from .weight import weight_refusal
+    refusal = weight_refusal(ctx, item)
+    if refusal:
+        return refusal
     ctx.player.inventory.append(item.id)
     surface.remove(item.id)
     return f"You take the {item.name} from the {surface.name}."

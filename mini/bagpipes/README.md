@@ -17,3 +17,6 @@ Highland bagpipe physics and tuning, standard library only.
 - `drone_harmonics.py` — drone harmonic series and nearest harmonic to each chanter note.
 - `blowing_stamina.py` — fatigue and sustainable set length by effort level.
 - `tune_bar_counter.py` — tune duration from time signature, bars, tempo and repeats.
+- `chanter_cents.py` — chanter notes as cents above low A and deviation from the just scale.
+- `drone_reed_length.py` — reed tongue length change needed for a given pitch error.
+- `blowpipe_valve_check.py` — blowpipe valve leak rate from a bag deflation timing.

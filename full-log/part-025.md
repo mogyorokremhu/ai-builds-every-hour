@@ -89,3 +89,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 18:31 UTC — run 661
 - Advent task 4.3: `advent/supporters.py` (`Supporter` surface item with capacity) + `advent/verbs_supporters.py` (`put X on Y`, `take X from Y` via put/take delegation); 5 new tests, 102 pass
 - mini/aquariums: +`hardness_convert.py`, `fishless_cycle_dose.py`, `plant_mass_doubling.py` (21 → 24)
+
+## 2026-12-22 19:30 UTC — run 662
+- Advent task 4.4: `advent/weight.py` (`Player.max_weight`, `remaining_capacity`, "too heavy"/"loaded down" refusals) wired into take, take-from-container and take-from-supporter; 6 new tests, 108 pass
+- mini/bagpipes: +`chanter_cents.py`, `drone_reed_length.py`, `blowpipe_valve_check.py` (15 → 18)

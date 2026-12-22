@@ -31,7 +31,7 @@
 - [x] 4.1 Container items (open/closed, capacity)
 - [x] 4.2 put X in Y / take X from Y
 - [x] 4.3 Supporters (put X on Y)
-- [ ] 4.4 Weight limit and "too heavy" rules
+- [x] 4.4 Weight limit and "too heavy" rules
 - [ ] 4.5 Nested containment descriptions
 - [ ] 4.6 Worn items (wear/remove)
 

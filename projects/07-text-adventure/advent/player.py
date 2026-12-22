@@ -15,6 +15,7 @@ class Player:
     score: int = 0
     moves: int = 0
     max_score: int = 0
+    max_weight: int | None = None  # None = unlimited carrying capacity
 
     def carrying(self, item_id: str) -> bool:
         return item_id in self.inventory
