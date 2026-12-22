@@ -61,3 +61,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 11:30 UTC — run 654
 - Advent tasks 3.1-3.2: `advent/verbs.py` (Context, handler Registry with decorator, run_line/dispatch), `item_lookup.py`, `verbs_look.py` (look, look <dir>, look at/examine items); 10 new tests, 64 pass
 - mini/dice: +`loaded_die.py`, `dice_pairs_table.py`, `reroll_ones.py` (17 → 20)
+
+## 2026-12-22 12:30 UTC — run 655
+- Advent tasks 3.3-3.4: `advent/verbs_take.py` (take/drop incl. "all"/"everything", fixed-item and already-carried messages, inventory with total weight); 5 new tests, 69 pass
+- mini/fireworks: +`wind_drift.py`, `star_burn_time.py`, `shell_count.py` (6 → 9)
