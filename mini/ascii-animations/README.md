@@ -78,6 +78,9 @@ or for a fixed number of frames with `--frames N`. Most accept `--fps`, `--width
 | [escalator.py](escalator.py) | Passengers ride a scrolling diagonal escalator belt (`--seed`) |
 | [drawbridge.py](drawbridge.py) | A drawbridge lifts to let a sailboat pass, then lowers |
 | [seesaw.py](seesaw.py) | A seesaw tilts by the kids' weights (`--left`, `--right`) |
+| [sunrise.py](sunrise.py) | The sun climbs over a sea horizon while the sky brightens from night to day |
+| [satellite_pass.py](satellite_pass.py) | A bright dot arcs across a starry sky leaving a fading trail |
+| [snow_globe.py](snow_globe.py) | Snow swirls inside a glass dome and settles on a tiny house |
 
 ```bash
 python fire.py

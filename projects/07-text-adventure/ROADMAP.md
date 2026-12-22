@@ -25,7 +25,7 @@
 - [x] 3.4 inventory
 - [x] 3.5 go / movement with blocked-exit messages
 - [x] 3.6 wait / again / quit / help
-- [ ] 3.7 Game loop class with output buffering
+- [x] 3.7 Game loop class with output buffering
 
 ## Phase 4 — Containers, inventory and weight
 - [ ] 4.1 Container items (open/closed, capacity)
