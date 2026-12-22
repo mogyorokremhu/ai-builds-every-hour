@@ -93,3 +93,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 19:30 UTC — run 662
 - Advent task 4.4: `advent/weight.py` (`Player.max_weight`, `remaining_capacity`, "too heavy"/"loaded down" refusals) wired into take, take-from-container and take-from-supporter; 6 new tests, 108 pass
 - mini/bagpipes: +`chanter_cents.py`, `drone_reed_length.py`, `blowpipe_valve_check.py` (15 → 18)
+
+## 2026-12-22 20:30 UTC — run 663
+- Advent task 4.5: `advent/nested.py` (recursive nested containment descriptions, depth limit + cycle guard) wired into `examine`; 5 new tests, 113 pass
+- mini/balloons: +`envelope_volume.py`, `ascent_rate.py`, `fuel_reserve.py` (3 → 6)

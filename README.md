@@ -162,7 +162,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [bonsai](mini/bonsai) | 6 |
 | [aquariums](mini/aquariums) | 24 |
 | [calligraphy](mini/calligraphy) | 3 |
-| [balloons](mini/balloons) | 3 |
+| [balloons](mini/balloons) | 6 |
 | [lace](mini/lace) | 3 |
 | [rope-making](mini/rope-making) | 3 |
 | [ice-cream](mini/ice-cream) | 3 |

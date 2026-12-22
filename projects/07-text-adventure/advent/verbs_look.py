@@ -4,6 +4,7 @@ from __future__ import annotations
 from .errors import unknown_noun_message
 from .item_lookup import find_visible
 from .model import Direction
+from .nested import examine_nested
 from .parser import Command
 from .textwrap_utils import sentence_list, wrap
 from .verbs import Context, registry
@@ -38,4 +39,4 @@ def examine(ctx: Context, cmd: Command) -> str:
     item = find_visible(ctx, cmd.noun)
     if item is None:
         return unknown_noun_message(cmd.noun)
-    return wrap(item.examine())
+    return wrap(examine_nested(item, ctx.world.item))
