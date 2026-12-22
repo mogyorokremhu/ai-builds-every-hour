@@ -49,3 +49,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 08:30 UTC — run 651
 - Advent task 2.3: `advent/parser.py` — `Command` (verb, noun, prep, indirect, raw) and `parse()` splitting at the first preposition, `ParseError` on empty input; 10 new tests, 41 pass
 - mini/data-structures: +`sorted_multiset.py`, `bounded_priority_queue.py`, `circular_linked_list.py` (26 → 29)
+
+## 2026-12-22 09:30 UTC — run 652
+- Advent tasks 2.4-2.5: `advent/synonyms.py` (verb synonym table, canonical_verb) and `advent/shortcuts.py` (n / go north / walk up -> go <dir>, parse_normalized); 7 new tests, 48 pass
+- New mini collection mini/puppetry: `string_marionette.py`, `shadow_puppet.py`, `hand_puppet_cues.py` + README
