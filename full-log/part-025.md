@@ -57,3 +57,7 @@ Runs 640–664. Newest entry last.
 ## 2026-12-22 10:30 UTC — run 653
 - Advent tasks 2.6-2.7: `advent/errors.py` (unknown verb/noun, missing object and missing indirect messages, `check_command`) and a parser phrase-table test; "about" is now a protected preposition (ask X about Y); 6 new tests, 54 pass
 - mini/fishing: +`tide_window.py`, `lure_depth.py`, `catch_log.py` (3 → 6)
+
+## 2026-12-22 11:30 UTC — run 654
+- Advent tasks 3.1-3.2: `advent/verbs.py` (Context, handler Registry with decorator, run_line/dispatch), `item_lookup.py`, `verbs_look.py` (look, look <dir>, look at/examine items); 10 new tests, 64 pass
+- mini/dice: +`loaded_die.py`, `dice_pairs_table.py`, `reroll_ones.py` (17 → 20)

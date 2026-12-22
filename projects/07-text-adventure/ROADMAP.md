@@ -19,8 +19,8 @@
 - [x] 2.7 Parser tests with a table of phrases
 
 ## Phase 3 — Verb system and core commands
-- [ ] 3.1 Verb handler registry and dispatch
-- [ ] 3.2 look / examine
+- [x] 3.1 Verb handler registry and dispatch
+- [x] 3.2 look / examine
 - [ ] 3.3 take / drop
 - [ ] 3.4 inventory
 - [ ] 3.5 go / movement with blocked-exit messages

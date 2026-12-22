@@ -1,0 +1,72 @@
+"""Verb handler registry and dispatch (task 3.1).
+
+A handler is `fn(ctx, cmd) -> str`. Handlers are registered under canonical verbs
+(see synonyms.py); `Registry.dispatch` runs error checks first, then the handler.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Callable
+
+from .errors import check_command, unknown_verb_message
+from .parser import Command, ParseError
+from .shortcuts import parse_normalized
+from .synonyms import is_known_verb
+from .player import Player
+from .world import World
+
+
+@dataclass
+class Context:
+    """Everything a verb handler may read or change."""
+
+    world: World
+    player: Player
+
+
+Handler = Callable[[Context, Command], str]
+
+
+class Registry:
+    """Maps canonical verbs to handler functions."""
+
+    def __init__(self) -> None:
+        self._handlers: dict[str, Handler] = {}
+
+    def register(self, *verbs: str) -> Callable[[Handler], Handler]:
+        """Decorator: `@registry.register("look", "l")`. Duplicate verbs are an error."""
+        def deco(fn: Handler) -> Handler:
+            for v in verbs:
+                if v in self._handlers:
+                    raise ValueError(f"verb already registered: {v}")
+                self._handlers[v] = fn
+            return fn
+        return deco
+
+    def has(self, verb: str) -> bool:
+        return verb in self._handlers
+
+    def verbs(self) -> list[str]:
+        return sorted(self._handlers)
+
+    def run_line(self, ctx: Context, line: str) -> str:
+        """Parse a raw input line (with synonyms/shortcuts) and dispatch it."""
+        try:
+            cmd = parse_normalized(line)
+        except ParseError as e:
+            return str(e)
+        return self.dispatch(ctx, cmd)
+
+    def dispatch(self, ctx: Context, cmd: Command) -> str:
+        """Validate then run the handler for `cmd.verb`."""
+        handler = self._handlers.get(cmd.verb)
+        if handler is None:
+            return check_command(cmd) or unknown_verb_message(cmd.verb)
+        if is_known_verb(cmd.verb):
+            err = check_command(cmd)
+            if err:
+                return err
+        return handler(ctx, cmd)
+
+
+registry = Registry()

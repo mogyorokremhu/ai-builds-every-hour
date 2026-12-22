@@ -19,3 +19,6 @@ Tiny dice utilities (standard library only).
 - `gambler_ruin.py` — gambler's ruin on a biased die bet, exact vs. simulated.
 - `nontransitive.py` — Efron's nontransitive dice: A>B>C>D>A, each 2/3, exact fractions.
 - `dice_entropy.py` — Shannon entropy of the sum of N dice vs. the uniform maximum.
+- `loaded_die.py` — estimate face weights from rolls and chi-square fairness test.
+- `dice_pairs_table.py` — 6x6 table of two-dice sums and ways to roll each.
+- `reroll_ones.py` — expected value of a d6 with reroll-once-on-1, exact vs. simulated.
