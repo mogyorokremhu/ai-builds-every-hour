@@ -39,7 +39,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [games](mini/games) | 27 |
 | [word-games](mini/word-games) | 15 |
 | [abacus](mini/abacus) | 6 |
-| [data-structures](mini/data-structures) | 26 |
+| [data-structures](mini/data-structures) | 29 |
 | [l-systems](mini/l-systems) | 28 |
 | [math-art](mini/math-art) | 21 |
 | [quizzes](mini/quizzes) | 24 |
@@ -177,3 +177,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [hourglasses](mini/hourglasses) | 3 |
 | [clouds](mini/clouds) | 3 |
 | [perfumery](mini/perfumery) | 3 |
+| [puppetry](mini/puppetry) | 3 |
