@@ -1,7 +1,7 @@
 import unittest
 
 from advent.items import Item
-from advent.model import Room
+from advent.model import Direction, Room
 from advent.world import World
 
 
@@ -58,6 +58,28 @@ class WorldTests(unittest.TestCase):
         self.assertEqual(w.items_in("hall"), [])
         with self.assertRaises(KeyError):
             w.move_item("key", "nowhere")
+
+
+class ValidateTests(unittest.TestCase):
+    def test_clean_world(self):
+        w = make()
+        w.room("hall").add_exit(Direction.DOWN, "cellar")
+        self.assertEqual(w.validate(), [])
+
+    def test_problems(self):
+        w = make()
+        w.room("hall").add_exit(Direction.NORTH, "nowhere")
+        w.item_location["key"] = "ghost"
+        msgs = "\n".join(w.validate())
+        self.assertIn("unknown room 'nowhere'", msgs)
+        self.assertIn("item 'key' is in unknown room", msgs)
+        self.assertIn("'cellar' is unreachable", msgs)
+
+    def test_reachable(self):
+        w = make()
+        w.room("hall").add_exit(Direction.DOWN, "cellar")
+        self.assertEqual(w.reachable_from("hall"), {"hall", "cellar"})
+        self.assertEqual(w.reachable_from("cellar"), {"cellar"})
 
 
 if __name__ == "__main__":

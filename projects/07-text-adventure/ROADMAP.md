@@ -5,7 +5,7 @@
 - [x] 1.2 Exit and Room dataclasses, `connect()`, room description rendering
 - [x] 1.3 Item dataclass (name, aliases, description, portable, weight)
 - [x] 1.4 World container: rooms/items registries, lookups by id
-- [ ] 1.5 `World.validate()` — dangling exits, duplicate ids, unreachable rooms
+- [x] 1.5 `World.validate()` — dangling exits, duplicate ids, unreachable rooms
 - [ ] 1.6 Player state: location, inventory list, score, moves
 - [ ] 1.7 Pretty text wrapping for room/item output
 

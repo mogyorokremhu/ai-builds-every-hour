@@ -57,3 +57,35 @@ class World:
             if it.matches(word):
                 return it
         return None
+
+    def validate(self) -> list[str]:
+        """Return a list of problems: dangling exits/items, id mismatches, unreachable rooms."""
+        problems: list[str] = []
+        for rid, room in self.rooms.items():
+            if room.id != rid:
+                problems.append(f"room registered as {rid!r} has id {room.id!r}")
+            for d, ex in room.exits.items():
+                if ex.target not in self.rooms:
+                    problems.append(f"room {rid!r}: exit {d.value} leads to unknown room {ex.target!r}")
+        for iid, item in self.items.items():
+            if item.id != iid:
+                problems.append(f"item registered as {iid!r} has id {item.id!r}")
+            loc = self.item_location.get(iid)
+            if loc is not None and loc not in self.rooms:
+                problems.append(f"item {iid!r} is in unknown room {loc!r}")
+        if self.rooms:
+            start = next(iter(self.rooms))
+            for rid in sorted(set(self.rooms) - self.reachable_from(start)):
+                problems.append(f"room {rid!r} is unreachable from {start!r}")
+        return problems
+
+    def reachable_from(self, room_id: str) -> set[str]:
+        """Ids of all rooms reachable by following exits from room_id (inclusive)."""
+        seen = {room_id}
+        stack = [room_id]
+        while stack:
+            for ex in self.rooms[stack.pop()].exits.values():
+                if ex.target in self.rooms and ex.target not in seen:
+                    seen.add(ex.target)
+                    stack.append(ex.target)
+        return seen
