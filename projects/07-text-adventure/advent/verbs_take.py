@@ -50,16 +50,18 @@ def _drop_one(ctx: Context, item) -> str:
 def drop(ctx: Context, cmd: Command) -> str:
     """'drop lamp' puts a carried item down; 'drop all' empties the inventory."""
     noun = cmd.noun.strip().lower()
-    carried = [ctx.world.item(i) for i in ctx.player.inventory]
+    carried = [ctx.world.item(i) for i in ctx.player.inventory if i not in ctx.player.worn]
     if noun in ALL_WORDS:
         if not carried:
-            return "You aren't carrying anything."
+            return "You aren't carrying anything you can drop."
         return "\n".join(f"{i.name}: {_drop_one(ctx, i)}" for i in carried)
     item = find_visible(ctx, noun)
     if item is None:
         return unknown_noun_message(cmd.noun)
     if not ctx.player.carrying(item.id):
         return f"You aren't carrying the {item.name}."
+    if item.id in ctx.player.worn:
+        return f"You're wearing the {item.name}; take it off first."
     return _drop_one(ctx, item)
 
 
@@ -69,6 +71,6 @@ def inventory(ctx: Context, cmd: Command) -> str:
     carried = [ctx.world.item(i) for i in ctx.player.inventory]
     if not carried:
         return "You are empty-handed."
-    lines = [i.listing() for i in carried]
+    lines = [i.listing() + (" (worn)" if i.id in ctx.player.worn else "") for i in carried]
     total = ctx.player.carried_weight(ctx.world)
     return "You are carrying:\n" + bullet_list(lines) + "\n" + wrap(f"(total weight: {total})")

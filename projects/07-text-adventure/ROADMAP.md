@@ -33,7 +33,7 @@
 - [x] 4.3 Supporters (put X on Y)
 - [x] 4.4 Weight limit and "too heavy" rules
 - [x] 4.5 Nested containment descriptions
-- [ ] 4.6 Worn items (wear/remove)
+- [x] 4.6 Worn items (wear/remove)
 
 ## Phase 5 — Doors, locks and keys
 - [ ] 5.1 Door items attached to exits

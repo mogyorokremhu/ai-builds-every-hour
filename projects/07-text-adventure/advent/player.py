@@ -16,6 +16,7 @@ class Player:
     moves: int = 0
     max_score: int = 0
     max_weight: int | None = None  # None = unlimited carrying capacity
+    worn: list[str] = field(default_factory=list)  # ids of worn items (also in inventory)
 
     def carrying(self, item_id: str) -> bool:
         return item_id in self.inventory
@@ -37,6 +38,8 @@ class Player:
         """Put a carried item down in the current room."""
         if not self.carrying(item_id):
             raise ValueError(f"not carrying {item_id}")
+        if item_id in self.worn:
+            raise ValueError("take it off first")
         self.inventory.remove(item_id)
         world.move_item(item_id, self.location)
 

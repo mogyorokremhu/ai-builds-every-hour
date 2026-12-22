@@ -180,3 +180,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [perfumery](mini/perfumery) | 3 |
 | [puppetry](mini/puppetry) | 3 |
 | [mushrooms](mini/mushrooms) | 3 |
+| [surfing](mini/surfing) | 3 |
