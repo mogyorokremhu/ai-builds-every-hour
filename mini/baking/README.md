@@ -12,3 +12,6 @@ Small bread-baking calculators (standard library only).
 - `autolyse.py` — split flour/water for the autolyse rest and the water held back.
 - `stretch_fold.py` — stretch-and-fold times during bulk fermentation.
 - `crumb_score.py` — rate a loaf and get a hint for the next bake.
+- `salt_percent.py` — salt grams per flour weight with a taste verdict.
+- `bake_schedule.py` — work backwards from serving time to a bake-day timeline.
+- `starter_feed.py` — starter/water/flour amounts for common feeding ratios.
