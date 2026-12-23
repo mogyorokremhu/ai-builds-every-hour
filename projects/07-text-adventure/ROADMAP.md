@@ -64,7 +64,7 @@
 - [x] 8.1 Turn counter and clock
 - [x] 8.2 Scheduled events (fire at turn N)
 - [x] 8.3 Recurring daemons
-- [ ] 8.4 Day/night cycle text
+- [x] 8.4 Day/night cycle text
 - [ ] 8.5 Event queue ordering rules
 - [ ] 8.6 Timed-puzzle helper
 

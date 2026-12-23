@@ -14,3 +14,6 @@ Maze generation and solving in the terminal (standard library only).
 - `aldous_broder_maze.py` — unbiased perfect maze from a random walk (Aldous-Broder).
 - `dead_end_filler.py` — solves a maze by filling dead ends until only the route remains.
 - `maze_unicode.py` — renders a maze with Unicode box-drawing characters.
+- `prim_maze.py` — perfect maze via randomized Prim frontier growth.
+- `maze_longest_path.py` — maze diameter (longest shortest path) by double BFS.
+- `maze_difficulty.py` — simple difficulty score from dead ends and path length.

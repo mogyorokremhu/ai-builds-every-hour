@@ -11,7 +11,7 @@ from typing import Callable, Iterable
 from .player import Player
 from .verbs import Context, registry
 from .verbs_look import describe_room
-from . import clock, actors, dialogue, dialogue_trees, gifts, darkness, light, secret_exits, senses, verbs_go, verbs_locks, verbs_look, verbs_meta, verbs_take  # noqa: F401  (register verbs)
+from . import clock, daynight, actors, dialogue, dialogue_trees, gifts, darkness, light, secret_exits, senses, verbs_go, verbs_locks, verbs_look, verbs_meta, verbs_take  # noqa: F401  (register verbs)
 from .world import World
 
 
@@ -75,6 +75,8 @@ class Game:
             extra = extra + fire_due(self.ctx.world, self.ctx.player.location)
             from .daemons import fire_daemons
             extra = extra + fire_daemons(self.ctx.world, self.ctx.player.location)
+            from .daynight import announce_period_change
+            extra = extra + announce_period_change(self.ctx.world, self.ctx.player.location)
             extra = extra + tick_actors(self.ctx.world, self.ctx.player.location)
             if extra:
                 reply = reply + "\n" + "\n".join(extra)
