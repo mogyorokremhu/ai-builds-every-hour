@@ -13,3 +13,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 00:30 UTC — run 667
 - Advent task 5.3: `lock`/`unlock` doors with keys (`advent/verbs_locks.py`: `lock_door`, `unlock_door`; wrong key, no lock, "close it first" cases); 8 new tests, 142 pass
 - mini/clouds: +`lifting_condensation_level.py`, `cloud_shadow_length.py`, `cloud_speed_from_shadow.py` (3 → 6)
+
+## 2026-12-23 01:30 UTC — run 668
+- Advent task 5.4: `autoopen on|off` option; walking into a closed, unlocked door opens it first (locked doors still block); 5 new tests, 147 pass
+- NEW mini/rainbows: `rainbow_angle.py`, `sun_height_check.py`, `double_bow.py` + README (3 files)

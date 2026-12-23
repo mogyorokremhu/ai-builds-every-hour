@@ -64,3 +64,17 @@ def unlock(ctx: Context, cmd: Command) -> str:
 @registry.register("lock")
 def lock(ctx: Context, cmd: Command) -> str:
     return _run(ctx, cmd, lock_door)
+
+
+@registry.register("autoopen")
+def autoopen(ctx: Context, cmd: Command) -> str:
+    """'autoopen on|off' toggles opening closed doors automatically when walking."""
+    arg = cmd.noun.strip().lower()
+    if arg in ("on", "yes", "true"):
+        ctx.world.auto_open = True
+    elif arg in ("off", "no", "false"):
+        ctx.world.auto_open = False
+    elif arg:
+        return "Say 'autoopen on' or 'autoopen off'."
+    return "Doors will open automatically as you walk." if ctx.world.auto_open \
+        else "Doors stay shut until you open them."

@@ -14,6 +14,8 @@ class World:
         self.item_location: dict[str, str | None] = {}
         # (room_id, Direction) -> message shown when the player tries that exit
         self.blocked: dict[tuple[str, Direction], str] = {}
+        # option (task 5.4): walking into a closed, unlocked door opens it first
+        self.auto_open: bool = False
 
     def block_exit(self, room_id: str, direction: Direction, message: str) -> None:
         """Make an exit impassable with a custom message (use `unblock_exit` to undo)."""

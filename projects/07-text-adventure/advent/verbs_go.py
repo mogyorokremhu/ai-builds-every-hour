@@ -1,7 +1,7 @@
 """go / movement handler (task 3.5). Importing this module registers it."""
 from __future__ import annotations
 
-from .doors import passage_block
+from .doors import door_of, open_door, passage_block
 from .model import Direction
 from .parser import Command
 from .verbs import Context, registry
@@ -19,6 +19,10 @@ def try_move(ctx: Context, direction: Direction) -> str:
     blocked = ctx.world.blocked.get((room.id, direction))
     if blocked:
         return blocked
+    prefix = ""
+    door = door_of(ctx.world, room.id, direction)
+    if ctx.world.auto_open and door is not None and not door.is_open and not door.locked:
+        prefix = "(" + open_door(door).replace("You open", "first opening", 1) + ")\n"
     shut = passage_block(ctx.world, room.id, direction)
     if shut:
         return shut
@@ -26,7 +30,7 @@ def try_move(ctx: Context, direction: Direction) -> str:
     dest = ctx.world.room(ex.target)
     first_visit = not dest.visited
     dest.visited = True
-    return describe_room(ctx, full=first_visit)
+    return prefix + describe_room(ctx, full=first_visit)
 
 
 @registry.register("go")
