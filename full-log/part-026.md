@@ -21,3 +21,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 02:30 UTC — run 669
 - Advent task 5.5: hidden and one-way exits (`advent/secret_exits.py`: `add_hidden_exit`, `reveal_exit`, `connect_one_way`, `is_one_way`, `search` verb); `Exit.hidden` flag, hidden exits skipped in exit lists and movement; 6 new tests, 153 pass
 - mini/abacus: +`square_root_rods.py`, `rod_clear_cost.py`, `percent_of.py` (9 → 12)
+
+## 2026-12-23 03:30 UTC — run 670
+- Advent task 5.6: door/lock scenario tests (`tests/test_door_scenarios.py`: full journey, lock cycle, autoopen with key, locking from the far side, invariants); 10 new tests, 163 pass. Phase 5 DONE
+- mini/aquariums: +`salinity_convert.py`, `top_off_rate.py`, `bubble_rate_air.py` (24 → 27)

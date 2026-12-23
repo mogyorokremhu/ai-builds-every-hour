@@ -26,3 +26,6 @@ Fishkeeping maths, standard library only.
 - `hardness_convert.py` — dGH, ppm, mmol/L and French-degree conversion, hardness class, tap/RO blend.
 - `fishless_cycle_dose.py` — ammonia mL for a target ppm, top-up dose and cycle-complete check.
 - `plant_mass_doubling.py` — plant mass by doubling time, days to a target and trim schedule.
+- `salinity_convert.py` — specific gravity, ppt and conductivity conversion with a salinity class.
+- `top_off_rate.py` — ATO reservoir days, pump runtime and salinity drift if the top-off fails.
+- `bubble_rate_air.py` — airflow needed, depth derating and air-stone count.
