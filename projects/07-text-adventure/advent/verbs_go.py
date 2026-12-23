@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 from .doors import door_of, open_door, passage_block
+from .grue import after_move
+from .darkness import can_see
 from .model import Direction
 from .parser import Command
 from .verbs import Context, registry
@@ -26,11 +28,12 @@ def try_move(ctx: Context, direction: Direction) -> str:
     shut = passage_block(ctx.world, room.id, direction)
     if shut:
         return shut
+    was_dark = not can_see(ctx.world, ctx.player)
     ctx.player.move_to(ex.target)
     dest = ctx.world.room(ex.target)
     first_visit = not dest.visited
     dest.visited = True
-    return prefix + describe_room(ctx, full=first_visit)
+    return after_move(ctx, was_dark, prefix + describe_room(ctx, full=first_visit))
 
 
 @registry.register("go")
