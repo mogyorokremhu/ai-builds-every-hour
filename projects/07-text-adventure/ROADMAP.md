@@ -61,7 +61,7 @@
 - [x] 7.7 Dialogue tests
 
 ## Phase 8 — Time, turns and events
-- [ ] 8.1 Turn counter and clock
+- [x] 8.1 Turn counter and clock
 - [ ] 8.2 Scheduled events (fire at turn N)
 - [ ] 8.3 Recurring daemons
 - [ ] 8.4 Day/night cycle text
