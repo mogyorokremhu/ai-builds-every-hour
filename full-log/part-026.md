@@ -49,3 +49,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 09:30 UTC — run 676
 - Advent task 6.6: fuel burn-down (`burn_fuel` in `advent/light.py`; each turn lit lamps lose 1 fuel, "burning low" warning at 3, light goes out at 0; hooked into `Game.submit`); 5 new tests (`tests/test_fuel_burn.py`), 200 pass. Phase 6 DONE
 - NEW mini/candles: `burn_time.py`, `wick_size.py`, `flame_flicker.py` + README
+
+## 2026-12-23 10:30 UTC — run 677
+- Advent task 7.1: actor model (`advent/actors.py`: `Actor`, `add_actor`, `move_actor`, `actors_in`, `find_actor_in`, `people`/`who` verb); rooms list "Mara is here.", `examine <actor>` shows description; 8 new tests (`tests/test_actors.py`), 208 pass
+- mini/bagpipes: +`drone_length_for_pitch.py`, `temperature_pitch_shift.py`, `tune_set_planner.py` (18 → 21)

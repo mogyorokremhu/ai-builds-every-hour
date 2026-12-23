@@ -52,7 +52,7 @@
 - [x] 6.6 Fuel burn-down events
 
 ## Phase 7 — NPCs and dialogue
-- [ ] 7.1 Actor model and placement
+- [x] 7.1 Actor model and placement
 - [ ] 7.2 talk to / ask about
 - [ ] 7.3 Topic-based dialogue trees
 - [ ] 7.4 Give / show items to NPCs

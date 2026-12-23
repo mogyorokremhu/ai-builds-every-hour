@@ -20,3 +20,6 @@ Highland bagpipe physics and tuning, standard library only.
 - `chanter_cents.py` — chanter notes as cents above low A and deviation from the just scale.
 - `drone_reed_length.py` — reed tongue length change needed for a given pitch error.
 - `blowpipe_valve_check.py` — blowpipe valve leak rate from a bag deflation timing.
+- `drone_length_for_pitch.py` — quarter-wave drone air-column length for a pitch and temperature.
+- `temperature_pitch_shift.py` — pitch change in cents with temperature.
+- `tune_set_planner.py` — greedy tune selection for a time-limited set.

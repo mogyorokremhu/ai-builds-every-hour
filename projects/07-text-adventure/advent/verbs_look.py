@@ -1,6 +1,7 @@
 """look / examine handlers (task 3.2). Importing this module registers them."""
 from __future__ import annotations
 
+from .actors import find_actor_in, presence_line
 from .darkness import DARK_TEXT, can_see
 from .errors import unknown_noun_message
 from .item_lookup import find_visible
@@ -20,6 +21,9 @@ def describe_room(ctx: Context, full: bool = True) -> str:
     loose = [i.listing() for i in ctx.world.items_in(room.id)]
     if loose:
         text += "\n" + wrap("You can see " + sentence_list(loose) + " here.")
+    who = presence_line(ctx.world, room.id)
+    if who:
+        text += "\n" + wrap(who)
     return text
 
 
@@ -41,5 +45,8 @@ def examine(ctx: Context, cmd: Command) -> str:
     """Show an item's description."""
     item = find_visible(ctx, cmd.noun)
     if item is None:
+        actor = find_actor_in(ctx.world, ctx.player.location, cmd.noun)
+        if actor is not None and can_see(ctx.world, ctx.player):
+            return wrap(actor.description)
         return unknown_noun_message(cmd.noun)
     return wrap(examine_nested(item, ctx.world.item))
