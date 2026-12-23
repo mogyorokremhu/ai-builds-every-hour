@@ -1,7 +1,7 @@
 """Doors (task 5.1): `Door` items attached to exits, and the passage check."""
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 from .items import Item
 from .model import Direction, Exit
@@ -45,12 +45,11 @@ def attach_door(world: World, room_id: str, direction: Direction, door: Door,
         raise ValueError(f"{room_id} has no {direction.value} exit")
     if door.id not in world.items:
         world.add_item(door, room_id)
-    room.exits[direction] = Exit(direction, ex.target, ex.description, door.id)
+    room.exits[direction] = replace(ex, door=door.id)
     if two_way:
         back = world.room(ex.target).exit_toward(direction.opposite)
         if back is not None and back.target == room_id:
-            world.room(ex.target).exits[direction.opposite] = Exit(
-                back.direction, back.target, back.description, door.id)
+            world.room(ex.target).exits[direction.opposite] = replace(back, door=door.id)
     return door
 
 

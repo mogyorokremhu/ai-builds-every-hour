@@ -64,6 +64,7 @@ class Exit:
     target: str
     description: str = ""  # optional text shown by 'look north'
     door: str | None = None  # id of a door item (used from phase 5)
+    hidden: bool = False  # secret exits are not listed or usable until revealed (task 5.5)
 
 
 @dataclass
@@ -88,7 +89,7 @@ class Room:
 
     def exit_list(self) -> str:
         """'north, east and up', or 'none' when the room is a dead end."""
-        names = [d.value for d in Direction if d in self.exits]
+        names = [d.value for d in Direction if d in self.exits and not self.exits[d].hidden]
         if not names:
             return "none"
         if len(names) == 1:

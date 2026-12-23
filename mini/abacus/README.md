@@ -11,3 +11,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `multiply_partial.py` — multiplication by partial products, one pass per multiplier digit.
 - `bead_moves.py` — bead-move counts for setting a number or changing between two numbers.
 - `division_quotient_digits.py` — digit-by-digit division by repeated subtraction with a log.
+- `square_root_rods.py` — integer square root by digit pairs with a per-pair log.
+- `rod_clear_cost.py` — beads to clear the abacus after each step of a running total.
+- `percent_of.py` — exact percentages by shifting rods two places and multiplying.

@@ -14,7 +14,7 @@ def try_move(ctx: Context, direction: Direction) -> str:
     """Move the player through an exit, or explain why not."""
     room = ctx.world.room(ctx.player.location)
     ex = room.exit_toward(direction)
-    if ex is None:
+    if ex is None or ex.hidden:
         return NO_WAY
     blocked = ctx.world.blocked.get((room.id, direction))
     if blocked:

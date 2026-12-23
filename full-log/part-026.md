@@ -17,3 +17,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 01:30 UTC — run 668
 - Advent task 5.4: `autoopen on|off` option; walking into a closed, unlocked door opens it first (locked doors still block); 5 new tests, 147 pass
 - NEW mini/rainbows: `rainbow_angle.py`, `sun_height_check.py`, `double_bow.py` + README (3 files)
+
+## 2026-12-23 02:30 UTC — run 669
+- Advent task 5.5: hidden and one-way exits (`advent/secret_exits.py`: `add_hidden_exit`, `reveal_exit`, `connect_one_way`, `is_one_way`, `search` verb); `Exit.hidden` flag, hidden exits skipped in exit lists and movement; 6 new tests, 153 pass
+- mini/abacus: +`square_root_rods.py`, `rod_clear_cost.py`, `percent_of.py` (9 → 12)

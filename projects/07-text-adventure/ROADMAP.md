@@ -40,7 +40,7 @@
 - [x] 5.2 open / close
 - [x] 5.3 lock / unlock with keys
 - [x] 5.4 Auto-open on movement option
-- [ ] 5.5 Hidden and one-way exits
+- [x] 5.5 Hidden and one-way exits
 - [ ] 5.6 Door/lock tests
 
 ## Phase 6 — Light, darkness and senses
