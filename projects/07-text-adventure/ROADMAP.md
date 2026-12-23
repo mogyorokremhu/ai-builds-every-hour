@@ -41,7 +41,7 @@
 - [x] 5.3 lock / unlock with keys
 - [x] 5.4 Auto-open on movement option
 - [x] 5.5 Hidden and one-way exits
-- [ ] 5.6 Door/lock tests
+- [x] 5.6 Door/lock tests
 
 ## Phase 6 — Light, darkness and senses
 - [ ] 6.1 Light sources (lamp, torch with fuel)

@@ -160,7 +160,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [fermentation](mini/fermentation) | 3 |
 | [windmills](mini/windmills) | 6 |
 | [bonsai](mini/bonsai) | 6 |
-| [aquariums](mini/aquariums) | 24 |
+| [aquariums](mini/aquariums) | 27 |
 | [calligraphy](mini/calligraphy) | 6 |
 | [balloons](mini/balloons) | 6 |
 | [lace](mini/lace) | 3 |
