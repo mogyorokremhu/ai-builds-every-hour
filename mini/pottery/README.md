@@ -9,3 +9,6 @@ Small ceramics helpers (standard library only).
 - `glaze_cost.py` — material cost per glaze batch and per piece.
 - `wedging_time.py` — wedging minutes for a batch and ball-splitting.
 - `slip_volume.py` — slip needed for a mold and casting-time estimate.
+- `firing_cost.py` — electric kiln firing cost and cost per piece.
+- `cone_to_temp.py` — pyrometric cone to peak temperature, and nearest cone.
+- `throwing_clay_weight.py` — clay weight to throw a cylinder or mug.

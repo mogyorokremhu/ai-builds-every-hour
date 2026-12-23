@@ -53,3 +53,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 10:30 UTC — run 677
 - Advent task 7.1: actor model (`advent/actors.py`: `Actor`, `add_actor`, `move_actor`, `actors_in`, `find_actor_in`, `people`/`who` verb); rooms list "Mara is here.", `examine <actor>` shows description; 8 new tests (`tests/test_actors.py`), 208 pass
 - mini/bagpipes: +`drone_length_for_pitch.py`, `temperature_pitch_shift.py`, `tune_set_planner.py` (18 → 21)
+
+## 2026-12-23 11:30 UTC — run 678
+- Advent task 7.2: conversation (`advent/dialogue.py`: `set_topic`, `talk to <actor>`, `ask <actor> about <topic>`; greeting on first meeting, longest-topic match, shrug fallback, needs light); 7 new tests (`tests/test_dialogue.py`), 215 pass
+- mini/pottery: +`firing_cost.py`, `cone_to_temp.py`, `throwing_clay_weight.py` (7 → 10)
