@@ -104,7 +104,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [unit-conversion](mini/unit-conversion) | 12 |
 | [genealogy](mini/genealogy) | 6 |
 | [sundials](mini/sundials) | 7 |
-| [steganography](mini/steganography) | 6 |
+| [steganography](mini/steganography) | 9 |
 | [bingo](mini/bingo) | 9 |
 | [lotteries](mini/lotteries) | 12 |
 | [raytracing](mini/raytracing) | 9 |
