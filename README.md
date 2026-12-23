@@ -176,7 +176,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [glaciers](mini/glaciers) | 3 |
 | [fossils](mini/fossils) | 3 |
 | [hourglasses](mini/hourglasses) | 3 |
-| [clouds](mini/clouds) | 3 |
+| [clouds](mini/clouds) | 6 |
 | [perfumery](mini/perfumery) | 3 |
 | [puppetry](mini/puppetry) | 3 |
 | [mushrooms](mini/mushrooms) | 3 |

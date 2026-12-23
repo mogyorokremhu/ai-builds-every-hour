@@ -9,3 +9,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-22 23:30 UTC — run 666
 - Advent task 5.2: `open`/`close` now work on doors (`open_door`, `close_door`, `find_door` in `advent/doors.py`; by name or direction, from either side; locked doors refuse); 7 new tests, 134 pass
 - mini/calligraphy: +`nib_width_ladder.py`, `ink_dilution.py`, `letter_spacing.py` (3 → 6)
+
+## 2026-12-23 00:30 UTC — run 667
+- Advent task 5.3: `lock`/`unlock` doors with keys (`advent/verbs_locks.py`: `lock_door`, `unlock_door`; wrong key, no lock, "close it first" cases); 8 new tests, 142 pass
+- mini/clouds: +`lifting_condensation_level.py`, `cloud_shadow_length.py`, `cloud_speed_from_shadow.py` (3 → 6)
