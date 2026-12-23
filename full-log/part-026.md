@@ -61,3 +61,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 12:30 UTC — run 679
 - Advent task 7.3: dialogue trees (`advent/dialogue_trees.py`: `add_tree` with validated nodes, numbered choices via `choose`/`say`/`pick`, `sets` flags, `leave`; `talk to` opens the tree); 7 new tests (`tests/test_dialogue_trees.py`), 222 pass
 - mini/ciphers: +`book_cipher.py`, `kasiski.py`, `rotor_machine.py` (36 → 39)
+
+## 2026-12-23 13:30 UTC — run 680
+- Advent task 7.4: giving and showing (`advent/gifts.py`: `give X to Y` / `give Y X`, `show X to Y`; `set_gift` accept/refuse rules, `set_show`, flags, gifts held by actor; unruled gifts politely declined); 7 new tests (`tests/test_gifts.py`), 229 pass
+- NEW mini/dams: `gravity_dam_stability.py`, `spillway_discharge.py`, `reservoir_fill.py` + README

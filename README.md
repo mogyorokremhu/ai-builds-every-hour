@@ -139,6 +139,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [weaving](mini/weaving) | 11 |
 | [sailing](mini/sailing) | 8 |
 | [pottery](mini/pottery) | 10 |
+| [dams](mini/dams) | 3 |
 | [bookbinding](mini/bookbinding) | 9 |
 | [baking](mini/baking) | 13 |
 | [saunas](mini/saunas) | 3 |
