@@ -14,3 +14,6 @@ Tiny bitmap experiments, standard library only.
 - `gradient_ramp.py` — piecewise-linear colour ramps between RGB stops, printed as hex.
 - `sprite_animate.py` — two-frame text sprite animation in the terminal (`--static` prints frames).
 - `sprite_sheet_pack.py` — pack several text sprites side by side into one sheet.
+- `color_distance.py` — Euclidean, redmean and Lab colour distances with nearest-palette lookup.
+- `sprite_diff.py` — diff two text sprites with changed-pixel count and bounding box.
+- `sprite_crop.py` — auto-crop a text sprite and centre it on a fixed canvas.

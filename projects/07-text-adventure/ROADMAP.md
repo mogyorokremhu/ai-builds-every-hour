@@ -66,7 +66,7 @@
 - [x] 8.3 Recurring daemons
 - [x] 8.4 Day/night cycle text
 - [x] 8.5 Event queue ordering rules
-- [ ] 8.6 Timed-puzzle helper
+- [x] 8.6 Timed-puzzle helper
 
 ## Phase 9 — Save and load
 - [ ] 9.1 Serialize world state to JSON
