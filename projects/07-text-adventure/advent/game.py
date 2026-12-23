@@ -66,7 +66,9 @@ class Game:
             self.turns += 1
             from .light import burn_fuel
             from .idle import tick_actors
+            from .react import react_to
             extra = burn_fuel(self.ctx.world, self.ctx.player)
+            extra = extra + react_to(self.ctx.world, self.ctx.player.location, line)
             extra = extra + tick_actors(self.ctx.world, self.ctx.player.location)
             if extra:
                 reply = reply + "\n" + "\n".join(extra)

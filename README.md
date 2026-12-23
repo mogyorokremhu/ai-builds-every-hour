@@ -146,7 +146,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [mountaineering](mini/mountaineering) | 6 |
 | [tea](mini/tea) | 12 |
 | [kites](mini/kites) | 6 |
-| [optics](mini/optics) | 3 |
+| [optics](mini/optics) | 6 |
 | [fishing](mini/fishing) | 6 |
 | [brewing](mini/brewing) | 6 |
 | [orienteering](mini/orienteering) | 3 |
