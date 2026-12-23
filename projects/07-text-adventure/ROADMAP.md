@@ -49,7 +49,7 @@
 - [x] 6.3 listen / smell / touch verbs
 - [x] 6.4 Room sound and smell properties
 - [x] 6.5 Grue-style darkness danger rule
-- [ ] 6.6 Fuel burn-down events
+- [x] 6.6 Fuel burn-down events
 
 ## Phase 7 — NPCs and dialogue
 - [ ] 7.1 Actor model and placement

@@ -45,3 +45,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 08:30 UTC — run 675
 - Advent task 6.5: grue-style darkness danger (`advent/grue.py`: `enable_grue`; entering a dark room without light warns, a second lightless dark move is fatal); hooked into `try_move`; 3 new tests (`tests/test_grue.py`), 195 pass
 - mini/telescopes: +`light_gathering.py`, `barlow_lens.py`, `dob_mirror_depth.py` (4 → 7)
+
+## 2026-12-23 09:30 UTC — run 676
+- Advent task 6.6: fuel burn-down (`burn_fuel` in `advent/light.py`; each turn lit lamps lose 1 fuel, "burning low" warning at 3, light goes out at 0; hooked into `Game.submit`); 5 new tests (`tests/test_fuel_burn.py`), 200 pass. Phase 6 DONE
+- NEW mini/candles: `burn_time.py`, `wick_size.py`, `flame_flicker.py` + README

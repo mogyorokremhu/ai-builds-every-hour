@@ -64,6 +64,10 @@ class Game:
         else:
             reply = registry.run_line(self.ctx, line)
             self.turns += 1
+            from .light import burn_fuel
+            extra = burn_fuel(self.ctx.world, self.ctx.player)
+            if extra:
+                reply = reply + "\n" + "\n".join(extra)
         self.emit(reply)
         return reply
 

@@ -106,3 +106,30 @@ def light(ctx: Context, cmd: Command) -> str:
 @registry.register("extinguish", "douse", "snuff")
 def extinguish(ctx: Context, cmd: Command) -> str:
     return _handle(ctx, cmd, put_out)
+
+
+LOW_FUEL_TURNS = 3
+
+
+def burn_fuel(world: World, player: Player) -> list[str]:
+    """Advance one turn (task 6.6): lit sources burn 1 fuel; return warning/out messages.
+
+    Only sources the player carries or that lie in the player's room are reported on, but every
+    lit source burns. Low fuel warns once when it reaches `LOW_FUEL_TURNS`; at 0 the light dies.
+    """
+    here = {i.id for i in world.items_in(player.location)} | set(player.inventory)
+    msgs: list[str] = []
+    for iid, src in sorted(_sources(world).items()):
+        if not src.lit or src.fuel is None:
+            continue
+        src.fuel -= 1
+        name = world.item(iid).name
+        seen = iid in here
+        if src.fuel <= 0:
+            src.fuel = 0
+            src.lit = False
+            if seen:
+                msgs.append(f"The {name} flickers and goes out. It has run out of fuel.")
+        elif src.fuel == LOW_FUEL_TURNS and seen:
+            msgs.append(f"The {name} is burning low.")
+    return msgs
