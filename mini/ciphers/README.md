@@ -38,3 +38,6 @@ Classic ciphers, each a runnable stdlib-only script.
 - `pigpen_text.py` — Pigpen/Freemason cipher as text tokens like G5, G5., X1 (`-d` decodes).
 - `alberti.py` — simplified Alberti cipher disk, inner alphabet slid by a key letter (`-d` decrypts).
 - `base_xx.py` — Base16/32/64/85 codecs in one script (`-d` decodes); encoding, not secrecy.
+- `book_cipher.py` — book cipher: words become line:word coordinates in a shared text (`-d` decodes).
+- `kasiski.py` — Kasiski examination: ranks Vigenère key lengths by repeated-trigram distances.
+- `rotor_machine.py` — three-rotor Enigma-style machine with reflector; reciprocal (same command decrypts).

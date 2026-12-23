@@ -61,6 +61,10 @@ def talk(ctx: Context, cmd: Command) -> str:
     actor, err = _find(ctx, cmd.noun)
     if actor is None:
         return err if cmd.noun else "Talk to whom?"
+    from .dialogue_trees import begin, has_tree
+    if has_tree(ctx.world, actor.id):
+        _met(ctx.world).add(actor.id)
+        return begin(ctx.world, actor)
     met = _met(ctx.world)
     first = actor.id not in met
     met.add(actor.id)

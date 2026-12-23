@@ -11,7 +11,7 @@ from typing import Callable, Iterable
 from .player import Player
 from .verbs import Context, registry
 from .verbs_look import describe_room
-from . import actors, dialogue, darkness, light, secret_exits, senses, verbs_go, verbs_locks, verbs_look, verbs_meta, verbs_take  # noqa: F401  (register verbs)
+from . import actors, dialogue, dialogue_trees, darkness, light, secret_exits, senses, verbs_go, verbs_locks, verbs_look, verbs_meta, verbs_take  # noqa: F401  (register verbs)
 from .world import World
 
 

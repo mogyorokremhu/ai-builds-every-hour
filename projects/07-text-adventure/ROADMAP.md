@@ -54,7 +54,7 @@
 ## Phase 7 — NPCs and dialogue
 - [x] 7.1 Actor model and placement
 - [x] 7.2 talk to / ask about
-- [ ] 7.3 Topic-based dialogue trees
+- [x] 7.3 Topic-based dialogue trees
 - [ ] 7.4 Give / show items to NPCs
 - [ ] 7.5 NPC idle movement along routes
 - [ ] 7.6 NPC reactions to player actions
