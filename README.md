@@ -103,7 +103,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [optimization](mini/optimization) | 8 |
 | [unit-conversion](mini/unit-conversion) | 12 |
 | [genealogy](mini/genealogy) | 6 |
-| [sundials](mini/sundials) | 7 |
+| [sundials](mini/sundials) | 10 |
 | [steganography](mini/steganography) | 9 |
 | [bingo](mini/bingo) | 9 |
 | [lotteries](mini/lotteries) | 12 |

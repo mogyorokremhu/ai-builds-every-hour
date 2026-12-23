@@ -85,3 +85,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 18:30 UTC — run 685
 - Advent task 8.2: scheduled events (`advent/events.py`: `schedule_event`/`schedule_in`, room-limited messages, flags, cancel; fired from `Game.submit` after the clock); 4 new tests (`tests/test_events.py`), 253 pass
 - mini/steganography: +`capitalization_stego.py`, `punctuation_stego.py`, `double_space_stego.py` (6 → 9)
+
+## 2026-12-23 19:30 UTC — run 686
+- Advent task 8.3: recurring daemons (`advent/daemons.py`: `add_daemon` every N turns with limit, room filter, flag, callable text, `stop_daemon`; fired from `Game.submit` after events); 4 new tests (`tests/test_daemons.py`), 257 pass
+- mini/sundials: +`sunrise_sunset.py`, `dial_plate_layout.py`, `seasonal_noon_shadow.py` (7 → 10)

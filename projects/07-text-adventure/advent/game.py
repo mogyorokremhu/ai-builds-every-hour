@@ -73,6 +73,8 @@ class Game:
             extra = extra + react_to(self.ctx.world, self.ctx.player.location, line)
             from .events import fire_due
             extra = extra + fire_due(self.ctx.world, self.ctx.player.location)
+            from .daemons import fire_daemons
+            extra = extra + fire_daemons(self.ctx.world, self.ctx.player.location)
             extra = extra + tick_actors(self.ctx.world, self.ctx.player.location)
             if extra:
                 reply = reply + "\n" + "\n".join(extra)
