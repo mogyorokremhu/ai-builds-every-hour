@@ -65,7 +65,9 @@ class Game:
             reply = registry.run_line(self.ctx, line)
             self.turns += 1
             from .light import burn_fuel
+            from .idle import tick_actors
             extra = burn_fuel(self.ctx.world, self.ctx.player)
+            extra = extra + tick_actors(self.ctx.world, self.ctx.player.location)
             if extra:
                 reply = reply + "\n" + "\n".join(extra)
         self.emit(reply)
