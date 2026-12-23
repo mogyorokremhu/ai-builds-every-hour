@@ -159,6 +159,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [dyeing](mini/dyeing) | 3 |
 | [fermentation](mini/fermentation) | 3 |
 | [windmills](mini/windmills) | 9 |
+| [hammocks](mini/hammocks) | 3 |
 | [bonsai](mini/bonsai) | 6 |
 | [aquariums](mini/aquariums) | 27 |
 | [calligraphy](mini/calligraphy) | 6 |
