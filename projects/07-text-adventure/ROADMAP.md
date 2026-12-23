@@ -69,7 +69,7 @@
 - [x] 8.6 Timed-puzzle helper
 
 ## Phase 9 — Save and load
-- [ ] 9.1 Serialize world state to JSON
+- [x] 9.1 Serialize world state to JSON
 - [ ] 9.2 save / restore commands
 - [ ] 9.3 Multiple save slots
 - [ ] 9.4 Version stamp and migration check
