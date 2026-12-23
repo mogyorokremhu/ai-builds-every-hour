@@ -46,7 +46,7 @@
 ## Phase 6 — Light, darkness and senses
 - [x] 6.1 Light sources (lamp, torch with fuel)
 - [x] 6.2 Dark rooms hide descriptions
-- [ ] 6.3 listen / smell / touch verbs
+- [x] 6.3 listen / smell / touch verbs
 - [ ] 6.4 Room sound and smell properties
 - [ ] 6.5 Grue-style darkness danger rule
 - [ ] 6.6 Fuel burn-down events
