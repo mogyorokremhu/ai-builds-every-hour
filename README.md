@@ -186,3 +186,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [mushrooms](mini/mushrooms) | 3 |
 | [surfing](mini/surfing) | 3 |
 | [tramways](mini/tramways) | 3 |
+| [skiing](mini/skiing) | 3 |
