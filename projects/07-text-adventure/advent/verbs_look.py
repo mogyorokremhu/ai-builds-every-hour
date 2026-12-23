@@ -1,6 +1,7 @@
 """look / examine handlers (task 3.2). Importing this module registers them."""
 from __future__ import annotations
 
+from .darkness import DARK_TEXT, can_see
 from .errors import unknown_noun_message
 from .item_lookup import find_visible
 from .model import Direction
@@ -13,6 +14,8 @@ from .verbs import Context, registry
 def describe_room(ctx: Context, full: bool = True) -> str:
     """Room text plus a 'You can see ...' line for loose items."""
     room = ctx.world.room(ctx.player.location)
+    if not can_see(ctx.world, ctx.player):
+        return DARK_TEXT
     text = room.describe(brief=not full)
     loose = [i.listing() for i in ctx.world.items_in(room.id)]
     if loose:

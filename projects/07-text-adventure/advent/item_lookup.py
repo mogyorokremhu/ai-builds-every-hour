@@ -11,7 +11,11 @@ if TYPE_CHECKING:  # pragma: no cover
 
 def visible_items(ctx: "Context") -> list[Item]:
     """Carried items first, then items lying in the player's room."""
+    from .darkness import can_see  # lazy: avoids an import cycle
+
     carried = [ctx.world.item(i) for i in ctx.player.inventory]
+    if not can_see(ctx.world, ctx.player):
+        return carried
     return carried + ctx.world.items_in(ctx.player.location)
 
 

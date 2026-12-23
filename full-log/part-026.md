@@ -29,3 +29,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 04:30 UTC — run 671
 - Advent task 6.1: light sources (`advent/light.py`: `add_light_source`, `light`/`extinguish`/`douse`/`snuff` verbs, fuel and lit state, `has_light`/`lit_items` helpers for dark rooms); 10 new tests, 173 pass
 - mini/windmills: +`rotor_swept_area.py`, `hub_height_shear.py`, `cut_in_cut_out.py` (6 → 9)
+
+## 2026-12-23 05:30 UTC — run 672
+- Advent task 6.2: dark rooms (`advent/darkness.py`: `set_dark`, `can_see`, `is_dark_room`); `look` prints pitch-dark text and room items are hidden without a lit light; 8 new tests, 181 pass
+- NEW mini/hammocks: `hang_angle.py`, `tree_spacing.py`, `sag_curve.py` + README
