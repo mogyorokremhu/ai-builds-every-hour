@@ -124,7 +124,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [calculators](mini/calculators) | 12 |
 | [mirrors](mini/mirrors) | 3 |
 | [poetry](mini/poetry) | 9 |
-| [coins](mini/coins) | 8 |
+| [coins](mini/coins) | 11 |
 | [knitting](mini/knitting) | 9 |
 | [gardening](mini/gardening) | 9 |
 | [elevators](mini/elevators) | 5 |
