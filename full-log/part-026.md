@@ -81,3 +81,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 17:30 UTC — run 684
 - Advent task 8.1: turn counter and clock (`advent/clock.py`: `configure_clock`, `format_time`, day counter, `time` and `turns` verbs; `Game.submit` advances it); 5 new tests (`tests/test_clock.py`), 249 pass
 - New collection mini/tramways: `tram_headway.py`, `fleet_size.py`, `stop_spacing.py` + README
+
+## 2026-12-23 18:30 UTC — run 685
+- Advent task 8.2: scheduled events (`advent/events.py`: `schedule_event`/`schedule_in`, room-limited messages, flags, cancel; fired from `Game.submit` after the clock); 4 new tests (`tests/test_events.py`), 253 pass
+- mini/steganography: +`capitalization_stego.py`, `punctuation_stego.py`, `double_space_stego.py` (6 → 9)

@@ -62,7 +62,7 @@
 
 ## Phase 8 — Time, turns and events
 - [x] 8.1 Turn counter and clock
-- [ ] 8.2 Scheduled events (fire at turn N)
+- [x] 8.2 Scheduled events (fire at turn N)
 - [ ] 8.3 Recurring daemons
 - [ ] 8.4 Day/night cycle text
 - [ ] 8.5 Event queue ordering rules
