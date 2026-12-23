@@ -145,7 +145,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [saunas](mini/saunas) | 3 |
 | [mountaineering](mini/mountaineering) | 6 |
 | [tea](mini/tea) | 12 |
-| [kites](mini/kites) | 6 |
+| [kites](mini/kites) | 9 |
 | [optics](mini/optics) | 6 |
 | [fishing](mini/fishing) | 6 |
 | [brewing](mini/brewing) | 6 |

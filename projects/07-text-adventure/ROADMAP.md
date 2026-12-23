@@ -58,7 +58,7 @@
 - [x] 7.4 Give / show items to NPCs
 - [x] 7.5 NPC idle movement along routes
 - [x] 7.6 NPC reactions to player actions
-- [ ] 7.7 Dialogue tests
+- [x] 7.7 Dialogue tests
 
 ## Phase 8 — Time, turns and events
 - [ ] 8.1 Turn counter and clock
