@@ -16,11 +16,11 @@ def _queue(world: World) -> list[dict]:
 
 
 def schedule_event(world: World, at_turn: int, text: str, room: str | None = None,
-                   flag: str | None = None, name: str | None = None) -> dict:
-    """Queue a one-shot event for an absolute turn number."""
+                   flag: str | None = None, name: str | None = None, priority: int = 0) -> dict:
+    """Queue a one-shot event for an absolute turn number (higher priority fires first within a turn)."""
     if at_turn < 0:
         raise ValueError("at_turn must be >= 0")
-    ev = {"at": at_turn, "text": text, "room": room, "flag": flag, "name": name, "done": False}
+    ev = {"at": at_turn, "text": text, "room": room, "flag": flag, "name": name, "done": False, "priority": priority}
     _queue(world).append(ev)
     return ev
 
@@ -48,7 +48,7 @@ def fire_due(world: World, player_room: str) -> list[str]:
     """Fire every event whose turn has come, earliest first; returns the visible messages."""
     now = turn_count(world)
     lines: list[str] = []
-    for ev in sorted((e for e in _queue(world) if not e["done"] and e["at"] <= now), key=lambda e: e["at"]):
+    for ev in sorted((e for e in _queue(world) if not e["done"] and e["at"] <= now), key=lambda e: (e["at"], -e.get("priority", 0))):
         ev["done"] = True
         if ev["flag"]:
             world.__dict__.setdefault("flags_set", set()).add(ev["flag"])

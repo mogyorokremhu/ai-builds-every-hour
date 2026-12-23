@@ -93,3 +93,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 20:30 UTC — run 687
 - Advent task 8.4: day/night cycle (`advent/daynight.py`: `period_name`, `set_outdoors`, `sky_text`, outdoor-only period-change announcements from `Game.submit`, `sky` verb); 4 new tests (`tests/test_daynight.py`), 261 pass
 - mini/mazes: +`prim_maze.py`, `maze_longest_path.py`, `maze_difficulty.py` (12 → 15)
+
+## 2026-12-23 21:30 UTC — run 688
+- Advent task 8.5: event ordering rules (`advent/ordering.py`: priority within a turn, `set_priority`, `upcoming`, `limit_per_turn` overflow carry; `schedule_event(priority=)`); 4 new tests (`tests/test_ordering.py`), 265 pass
+- New collection mini/skiing: `carve_radius.py`, `glide_speed.py`, `slope_grade.py` + README
