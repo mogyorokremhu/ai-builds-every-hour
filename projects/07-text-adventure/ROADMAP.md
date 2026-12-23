@@ -47,7 +47,7 @@
 - [x] 6.1 Light sources (lamp, torch with fuel)
 - [x] 6.2 Dark rooms hide descriptions
 - [x] 6.3 listen / smell / touch verbs
-- [ ] 6.4 Room sound and smell properties
+- [x] 6.4 Room sound and smell properties
 - [ ] 6.5 Grue-style darkness danger rule
 - [ ] 6.6 Fuel burn-down events
 

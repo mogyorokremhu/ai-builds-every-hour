@@ -1,8 +1,8 @@
 """Senses (task 6.3): `listen`, `smell` and `touch` work even in the dark.
 
 Items can carry sense text registered with `set_sense` (e.g. a humming crystal, a smoky torch).
-Without a noun, `listen`/`smell` report the room (room properties arrive in task 6.4; until then a
-neutral default is used). `touch`/`feel` needs a noun and reaches carried items and items lying in
+Without a noun, `listen`/`smell` report the room (room ambience set with `set_room_sense`, task 6.4; otherwise a
+neutral default). `touch`/`feel` needs a noun and reaches carried items and items lying in
 the room, light or not. Importing registers the verbs.
 """
 from __future__ import annotations
@@ -34,6 +34,22 @@ def set_sense(world: World, item_id: str, sense: str, text: str) -> None:
     _table(world)[(item_id, sense)] = text
 
 
+def _room_table(world: World) -> dict[tuple[str, str], str]:
+    return world.__dict__.setdefault("room_sense_text", {})
+
+
+def set_room_sense(world: World, room_id: str, sense: str, text: str) -> None:
+    """Attach ambient `text` for 'listen' or 'smell' to a room (task 6.4)."""
+    if sense not in ("listen", "smell"):
+        raise ValueError(f"rooms only support listen and smell, not {sense!r}")
+    world.room(room_id)  # raises KeyError for an unknown room
+    _room_table(world)[(room_id, sense)] = text
+
+
+def room_sense_text(world: World, room_id: str, sense: str) -> str | None:
+    return _room_table(world).get((room_id, sense))
+
+
 def sense_text(world: World, item_id: str, sense: str) -> str | None:
     return _table(world).get((item_id, sense))
 
@@ -53,7 +69,7 @@ def perceive(ctx: Context, sense: str, noun: str | None) -> str:
     if not noun:
         if sense == "touch":
             return "What do you want to touch?"
-        return DEFAULTS[sense]
+        return room_sense_text(ctx.world, ctx.player.location, sense) or DEFAULTS[sense]
     item = reachable_item(ctx, noun)
     if item is None:
         return unknown_noun_message(noun)

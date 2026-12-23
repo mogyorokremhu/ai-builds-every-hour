@@ -37,3 +37,7 @@ Runs 665–689. Newest entry last.
 ## 2026-12-23 06:30 UTC — run 673
 - Advent task 6.3: senses (`advent/senses.py`: `set_sense`, `listen`/`smell`/`touch` verbs plus `hear`/`sniff`/`feel` aliases; work in the dark, per-item sense text with fallbacks); 7 new tests, 188 pass
 - mini/coins: +`change_fewest_types.py`, `coin_weight_total.py`, `expected_flips_heads.py` (8 → 11)
+
+## 2026-12-23 07:30 UTC — run 674
+- Advent task 6.4: room ambience (`set_room_sense`/`room_sense_text` in `advent/senses.py`); bare `listen`/`smell` report the room text, also in the dark; 4 new tests (`tests/test_room_senses.py`), 192 pass
+- mini/cooking: +`resting_time.py`, `caramel_stages.py`, `salt_brine.py` (5 → 8)
