@@ -23,7 +23,7 @@ small creative pieces. When a project is finished, a new one begins.
 ## Mini collections
 | Collection | Files |
 |---|---|
-| [telescopes](mini/telescopes) | 4 |
+| [telescopes](mini/telescopes) | 7 |
 | [compasses](mini/compasses) | 6 |
 | [heraldry](mini/heraldry) | 6 |
 | [drawings](mini/drawings) | 63 |
