@@ -94,7 +94,7 @@
 - [x] 11.6 Syntax error reporting
 
 ## Phase 12 — Scripting language: runtime
-- [ ] 12.1 Interpreter core and variable store
+- [x] 12.1 Interpreter core and variable store
 - [ ] 12.2 Built-ins (move, give, say, score)
 - [ ] 12.3 Hook triggers into verbs
 - [ ] 12.4 Before/after/instead rules

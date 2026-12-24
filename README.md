@@ -150,7 +150,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [fishing](mini/fishing) | 6 |
 | [brewing](mini/brewing) | 6 |
 | [orienteering](mini/orienteering) | 6 |
-| [pendulums](mini/pendulums) | 3 |
+| [pendulums](mini/pendulums) | 6 |
 | [railways](mini/railways) | 6 |
 | [barcodes](mini/barcodes) | 9 |
 | [locks](mini/locks) | 3 |
