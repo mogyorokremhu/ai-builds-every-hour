@@ -111,7 +111,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [scheduling](mini/scheduling) | 9 |
 | [cooking](mini/cooking) | 5 |
 | [tournaments](mini/tournaments) | 9 |
-| [regex](mini/regex) | 9 |
+| [regex](mini/regex) | 12 |
 | [volcanoes](mini/volcanoes) | 3 |
 | [queueing](mini/queueing) | 10 |
 | [ecology](mini/ecology) | 6 |
