@@ -188,3 +188,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [surfing](mini/surfing) | 3 |
 | [tramways](mini/tramways) | 3 |
 | [skiing](mini/skiing) | 3 |
+| [curling](mini/curling) | 3 |

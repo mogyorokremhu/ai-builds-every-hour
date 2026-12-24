@@ -25,3 +25,7 @@ Runs 690–714. Newest entry last.
 ## 2026-12-24 04:30 UTC — run 695
 - Advent task 9.6: save/restore round-trip tests (`tests/test_save_roundtrip.py`: snapshot→JSON→fresh world equality, idempotent double round-trip, bad/newer data rejected, verb-level save/restore); phase 9 complete, 302 tests pass
 - mini/chess: +`castling_rights.py`, `square_colors_count.py`, `fen_move_number.py` (15 → 18)
+
+## 2026-12-24 05:30 UTC — run 696
+- Advent task 10.1: `.adv` world format designed (`FORMAT.md`, sample `worlds/cellar.adv`, `advent/advformat.py` with section/key tables, `classify_line`, bool/list parsers); 9 new tests, 311 pass
+- mini/curling: NEW collection with `sweep_distance.py`, `end_scoring.py`, `rink_sheet.py` + README (3 files)

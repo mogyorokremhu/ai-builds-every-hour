@@ -1,0 +1,59 @@
+# A tiny sample world in the .adv format (see FORMAT.md).
+@world
+title: The Cellar Key
+start: cellar
+author: Advent team
+
+@room cellar
+name: Damp Cellar
+description: |
+  Water drips from the vaulted ceiling. Moss covers the stone walls,
+  and a crooked staircase leads up.
+
+  A rusty grate is set in the floor.
+exit.up: hall
+exit.east: tunnel | A low tunnel, barely lit.
+
+@room hall
+name: Entrance Hall
+description: A dusty hall with a heavy oak door to the north.
+exit.down: cellar
+exit.north: garden | door=oak_door
+
+@room tunnel
+name: Narrow Tunnel
+description: The tunnel ends in a pile of rubble.
+exit.west: cellar
+
+@room garden
+name: Overgrown Garden
+description: Sunlight at last. You are free.
+exit.south: hall
+
+@item lamp
+name: brass lamp
+aliases: lantern, light
+description: A dented brass lamp.
+weight: 2
+location: cellar
+
+@item key
+name: iron key
+aliases: rusty key
+description: A small iron key.
+location: tunnel
+
+@item oak_door
+name: oak door
+description: A heavy oak door.
+portable: no
+locked: yes
+key: key
+location: hall
+
+@actor ghost
+name: pale ghost
+aliases: spirit
+description: A translucent figure.
+greeting: "Leave me be," whispers the ghost.
+location: hall
