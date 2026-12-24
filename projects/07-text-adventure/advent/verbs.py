@@ -26,6 +26,7 @@ class Context:
     quit_requested: bool = False
     saved: str = ""  # in-memory save (JSON text from savestate.dumps)
     slots: dict[str, str] = field(default_factory=dict)  # named save slots (task 9.3)
+    undo_state: str = ""  # state just before the last command that changed the world (task 9.5)
 
 
 Handler = Callable[[Context, Command], str]
@@ -72,7 +73,17 @@ class Registry:
             err = check_command(cmd)
             if err:
                 return err
-        return handler(ctx, cmd)
+        if cmd.verb in NO_UNDO_VERBS:
+            return handler(ctx, cmd)
+        from .savestate import dumps  # local import: savestate needs world, which needs verbs
+        before = dumps(ctx.world, ctx.player)
+        out = handler(ctx, cmd)
+        if dumps(ctx.world, ctx.player) != before:
+            ctx.undo_state = before
+        return out
 
+
+# Commands that never become an undo step (they manage saves/undo or only talk about the game).
+NO_UNDO_VERBS = frozenset({"undo", "save", "restore", "saves", "again", "quit", "help"})
 
 registry = Registry()

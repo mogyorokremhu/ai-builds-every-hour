@@ -17,3 +17,7 @@ Runs 690–714. Newest entry last.
 ## 2026-12-24 02:30 UTC — run 693
 - Advent task 9.4: save version stamp + migration (`advent/savemigrate.py`: `migrate`, `needs_migration`, `describe_version`; format 2 adds `meta`; old v1 saves upgrade on restore, newer ones are refused; `saves` flags old formats); 5 new tests, 284 pass
 - mini/astronomy: +`analemma_offset.py`, `chandrasekhar_limit.py`, `saturn_ring_tilt.py` (30 → 33)
+
+## 2026-12-24 03:30 UTC — run 694
+- Advent task 9.5: one-step `undo` (`advent/verbs_undo.py`; dispatcher snapshots before every world-changing command via `Context.undo_state`, harmless commands and save/restore keep the step); 6 new tests, 290 pass
+- mini/abacus: +`nines_complement.py`, `bead_parity.py`, `rod_shift_multiply.py` (12 → 15)

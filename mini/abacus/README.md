@@ -14,3 +14,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `square_root_rods.py` — integer square root by digit pairs with a per-pair log.
 - `rod_clear_cost.py` — beads to clear the abacus after each step of a running total.
 - `percent_of.py` — exact percentages by shifting rods two places and multiplying.
+- `nines_complement.py` — 9's complement and subtraction with end-around carry.
+- `bead_parity.py` — beads pushed to the bar for a number, and an odd/even slip check.
+- `rod_shift_multiply.py` — multiply by 10^k, 5 and 25 with rod shifts and halving.

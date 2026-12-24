@@ -73,7 +73,7 @@
 - [x] 9.2 save / restore commands
 - [x] 9.3 Multiple save slots
 - [x] 9.4 Version stamp and migration check
-- [ ] 9.5 undo (one-step snapshot)
+- [x] 9.5 undo (one-step snapshot)
 - [ ] 9.6 Round-trip tests
 
 ## Phase 10 — World file format
