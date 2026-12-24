@@ -27,6 +27,7 @@ class Context:
     saved: str = ""  # in-memory save (JSON text from savestate.dumps)
     slots: dict[str, str] = field(default_factory=dict)  # named save slots (task 9.3)
     undo_state: str = ""  # state just before the last command that changed the world (task 9.5)
+    script: object | None = None  # optional ScriptHooks (task 12.3)
 
 
 Handler = Callable[[Context, Command], str]
@@ -73,11 +74,15 @@ class Registry:
             err = check_command(cmd)
             if err:
                 return err
+        hooks = ctx.script
         if cmd.verb in NO_UNDO_VERBS:
             return handler(ctx, cmd)
         from .savestate import dumps  # local import: savestate needs world, which needs verbs
         before = dumps(ctx.world, ctx.player)
-        out = handler(ctx, cmd)
+        if hooks is not None:
+            out = hooks.around(ctx, cmd.verb, lambda: handler(ctx, cmd))
+        else:
+            out = handler(ctx, cmd)
         if dumps(ctx.world, ctx.player) != before:
             ctx.undo_state = before
         return out
