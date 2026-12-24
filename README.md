@@ -166,7 +166,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [aquariums](mini/aquariums) | 27 |
 | [calligraphy](mini/calligraphy) | 6 |
 | [balloons](mini/balloons) | 9 |
-| [lace](mini/lace) | 3 |
+| [lace](mini/lace) | 6 |
 | [rope-making](mini/rope-making) | 3 |
 | [ice-cream](mini/ice-cream) | 6 |
 | [kaleidoscopes](mini/kaleidoscopes) | 6 |

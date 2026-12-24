@@ -83,7 +83,7 @@
 - [x] 10.4 Property blocks and multi-line descriptions
 - [x] 10.5 Include files
 - [x] 10.6 Loader error messages with line numbers
-- [ ] 10.7 Format tests
+- [x] 10.7 Format tests
 
 ## Phase 11 — Scripting language: front end
 - [ ] 11.1 Language spec (conditions, actions, variables)
