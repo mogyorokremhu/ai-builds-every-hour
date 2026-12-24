@@ -74,7 +74,7 @@
 - [x] 9.3 Multiple save slots
 - [x] 9.4 Version stamp and migration check
 - [x] 9.5 undo (one-step snapshot)
-- [ ] 9.6 Round-trip tests
+- [x] 9.6 Round-trip tests
 
 ## Phase 10 — World file format
 - [ ] 10.1 Design the `.adv` text format
