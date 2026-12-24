@@ -89,7 +89,7 @@
 - [x] 11.1 Language spec (conditions, actions, variables)
 - [x] 11.2 Lexer
 - [x] 11.3 Expression parser
-- [ ] 11.4 Statement parser (if/else, set, say)
+- [x] 11.4 Statement parser (if/else, set, say)
 - [ ] 11.5 Rule blocks (`on take lamp: …`)
 - [ ] 11.6 Syntax error reporting
 

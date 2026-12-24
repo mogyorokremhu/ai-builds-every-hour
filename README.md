@@ -100,7 +100,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [weather](mini/weather) | 15 |
 | [lighthouses](mini/lighthouses) | 8 |
 | [gears](mini/gears) | 6 |
-| [optimization](mini/optimization) | 8 |
+| [optimization](mini/optimization) | 11 |
 | [unit-conversion](mini/unit-conversion) | 12 |
 | [genealogy](mini/genealogy) | 6 |
 | [sundials](mini/sundials) | 10 |
