@@ -99,7 +99,7 @@
 - [x] 12.3 Hook triggers into verbs
 - [x] 12.4 Before/after/instead rules
 - [x] 12.5 Sandboxing and step limits
-- [ ] 12.6 Script tests
+- [x] 12.6 Script tests
 
 ## Phase 13 — Advanced parser
 - [ ] 13.1 Multi-word noun matching with adjectives

@@ -14,3 +14,6 @@ Maps and coordinates, each file self-contained and runnable.
 - `utm_zone.py` — UTM zone and latitude band with the Norway/Svalbard exceptions.
 - `maidenhead.py` — Maidenhead grid locator encode/decode.
 - `latlon_grid.py` — ASCII equirectangular world map with city markers.
+- `vincenty.py` — Vincenty inverse geodesic distance on the WGS-84 ellipsoid.
+- `mgrs_square.py` — MGRS-style 100 km grid-square letters and short references.
+- `slope_grade.py` — slope, grade and total ascent/descent from an elevation profile.
