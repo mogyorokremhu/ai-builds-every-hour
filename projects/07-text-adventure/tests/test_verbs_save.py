@@ -30,5 +30,33 @@ class SaveRestoreTests(unittest.TestCase):
         self.assertEqual(ctx.player.location, "hall")
 
 
+class SlotTests(unittest.TestCase):
+    def test_named_slots_are_independent(self):
+        ctx = make_ctx()
+        registry.run_line(ctx, "save start")
+        registry.run_line(ctx, "east")
+        registry.run_line(ctx, "save library")
+        registry.run_line(ctx, "west")
+        registry.run_line(ctx, "restore library")
+        self.assertEqual(ctx.player.location, "lib")
+        registry.run_line(ctx, "restore start")
+        self.assertEqual(ctx.player.location, "hall")
+
+    def test_unknown_slot_and_listing(self):
+        ctx = make_ctx()
+        self.assertIn("no saved games", registry.run_line(ctx, "saves"))
+        self.assertIn("no slot called 'x'", registry.run_line(ctx, "restore x"))
+        registry.run_line(ctx, "save")
+        registry.run_line(ctx, "save beta")
+        out = registry.run_line(ctx, "saves")
+        self.assertIn("(default)", out)
+        self.assertIn("beta", out)
+
+    def test_default_slot_unaffected_by_named(self):
+        ctx = make_ctx()
+        registry.run_line(ctx, "save other")
+        self.assertIn("no saved game", registry.run_line(ctx, "restore"))
+
+
 if __name__ == "__main__":
     unittest.main()

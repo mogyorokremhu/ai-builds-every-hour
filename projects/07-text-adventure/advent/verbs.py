@@ -5,7 +5,7 @@ A handler is `fn(ctx, cmd) -> str`. Handlers are registered under canonical verb
 """
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Callable
 
 from .errors import check_command, unknown_verb_message
@@ -25,6 +25,7 @@ class Context:
     last_line: str = ""  # last real command line, for 'again'
     quit_requested: bool = False
     saved: str = ""  # in-memory save (JSON text from savestate.dumps)
+    slots: dict[str, str] = field(default_factory=dict)  # named save slots (task 9.3)
 
 
 Handler = Callable[[Context, Command], str]
