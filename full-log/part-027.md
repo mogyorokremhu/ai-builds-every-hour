@@ -93,3 +93,7 @@ Runs 690–714. Newest entry last.
 ## 2026-12-24 21:30 UTC — run 712
 - Advent task 12.4: before/after/instead rules (`on instead take lamp:` replaces the verb, `before`/`after` wrap it; `ScriptHooks.fire_verb`, parser accepts `verb [item]`); SCRIPTING.md updated; 6 new tests, 428 pass
 - mini/crosswords (NEW): `numbering.py`, `symmetry.py`, `pattern_fit.py` + README
+
+## 2026-12-24 22:30 UTC — run 713
+- Advent task 12.5: sandbox limits (`Limits`, `ScriptLimitError` in `advent/scriptvm.py`: step count, output lines, string length, nesting depth, variable count); SCRIPTING.md updated; 9 new tests, 437 pass
+- mini/campfires: +`wind_drift.py`, `firewood_stack.py`, `ember_cooling.py` (3 → 6)

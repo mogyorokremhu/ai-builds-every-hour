@@ -19,6 +19,20 @@ class ScriptRuntimeError(Exception):
     """Raised for run-time faults such as dividing by zero or comparing a string to a number."""
 
 
+class ScriptLimitError(ScriptRuntimeError):
+    """Raised when a script exceeds a sandbox limit (steps, output, string size, nesting)."""
+
+
+@dataclass(frozen=True)
+class Limits:
+    """Sandbox limits applied to every ``Interpreter.run`` call (task 12.5)."""
+    max_steps: int = 10_000
+    max_output_lines: int = 200
+    max_string_len: int = 2_000
+    max_depth: int = 32
+    max_vars: int = 500
+
+
 class VarStore:
     """Global script variables; unset names read as 0 (see SCRIPTING.md)."""
 
@@ -86,12 +100,35 @@ class _Stop(Exception):
 
 
 class Interpreter:
-    def __init__(self, store: VarStore | None = None, host: Host | None = None) -> None:
+    def __init__(self, store: VarStore | None = None, host: Host | None = None,
+                 limits: Limits | None = None) -> None:
         self.store = store if store is not None else VarStore()
         self.host = host if host is not None else Host()
+        self.limits = limits if limits is not None else Limits()
+        self.steps = 0
+        self._depth = 0
+
+    def _tick(self) -> None:
+        self.steps += 1
+        if self.steps > self.limits.max_steps:
+            raise ScriptLimitError(f"script exceeded {self.limits.max_steps} steps")
+
+    def _check_value(self, v: Value) -> Value:
+        if isinstance(v, str) and len(v) > self.limits.max_string_len:
+            raise ScriptLimitError(f"string longer than {self.limits.max_string_len} characters")
+        return v
+
+    def _assign(self, name: str, value: Value) -> None:
+        if name not in self.store and len(self.store.snapshot()) >= self.limits.max_vars:
+            raise ScriptLimitError(f"more than {self.limits.max_vars} variables")
+        self.store.set(name, self._check_value(value))
 
     # ---- expressions ----
     def eval(self, e: Expr) -> Value:
+        self._tick()
+        return self._check_value(self._eval(e))
+
+    def _eval(self, e: Expr) -> Value:
         if isinstance(e, (Num, Str, Bool)):
             return e.value
         if isinstance(e, Var):
@@ -171,6 +208,8 @@ class Interpreter:
     # ---- statements ----
     def run(self, body: tuple[Stmt, ...]) -> Outcome:
         out = Outcome()
+        self.steps = 0
+        self._depth = 0
         try:
             self._block(body, out)
         except _Stop:
@@ -178,16 +217,25 @@ class Interpreter:
         return out
 
     def _block(self, body: tuple[Stmt, ...], out: Outcome) -> None:
-        for s in body:
-            self._stmt(s, out)
+        self._depth += 1
+        if self._depth > self.limits.max_depth:
+            raise ScriptLimitError(f"blocks nested deeper than {self.limits.max_depth}")
+        try:
+            for s in body:
+                self._tick()
+                self._stmt(s, out)
+        finally:
+            self._depth -= 1
 
     def _stmt(self, s: Stmt, out: Outcome) -> None:
         if isinstance(s, Say):
+            if len(out.output) >= self.limits.max_output_lines:
+                raise ScriptLimitError(f"more than {self.limits.max_output_lines} output lines")
             out.output.append(self._text(self.eval(s.expr)))
         elif isinstance(s, Set):
-            self.store.set(s.name, self.eval(s.expr))
+            self._assign(s.name, self.eval(s.expr))
         elif isinstance(s, Inc):
-            self.store.set(s.name, self._num(self.store.get(s.name), "inc") + s.delta)
+            self._assign(s.name, self._num(self.store.get(s.name), "inc") + s.delta)
         elif isinstance(s, Move):
             self.host.move(s.item, s.room)
         elif isinstance(s, Give):

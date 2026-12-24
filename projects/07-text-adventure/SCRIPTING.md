@@ -29,3 +29,9 @@ Builtins: `has <item>`, `at <room>`, `flag <name>`, `random <n>`.
 
 ## Comments
 `#` to end of line outside strings.
+
+## Sandbox limits
+
+Every `Interpreter.run` is bounded by a `Limits` object (defaults: 10,000 steps, 200 output lines,
+2,000-character strings, 32 nested blocks, 500 variables). Exceeding one raises `ScriptLimitError`
+(a `ScriptRuntimeError`), so a broken script can never hang or flood the game.
