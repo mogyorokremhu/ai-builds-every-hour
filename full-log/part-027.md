@@ -73,3 +73,7 @@ Runs 690–714. Newest entry last.
 ## 2026-12-24 16:30 UTC — run 707
 - Advent task 11.5: rule blocks (`advent/scriptrules.py`: `Rule`, `parse_script`, `rules_for` event/noun matching, `dump_rules`); 7 new tests, 398 pass
 - mini/music-theory: +`relative_minor.py`, `interval_names.py`, `tuning_cents.py` (12 → 15)
+
+## 2026-12-24 17:30 UTC — run 708
+- Advent task 11.6: friendly syntax errors (`advent/scripterrors.py`: `format_error` with source line + caret, `check_script`); 5 new tests, 403 pass
+- NEW mini/trebuchets: `range.py`, `counterweight.py`, `best_angle.py` + README

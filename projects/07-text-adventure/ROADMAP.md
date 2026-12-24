@@ -91,7 +91,7 @@
 - [x] 11.3 Expression parser
 - [x] 11.4 Statement parser (if/else, set, say)
 - [x] 11.5 Rule blocks (`on take lamp: …`)
-- [ ] 11.6 Syntax error reporting
+- [x] 11.6 Syntax error reporting
 
 ## Phase 12 — Scripting language: runtime
 - [ ] 12.1 Interpreter core and variable store
