@@ -61,3 +61,7 @@ Runs 690–714. Newest entry last.
 ## 2026-12-24 13:30 UTC — run 704
 - Advent task 11.2: scripting lexer (`advent/scriptlexer.py`: tokens with line/col, strings with escapes, comments, INDENT/DEDENT, `LexError` for tabs/bad indent/bad chars); 8 new tests, 377 pass
 - mini/sleds: NEW collection with `runner_friction.py`, `dog_team.py`, `bobsled_curve.py` + README (3 files)
+
+## 2026-12-24 14:30 UTC — run 705
+- Advent task 11.3: expression parser (`advent/scriptexpr.py`: precedence-climbing AST with Num/Str/Bool/Var/Unary/Binary/Call, `ParseError` with line/col, `to_sexpr`); 8 new tests, 385 pass
+- mini/knots: +`unknotting_bounds.py`, `writhe_normalize.py`, `seifert_circles.py` (11 → 14)

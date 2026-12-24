@@ -13,3 +13,6 @@ Small knot-theory demos, standard library only. Run from this folder.
 - `torus_knot.py` — crossing number, genus and Alexander polynomial of torus knots T(p,q).
 - `jones_from_bracket.py` — Jones polynomial from a Kauffman bracket and writhe (trefoil check).
 - `dowker_code.py` — validate Dowker-Thistlethwaite codes and expand them to crossing pairs.
+- `unknotting_bounds.py` — unknotting-number bounds from crossings and torus-knot formula.
+- `writhe_normalize.py` — writhe changes under Reidemeister moves and the Jones normalization factor.
+- `seifert_circles.py` — Seifert circles and genus bound of a closed braid.
