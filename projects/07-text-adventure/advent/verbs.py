@@ -24,6 +24,7 @@ class Context:
     player: Player
     last_line: str = ""  # last real command line, for 'again'
     quit_requested: bool = False
+    saved: str = ""  # in-memory save (JSON text from savestate.dumps)
 
 
 Handler = Callable[[Context, Command], str]

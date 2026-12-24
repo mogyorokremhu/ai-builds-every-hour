@@ -23,6 +23,8 @@ _GROUPS: dict[str, tuple[str, ...]] = {
     "listen": ("hear",),
     "smell": ("sniff",),
     "touch": ("feel", "pat", "rub"),
+    "save": ("store",),
+    "restore": ("load", "resume"),
     "lock": ("bolt",),
     "unlock": ("unbolt",),
 }
