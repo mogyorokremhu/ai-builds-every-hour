@@ -85,3 +85,7 @@ Runs 690–714. Newest entry last.
 ## 2026-12-24 19:30 UTC — run 710
 - Advent task 12.2: GameHost (`advent/scripthost.py`) wires has/at/flag/random/move to the real world+player; new `give <item>` and `score <n>` statements; 6 new tests, 417 pass
 - mini/regex: +`nullable.py`, `char_class_ranges.py`, `count_matches.py` (9 → 12)
+
+## 2026-12-24 20:30 UTC — run 711
+- Advent task 12.3: script hooks (`advent/scripthooks.py`: `ScriptHooks` fires take/drop/enter/exit/look rules by diffing inventory+location around each verb; `end win/lose` stops the game); `Context.script` + `Registry.dispatch` wired; 5 new tests, 422 pass
+- mini/fractals: +`cesaro_curve.py`, `koch_area.py`, `box_counting.py` (18 → 21)

@@ -96,7 +96,7 @@
 ## Phase 12 — Scripting language: runtime
 - [x] 12.1 Interpreter core and variable store
 - [x] 12.2 Built-ins (move, give, say, score)
-- [ ] 12.3 Hook triggers into verbs
+- [x] 12.3 Hook triggers into verbs
 - [ ] 12.4 Before/after/instead rules
 - [ ] 12.5 Sandboxing and step limits
 - [ ] 12.6 Script tests
