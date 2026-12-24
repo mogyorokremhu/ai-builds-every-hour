@@ -32,3 +32,6 @@ Small astronomy calculations in pure Python (standard library only).
 - `lunar_eclipse_magnitude.py` — umbral magnitude and eclipse type from shadow-axis separation
 - `planet_elongation.py` — Sun-Earth-planet elongation and maximum elongation of inner planets
 - `eclipse_season.py` — mid-dates of upcoming eclipse seasons from the eclipse year
+- `analemma_offset.py` — equation of time and solar declination by day of year (the analemma curves)
+- `chandrasekhar_limit.py` — white dwarf / neutron star / black hole fate by core mass, plus white-dwarf radius
+- `saturn_ring_tilt.py` — Saturn's ring opening angle over its orbit and when the rings go edge-on

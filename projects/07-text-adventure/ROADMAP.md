@@ -72,7 +72,7 @@
 - [x] 9.1 Serialize world state to JSON
 - [x] 9.2 save / restore commands
 - [x] 9.3 Multiple save slots
-- [ ] 9.4 Version stamp and migration check
+- [x] 9.4 Version stamp and migration check
 - [ ] 9.5 undo (one-step snapshot)
 - [ ] 9.6 Round-trip tests
 

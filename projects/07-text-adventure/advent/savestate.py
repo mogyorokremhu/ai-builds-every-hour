@@ -18,7 +18,9 @@ from .model import Direction, Exit
 from .player import Player
 from .world import World
 
-FORMAT_VERSION = 1
+from .savemigrate import CURRENT_FORMAT, migrate
+
+FORMAT_VERSION = CURRENT_FORMAT
 
 # world.__dict__ keys holding JSON-friendly dynamic state: key -> kind
 #   set: set of str, dict: plain dict, list: list of dicts (callables dropped), scalar: str/int/bool/None
@@ -47,7 +49,7 @@ def _plain(value: Any) -> Any:
 def snapshot(world: World, player: Player) -> dict:
     """Capture the dynamic state as a JSON-safe dict."""
     from .light import _sources  # local import: light needs verbs, which need world
-    data: dict[str, Any] = {"format": FORMAT_VERSION}
+    data: dict[str, Any] = {"format": FORMAT_VERSION, "meta": {"engine": "advent"}}
     data["player"] = {
         "location": player.location, "inventory": list(player.inventory), "score": player.score,
         "moves": player.moves, "max_score": player.max_score, "max_weight": player.max_weight,
@@ -82,8 +84,7 @@ def dumps(world: World, player: Player, indent: int | None = None) -> str:
 def restore_state(world: World, player: Player, data: dict) -> None:
     """Apply a snapshot onto a freshly built world/player. Raises ValueError on bad data."""
     from .light import _sources
-    if not isinstance(data, dict) or data.get("format") != FORMAT_VERSION:
-        raise ValueError("unsupported or missing save format")
+    data = migrate(data)  # upgrades old saves; raises ValueError for unknown or newer formats
     p = data["player"]
     for iid in p["inventory"]:
         world.item(iid)

@@ -9,7 +9,8 @@ from __future__ import annotations
 import json
 
 from .parser import Command
-from .savestate import dumps, loads
+from .savemigrate import describe_version
+from .savestate import FORMAT_VERSION, dumps, loads
 from .textwrap_utils import wrap
 from .verbs import Context, registry
 
@@ -63,8 +64,10 @@ def saves(ctx: Context, cmd: Command) -> str:
     lines = ["Saved games:"]
     for name, text in entries:
         try:
-            moves = json.loads(text)["player"]["moves"]
-            lines.append(f"  {name} - move {moves}")
+            data = json.loads(text)
+            moves = data["player"]["moves"]
+            note = "" if data.get("format") == FORMAT_VERSION else f" [{describe_version(data)}]"
+            lines.append(f"  {name} - move {moves}{note}")
         except (ValueError, KeyError, TypeError):
             lines.append(f"  {name} - damaged")
     return "\n".join(lines)
