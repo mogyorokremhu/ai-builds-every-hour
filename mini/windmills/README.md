@@ -11,3 +11,6 @@ Wind-turbine physics.
 - `rotor_swept_area.py` — swept area, wind power density and specific power of a rotor.
 - `hub_height_shear.py` — power-law wind shear: speed at hub height and the shear exponent from two readings.
 - `cut_in_cut_out.py` — piecewise power curve with cut-in, rated and cut-out speeds.
+- `solidity.py` — rotor solidity and a rule-of-thumb design tip-speed ratio by blade count.
+- `air_density.py` — air density from temperature and altitude, and the resulting power ratio.
+- `rotor_inertia_spinup.py` — blade/rotor inertia and time to spin up to a target RPM.

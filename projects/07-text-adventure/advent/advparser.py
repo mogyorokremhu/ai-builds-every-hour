@@ -3,7 +3,7 @@
 `parse_world(text)` turns lexer tokens into typed spec records (`WorldSpec`) and
 collects every problem as a `ParseIssue` with its line number. `build_world(spec)`
 then creates the engine objects (`World`, `Room`, `Item`, `Actor`). Multi-line
-`key: |` blocks are joined with newlines here; refined paragraph handling is task 10.4.
+`key: |` blocks are joined with newlines here; prose keys are reflowed by `advtext.reflow` (task 10.4).
 """
 from __future__ import annotations
 
@@ -13,6 +13,7 @@ from .actors import Actor, add_actor
 from .advformat import (BOOL_KEYS, INT_KEYS, LIST_KEYS, SECTIONS, LineKind, key_allowed,
                         parse_bool, parse_list)
 from .advlexer import Token, group_sections, lex_errors, tokenize
+from .advtext import PROSE_KEYS, reflow
 from .items import Item
 from .model import Direction, Room
 from .world import World
@@ -112,6 +113,8 @@ def _parse_run(run: list[Token], spec: WorldSpec) -> None:
         key, value, nxt = tok.key, tok.value, i + 1
         if value == "|":
             value, nxt = _block_text(run, i)
+            if key in PROSE_KEYS:
+                value = reflow(value)
         i = nxt
         if not key_allowed(sec.kind, key):
             spec.issues.append(ParseIssue(tok.line, f"unknown property '{key}' in @{sec.kind}"))
