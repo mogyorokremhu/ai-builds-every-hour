@@ -63,7 +63,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [matrices](mini/matrices) | 18 |
 | [text-analysis](mini/text-analysis) | 18 |
 | [tilings](mini/tilings) | 15 |
-| [chess](mini/chess) | 15 |
+| [chess](mini/chess) | 18 |
 | [evolution](mini/evolution) | 12 |
 | [calendar](mini/calendar) | 21 |
 | [probability](mini/probability) | 15 |
