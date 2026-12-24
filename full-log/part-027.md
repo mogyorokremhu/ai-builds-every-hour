@@ -29,3 +29,7 @@ Runs 690–714. Newest entry last.
 ## 2026-12-24 05:30 UTC — run 696
 - Advent task 10.1: `.adv` world format designed (`FORMAT.md`, sample `worlds/cellar.adv`, `advent/advformat.py` with section/key tables, `classify_line`, bool/list parsers); 9 new tests, 311 pass
 - mini/curling: NEW collection with `sweep_distance.py`, `end_scoring.py`, `rink_sheet.py` + README (3 files)
+
+## 2026-12-24 06:30 UTC — run 697
+- Advent task 10.2: `.adv` section lexer (`advent/advlexer.py`: `tokenize`, `group_sections`, `lex_errors`; line-numbered tokens, block continuations, invalid lines reported not raised); 8 new tests, 319 pass
+- mini/physics: +`buoyancy.py`, `heat_conduction.py`, `lens_equation.py` (12 → 15)

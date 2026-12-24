@@ -14,3 +14,6 @@ Tiny physics simulations (standard library only).
 - `escape_velocity.py` — surface gravity, orbital and escape speed for Moon to Sun.
 - `rocket_equation.py` — Tsiolkovsky delta-v, propellant needed, two-stage rockets.
 - `terminal_velocity.py` — terminal speed and time-to-95% for skydivers, raindrops, feathers.
+- `buoyancy.py` — Archimedes: sink fraction and buoyant force for common materials.
+- `heat_conduction.py` — explicit finite-difference heat flow along a rod, ASCII profile.
+- `lens_equation.py` — thin-lens image distance, magnification, real vs. virtual.

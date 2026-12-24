@@ -78,7 +78,7 @@
 
 ## Phase 10 — World file format
 - [x] 10.1 Design the `.adv` text format
-- [ ] 10.2 Section lexer (rooms, items, actors)
+- [x] 10.2 Section lexer (rooms, items, actors)
 - [ ] 10.3 Parser into model objects
 - [ ] 10.4 Property blocks and multi-line descriptions
 - [ ] 10.5 Include files
