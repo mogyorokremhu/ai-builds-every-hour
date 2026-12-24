@@ -160,7 +160,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [mosaics](mini/mosaics) | 3 |
 | [dyeing](mini/dyeing) | 3 |
 | [fermentation](mini/fermentation) | 3 |
-| [windmills](mini/windmills) | 9 |
+| [windmills](mini/windmills) | 12 |
 | [hammocks](mini/hammocks) | 3 |
 | [bonsai](mini/bonsai) | 6 |
 | [aquariums](mini/aquariums) | 27 |
@@ -189,3 +189,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [tramways](mini/tramways) | 3 |
 | [skiing](mini/skiing) | 3 |
 | [curling](mini/curling) | 3 |
+| [tightropes](mini/tightropes) | 3 |
