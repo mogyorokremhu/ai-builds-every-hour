@@ -36,10 +36,34 @@ class ScriptHooks:
                 break
         return lines
 
-    def around(self, ctx, verb: str, run: Callable[[], str]) -> str:
-        """Run a verb handler and fire the events it caused."""
+    def fire_verb(self, ctx, event: str, verb: str, noun: str = "") -> list[str]:
+        """Fire before/after/instead rules for ``verb`` (and the more specific ``verb noun``)."""
+        item = noun.strip().replace(" ", "_")
+        lines: list[str] = []
+        for key in ([f"{verb} {item}"] if item else []) + [verb]:
+            lines += self.fire(ctx, event, key)
+            if ctx.quit_requested:
+                break
+        return lines
+
+    def has_verb_rule(self, event: str, verb: str, noun: str = "") -> bool:
+        item = noun.strip().replace(" ", "_")
+        return any(rules_for(self.rules, event, k) and any(r.noun == k for r in rules_for(self.rules, event, k))
+                   for k in ([f"{verb} {item}"] if item else []) + [verb])
+
+    def around(self, ctx, verb: str, run: Callable[[], str], noun: str = "") -> str:
+        """Run a verb handler (with before/instead/after rules) and fire the events it caused."""
         if not self.rules:
             return run()
+        before = self.fire_verb(ctx, "before", verb, noun)
+        if self.has_verb_rule("instead", verb, noun):
+            said = self.fire_verb(ctx, "instead", verb, noun)
+            return "\n".join(before + said)
+        reply = self._around_events(ctx, verb, run)
+        after = self.fire_verb(ctx, "after", verb, noun)
+        return "\n".join(before + [reply] + after) if before or after else reply
+
+    def _around_events(self, ctx, verb: str, run: Callable[[], str]) -> str:
         inv, loc = list(ctx.player.inventory), ctx.player.location
         reply = run()
         events: list[tuple[str, str | None]] = []

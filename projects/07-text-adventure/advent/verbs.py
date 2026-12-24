@@ -80,7 +80,7 @@ class Registry:
         from .savestate import dumps  # local import: savestate needs world, which needs verbs
         before = dumps(ctx.world, ctx.player)
         if hooks is not None:
-            out = hooks.around(ctx, cmd.verb, lambda: handler(ctx, cmd))
+            out = hooks.around(ctx, cmd.verb, lambda: handler(ctx, cmd), cmd.noun)
         else:
             out = handler(ctx, cmd)
         if dumps(ctx.world, ctx.player) != before:

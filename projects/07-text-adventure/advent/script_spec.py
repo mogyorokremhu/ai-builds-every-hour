@@ -4,7 +4,9 @@ The lexer (11.2) and parsers (11.3-11.5) import these tables so the spec lives i
 """
 from __future__ import annotations
 
-EVENTS: tuple[str, ...] = ("take", "drop", "enter", "exit", "use", "look", "tick", "say")
+EVENTS: tuple[str, ...] = ("take", "drop", "enter", "exit", "use", "look", "tick", "say",
+                          "before", "after", "instead")
+VERB_EVENTS: frozenset[str] = frozenset({"before", "after", "instead"})  # noun = verb or "verb item"
 KEYWORDS: frozenset[str] = frozenset({
     "on", "if", "else", "set", "inc", "dec", "say", "move", "to", "end",
     "and", "or", "not", "true", "false", "has", "at", "flag", "random", "win", "lose", "give", "score",

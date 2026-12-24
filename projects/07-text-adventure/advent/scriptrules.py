@@ -12,7 +12,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from .script_spec import EVENTS
+from .script_spec import EVENTS, VERB_EVENTS
 from .scriptexpr import ParseError
 from .scriptlexer import tokenize
 from .scriptstmt import Stmt, StmtParser, dump
@@ -41,7 +41,13 @@ class RuleParser(StmtParser):
             raise self._err(f"unknown event {ev.value!r} (expected one of {', '.join(EVENTS)})")
         self.pos += 1
         noun = None
-        if self.cur.kind == "IDENT":
+        if str(ev.value) in VERB_EVENTS and self.cur.kind in ("KW", "IDENT"):
+            noun = str(self.cur.value)  # the verb, e.g. 'instead take'; keywords like 'give' allowed
+            self.pos += 1
+            if self.cur.kind == "IDENT":
+                noun += " " + str(self.cur.value)  # optional item: 'instead take lamp'
+                self.pos += 1
+        elif self.cur.kind == "IDENT":
             noun = str(self.cur.value)
             self.pos += 1
         if self.cur.kind != "COLON":

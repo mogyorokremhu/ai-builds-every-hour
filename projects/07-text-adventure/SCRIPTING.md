@@ -13,6 +13,8 @@ on take lamp:
 ```
 A block header is `on <event> [<noun>]:`; the body is indented by 4 spaces.
 Events: `take`, `drop`, `enter`, `exit`, `use`, `look`, `tick`, `say`.
+Verb rules: `on before <verb> [item]:` runs first, `on instead <verb> [item]:` replaces the verb (it never runs),
+`on after <verb> [item]:` appends text once the verb finished. Item-specific rules also fire alongside verb-wide ones.
 
 ## Values and variables
 - Types: integer (`42`), string (`"text"`), boolean (`true`/`false`).
