@@ -33,3 +33,7 @@ Runs 690–714. Newest entry last.
 ## 2026-12-24 06:30 UTC — run 697
 - Advent task 10.2: `.adv` section lexer (`advent/advlexer.py`: `tokenize`, `group_sections`, `lex_errors`; line-numbered tokens, block continuations, invalid lines reported not raised); 8 new tests, 319 pass
 - mini/physics: +`buoyancy.py`, `heat_conduction.py`, `lens_equation.py` (12 → 15)
+
+## 2026-12-24 07:35 UTC — run 698
+- Advent task 10.3: `.adv` parser (`advent/advparser.py`: `parse_world` into typed section specs with line-numbered issues, `build_world`/`load_text` creating World, Rooms, Items, Actors; non-room locations kept as pending); sample cellar world loads, 8 new tests, 327 pass
+- mini/text-analysis: +`yules_k.py`, `honore_statistic.py`, `burstiness.py` (18 → 21)

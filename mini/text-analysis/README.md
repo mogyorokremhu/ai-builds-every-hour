@@ -20,3 +20,6 @@ Tiny text-statistics scripts, each self-contained with a built-in check.
 - `tf_idf.py` — TF-IDF scores of the most distinctive words per document.
 - `hapax_legomena.py` — words occurring once and their share of the vocabulary.
 - `sentence_lengths.py` — sentence length statistics with a text histogram.
+- `yules_k.py` — Yule's K vocabulary-richness measure, nearly length-independent.
+- `honore_statistic.py` — Honoré's R from vocabulary size and hapax count.
+- `burstiness.py` — burstiness coefficient of a word's gap distribution.
