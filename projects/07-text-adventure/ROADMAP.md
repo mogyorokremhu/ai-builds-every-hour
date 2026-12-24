@@ -86,7 +86,7 @@
 - [x] 10.7 Format tests
 
 ## Phase 11 — Scripting language: front end
-- [ ] 11.1 Language spec (conditions, actions, variables)
+- [x] 11.1 Language spec (conditions, actions, variables)
 - [ ] 11.2 Lexer
 - [ ] 11.3 Expression parser
 - [ ] 11.4 Statement parser (if/else, set, say)
