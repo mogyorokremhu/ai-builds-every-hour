@@ -7,10 +7,10 @@ from __future__ import annotations
 EVENTS: tuple[str, ...] = ("take", "drop", "enter", "exit", "use", "look", "tick", "say")
 KEYWORDS: frozenset[str] = frozenset({
     "on", "if", "else", "set", "inc", "dec", "say", "move", "to", "end",
-    "and", "or", "not", "true", "false", "has", "at", "flag", "random", "win", "lose",
+    "and", "or", "not", "true", "false", "has", "at", "flag", "random", "win", "lose", "give", "score",
 })
 BUILTINS: dict[str, int] = {"has": 1, "at": 1, "flag": 1, "random": 1}  # name -> arity
-STATEMENTS: tuple[str, ...] = ("say", "set", "inc", "dec", "if", "move", "end")
+STATEMENTS: tuple[str, ...] = ("say", "set", "inc", "dec", "if", "move", "end", "give", "score")
 INDENT = 4
 
 # Binary operators: symbol -> (precedence, python-style meaning). Higher binds tighter.

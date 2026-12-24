@@ -35,6 +35,16 @@ class Move:
 
 
 @dataclass(frozen=True)
+class Give:
+    item: str
+
+
+@dataclass(frozen=True)
+class Score:
+    expr: Expr
+
+
+@dataclass(frozen=True)
 class End:
     outcome: str  # "win" or "lose"
 
@@ -46,7 +56,7 @@ class If:
     orelse: tuple["Stmt", ...] = ()
 
 
-Stmt = Say | Set | Inc | Move | End | If
+Stmt = Say | Set | Inc | Move | Give | Score | End | If
 
 
 class StmtParser:
@@ -118,6 +128,10 @@ class StmtParser:
                 raise self._err("expected 'to' in move")
             self.pos += 1
             s = Move(item, self._ident("a room name"))
+        elif word == "give":
+            s = Give(self._ident("an item name"))
+        elif word == "score":
+            s = Score(self._expr())
         elif word == "end":
             if not (self.cur.kind == "KW" and self.cur.value in ("win", "lose")):
                 raise self._err("expected 'win' or 'lose' after end")
@@ -168,6 +182,10 @@ def dump(stmts: tuple[Stmt, ...], depth: int = 0) -> str:
             lines.append(f"{pad}{'inc' if s.delta > 0 else 'dec'} {s.name}")
         elif isinstance(s, Move):
             lines.append(f"{pad}move {s.item} -> {s.room}")
+        elif isinstance(s, Give):
+            lines.append(f"{pad}give {s.item}")
+        elif isinstance(s, Score):
+            lines.append(f"{pad}score {to_sexpr(s.expr)}")
         elif isinstance(s, End):
             lines.append(f"{pad}end {s.outcome}")
         else:

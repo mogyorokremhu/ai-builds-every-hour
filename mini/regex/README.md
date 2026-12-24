@@ -11,3 +11,6 @@ Regular-expression machinery, standard library only. Each runs with no args as a
 - `nfa_epsilon_closure.py` — epsilon-closure/move on a hand-built NFA with a state trace, checked against `re`.
 - `literal_prefix.py` — extracts a regex's required literal prefix to prefilter lines before matching.
 - `regex_fuzzer.py` — random regex/string fuzzer comparing a tiny backtracking matcher with `re`.
+- `nullable.py` — structural "matches the empty string?" test on a regex AST, fuzzed against `re`.
+- `char_class_ranges.py` — merges characters into minimal ranges and renders a `[...]` class, verified vs `re`.
+- `count_matches.py` — counts length-n strings accepted by a DFA via DP (Fibonacci), checked by brute force.

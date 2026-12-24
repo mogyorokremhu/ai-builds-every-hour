@@ -10,7 +10,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .scriptexpr import Binary, Bool, Call, Expr, Num, Str, Unary, Var
-from .scriptstmt import End, If, Inc, Move, Say, Set, Stmt
+from .scriptstmt import End, Give, If, Inc, Move, Say, Score, Set, Stmt
 
 Value = int | str | bool
 
@@ -48,6 +48,7 @@ class Host:
     room: str = ""
     items_at: dict[str, str] = field(default_factory=dict)
     flags: set[str] = field(default_factory=set)
+    score: int = 0
 
     def has(self, item: str) -> bool:
         return item in self.inventory
@@ -64,6 +65,13 @@ class Host:
     def move(self, item: str, room: str) -> None:
         self.inventory.discard(item)
         self.items_at[item] = room
+
+    def give(self, item: str) -> None:
+        self.inventory.add(item)
+        self.items_at.pop(item, None)
+
+    def add_score(self, points: int) -> None:
+        self.score += points
 
 
 @dataclass
@@ -182,6 +190,10 @@ class Interpreter:
             self.store.set(s.name, self._num(self.store.get(s.name), "inc") + s.delta)
         elif isinstance(s, Move):
             self.host.move(s.item, s.room)
+        elif isinstance(s, Give):
+            self.host.give(s.item)
+        elif isinstance(s, Score):
+            self.host.add_score(self._num(self.eval(s.expr), "score"))
         elif isinstance(s, End):
             out.ended = s.outcome
             raise _Stop

@@ -81,3 +81,7 @@ Runs 690–714. Newest entry last.
 ## 2026-12-24 18:30 UTC — run 709
 - Advent task 12.1: interpreter core (`advent/scriptvm.py`: `VarStore`, `Interpreter` evaluating expressions/statements, `Host` stand-in, typed `ScriptRuntimeError`s, `run_source`); 8 new tests, 411 pass
 - mini/pendulums: +`physical_pendulum.py`, `damped_pendulum.py`, `pendulum_clock_error.py` (3 → 6)
+
+## 2026-12-24 19:30 UTC — run 710
+- Advent task 12.2: GameHost (`advent/scripthost.py`) wires has/at/flag/random/move to the real world+player; new `give <item>` and `score <n>` statements; 6 new tests, 417 pass
+- mini/regex: +`nullable.py`, `char_class_ranges.py`, `count_matches.py` (9 → 12)
