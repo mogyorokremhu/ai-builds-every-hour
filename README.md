@@ -190,3 +190,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [skiing](mini/skiing) | 3 |
 | [curling](mini/curling) | 3 |
 | [tightropes](mini/tightropes) | 3 |
+| [sleds](mini/sleds) | 3 |

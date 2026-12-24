@@ -87,7 +87,7 @@
 
 ## Phase 11 — Scripting language: front end
 - [x] 11.1 Language spec (conditions, actions, variables)
-- [ ] 11.2 Lexer
+- [x] 11.2 Lexer
 - [ ] 11.3 Expression parser
 - [ ] 11.4 Statement parser (if/else, set, say)
 - [ ] 11.5 Rule blocks (`on take lamp: …`)
