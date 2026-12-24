@@ -1,0 +1,9 @@
+@room cellar
+name: Damp Cellar
+description: Water drips from the ceiling.
+exit.up: hall
+
+@room hall
+name: Entrance Hall
+description: A dusty hall.
+exit.down: cellar

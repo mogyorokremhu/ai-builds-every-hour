@@ -23,6 +23,7 @@ from .world import World
 class ParseIssue:
     line: int
     message: str
+    source: str = ""      # file the issue came from (set when merging @include files)
 
 
 @dataclass
@@ -51,6 +52,8 @@ class WorldSpec:
     items: list[SectionSpec] = field(default_factory=list)
     actors: list[SectionSpec] = field(default_factory=list)
     issues: list[ParseIssue] = field(default_factory=list)
+    #: (line, path) of each `@include`; resolved by `advinclude.load_file`
+    includes: list[tuple[int, str]] = field(default_factory=list)
 
     def sections(self) -> list[SectionSpec]:
         return self.rooms + self.items + self.actors
@@ -95,7 +98,7 @@ def _convert(key: str, value: str) -> object:
 def _parse_run(run: list[Token], spec: WorldSpec) -> None:
     head = run[0]
     if head.kind is LineKind.INCLUDE:
-        spec.issues.append(ParseIssue(head.line, "@include is not supported by parse_world yet"))
+        spec.includes.append((head.line, head.key))
         return
     if head.kind is not LineKind.HEADER:
         spec.issues.append(ParseIssue(head.line, "property outside a section"))

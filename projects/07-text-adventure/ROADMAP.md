@@ -81,7 +81,7 @@
 - [x] 10.2 Section lexer (rooms, items, actors)
 - [x] 10.3 Parser into model objects
 - [x] 10.4 Property blocks and multi-line descriptions
-- [ ] 10.5 Include files
+- [x] 10.5 Include files
 - [ ] 10.6 Loader error messages with line numbers
 - [ ] 10.7 Format tests
 

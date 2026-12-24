@@ -1,0 +1,6 @@
+# Same cellar story, split across files with @include.
+@world
+title: Split Cellar
+start: cellar
+@include rooms.adv
+@include things.adv
