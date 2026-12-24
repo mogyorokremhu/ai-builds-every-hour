@@ -133,7 +133,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [state-machines](mini/state-machines) | 6 |
 | [rhythm](mini/rhythm) | 5 |
 | [bagpipes](mini/bagpipes) | 21 |
-| [knots](mini/knots) | 11 |
+| [knots](mini/knots) | 14 |
 | [tides](mini/tides) | 12 |
 | [manual-computing](mini/manual-computing) | 6 |
 | [weaving](mini/weaving) | 11 |
