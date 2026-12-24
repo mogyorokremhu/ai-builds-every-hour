@@ -90,7 +90,7 @@
 - [x] 11.2 Lexer
 - [x] 11.3 Expression parser
 - [x] 11.4 Statement parser (if/else, set, say)
-- [ ] 11.5 Rule blocks (`on take lamp: …`)
+- [x] 11.5 Rule blocks (`on take lamp: …`)
 - [ ] 11.6 Syntax error reporting
 
 ## Phase 12 — Scripting language: runtime

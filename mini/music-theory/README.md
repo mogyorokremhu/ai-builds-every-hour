@@ -14,3 +14,6 @@ Small music-theory helpers, standard library only. Run from this folder.
 - `key_detection.py` — guess the major key of a melody by scale-fit scoring.
 - `modes_of_key.py` — the seven modes sharing one major scale's notes.
 - `chord_inversions.py` — triad inversions with slash-chord names.
+- `relative_minor.py` — relative major/minor key lookup.
+- `interval_names.py` — name the interval between two notes.
+- `tuning_cents.py` — just vs equal-tempered intervals in cents.

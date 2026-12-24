@@ -69,3 +69,7 @@ Runs 690–714. Newest entry last.
 ## 2026-12-24 15:30 UTC — run 706
 - Advent task 11.4: statement parser (`advent/scriptstmt.py`: Say/Set/Inc/Move/End/If nodes, nested if/else blocks, positioned `ParseError`s, `dump`); 6 new tests, 391 pass
 - mini/optimization: +`newton_raphson.py`, `line_search_backtracking.py`, `linear_program_2d.py` (8 → 11)
+
+## 2026-12-24 16:30 UTC — run 707
+- Advent task 11.5: rule blocks (`advent/scriptrules.py`: `Rule`, `parse_script`, `rules_for` event/noun matching, `dump_rules`); 7 new tests, 398 pass
+- mini/music-theory: +`relative_minor.py`, `interval_names.py`, `tuning_cents.py` (12 → 15)
