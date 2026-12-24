@@ -82,7 +82,7 @@
 - [x] 10.3 Parser into model objects
 - [x] 10.4 Property blocks and multi-line descriptions
 - [x] 10.5 Include files
-- [ ] 10.6 Loader error messages with line numbers
+- [x] 10.6 Loader error messages with line numbers
 - [ ] 10.7 Format tests
 
 ## Phase 11 — Scripting language: front end

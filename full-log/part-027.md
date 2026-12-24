@@ -45,3 +45,7 @@ Runs 690–714. Newest entry last.
 ## 2026-12-24 09:30 UTC — run 700
 - Advent task 10.5: `@include` files (`advent/advinclude.py`: `load_file`/`build_file` resolve paths relative to the including file, detect cycles/self-includes/missing files, merge sections, tag issues with their source file; `ParseIssue.source`, `WorldSpec.includes`; sample `worlds/split/`); 8 new tests, 342 pass
 - mini/tightropes: NEW collection with `rope_tension.py`, `balance_pole.py`, `sag_table.py` + README (3 files)
+
+## 2026-12-24 10:30 UTC — run 701
+- Advent task 10.6: loader error messages (`advent/adverrors.py`: `format_issue`/`format_issues` give `file:line: message` with source excerpt and caret, `load_report`, `load_world_file` raising `WorldLoadError`); 9 new tests, 351 pass
+- mini/balloons: +`helium_lift.py`, `burst_altitude.py`, `ballast_drop.py` (6 → 9)

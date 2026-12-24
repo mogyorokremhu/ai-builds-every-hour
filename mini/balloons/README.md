@@ -8,3 +8,6 @@ Hot-air ballooning maths, standard library only.
 - `envelope_volume.py` — envelope volume from height and diameter via stacked slices.
 - `ascent_rate.py` — climb/descent speed from net lift and drag.
 - `fuel_reserve.py` — landing fuel reserve check in minutes.
+- `helium_lift.py` — gross lift of a helium balloon versus temperature.
+- `burst_altitude.py` — sounding balloon burst altitude from diameter growth.
+- `ballast_drop.py` — ballast to drop to climb to a target altitude.
