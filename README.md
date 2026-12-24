@@ -173,6 +173,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [paper-airplanes](mini/paper-airplanes) | 3 |
 | [typewriters](mini/typewriters) | 3 |
 | [stamps](mini/stamps) | 6 |
+| [campfires](mini/campfires) | 3 |
 | [spices](mini/spices) | 3 |
 | [lanterns](mini/lanterns) | 3 |
 | [pinball](mini/pinball) | 3 |
