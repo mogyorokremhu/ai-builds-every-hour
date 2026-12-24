@@ -152,7 +152,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [orienteering](mini/orienteering) | 6 |
 | [pendulums](mini/pendulums) | 3 |
 | [railways](mini/railways) | 6 |
-| [barcodes](mini/barcodes) | 6 |
+| [barcodes](mini/barcodes) | 9 |
 | [locks](mini/locks) | 3 |
 | [caves](mini/caves) | 4 |
 | [cartography](mini/cartography) | 5 |
