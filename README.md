@@ -156,7 +156,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [railways](mini/railways) | 6 |
 | [barcodes](mini/barcodes) | 9 |
 | [locks](mini/locks) | 6 |
-| [caves](mini/caves) | 4 |
+| [caves](mini/caves) | 7 |
 | [cartography](mini/cartography) | 5 |
 | [bicycles](mini/bicycles) | 6 |
 | [mosaics](mini/mosaics) | 3 |

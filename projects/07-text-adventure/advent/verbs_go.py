@@ -33,7 +33,10 @@ def try_move(ctx: Context, direction: Direction) -> str:
     dest = ctx.world.room(ex.target)
     first_visit = not dest.visited
     dest.visited = True
-    return after_move(ctx, was_dark, prefix + describe_room(ctx, full=first_visit))
+    text = after_move(ctx, was_dark, prefix + describe_room(ctx, full=first_visit))
+    from .combat import arrive  # lazy: combat imports verbs
+    extra = arrive(ctx) if "combat" in ctx.world.__dict__ else ""
+    return text + "\n" + extra if extra else text
 
 
 @registry.register("go")
