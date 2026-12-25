@@ -35,3 +35,6 @@ Tiny text-mode automata, each self-contained.
 - `rule_symmetry_classes.py` — the 256 elementary rules grouped by mirror/complement symmetry into 88 classes.
 - `generations_starwars.py` — Generations rule B2/S345/C4 with fading dying states.
 - `hpp_gas.py` — HPP lattice gas with particle and momentum conservation checks.
+- `lifelike_census.py` — runs six Life-like B/S rules from one soup and compares their densities.
+- `rule_entropy.py` — 3-block entropy of elementary rules' space-time diagrams.
+- `glider_count.py` — checks a pattern is a Life glider by shifting after 4 generations.

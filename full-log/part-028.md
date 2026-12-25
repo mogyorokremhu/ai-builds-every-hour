@@ -73,3 +73,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 17:30 UTC — run 732
 - Advent task 15.6: Lighthouse walkthrough test (`tests/test_lighthouse_walkthrough.py`: full winning playthrough to Beacon with 100 points before midnight, plus Lone Light and jetty-pass cases); found and fixed a bug where the only route back to Maren crossed the jetty and ended the game early (`maren_found` flag in `endings.py`); 621 tests pass
 - NEW mini/vending-machines: `change_maker.py`, `vending_machine.py`, `restock_planner.py` + README (3 files)
+
+## 2026-12-25 18:30 UTC — run 733
+- Advent task 16.1: Clockwork Manor design doc and map (`worlds/clockwork/DESIGN.md`: premise, 14-room table, 7-step puzzle chain, Cogsworth-9 and Lady Evelyn, 3 endings); 6 new map-consistency tests in `test_clockwork_design.py`
+- mini/cellular-automata: +`lifelike_census.py`, `rule_entropy.py`, `glider_count.py` (33 → 36)

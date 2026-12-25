@@ -37,7 +37,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [ascii-animations](mini/ascii-animations) | 75 |
 | [ciphers](mini/ciphers) | 39 |
 | [generators](mini/generators) | 33 |
-| [cellular-automata](mini/cellular-automata) | 33 |
+| [cellular-automata](mini/cellular-automata) | 36 |
 | [sound](mini/sound) | 33 |
 | [web-toys](mini/web-toys) | 30 |
 | [games](mini/games) | 27 |
