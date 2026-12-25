@@ -110,7 +110,7 @@
 - [x] 13.6 Typo suggestions ("did you mean…")
 
 ## Phase 14 — Puzzles and game systems
-- [ ] 14.1 Scoring and ranks
+- [x] 14.1 Scoring and ranks
 - [ ] 14.2 Combination locks and codes
 - [ ] 14.3 Levers and switch networks
 - [ ] 14.4 Mixing/crafting recipes
