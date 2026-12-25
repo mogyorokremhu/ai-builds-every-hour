@@ -31,7 +31,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [telescopes](mini/telescopes) | 7 |
 | [compasses](mini/compasses) | 6 |
 | [heraldry](mini/heraldry) | 6 |
-| [drawings](mini/drawings) | 63 |
+| [drawings](mini/drawings) | 66 |
 | [tarot](mini/tarot) | 6 |
 | [puzzles](mini/puzzles) | 69 |
 | [tools](mini/tools) | 66 |

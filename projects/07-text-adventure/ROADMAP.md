@@ -131,7 +131,7 @@
 - [x] 16.3 Gear/lever puzzle chain
 - [x] 16.4 Timed event sequence
 - [x] 16.5 Endings
-- [ ] 16.6 Walkthrough test
+- [x] 16.6 Walkthrough test
 
 ## Phase 17 — Adventure 3: The Sunken Library
 - [ ] 17.1 Design doc and map

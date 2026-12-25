@@ -67,3 +67,6 @@ Small, self-contained Python art scripts. Most use the built-in `turtle` module
 | `ascii_heart_curve.py` | Parametric heart curve |
 | `ascii_zigzag_tide.py` | Layered zigzag tide lines |
 | `ascii_nested_squares.py` | Concentric squares with alternating characters |
+| `ascii_nephroid.py` | Two-cusped kidney curve from a rolling circle |
+| `ascii_superformula.py` | Gielis superformula morphing stars and flowers |
+| `ascii_rose_petals.py` | Maurer rose woven from straight chords |
