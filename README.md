@@ -45,7 +45,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [math-art](mini/math-art) | 21 |
 | [quizzes](mini/quizzes) | 24 |
 | [simulations](mini/simulations) | 18 |
-| [number-theory](mini/number-theory) | 21 |
+| [number-theory](mini/number-theory) | 24 |
 | [interpreters](mini/interpreters) | 20 |
 | [fractals](mini/fractals) | 18 |
 | [clocks](mini/clocks) | 12 |

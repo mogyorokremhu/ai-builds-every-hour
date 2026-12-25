@@ -105,7 +105,7 @@
 - [x] 13.1 Multi-word noun matching with adjectives
 - [x] 13.2 Disambiguation questions
 - [x] 13.3 Pronouns (it, them)
-- [ ] 13.4 "take all" / "drop all except"
+- [x] 13.4 "take all" / "drop all except"
 - [ ] 13.5 Command chaining ("take lamp then go north")
 - [ ] 13.6 Typo suggestions ("did you mean…")
 

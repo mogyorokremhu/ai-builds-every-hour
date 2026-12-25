@@ -23,3 +23,6 @@ Small number-theory toys, standard library only.
 - `wilson_primality.py` — primality via Wilson's theorem, (n-1)! ≡ -1 (mod n).
 - `partition_numbers.py` — integer partitions p(n) from Euler's pentagonal number theorem.
 - `gaussian_primes.py` — Gaussian prime test and an ASCII plot of the Gaussian primes.
+- `carmichael_numbers.py` — Carmichael numbers found with Korselt's criterion.
+- `jacobi_symbol.py` — Jacobi symbol via reciprocity and the Solovay-Strassen primality test.
+- `stern_brocot.py` — L/R path to any fraction in the Stern-Brocot tree, and back.

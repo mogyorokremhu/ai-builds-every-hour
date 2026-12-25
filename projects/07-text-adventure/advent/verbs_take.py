@@ -1,6 +1,7 @@
 """take / drop / inventory handlers (tasks 3.3-3.4). Importing registers them."""
 from __future__ import annotations
 
+from . import allexcept
 from .errors import unknown_noun_message
 from .item_lookup import find_visible
 from .parser import Command
@@ -30,11 +31,13 @@ def take(ctx: Context, cmd: Command) -> str:
         from .verbs_containers import take_from_command
         return take_from_command(ctx, cmd)
     noun = cmd.noun.strip().lower()
-    if noun in ALL_WORDS:
+    excluded = allexcept.parse_all(noun)
+    if excluded is not None:
         loose = [i for i in ctx.world.items_in(ctx.player.location) if i.portable]
+        loose, unknown = allexcept.select(loose, excluded)
         if not loose:
             return "There is nothing here you can take."
-        return "\n".join(f"{i.name}: {_take_one(ctx, i)}" for i in loose)
+        return allexcept.unknown_note(unknown) + "\n".join(f"{i.name}: {_take_one(ctx, i)}" for i in loose)
     item = find_visible(ctx, noun)
     if item is None:
         return unknown_noun_message(cmd.noun)
@@ -51,10 +54,12 @@ def drop(ctx: Context, cmd: Command) -> str:
     """'drop lamp' puts a carried item down; 'drop all' empties the inventory."""
     noun = cmd.noun.strip().lower()
     carried = [ctx.world.item(i) for i in ctx.player.inventory if i not in ctx.player.worn]
-    if noun in ALL_WORDS:
+    excluded = allexcept.parse_all(noun)
+    if excluded is not None:
+        carried, unknown = allexcept.select(carried, excluded)
         if not carried:
             return "You aren't carrying anything you can drop."
-        return "\n".join(f"{i.name}: {_drop_one(ctx, i)}" for i in carried)
+        return allexcept.unknown_note(unknown) + "\n".join(f"{i.name}: {_drop_one(ctx, i)}" for i in carried)
     item = find_visible(ctx, noun)
     if item is None:
         return unknown_noun_message(cmd.noun)
