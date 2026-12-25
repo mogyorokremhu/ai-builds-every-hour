@@ -59,7 +59,11 @@ class Registry:
 
     def run_line(self, ctx: Context, line: str) -> str:
         """Parse a raw input line (with synonyms/shortcuts) and dispatch it."""
-        from . import disambig, pronouns  # lazy: they import item_lookup
+        from . import chain, disambig, pronouns  # lazy: they import item_lookup
+        if ctx.pending_disambig is None:
+            parts = chain.split_chain(line)
+            if len(parts) > 1:
+                return chain.run_chain(parts, lambda p: self.run_line(ctx, p))
         if ctx.pending_disambig is not None:
             line = disambig.resolve(ctx, line) or line
         try:
