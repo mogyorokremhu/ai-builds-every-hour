@@ -33,3 +33,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 07:30 UTC — run 722
 - Advent task 14.2: combination locks (`advent/codelocks.py`: `dial 3 1 4 on keypad` / `dial safe with 314`, mastermind-style feedback, jam after N failures, unlocks a door and pays a scoring award); 12 new tests, 531 pass
 - mini/volcanoes: +`ash_fall.py`, `magma_viscosity.py`, `lahar_travel.py` (3 → 6)
+
+## 2026-12-25 08:30 UTC — run 723
+- Advent task 14.3: levers and switch networks (`advent/switches.py`: multi-position levers, `pull`/`flip`/`throw`/`toggle`, `adjust lever to 3`, `levers` listing, linked levers with cycle-safe propagation, pattern gates that unlock/relock doors and pay a scoring award); 13 new tests, 544 pass
+- mini/locks: +`bitting_code.py`, `shear_line.py`, `key_wear.py` (3 → 6)

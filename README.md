@@ -154,7 +154,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [pendulums](mini/pendulums) | 6 |
 | [railways](mini/railways) | 6 |
 | [barcodes](mini/barcodes) | 9 |
-| [locks](mini/locks) | 3 |
+| [locks](mini/locks) | 6 |
 | [caves](mini/caves) | 4 |
 | [cartography](mini/cartography) | 5 |
 | [bicycles](mini/bicycles) | 6 |
