@@ -5,3 +5,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 00:30 UTC — run 715
 - Advent task 13.1: multi-word noun matching (`advent/nounmatch.py`: scored matching with adjectives in any order, ambiguity helper, mismatched-adjective helper; `find_visible` falls back to it); 9 new tests, 454 pass
 - mini/logic: +`carry_lookahead.py`, `karnaugh_groups.py`, `jk_flipflop.py` (15 → 18)
+
+## 2026-12-25 01:30 UTC — run 716
+- Advent task 13.2: disambiguation questions (`advent/disambig.py`: 'take key' with two keys asks 'Which do you mean...?'; answer by adjective, ordinal or 'the brass one'; hooked into `run_line`); 11 new tests, 465 pass
+- mini/fountains: new collection with `jet_height.py`, `torricelli.py`, `pump_power.py` (0 → 3)

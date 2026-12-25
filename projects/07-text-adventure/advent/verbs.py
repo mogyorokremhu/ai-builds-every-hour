@@ -28,6 +28,7 @@ class Context:
     slots: dict[str, str] = field(default_factory=dict)  # named save slots (task 9.3)
     undo_state: str = ""  # state just before the last command that changed the world (task 9.5)
     script: object | None = None  # optional ScriptHooks (task 12.3)
+    pending_disambig: tuple | None = None  # (line, phrase, item ids) after a 'Which do you mean?' (task 13.2)
 
 
 Handler = Callable[[Context, Command], str]
@@ -57,12 +58,19 @@ class Registry:
 
     def run_line(self, ctx: Context, line: str) -> str:
         """Parse a raw input line (with synonyms/shortcuts) and dispatch it."""
+        from . import disambig  # lazy: disambig imports item_lookup
+        if ctx.pending_disambig is not None:
+            line = disambig.resolve(ctx, line) or line
         try:
             cmd = parse_normalized(line)
         except ParseError as e:
             return str(e)
         if cmd.verb != "again":
             ctx.last_line = line
+        if self.has(cmd.verb):
+            ask = disambig.check(ctx, cmd, line)
+            if ask:
+                return ask
         return self.dispatch(ctx, cmd)
 
     def dispatch(self, ctx: Context, cmd: Command) -> str:

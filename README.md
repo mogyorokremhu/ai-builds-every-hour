@@ -193,3 +193,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [sleds](mini/sleds) | 3 |
 | [trebuchets](mini/trebuchets) | 3 |
 | [crosswords](mini/crosswords) | 3 |
+| [fountains](mini/fountains) | 3 |
