@@ -121,7 +121,7 @@
 - [x] 15.1 Design doc and map
 - [x] 15.2 Rooms and items file
 - [x] 15.3 Puzzles and scripts
-- [ ] 15.4 NPC dialogue
+- [x] 15.4 NPC dialogue
 - [ ] 15.5 Endings
 - [ ] 15.6 Walkthrough test
 

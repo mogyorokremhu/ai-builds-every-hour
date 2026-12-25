@@ -29,3 +29,6 @@ Fishkeeping maths, standard library only.
 - `salinity_convert.py` — specific gravity, ppt and conductivity conversion with a salinity class.
 - `top_off_rate.py` — ATO reservoir days, pump runtime and salinity drift if the top-off fails.
 - `bubble_rate_air.py` — airflow needed, depth derating and air-stone count.
+- `oxygen_saturation.py` — dissolved oxygen saturation from temperature, salinity and altitude, with a risk class.
+- `uv_sterilizer_dose.py` — UV dose from lamp watts and flow, max flow per target organism, lamp life.
+- `substrate_volume.py` — sloped substrate volume, mass, bag count and slope angle.

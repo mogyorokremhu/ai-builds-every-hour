@@ -61,3 +61,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 14:30 UTC — run 729
 - Advent task 15.3: Lighthouse puzzles (`worlds/lighthouse/puzzles.py` + `puzzles.advs`: real doors/containers, driftwood key, hatch+crowbar, logbook-coded drawer lock, dark oil store with fuelled lantern, wick+oil recipe, three-peal bell revealing the flare, hidden sea cave/roof gallery exits, midnight timer, lamp-lighting finale, 90 pts of awards); 11 new tests, 594 pass
 - mini/dyeing: +`fastness_test.py`, `ombre_gradient.py`, `batch_cost.py` (3 → 6)
+
+## 2026-12-25 15:30 UTC — run 730
+- Advent task 15.4: Lighthouse NPCs (`worlds/lighthouse/npcs.py`: Maren branching dialogue tree + ask topics + oilskin/flare/logbook reactions; Pip gift rules and a shingle thief who steals shiny carried items into the bell-tower roost unless befriended with the lifebuoy); 11 new tests, 605 pass
+- mini/aquariums: +`oxygen_saturation.py`, `uv_sterilizer_dose.py`, `substrate_volume.py` (27 → 30)
