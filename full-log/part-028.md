@@ -89,3 +89,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 21:30 UTC — run 736
 - Advent task 16.4: Clockwork timed events (`worlds/clockwork/cw_timed.py`: 80-turn midnight chime with 40/15/5 warnings that seizes the house, coal + match boiler that burns 18 turns, `temper steel` in steam makes the mainspring, orrery drawer dial lock 312 with a plaque clue holding the pendulum bob; +25 pts); also wired the world's containers in `cw_puzzles.py`; 9 new tests, 653 pass
 - NEW mini/pulleys: `mechanical_advantage.py`, `block_and_tackle_planner.py`, `differential_hoist.py` + README (3 files)
+
+## 2026-12-25 22:30 UTC — run 737
+- Advent task 16.5: Clockwork endings (`worlds/clockwork/cw_endings.py`: `wind`/`oil cogsworth` (+15 each), `start clock` in the belfry with escapement, mainspring and bob (+20) ends as Heir of Time (butler wound and oiled) or Caretaker; midnight seizing ends as Seized); 12 new tests, 665 pass
+- mini/esolangs: +`cyclic_tag.py`, `thue.py`, `bf_run_length.py` (12 → 15)
