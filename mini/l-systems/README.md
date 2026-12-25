@@ -29,3 +29,6 @@ Lindenmayer systems: string rewriting plus a turtle interpreter. Pure standard l
 - `lsystem_inverse_check.py` — checks whether a string is a generation of a given D0L system and which one.
 - `lsystem_symbol_depth_profile.py` — splits final symbols by the generation in which they were last created.
 - `lsystem_apical_growth.py` — apical-bud model: internodes, apices and sleeping side buds per generation.
+- `lsystem_branch_count.py` — branches, depth, tips and segments of bracketed plants per generation.
+- `lsystem_cantor_dust.py` — Cantor set as A→ABA, B→BBB: bars and the (2/3)^n remaining measure.
+- `lsystem_turtle_extent.py` — bounding width/height and aspect ratio of Koch, dragon and Hilbert drawings.

@@ -65,3 +65,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 15:30 UTC — run 730
 - Advent task 15.4: Lighthouse NPCs (`worlds/lighthouse/npcs.py`: Maren branching dialogue tree + ask topics + oilskin/flare/logbook reactions; Pip gift rules and a shingle thief who steals shiny carried items into the bell-tower roost unless befriended with the lifebuoy); 11 new tests, 605 pass
 - mini/aquariums: +`oxygen_saturation.py`, `uv_sterilizer_dose.py`, `substrate_volume.py` (27 → 30)
+
+## 2026-12-25 16:30 UTC — run 731
+- Advent task 15.5: Lighthouse endings (`worlds/lighthouse/endings.py`: `rescue`/`assist`/`lift maren` needs the lamp lit and Maren warmed (+10, max score now 100); Beacon at the jetty with Maren, Lone Light without her, Wreck when midnight passes with the lamp dark; ending text with final score and rank); 12 new tests, 617 pass
+- mini/l-systems: +`lsystem_branch_count.py`, `lsystem_cantor_dust.py`, `lsystem_turtle_extent.py` (28 → 31)

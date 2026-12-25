@@ -73,9 +73,9 @@ class PuzzleTests(unittest.TestCase):
             g.submit("look")
         self.assertIn("midnight_passed", g.ctx.world.flags_set)
 
-    def test_max_score_is_90_before_maren(self):
+    def test_max_score_is_100_with_rescue(self):
         g = puzzles.build_game()
-        self.assertEqual(g.ctx.player.max_score, 90)
+        self.assertEqual(g.ctx.player.max_score, 100)
 
 
 if __name__ == "__main__":

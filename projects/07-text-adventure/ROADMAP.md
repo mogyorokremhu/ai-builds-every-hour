@@ -122,7 +122,7 @@
 - [x] 15.2 Rooms and items file
 - [x] 15.3 Puzzles and scripts
 - [x] 15.4 NPC dialogue
-- [ ] 15.5 Endings
+- [x] 15.5 Endings
 - [ ] 15.6 Walkthrough test
 
 ## Phase 16 — Adventure 2: Clockwork Manor

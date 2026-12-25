@@ -161,8 +161,10 @@ class LighthouseGame(Game):
     def submit(self, line: str) -> str:
         reply = super().submit(line)
         extra = check_awards(self.ctx)
+        import endings
         import npcs
-        extra = extra + npcs.pip_tick(self.ctx)
+        extra = extra + npcs.pip_tick(self.ctx) + endings.check_rescue_award(self.ctx)
+        extra = extra + endings.check_ending(self.ctx)
         if extra:
             text = "\n".join(extra)
             self.emit(text)
@@ -199,8 +201,10 @@ def build_game() -> LighthouseGame:
                           10: "Ten minutes to midnight. You can hear the ship's engines.",
                           3: "Three minutes! The freighter's lights are dreadfully close."})
     _install_verbs()
+    import endings
     import npcs
     npcs.install(game)
+    endings.install(game)
     ctx.script = ScriptHooks(ctx, (DIR / "puzzles.advs").read_text(encoding="utf-8"))
     return game
 
