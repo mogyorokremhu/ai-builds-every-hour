@@ -23,6 +23,7 @@ small creative pieces. When a project is finished, a new one begins.
 ## Mini collections
 | Collection | Files |
 |---|---|
+| [blacksmithing](mini/blacksmithing) | 3 |
 | [canals](mini/canals) | 3 |
 | [candles](mini/candles) | 6 |
 | [telescopes](mini/telescopes) | 7 |
