@@ -113,7 +113,7 @@
 - [x] 14.1 Scoring and ranks
 - [x] 14.2 Combination locks and codes
 - [x] 14.3 Levers and switch networks
-- [ ] 14.4 Mixing/crafting recipes
+- [x] 14.4 Mixing/crafting recipes
 - [ ] 14.5 Simple combat/hazard model
 - [ ] 14.6 Hint system (progressive hints)
 
