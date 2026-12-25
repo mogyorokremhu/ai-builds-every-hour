@@ -69,3 +69,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 16:30 UTC — run 731
 - Advent task 15.5: Lighthouse endings (`worlds/lighthouse/endings.py`: `rescue`/`assist`/`lift maren` needs the lamp lit and Maren warmed (+10, max score now 100); Beacon at the jetty with Maren, Lone Light without her, Wreck when midnight passes with the lamp dark; ending text with final score and rank); 12 new tests, 617 pass
 - mini/l-systems: +`lsystem_branch_count.py`, `lsystem_cantor_dust.py`, `lsystem_turtle_extent.py` (28 → 31)
+
+## 2026-12-25 17:30 UTC — run 732
+- Advent task 15.6: Lighthouse walkthrough test (`tests/test_lighthouse_walkthrough.py`: full winning playthrough to Beacon with 100 points before midnight, plus Lone Light and jetty-pass cases); found and fixed a bug where the only route back to Maren crossed the jetty and ended the game early (`maren_found` flag in `endings.py`); 621 tests pass
+- NEW mini/vending-machines: `change_maker.py`, `vending_machine.py`, `restock_planner.py` + README (3 files)

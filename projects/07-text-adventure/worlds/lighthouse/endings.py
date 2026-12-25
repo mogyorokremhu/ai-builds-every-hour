@@ -2,8 +2,8 @@
 
 * `rescue maren` (also `assist`/`lift`) at the bell tower, once the lamp burns and Maren has been
   warmed with the oilskin, carries her down: +10 points (the last ten of the 100).
-* Reaching the jetty with the lamp lit ends the game: *Beacon* if Maren was rescued, otherwise
-  *Lone Light*.
+* Reaching the jetty with the lamp lit ends the game: *Beacon* if Maren was rescued, *Lone Light* if
+  you never found her. Once you have seen her in the bell tower the jetty only reminds you to fetch her.
 * If midnight passes with the lamp dark the game ends at once with *Wreck*.
 `check_ending(ctx)` is called after every command; `ending_of(world)` reports which ending fired.
 """
@@ -85,6 +85,14 @@ def check_ending(ctx: Context) -> list[str]:
     f = _flags(w)
     if "midnight_passed" in f and "lamp_lit" not in f:
         return _finish(ctx, "wreck")
+    if ctx.player.location == "bell_tower":
+        f.add("maren_found")
     if "lamp_lit" in f and ctx.player.location == "jetty":
-        return _finish(ctx, "beacon" if "maren_rescued" in f else "lone_light")
+        if "maren_rescued" in f:
+            return _finish(ctx, "beacon")
+        if "maren_found" in f:
+            # The way back to the tower crosses the jetty, so passing through must not end the game.
+            return ["You pause on the jetty. Maren is still up in the bell tower; the cliff path east of the "
+                    "shingle leads back to her."]
+        return _finish(ctx, "lone_light")
     return []
