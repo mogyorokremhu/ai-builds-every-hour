@@ -130,7 +130,7 @@
 - [x] 16.2 Rooms and items file
 - [x] 16.3 Gear/lever puzzle chain
 - [x] 16.4 Timed event sequence
-- [ ] 16.5 Endings
+- [x] 16.5 Endings
 - [ ] 16.6 Walkthrough test
 
 ## Phase 17 — Adventure 3: The Sunken Library

@@ -14,3 +14,6 @@ Tiny esoteric-language tools, standard library only.
 - `smallfuck.py` — Smallfuck: bit-tape Brainfuck with `*` flip and halting at tape edges.
 - `bf_to_ook.py` — converts Brainfuck to Ook! and back with a round-trip check.
 - `pdoubleprime.py` — small P'' style bit-tape language (R, L, F, loops) with a wrapping tape.
+- `cyclic_tag.py` — cyclic tag system stepper: cyclic productions, leftmost-bit read, step history.
+- `thue.py` — Thue string-rewriting interpreter with `~` output and `:::` input rules.
+- `bf_run_length.py` — Brainfuck run-length folder showing how compressible a program is.
