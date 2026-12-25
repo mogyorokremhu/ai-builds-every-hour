@@ -17,3 +17,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `nines_complement.py` — 9's complement and subtraction with end-around carry.
 - `bead_parity.py` — beads pushed to the bar for a number, and an odd/even slip check.
 - `rod_shift_multiply.py` — multiply by 10^k, 5 and 25 with rod shifts and halving.
+- `cube_root_hint.py` — integer cube root found digit by digit, rod by rod.
+- `rod_checksum.py` — casting out nines to check abacus sums and products.
+- `bead_gray.py` — Gray-code counting where each step moves one bead.

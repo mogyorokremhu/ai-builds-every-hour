@@ -9,3 +9,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 01:30 UTC — run 716
 - Advent task 13.2: disambiguation questions (`advent/disambig.py`: 'take key' with two keys asks 'Which do you mean...?'; answer by adjective, ordinal or 'the brass one'; hooked into `run_line`); 11 new tests, 465 pass
 - mini/fountains: new collection with `jet_height.py`, `torricelli.py`, `pump_power.py` (0 → 3)
+
+## 2026-12-25 02:30 UTC — run 717
+- Advent task 13.3: pronouns (`advent/pronouns.py`: 'it'/'them' refer to the last mentioned item; 'take them' runs once per remembered item; unknown referent gets a message; hooked into `run_line`); 10 new tests, 475 pass
+- mini/abacus: +`cube_root_hint.py`, `rod_checksum.py`, `bead_gray.py` (15 → 18)

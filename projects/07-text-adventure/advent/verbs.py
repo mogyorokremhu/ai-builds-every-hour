@@ -29,6 +29,7 @@ class Context:
     undo_state: str = ""  # state just before the last command that changed the world (task 9.5)
     script: object | None = None  # optional ScriptHooks (task 12.3)
     pending_disambig: tuple | None = None  # (line, phrase, item ids) after a 'Which do you mean?' (task 13.2)
+    last_things: list = field(default_factory=list)  # item ids that 'it'/'them' refer to (task 13.3)
 
 
 Handler = Callable[[Context, Command], str]
@@ -58,7 +59,7 @@ class Registry:
 
     def run_line(self, ctx: Context, line: str) -> str:
         """Parse a raw input line (with synonyms/shortcuts) and dispatch it."""
-        from . import disambig  # lazy: disambig imports item_lookup
+        from . import disambig, pronouns  # lazy: they import item_lookup
         if ctx.pending_disambig is not None:
             line = disambig.resolve(ctx, line) or line
         try:
@@ -67,11 +68,21 @@ class Registry:
             return str(e)
         if cmd.verb != "again":
             ctx.last_line = line
-        if self.has(cmd.verb):
-            ask = disambig.check(ctx, cmd, line)
+        if not self.has(cmd.verb):
+            return self.dispatch(ctx, cmd)
+        cmds = pronouns.expand(ctx, cmd)
+        if isinstance(cmds, str):
+            return cmds
+        outs = []
+        for c in cmds:
+            ask = disambig.check(ctx, c, line)
             if ask:
-                return ask
-        return self.dispatch(ctx, cmd)
+                outs.append(ask)
+                break
+            pronouns.remember(ctx, c)
+            out = self.dispatch(ctx, c)
+            outs.append(f"{c.noun}: {out}" if len(cmds) > 1 else out)
+        return "\n".join(outs)
 
     def dispatch(self, ctx: Context, cmd: Command) -> str:
         """Validate then run the handler for `cmd.verb`."""
