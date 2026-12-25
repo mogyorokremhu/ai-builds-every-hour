@@ -59,7 +59,7 @@ class Registry:
 
     def run_line(self, ctx: Context, line: str) -> str:
         """Parse a raw input line (with synonyms/shortcuts) and dispatch it."""
-        from . import chain, disambig, pronouns  # lazy: they import item_lookup
+        from . import chain, disambig, pronouns, typo  # lazy: they import item_lookup
         if ctx.pending_disambig is None:
             parts = chain.split_chain(line)
             if len(parts) > 1:
@@ -73,7 +73,10 @@ class Registry:
         if cmd.verb != "again":
             ctx.last_line = line
         if not self.has(cmd.verb):
-            return self.dispatch(ctx, cmd)
+            out = self.dispatch(ctx, cmd)
+            if out == unknown_verb_message(cmd.verb) or cmd.verb in out:
+                out += typo.verb_hint(cmd.verb, self.verbs())
+            return out
         cmds = pronouns.expand(ctx, cmd)
         if isinstance(cmds, str):
             return cmds
@@ -85,6 +88,8 @@ class Registry:
                 break
             pronouns.remember(ctx, c)
             out = self.dispatch(ctx, c)
+            if out.startswith("You can't see any") and c.noun:
+                out += typo.noun_hint(ctx, c.noun)
             outs.append(f"{c.noun}: {out}" if len(cmds) > 1 else out)
         return "\n".join(outs)
 

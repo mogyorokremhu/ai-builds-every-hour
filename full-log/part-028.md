@@ -21,3 +21,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 04:30 UTC — run 719
 - Advent task 13.5: command chaining (`advent/chain.py`: "take lamp then go north" splits on then/;/. and runs in order, echoing each command, stopping after the first failed step; hooked into `run_line`); 11 new tests, 495 pass
 - mini/candles: +`wax_volume.py`, `cooling_curve.py`, `scent_throw.py` (3 → 6)
+
+## 2026-12-25 05:30 UTC — run 720
+- Advent task 13.6: typo suggestions (`advent/typo.py`: closest-verb/noun via difflib plus a transposition check; "tkae key" -> "Did you mean 'take'?", "take kye" -> "Did you mean 'key'?"; hooked into `run_line`); 14 new tests, 509 pass
+- mini/canals: new collection with `lock_fill_time.py`, `water_saved.py`, `flight_summit.py` (0 → 3)
