@@ -90,7 +90,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [music-theory](mini/music-theory) | 12 |
 | [string-algos](mini/string-algos) | 12 |
 | [chemistry](mini/chemistry) | 12 |
-| [esolangs](mini/esolangs) | 12 |
+| [esolangs](mini/esolangs) | 15 |
 | [networking](mini/networking) | 12 |
 | [cheesemaking](mini/cheesemaking) | 6 |
 | [markov](mini/markov) | 12 |
