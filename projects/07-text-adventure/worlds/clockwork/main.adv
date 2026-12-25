@@ -1,0 +1,12 @@
+# Clockwork Manor (Adventure 2) - see DESIGN.md.
+@world
+title: Clockwork Manor
+start: gate
+author: Advent team
+version: 1
+intro: |
+  Thorne Manor looms behind its iron gate, every window dark. Somewhere inside, the great
+  clock has stopped at 11:47. You have until the midnight chime to wind the old house
+  back to life, or it will lock itself around you for good.
+@include rooms.adv
+@include items.adv

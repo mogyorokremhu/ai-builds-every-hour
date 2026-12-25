@@ -1,0 +1,188 @@
+# Clockwork Manor items (24) and actors (2).
+@item music_box
+name: music box
+aliases: box, musicbox
+description: A rosewood music box with a slot for a pin cylinder. A tiny key hole shows inside the lid.
+portable: no
+container: yes
+open: no
+location: music_room
+
+@item winding_key
+name: winding key
+aliases: key, butler key
+description: A tiny silver key stamped with a cog and the number 9.
+weight: 1
+location: music_box
+
+@item toy_chest
+name: toy chest
+aliases: chest
+description: A painted chest of toys, its lid propped open.
+portable: no
+container: yes
+open: yes
+location: nursery
+
+@item pin_cylinder
+name: pin cylinder
+aliases: cylinder, pins
+description: A brass cylinder studded with pins in a careful pattern, labelled "Greensleeves".
+weight: 1
+location: toy_chest
+
+@item match
+name: safety match
+aliases: match, matches
+description: A single dry match in a tiny tin.
+weight: 1
+location: toy_chest
+
+@item coal
+name: lump of coal
+aliases: coal, lump
+description: A heavy lump of good black coal.
+weight: 2
+location: gear_cellar
+
+@item boiler_stove
+name: boiler fire door
+aliases: boiler, firebox, fire door
+description: The cast-iron firebox of the great boiler. It is empty and cold.
+portable: no
+container: yes
+open: no
+location: boiler
+
+@item vol_1893
+name: green volume
+aliases: green book, 1893, green volume
+description: A green book spine-stamped THORNE, VOL. I - 1893.
+weight: 1
+location: library
+
+@item vol_1907
+name: red volume
+aliases: red book, 1907, red volume
+description: A red book spine-stamped THORNE, VOL. II - 1907.
+weight: 1
+location: library
+
+@item vol_1921
+name: blue volume
+aliases: blue book, 1921, blue volume
+description: A blue book spine-stamped THORNE, VOL. III - 1921.
+weight: 1
+location: library
+
+@item portraits
+name: family portraits
+aliases: portraits, paintings, portrait
+description: Three portraits are dated by their brass plaques: Silas 1893, Horatio 1907 and young Evelyn 1921. Each name has a tiny arrow pointing to a book colour.
+portable: no
+location: gallery
+
+@item gallery_lamp
+name: brass wall lamp
+aliases: wall lamp, lamp
+description: An unlit wall lamp with a glass shade, set beside the portrait of Lady Evelyn.
+portable: no
+location: gallery
+
+@item spring_steel
+name: spring steel strip
+aliases: steel, strip, spring
+description: A coil of blued steel strip, too stiff and brittle to use as it is.
+weight: 1
+location: workshop
+
+@item escapement
+name: brass escapement
+aliases: escapement, anchor
+description: A beautifully cut brass escapement wheel and anchor.
+weight: 1
+location: workshop
+
+@item mainspring
+name: tempered mainspring
+aliases: mainspring, tempered spring
+description: A supple, glossy mainspring, tempered in boiler steam. Not in play until crafted.
+
+@item orrery_globe
+name: glass globe
+aliases: globe, glass globe, planets
+description: A glass globe at the heart of the orrery. Three planets hang above it on adjustable arms. A small drawer is set into the base.
+portable: no
+location: orrery
+
+@item orrery_drawer
+name: orrery drawer
+aliases: drawer
+description: A narrow drawer with a three-dial planetary lock.
+portable: no
+container: yes
+open: no
+location: orrery
+
+@item pendulum_bob
+name: pendulum bob
+aliases: bob, pendulum
+description: A heavy, perfectly balanced brass bob.
+weight: 3
+location: orrery_drawer
+
+@item lever_a
+name: left lever
+aliases: lever a, left lever
+description: The left of the three cellar levers, worn smooth.
+portable: no
+location: gear_cellar
+
+@item lever_b
+name: middle lever
+aliases: lever b, middle lever
+description: The middle lever of the cellar slab.
+portable: no
+location: gear_cellar
+
+@item lever_c
+name: right lever
+aliases: lever c, right lever
+description: The right lever, stiff with rust.
+portable: no
+location: gear_cellar
+
+@item oil_can
+name: oil can
+aliases: can, oil
+description: A little can of clock oil with a long spout.
+weight: 1
+location: workshop
+
+@item great_clock
+name: grandfather clock
+aliases: clock, grandfather clock
+description: A towering clock, stopped at 11:47. Its case is empty where the movement should be.
+portable: no
+location: clock_hall
+
+@item belfry_frame
+name: drive frame
+aliases: frame, mechanism, drive
+description: The empty iron frame meant to hold the escapement, mainspring and pendulum bob.
+portable: no
+location: belfry
+
+@actor cogsworth
+name: Cogsworth-9
+aliases: cogsworth, butler, automaton
+description: A brass butler automaton, wound down mid-bow, with a keyhole between his shoulder blades.
+greeting: Cogsworth-9 stands rigid. A faint tick-tick-tick might be heard if he were wound.
+location: foyer
+
+@actor evelyn
+name: Lady Evelyn Thorne
+aliases: evelyn, lady evelyn, lady
+description: The portrait of a stern woman in grey. Her eyes seem to follow you.
+greeting: The painted lips move. "At last, someone sensible."
+location: gallery

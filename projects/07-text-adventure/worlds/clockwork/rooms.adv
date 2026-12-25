@@ -1,0 +1,83 @@
+# Clockwork Manor rooms: 14 rooms. The workshop (behind the library bookcase) and the
+# clock face (above the belfry) are reached by hidden exits added in puzzles.py.
+@room gate
+name: Iron Gate
+description: Rain beads on black iron bars. The gate hangs open just enough to slip through, and the manor waits to the north.
+exit.north: foyer
+
+@room foyer
+name: Great Foyer
+description: |
+  A chequered hall under a dusty chandelier. A brass automaton in a butler's coat stands
+  rigid by the stairs. Doors lead east and west, and a staircase climbs to a gallery.
+exit.south: gate
+exit.east: clock_hall
+exit.west: library
+exit.up: gallery
+
+@room clock_hall
+name: Clock Hall
+description: A tall hall dominated by a stopped grandfather clock whose hands sit at 11:47. Steps lead down into the dark, and an archway opens north.
+exit.west: foyer
+exit.north: orrery
+exit.down: gear_cellar
+
+@room orrery
+name: Orrery
+description: A round room where brass planets hang on arms from the ceiling, frozen mid-orbit around a glass globe.
+exit.south: clock_hall
+
+@room gear_cellar
+name: Gear Cellar
+description: Iron cogs as tall as a man fill the cellar, silent and rust-flecked. Three levers jut from a slab by the wall. A hot passage leads east.
+exit.up: clock_hall
+exit.east: boiler
+
+@room boiler
+name: Boiler Room
+description: A squat copper boiler sits here, cold and sooty, with a fire door in its belly and pipes vanishing into the ceiling.
+exit.west: gear_cellar
+
+@room library
+name: Library
+description: Floor-to-ceiling shelves, ladders on rails and a smell of old paper. A single tall bookcase on the north wall looks suspiciously well-used.
+exit.east: foyer
+
+@room workshop
+name: Clockmaker's Workshop
+description: Benches of tiny tools, loupes and half-built movements. Horatio Thorne's life's work lies in pieces all around.
+exit.south: library
+
+@room gallery
+name: Portrait Gallery
+description: Thorne ancestors glare from gilt frames. A brass wall lamp waits beside the largest portrait, a stern woman in grey. A door leads east and a spiral stair climbs up.
+exit.down: foyer
+exit.east: music_room
+exit.up: landing
+
+@room music_room
+name: Music Room
+description: A silent piano, a harp with broken strings and, on a small table, a pretty music box with a cylinder slot in its side.
+exit.west: gallery
+
+@room landing
+name: Spiral Landing
+description: A tight landing where the staircase coils round a brass pole. A child's door stands to the west and the stair continues up into the belfry.
+exit.down: gallery
+exit.west: nursery
+exit.up: belfry
+
+@room nursery
+name: Toy Nursery
+description: Wooden soldiers, a rocking horse and a very large toy chest. Everything is covered in a fine film of dust.
+exit.east: landing
+
+@room belfry
+name: Belfry
+description: Heavy beams, a rusted bell, and a gaping square frame where the clock's drive mechanism should sit. A ladder disappears upward, but a trapdoor above is bolted fast.
+exit.down: landing
+
+@room clock_face
+name: Clock Face
+description: You crouch behind the enormous glass dial, hands as long as oars. The whole town could see you from here.
+exit.down: belfry

@@ -127,7 +127,7 @@
 
 ## Phase 16 — Adventure 2: Clockwork Manor
 - [x] 16.1 Design doc and map
-- [ ] 16.2 Rooms and items file
+- [x] 16.2 Rooms and items file
 - [ ] 16.3 Gear/lever puzzle chain
 - [ ] 16.4 Timed event sequence
 - [ ] 16.5 Endings
