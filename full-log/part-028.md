@@ -49,3 +49,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 11:30 UTC — run 726
 - Advent task 14.6: progressive hint system (`advent/hints.py`: declared hint topics with room scope and solved-by items, `hint`/`hint N`/`hint <keyword>` reveal one step at a time, `hints on|off|used`; `hint` no longer aliases `help`); 7 new tests, 572 pass. Phase 14 complete
 - mini/clockwork: +`mainspring_torque.py`, `winding_count.py`, `chime_schedule.py` (3 → 6)
+
+## 2026-12-25 12:30 UTC — run 727
+- Advent task 15.1: Lighthouse Keeper design doc and map (`worlds/lighthouse/DESIGN.md`: premise, 12+2 room map, puzzle chain, NPCs, 3 endings); 4 new map-consistency tests (exit symmetry, reachability)
+- mini/dams: +`seepage_flow_net.py`, `uplift_pressure.py` (3 → 5)

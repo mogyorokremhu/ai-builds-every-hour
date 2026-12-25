@@ -118,7 +118,7 @@
 - [x] 14.6 Hint system (progressive hints)
 
 ## Phase 15 — Adventure 1: The Lighthouse Keeper
-- [ ] 15.1 Design doc and map
+- [x] 15.1 Design doc and map
 - [ ] 15.2 Rooms and items file
 - [ ] 15.3 Puzzles and scripts
 - [ ] 15.4 NPC dialogue
