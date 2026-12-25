@@ -24,7 +24,7 @@ Relight the lamp, learn what happened to Maren, and choose how the night ends.
 
 | id | name | exits |
 |---|---|---|
-| shingle | Shingle Beach | n:jetty e:cliff_path |
+| shingle | Shingle Beach | n:jetty e:cliff_path d:sea_cave |
 | jetty | Weathered Jetty | s:shingle n:boathouse |
 | boathouse | Boathouse | s:jetty e:kitchen |
 | kitchen | Keeper's Kitchen | w:boathouse e:stairwell d:cellar |
@@ -33,11 +33,13 @@ Relight the lamp, learn what happened to Maren, and choose how the night ends.
 | oil_store | Oil Store | n:stairwell |
 | keeper_study | Keeper's Study | w:stairwell |
 | watch_room | Watch Room | d:stairwell u:lantern_room |
-| lantern_room | Lantern Room | d:watch_room |
+| lantern_room | Lantern Room | d:watch_room u:roof_gallery |
 | cliff_path | Cliff Path | w:shingle e:bell_tower |
 | bell_tower | Bell Tower | w:cliff_path |
+| sea_cave | Sea Cave | u:shingle |
+| roof_gallery | Roof Gallery | d:lantern_room |
 
-(Two more rooms, a sea cave and the roof gallery, are secret exits added in 15.3.)
+(`sea_cave` and `roof_gallery` are hidden exits revealed by `search`; see `puzzles.py`.)
 
 ## Puzzle chain
 

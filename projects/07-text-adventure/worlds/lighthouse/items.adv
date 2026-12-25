@@ -1,4 +1,4 @@
-# Lighthouse items (22) and actors (2).
+# Lighthouse items (25) and actors (2).
 @item driftwood
 name: driftwood heap
 aliases: driftwood, pile, heap
@@ -109,7 +109,7 @@ location: drawer
 @item logbook
 name: keeper's logbook
 aliases: logbook, book, log
-description: Neat entries in a careful hand. The last entry is smudged: "Gulls restless. Bell rope frayed. Flare in the tower."
+description: Neat entries in a careful hand. The last entry is smudged: "Gulls restless. Bell rope frayed. Flare in the tower." Pencilled inside the back cover: "Drawer dial = year the light was lit. 1907."
 weight: 1
 location: keeper_study
 
@@ -180,3 +180,22 @@ aliases: maren, keeper
 description: The keeper, pale and hurt, propped against the bell tower wall.
 greeting: "You came," Maren whispers. "The lamp... is it lit?"
 location: bell_tower
+
+@item primed_wick
+name: oiled wick
+aliases: oiled wick, primed wick
+description: The brass wick, soaked in lamp oil and ready to burn. Not in play until crafted.
+
+@item lifebuoy
+name: cork lifebuoy
+aliases: lifebuoy, buoy, ring
+description: A salt-stiff cork lifebuoy painted GULL POINT. Someone hid it here long ago.
+weight: 1
+location: sea_cave
+
+@item telescope
+name: brass telescope
+aliases: telescope, glass
+description: A long brass telescope on a swivel. Far out on the black water, a single steaming light creeps towards the reef.
+portable: no
+location: roof_gallery

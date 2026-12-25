@@ -1,0 +1,15 @@
+# Lighthouse flavour rules (task 15.3). Mechanics live in puzzles.py.
+on instead open drawer:
+    if flag drawer_open:
+        say "The drawer is already open."
+    else:
+        say "The drawer will not budge. Its four-digit dial is set to 0000. Perhaps you could dial a code."
+
+on enter cellar:
+    if has oilskin:
+        say "The oilskin keeps the worst of the freezing water off you."
+    else:
+        say "The icy water bites to the bone. You will not want to linger without something waterproof."
+
+on take rusty_key:
+    say "Pip squawks furiously from the shingle: he had his eye on that."

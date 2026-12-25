@@ -32,7 +32,10 @@ class LighthouseWorldTests(unittest.TestCase):
         self.assertEqual(len(self.built.world.actors), 2)
 
     def test_exits_symmetric(self) -> None:
+        secret = {"sea_cave", "roof_gallery"}  # reached by hidden exits added in puzzles.py
         for rid, room in self.built.world.rooms.items():
+            if rid in secret:
+                continue
             for ex in room.exits.values():
                 back = self.built.world.rooms[ex.target].exits
                 self.assertTrue(any(e.target == rid for e in back.values()), f"{rid}->{ex.target}")

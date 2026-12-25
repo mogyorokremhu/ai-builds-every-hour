@@ -1,4 +1,4 @@
-# Lighthouse rooms: 12 of the design's 14 (sea cave and roof gallery arrive in 15.3).
+# Lighthouse rooms: 14 rooms; the sea cave and roof gallery are reached by hidden exits.
 @room shingle
 name: Shingle Beach
 description: |
@@ -75,3 +75,13 @@ exit.east: bell_tower
 name: Bell Tower
 description: A stubby stone tower. A great bronze bell hangs from a beam, its rope trailing near your hand.
 exit.west: cliff_path
+
+@room sea_cave
+name: Sea Cave
+description: A low cave gnawed out by the tide. The sea booms somewhere behind a curtain of kelp.
+exit.up: shingle
+
+@room roof_gallery
+name: Roof Gallery
+description: A railed iron walkway circles the lantern. The wind is a living thing out here, and the whole reef lies spread beneath you.
+exit.down: lantern_room

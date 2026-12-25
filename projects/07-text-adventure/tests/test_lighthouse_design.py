@@ -18,7 +18,7 @@ def load_rooms() -> dict[str, dict[str, str]]:
 
 class DesignMapTests(unittest.TestCase):
     def test_room_count(self) -> None:
-        self.assertEqual(len(load_rooms()), 12)
+        self.assertEqual(len(load_rooms()), 14)
 
     def test_exits_target_known_rooms(self) -> None:
         rooms = load_rooms()
