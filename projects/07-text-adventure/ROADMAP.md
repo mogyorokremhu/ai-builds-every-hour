@@ -111,7 +111,7 @@
 
 ## Phase 14 — Puzzles and game systems
 - [x] 14.1 Scoring and ranks
-- [ ] 14.2 Combination locks and codes
+- [x] 14.2 Combination locks and codes
 - [ ] 14.3 Levers and switch networks
 - [ ] 14.4 Mixing/crafting recipes
 - [ ] 14.5 Simple combat/hazard model
