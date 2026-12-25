@@ -35,3 +35,6 @@ WAV generators using only the standard library (`wave`, `struct`, `math`).
 - `formant_vowels.py` — resonator filters turn a glottal pulse into the vowels A, E, I, O, U.
 - `granular_cloud.py` — hundreds of tiny windowed sine grains bloom into a shimmering cloud.
 - `waveshaper.py` — tanh soft clipping plus a Chebyshev polynomial add harmonics to a sine.
+- `haas_effect.py` — a few milliseconds of delay on one channel steers a mono tone left or right.
+- `comb_filter.py` — a delayed copy of noise carves evenly spaced notches; shorter delays spread them wider.
+- `bouncing_ball.py` — thuds that speed up and rise in pitch as each bounce loses energy.

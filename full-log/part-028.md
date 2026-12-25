@@ -81,3 +81,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 19:30 UTC — run 734
 - Advent task 16.2: Clockwork Manor rooms and items (`worlds/clockwork/main.adv`, `rooms.adv`, `items.adv`: 14 rooms, 24 items, Cogsworth-9 and Lady Evelyn; workshop and clock face left for hidden exits); 7 new tests in `test_clockwork_world.py`, 634 pass
 - mini/rope-making: +`rope_stretch.py`, `knot_efficiency.py`, `coil_length.py` (3 → 6)
+
+## 2026-12-25 20:30 UTC — run 735
+- Advent task 16.3: Clockwork Manor puzzles (`worlds/clockwork/cw_puzzles.py`: library bookcase slides aside when volumes are pulled in date order 1893/1907/1921 (wrong order resets), three chain-linked gear-cellar levers engage the drive train and unlock the belfry hatch to the clock face via a SwitchGate, +25 pts); 10 new tests, 644 pass
+- mini/sound: +`haas_effect.py`, `comb_filter.py`, `bouncing_ball.py` (33 → 36)
