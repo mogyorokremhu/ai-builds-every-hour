@@ -17,3 +17,6 @@ Boolean logic tools, each self-contained with a built-in check.
 - `ripple_subtractor.py` — 4-bit ripple-borrow subtractor from full subtractors, checked on all 256 pairs.
 - `priority_encoder.py` — 4-to-2 priority encoder with a valid flag, exhaustively verified.
 - `seven_segment.py` — BCD to seven-segment table, segment-a boolean formula and ASCII renderer.
+- `carry_lookahead.py` — 4-bit carry-lookahead adder from generate/propagate signals, verified on all 512 inputs.
+- `karnaugh_groups.py` — finds prime-implicant groups on a wrap-around 4-variable Karnaugh map.
+- `jk_flipflop.py` — JK flip-flop truth table and a 3-bit synchronous counter built from three of them.

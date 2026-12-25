@@ -4,6 +4,7 @@ from __future__ import annotations
 from typing import TYPE_CHECKING
 
 from .items import Item
+from .nounmatch import rank_matches
 
 if TYPE_CHECKING:  # pragma: no cover
     from .verbs import Context
@@ -31,4 +32,5 @@ def find_visible(ctx: "Context", phrase: str) -> Item | None:
     for it in items:
         if it.matches(phrase) or it.name.lower().endswith(" " + phrase):
             return it
-    return None
+    ranked = rank_matches(items, phrase)  # adjectives in any order, partial names
+    return ranked[0] if ranked else None

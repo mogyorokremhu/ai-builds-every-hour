@@ -102,7 +102,7 @@
 - [x] 12.6 Script tests
 
 ## Phase 13 — Advanced parser
-- [ ] 13.1 Multi-word noun matching with adjectives
+- [x] 13.1 Multi-word noun matching with adjectives
 - [ ] 13.2 Disambiguation questions
 - [ ] 13.3 Pronouns (it, them)
 - [ ] 13.4 "take all" / "drop all except"
