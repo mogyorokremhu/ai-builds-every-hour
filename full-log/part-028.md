@@ -85,3 +85,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 20:30 UTC — run 735
 - Advent task 16.3: Clockwork Manor puzzles (`worlds/clockwork/cw_puzzles.py`: library bookcase slides aside when volumes are pulled in date order 1893/1907/1921 (wrong order resets), three chain-linked gear-cellar levers engage the drive train and unlock the belfry hatch to the clock face via a SwitchGate, +25 pts); 10 new tests, 644 pass
 - mini/sound: +`haas_effect.py`, `comb_filter.py`, `bouncing_ball.py` (33 → 36)
+
+## 2026-12-25 21:30 UTC — run 736
+- Advent task 16.4: Clockwork timed events (`worlds/clockwork/cw_timed.py`: 80-turn midnight chime with 40/15/5 warnings that seizes the house, coal + match boiler that burns 18 turns, `temper steel` in steam makes the mainspring, orrery drawer dial lock 312 with a plaque clue holding the pendulum bob; +25 pts); also wired the world's containers in `cw_puzzles.py`; 9 new tests, 653 pass
+- NEW mini/pulleys: `mechanical_advantage.py`, `block_and_tackle_planner.py`, `differential_hoist.py` + README (3 files)

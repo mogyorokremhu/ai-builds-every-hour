@@ -12,7 +12,8 @@ import importlib
 from pathlib import Path
 
 from advent import scoring, switches
-from advent.advinclude import build_file
+from advent.advinclude import build_file, load_file
+from advent.containers import Container
 from advent.doors import Door, attach_door
 from advent.game import Game
 from advent.model import Direction
@@ -34,6 +35,20 @@ AWARDS = {
     "bookcase": (10, "slid the bookcase aside"),
     "drive_train": (15, "engaged the drive train"),
 }
+
+
+def _wire_items(world, spec, pending: dict[str, str]) -> None:
+    """Turn `container: yes` items into real Containers and put their contents inside."""
+    for sec in spec.items:
+        p, old = sec.props, world.items[sec.id]
+        if p.get("container"):
+            world.items[sec.id] = Container(old.id, old.name, old.description, old.aliases, False, old.weight,
+                                            is_open=bool(p.get("open")), openable=True)
+    for iid, loc in pending.items():
+        box = world.items.get(loc)
+        if isinstance(box, Container):
+            box.contents.append(iid)
+            world.item_location[iid] = None
 
 
 def _flags(world) -> set:
@@ -124,6 +139,7 @@ def build_game() -> ClockworkGame:
     """A wired Clockwork Manor game with the bookcase and gear-lever puzzles installed."""
     built = build_file(MAIN)
     world = built.world
+    _wire_items(world, load_file(MAIN), built.pending_locations)
     game = ClockworkGame(world, Player(built.start), built.intro)
     ctx = game.ctx
     for aid, (pts, text) in AWARDS.items():
