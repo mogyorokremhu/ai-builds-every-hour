@@ -1,0 +1,182 @@
+# Lighthouse items (22) and actors (2).
+@item driftwood
+name: driftwood heap
+aliases: driftwood, pile, heap
+description: A tangle of silvered timber. Something glints deep inside.
+portable: no
+container: yes
+open: yes
+location: shingle
+
+@item rusty_key
+name: rusty key
+aliases: key
+description: A rusty key stamped with a tiny anchor.
+location: driftwood
+
+@item boathouse_door
+name: boathouse door
+aliases: door
+description: A sagging plank door with a heavy lock.
+portable: no
+locked: yes
+key: rusty_key
+location: jetty
+
+@item oilskin
+name: oilskin coat
+aliases: coat, oilskin
+description: A stiff yellow coat that smells of fish.
+worn: no
+weight: 2
+location: boathouse
+
+@item crowbar
+name: crowbar
+aliases: bar
+description: A short iron crowbar with a flattened claw.
+weight: 2
+location: boathouse
+
+@item oars
+name: pair of oars
+aliases: oars, oar
+description: Heavy ash oars. They look too unwieldy to be useful tonight.
+weight: 4
+location: boathouse
+
+@item cellar_hatch
+name: cellar hatch
+aliases: hatch, trapdoor
+description: A swollen trapdoor, nailed shut and stuck fast.
+portable: no
+locked: yes
+key: crowbar
+location: kitchen
+
+@item mugs
+name: half-full mugs
+aliases: mugs, mug, cups
+description: Two tin mugs of tea gone cold. Maren left in a hurry.
+portable: no
+location: kitchen
+
+@item shelf
+name: jar shelf
+aliases: shelf, jars
+description: Rows of preserving jars furred with algae.
+portable: no
+location: cellar
+
+@item wick
+name: brass lamp wick
+aliases: wick, lamp wick
+description: A coiled braided wick, wrapped in waxed paper to keep it dry.
+location: cellar
+
+@item hand_lantern
+name: hand lantern
+aliases: lantern, lamp
+description: A battered storm lantern with a small oil reservoir.
+light: yes
+fuel: 30
+weight: 2
+location: keeper_study
+
+@item desk
+name: writing desk
+aliases: desk
+description: A scarred desk with one small drawer fitted with a four-digit dial.
+portable: no
+location: keeper_study
+
+@item drawer
+name: desk drawer
+aliases: drawer
+description: A shallow drawer. The dial on it has four digits.
+portable: no
+container: yes
+open: no
+location: keeper_study
+
+@item crank
+name: lens crank
+aliases: crank, handle
+description: A bronze crank handle shaped to fit the rotation gear.
+weight: 2
+location: drawer
+
+@item logbook
+name: keeper's logbook
+aliases: logbook, book, log
+description: Neat entries in a careful hand. The last entry is smudged: "Gulls restless. Bell rope frayed. Flare in the tower."
+weight: 1
+location: keeper_study
+
+@item oil_can
+name: oil can
+aliases: can, oil
+description: A dented can of lamp oil, a third full.
+weight: 3
+location: oil_store
+
+@item rags
+name: oily rags
+aliases: rags
+description: A bundle of rags, stiff with old oil.
+location: oil_store
+
+@item chart
+name: sea chart
+aliases: chart, map
+description: A chart of the Gull Point reef with the freighter lane inked in red. Midnight is written beside it.
+location: watch_room
+
+@item brass_dials
+name: brass dials
+aliases: dials, barometer
+description: The barometer has fallen through the floor of the scale.
+portable: no
+location: watch_room
+
+@item lens
+name: great lens
+aliases: lens, fresnel
+description: Hundreds of glass prisms, cold and dark.
+portable: no
+location: lantern_room
+
+@item pedestal
+name: lamp pedestal
+aliases: pedestal, burner
+description: An empty burner mount awaiting a wick and oil.
+portable: no
+location: lantern_room
+
+@item bell
+name: bronze bell
+aliases: bell
+description: A great green-streaked bronze bell. Its rope is frayed but sound.
+portable: no
+location: bell_tower
+
+@item flare
+name: signal flare
+aliases: flare
+description: A red marine flare in a waxed tube.
+weight: 1
+location: bell_tower
+
+@actor pip
+name: Pip the gull
+aliases: pip, gull, bird
+description: A one-eyed herring gull with an acquisitive gleam.
+greeting: Pip cocks his head, eyeing every shiny thing you carry.
+location: shingle
+
+@actor maren
+name: Maren Holt
+aliases: maren, keeper
+description: The keeper, pale and hurt, propped against the bell tower wall.
+greeting: "You came," Maren whispers. "The lamp... is it lit?"
+location: bell_tower

@@ -1,0 +1,12 @@
+# The Lighthouse Keeper (Adventure 1) - see DESIGN.md.
+@world
+title: The Lighthouse Keeper
+start: shingle
+author: Advent team
+version: 1
+intro: |
+  The storm threw you onto the rocks below Gull Point light. The tower above is dark,
+  the keeper is gone, and somewhere out in the black a freighter is steaming toward the
+  reef. Midnight is not far off.
+@include rooms.adv
+@include items.adv

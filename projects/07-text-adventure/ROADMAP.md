@@ -119,7 +119,7 @@
 
 ## Phase 15 — Adventure 1: The Lighthouse Keeper
 - [x] 15.1 Design doc and map
-- [ ] 15.2 Rooms and items file
+- [x] 15.2 Rooms and items file
 - [ ] 15.3 Puzzles and scripts
 - [ ] 15.4 NPC dialogue
 - [ ] 15.5 Endings

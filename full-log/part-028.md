@@ -53,3 +53,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 12:30 UTC — run 727
 - Advent task 15.1: Lighthouse Keeper design doc and map (`worlds/lighthouse/DESIGN.md`: premise, 12+2 room map, puzzle chain, NPCs, 3 endings); 4 new map-consistency tests (exit symmetry, reachability)
 - mini/dams: +`seepage_flow_net.py`, `uplift_pressure.py` (3 → 5)
+
+## 2026-12-25 13:30 UTC — run 728
+- Advent task 15.2: Lighthouse world files (`worlds/lighthouse/main.adv` + `rooms.adv` + `items.adv`: 12 rooms, 23 items, 2 actors, dark oil store, locked boathouse/cellar doors, hidden key/crank containers); 7 new tests in `test_lighthouse_world.py`
+- NEW mini/cranes: `load_chart.py`, `counterweight_moment.py`, `hoist_time.py` + README

@@ -1,0 +1,77 @@
+# Lighthouse rooms: 12 of the design's 14 (sea cave and roof gallery arrive in 15.3).
+@room shingle
+name: Shingle Beach
+description: |
+  Wet grey stones slope up from a furious sea. A heap of bleached driftwood is piled against
+  the cliff, and a weathered jetty runs out to the north.
+exit.north: jetty
+exit.east: cliff_path
+
+@room jetty
+name: Weathered Jetty
+description: Salt-eaten planks creak underfoot. A boathouse squats at the landward end, its door hanging by one hinge.
+exit.south: shingle
+exit.north: boathouse | door=boathouse_door
+
+@room boathouse
+name: Boathouse
+description: Nets, oars and a smell of tar. A narrow passage leads east towards the keeper's cottage.
+exit.south: jetty | door=boathouse_door
+exit.east: kitchen
+
+@room kitchen
+name: Keeper's Kitchen
+description: |
+  A cold range, a scrubbed table and two mugs still half full. Steps wind up through the
+  ceiling hatch beyond the east door, and a trapdoor in the floor is shut tight.
+exit.west: boathouse
+exit.east: stairwell
+exit.down: cellar | door=cellar_hatch
+
+@room cellar
+name: Flooded Cellar
+description: Black water laps at your knees. Shelves of jars rise from the murk along one wall.
+exit.up: kitchen | door=cellar_hatch
+
+@room stairwell
+name: Spiral Stairwell
+description: Iron steps spiral upward round a central shaft. Doors lead west, east and south.
+exit.west: kitchen
+exit.east: keeper_study
+exit.south: oil_store
+exit.up: watch_room
+
+@room oil_store
+name: Oil Store
+description: Drums and cans stand in rows. It would be very easy to trip in here without a light.
+dark: yes
+exit.north: stairwell
+
+@room keeper_study
+name: Keeper's Study
+description: A cramped study. A desk with a locked drawer faces the window; a logbook lies open on it.
+exit.west: stairwell
+
+@room watch_room
+name: Watch Room
+description: A round room of brass dials and a chart table. A ladder climbs to the lantern above.
+exit.down: stairwell
+exit.up: lantern_room
+
+@room lantern_room
+name: Lantern Room
+description: |
+  The great lens towers over you, silent and cold. The lamp pedestal stands empty and the
+  rotation gear has no crank.
+exit.down: watch_room
+
+@room cliff_path
+name: Cliff Path
+description: A goat track clings to the cliff. Wind tears at your coat. The bell tower stands to the east.
+exit.west: shingle
+exit.east: bell_tower
+
+@room bell_tower
+name: Bell Tower
+description: A stubby stone tower. A great bronze bell hangs from a beam, its rope trailing near your hand.
+exit.west: cliff_path
