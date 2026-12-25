@@ -121,7 +121,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [juggling](mini/juggling) | 16 |
 | [origami](mini/origami) | 12 |
 | [game-theory](mini/game-theory) | 6 |
-| [clockwork](mini/clockwork) | 3 |
+| [clockwork](mini/clockwork) | 6 |
 | [braille](mini/braille) | 16 |
 | [sports](mini/sports) | 9 |
 | [calculators](mini/calculators) | 12 |

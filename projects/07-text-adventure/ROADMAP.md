@@ -115,7 +115,7 @@
 - [x] 14.3 Levers and switch networks
 - [x] 14.4 Mixing/crafting recipes
 - [x] 14.5 Simple combat/hazard model
-- [ ] 14.6 Hint system (progressive hints)
+- [x] 14.6 Hint system (progressive hints)
 
 ## Phase 15 — Adventure 1: The Lighthouse Keeper
 - [ ] 15.1 Design doc and map

@@ -14,7 +14,7 @@ _GROUPS: dict[str, tuple[str, ...]] = {
     "wait": ("z", "rest", "sleep"),
     "again": ("g", "repeat"),
     "quit": ("q", "exit", "bye"),
-    "help": ("h", "?", "hint", "commands"),
+    "help": ("h", "?", "commands"),
     "talk": ("speak", "chat", "converse"),
     "ask": ("query", "question"),
     "give": ("offer", "hand", "donate"),
