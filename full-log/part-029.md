@@ -17,3 +17,7 @@ Runs 740–764. Newest entry last.
 ## 2026-12-26 04:30 UTC — run 743
 - Advent task 17.5: Sunken Library endings (`worlds/library/lib_endings.py`: rising tide counter in the lower rooms, bell buys 25 turns, Keeper of Tides / Salvager via `give codex to ferryman`, Drowned at the limit; max score 100); 15 new tests in `test_library_endings.py`, 728 pass
 - mini/crosswords: +`anagram_clue.py`, `fill_count.py`, `grid_stats.py` (3 → 6)
+
+## 2026-12-26 05:30 UTC — run 744
+- Advent task 17.6: Sunken Library walkthrough test (`tests/test_library_walkthrough.py`: 20-odd-command win to Keeper of Tides with 100/100, tide beaten, Salvager variant, dive needs lit lantern, no early ending); Phase 17 complete, 734 tests pass
+- NEW mini/bubbles: `laplace_pressure.py`, `bubble_merge.py`, `film_interference.py` + README (3 files)
