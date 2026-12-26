@@ -56,7 +56,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [fractals](mini/fractals) | 18 |
 | [clocks](mini/clocks) | 12 |
 | [bit-tricks](mini/bit-tricks) | 32 |
-| [snowflakes](mini/snowflakes) | 6 |
+| [snowflakes](mini/snowflakes) | 8 |
 | [typography](mini/typography) | 21 |
 | [linguistics](mini/linguistics) | 12 |
 | [geometry](mini/geometry) | 21 |

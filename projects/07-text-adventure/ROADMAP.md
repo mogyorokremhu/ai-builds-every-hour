@@ -144,7 +144,7 @@
 ## Phase 18 — Authoring tools
 - [x] 18.1 World linter CLI
 - [x] 18.2 ASCII map generator
-- [ ] 18.3 Reachability / softlock analyser
+- [x] 18.3 Reachability / softlock analyser
 - [ ] 18.4 Graphviz export
 - [ ] 18.5 Vocabulary report
 - [ ] 18.6 Scaffold generator for new adventures
