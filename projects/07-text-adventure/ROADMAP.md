@@ -135,7 +135,7 @@
 
 ## Phase 17 — Adventure 3: The Sunken Library
 - [x] 17.1 Design doc and map
-- [ ] 17.2 Rooms and items file
+- [x] 17.2 Rooms and items file
 - [ ] 17.3 Light and darkness puzzles
 - [ ] 17.4 Ghost NPC dialogue
 - [ ] 17.5 Endings

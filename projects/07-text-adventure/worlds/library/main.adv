@@ -1,0 +1,12 @@
+# The Sunken Library (Adventure 3) - see DESIGN.md.
+@world
+title: The Sunken Library
+start: shore
+author: Advent team
+version: 1
+intro: |
+  The rowboat grinds onto a flooded shore. Ahead, the Aldermere Library rises out of the
+  water, its lower floors drowned a century ago. Somewhere below, a ghost still guards
+  the Codex of Tides. You have one damp matchbook and a rising tide.
+@include rooms.adv
+@include items.adv

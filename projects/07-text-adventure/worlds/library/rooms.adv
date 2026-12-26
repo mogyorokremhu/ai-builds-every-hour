@@ -1,0 +1,88 @@
+# The Sunken Library rooms: 14 rooms. The lamp vault (south of the lower stacks) and the
+# sunken vault (down from the reading pool) get hidden exits added by puzzles later.
+
+@room shore
+name: Flooded Shore
+description: Black water laps at a shingle of broken slate. A figure in a hood stands motionless at the end of a jetty. The library's drowned atrium lies to the north.
+exit.north: atrium
+
+@room atrium
+name: Drowned Atrium
+description: Ankle-deep water covers a mosaic floor. Pillars hold up a ceiling hung with weed. Doors lead east and west, a stair spirals down into the dark, and the shore is south.
+exit.south: shore
+exit.east: reading_hall
+exit.west: cloakroom
+exit.down: stacks_upper
+
+@room cloakroom
+name: Cloakroom
+description: Rows of rotted coats hang from brass hooks, dripping steadily.
+exit.east: atrium
+
+@room reading_hall
+name: Reading Hall
+description: Long tables stand half-submerged under green glass windows. A lectern with a numbered stand faces the north door. A ladder climbs to the belltower and an arch leads east.
+exit.west: atrium
+exit.north: map_room
+exit.east: scriptorium
+exit.up: belltower
+
+@room map_room
+name: Map Room
+description: Charts of coasts that no longer exist cover every wall. One enormous tide chart is pinned above a table.
+exit.south: reading_hall
+
+@room belltower
+name: Belltower
+description: Wind moans through open arches around a green bronze bell. A frayed rope hangs from its clapper.
+exit.down: reading_hall
+
+@room scriptorium
+name: Scriptorium
+description: Slanted desks and dried inkwells. The floor sags toward a hatch leading down.
+exit.west: reading_hall
+exit.down: bindery
+
+@room bindery
+name: Bindery
+description: A cramped workshop of presses and glue pots, smelling of resin and mould.
+exit.up: scriptorium
+
+@room stacks_upper
+name: Upper Stacks
+description: Shelves close in on both sides, their books swollen and fused. Water drips somewhere below. A narrow aisle leads east.
+dark: yes
+exit.up: atrium
+exit.down: stacks_lower
+exit.east: archive
+
+@room archive
+name: Archive
+description: Pigeonholes climb to the ceiling, each stuffed with scrolls. Three alcoves wait for books on a high shelf.
+dark: yes
+exit.west: stacks_upper
+
+@room stacks_lower
+name: Lower Stacks
+description: The water here is knee-deep and very cold. Shelves tilt at drunken angles. A stair climbs up, and a gap in the stacks opens west.
+dark: yes
+exit.up: stacks_upper
+exit.west: reading_pool
+
+@room lamp_vault
+name: Lamp Vault
+description: A dry brick cell lined with hooks for lamps, long since taken. A fat cask squats in one corner.
+exit.north: stacks_lower
+
+@room reading_pool
+name: Reading Pool
+description: A circular sunken reading room, flooded to a black mirror. Steps lead down into the water.
+dark: yes
+exit.east: stacks_lower
+exit.down: sunken_vault
+
+@room sunken_vault
+name: Sunken Vault
+description: Under the water, glass cases stand in rows, mostly broken. One at the far end is intact.
+dark: yes
+exit.up: reading_pool

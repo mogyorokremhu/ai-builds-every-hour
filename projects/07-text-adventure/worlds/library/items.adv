@@ -1,0 +1,181 @@
+# The Sunken Library items (22) and actors (2).
+
+@item matchbook
+name: damp matchbook
+aliases: matchbook, matches, book of matches
+description: A card matchbook with three matches left, swollen with damp.
+weight: 1
+location: shore
+
+@item brass_tag
+name: brass tag
+aliases: tag, number tag
+description: A brass cloakroom tag stamped with the number 17.
+weight: 1
+location: drowned_coat
+
+@item lantern_wick
+name: lantern wick
+aliases: wick
+description: A coil of braided wick, strangely dry.
+weight: 1
+location: drowned_coat
+
+@item drowned_coat
+name: drowned coat
+aliases: coat
+description: A sodden greatcoat with deep pockets.
+portable: no
+container: yes
+open: yes
+location: cloakroom
+
+@item reading_stand
+name: reading stand
+aliases: stand, lectern
+description: A lectern with a four-wheel dial beside the north door, labelled "Return your tag".
+portable: no
+location: reading_hall
+
+@item tide_chart
+name: tide chart
+aliases: chart
+description: A huge chart of tides. Three shelves are circled in red: the fourth, the ninth and the second.
+portable: no
+location: map_room
+
+@item lichen_jar
+name: lichen jar
+aliases: jar, lichen, glowing lichen
+description: A stoppered jar of pale lichen that glows a dim green.
+weight: 1
+light: yes
+fuel: 400
+location: map_room
+
+@item resin_lump
+name: lump of resin
+aliases: resin
+description: A sticky amber lump from the bindery shelves.
+weight: 1
+location: bindery
+
+@item torn_ledger
+name: torn ledger
+aliases: ledger
+description: A ledger split down the spine. The inside cover shows the key word FATHOM.
+weight: 1
+location: scriptorium
+
+@item oil_lantern
+name: oil lantern
+aliases: lantern, lamp
+description: A tall brass lantern with an empty reservoir and no wick.
+weight: 1
+light: yes
+fuel: 0
+location: lamp_vault
+
+@item oil_cask
+name: oil cask
+aliases: cask, barrel
+description: A fat cask with a brass tap and a word-lock plate reading "Speak the depth".
+portable: no
+location: lamp_vault
+
+@item old_book_a
+name: tide almanac
+aliases: almanac, book a
+description: A thin almanac spined with a wave.
+weight: 1
+location: shelf_cart
+
+@item old_book_b
+name: salt atlas
+aliases: atlas, book b
+description: A heavy atlas, white with dried salt.
+weight: 1
+location: shelf_cart
+
+@item old_book_c
+name: ferry ledger
+aliases: ferry book, book c
+description: A ferry company ledger with a blue cloth cover.
+weight: 1
+location: shelf_cart
+
+@item shelf_cart
+name: book cart
+aliases: cart
+description: A wheeled book cart, rusted in place.
+portable: no
+container: yes
+open: yes
+location: stacks_lower
+
+@item pool_key
+name: pool key
+aliases: key
+description: A green-crusted key shaped like a fish.
+weight: 1
+location: archive_alcove
+
+@item archive_alcove
+name: high alcove
+aliases: alcove, shelf
+description: A shelf with three empty alcoves.
+portable: no
+container: yes
+open: yes
+location: archive
+
+@item overdue_book
+name: overdue book
+aliases: book, ysolde's book, poems
+description: A slim volume of tide poems with a due-date slip: 1923.
+weight: 1
+location: bindery
+
+@item bell_rope
+name: bell rope
+aliases: rope
+description: A frayed rope that would ring the bell if pulled.
+portable: no
+location: belltower
+
+@item codex
+name: Codex of Tides
+aliases: codex, tides
+description: A bronze-clasped codex glowing faintly with salt light.
+weight: 1
+location: vault_case
+
+@item vault_case
+name: glass case
+aliases: case, glass case
+description: The one unbroken case in the vault, locked by a fish-shaped keyhole.
+portable: no
+container: yes
+open: yes
+location: sunken_vault
+
+@item ink_pot
+name: ink pot
+aliases: pot, ink
+description: A pot of dried ink that could be thinned into glue.
+weight: 1
+location: scriptorium
+
+@actor ysolde
+name: Ysolde Marrow
+aliases: ysolde, ghost, librarian, marrow
+description: A translucent woman in a grey cardigan, hair floating as if underwater, clutching a ring of keys.
+greeting: The air chills. "Mind the books," says a voice like dripping water. "Some of them are overdue."
+location: reading_hall
+
+@actor ferryman
+name: the Ferryman
+aliases: ferryman, hooded figure, figure
+description: A tall hooded figure leaning on a long pole. No face shows under the hood.
+greeting: The hood turns towards you, and stays silent. One gloved hand opens, palm up.
+location: shore
