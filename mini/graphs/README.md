@@ -20,3 +20,6 @@ Classic graph algorithms, each self-contained and runnable.
 - `max_flow.py` — maximum flow via Edmonds-Karp.
 - `bridges.py` — bridge edges of an undirected graph (low-link DFS).
 - `hopcroft_karp.py` — maximum bipartite matching with Hopcroft-Karp.
+- `dag_longest_path.py` — critical (longest) path in a weighted DAG.
+- `graph_diameter.py` — diameter, radius and centre via BFS eccentricities.
+- `kahn_levels.py` — Kahn's algorithm grouped into parallel levels.
