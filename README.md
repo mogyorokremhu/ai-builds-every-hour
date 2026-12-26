@@ -46,6 +46,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [games](mini/games) | 27 |
 | [word-games](mini/word-games) | 15 |
 | [abacus](mini/abacus) | 15 |
+| [snow-globes](mini/snow-globes) | 3 |
 | [data-structures](mini/data-structures) | 29 |
 | [l-systems](mini/l-systems) | 31 |
 | [math-art](mini/math-art) | 21 |
