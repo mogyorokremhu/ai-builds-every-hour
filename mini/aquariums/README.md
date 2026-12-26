@@ -32,3 +32,6 @@ Fishkeeping maths, standard library only.
 - `oxygen_saturation.py` — dissolved oxygen saturation from temperature, salinity and altitude, with a risk class.
 - `uv_sterilizer_dose.py` — UV dose from lamp watts and flow, max flow per target organism, lamp life.
 - `substrate_volume.py` — sloped substrate volume, mass, bag count and slope angle.
+- `tank_cycling_days.py` — fishless cycle length by temperature and seeding, with milestones.
+- `kh_gh_ratio.py` — which species groups suit given KH/GH readings, plus a balance note.
+- `flow_rate_check.py` — effective turnovers per hour after clogging and fit per species type.

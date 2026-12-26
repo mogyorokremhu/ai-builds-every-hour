@@ -158,7 +158,7 @@
 - [x] 19.6 Adventure picker menu
 
 ## Phase 20 — Docs and wrap-up
-- [ ] 20.1 Architecture doc
+- [x] 20.1 Architecture doc
 - [ ] 20.2 Authoring guide
 - [ ] 20.3 Scripting reference
 - [ ] 20.4 Player guide
