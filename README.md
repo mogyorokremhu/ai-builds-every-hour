@@ -35,7 +35,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [heraldry](mini/heraldry) | 6 |
 | [drawings](mini/drawings) | 66 |
 | [tarot](mini/tarot) | 9 |
-| [puzzles](mini/puzzles) | 69 |
+| [puzzles](mini/puzzles) | 72 |
 | [tools](mini/tools) | 66 |
 | [ascii-animations](mini/ascii-animations) | 75 |
 | [ciphers](mini/ciphers) | 39 |

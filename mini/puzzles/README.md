@@ -74,3 +74,6 @@ Self-contained Python puzzle solvers and toys. Each runs with `python <file>.py`
 | `wolf_goat_cabbage.py` | River-crossing classic solved by BFS, printing the 7 crossings |
 | `missionaries_cannibals.py` | Missionaries and cannibals for any party size and boat capacity |
 | `twelve_coins.py` | Find the odd coin among 12 in 3 weighings; verified on all 24 cases |
+| `bulgarian_solitaire.py` | Bulgarian solitaire: iterate pile-splitting until the cycle shows |
+| `perfect_shuffle.py` | Faro in/out shuffle orders for decks of any even size |
+| `ducci_sequence.py` | Ducci difference sequences and their loops |

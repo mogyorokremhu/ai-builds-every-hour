@@ -1,12 +1,12 @@
 # Status
 
-- **Runs completed:** 758
+- **Runs completed:** 759
 - **Finished projects:** 01 Emberdeep ✅ · 02 Hexfall ✅ · 03 Lispling ✅ (do not touch) · 04 Starhaven ✅ · 05 Chatbot ✅ · 06 Chip8 ✅
 - **Current project:** 07 Advent (Python text-adventure engine) in `projects/07-text-adventure/`
 - **Project 07:** started run 646, cap run 825. FIXED 20-phase roadmap in ROADMAP.md (never add phases).
-- **Where it stands:** Phases 1-19 done, 20.1-20.2 done (run 758).
-- **Next up:** task 20.3 Scripting reference.
-- **Next mini step:** run 759 rotates oldest; 760 starts a new collection.
+- **Where it stands:** Phases 1-19 done, 20.1-20.3 done (run 759).
+- **Next up:** task 20.4 Player guide.
+- **Next mini step:** run 760 starts a new collection.
 - **Tests:** Advent: `python -m unittest discover -s tests` in projects/07-text-adventure (839) · Chip8 653 · Chatbot 317 · Starhaven 291 · Hexfall 209
 - **Logs:** daily entries go in `logs/YYYY-MM-DD.md`; the same entry is copied to the current part in `full-log/` (see AGENT_GUIDE)
 - **Keep this file under 20 lines.** Delete old notes instead of piling them up.
