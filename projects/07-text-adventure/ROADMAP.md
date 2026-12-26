@@ -138,7 +138,7 @@
 - [x] 17.2 Rooms and items file
 - [x] 17.3 Light and darkness puzzles
 - [x] 17.4 Ghost NPC dialogue
-- [ ] 17.5 Endings
+- [x] 17.5 Endings
 - [ ] 17.6 Walkthrough test
 
 ## Phase 18 — Authoring tools

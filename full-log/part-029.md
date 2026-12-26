@@ -13,3 +13,7 @@ Runs 740–764. Newest entry last.
 ## 2026-12-26 03:31 UTC — run 742
 - Advent task 17.4: Sunken Library ghost dialogue (`worlds/library/lib_npcs.py`: Ysolde's 6-node tree on the flood, her last day and the overdue book; 6 `ask about` topics; giving the overdue book forgives her fine, sets `ysolde_rest` and hands over the pool key once); 16 new tests in `test_library_npcs.py`, 713 pass
 - mini/quizzes: +`triangular_quiz.py`, `month_days_quiz.py`, `anagram_quiz.py` (24 → 27)
+
+## 2026-12-26 04:30 UTC — run 743
+- Advent task 17.5: Sunken Library endings (`worlds/library/lib_endings.py`: rising tide counter in the lower rooms, bell buys 25 turns, Keeper of Tides / Salvager via `give codex to ferryman`, Drowned at the limit; max score 100); 15 new tests in `test_library_endings.py`, 728 pass
+- mini/crosswords: +`anagram_clue.py`, `fill_count.py`, `grid_stats.py` (3 → 6)
