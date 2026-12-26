@@ -61,3 +61,7 @@ Runs 740–764. Newest entry last.
 ## 2026-12-26 15:30 UTC — run 754
 - Advent task 19.4: big-world benchmark (`advent/bench.py`, `python -m advent.bench [--rooms N ...] [--turns N] [--seed S] [--budget SEC]`: generates scaffold worlds, times parsing and a fixed command script, prints a table, exit 1 over budget); 1000 rooms parse in 0.04s, 0.7 ms/command; 5 new tests in `test_bench.py`, 822 pass
 - mini/mosaics: +`grout_lines.py`, `opus_romano.py`, `tessera_cut.py` (3 → 6)
+
+## 2026-12-26 16:30 UTC — run 755
+- Advent task 19.5: output formatting and colour (`advent/colour.py` Style with width wrapping, bold titles, cyan exits, dim notes, NO_COLOR/TTY auto-detect; `python -m advent.play FILE.adv [--colour auto|always|never] [--width N]`); 9 new tests in `test_colour.py`, 831 pass
+- mini/abacus: +`rod_reverse.py`, `rod_double.py`, `bead_symmetry.py` (21 → 24)

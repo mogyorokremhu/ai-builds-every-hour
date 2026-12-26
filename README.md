@@ -45,7 +45,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [web-toys](mini/web-toys) | 30 |
 | [games](mini/games) | 27 |
 | [word-games](mini/word-games) | 15 |
-| [abacus](mini/abacus) | 15 |
+| [abacus](mini/abacus) | 24 |
 | [snow-globes](mini/snow-globes) | 3 |
 | [data-structures](mini/data-structures) | 29 |
 | [l-systems](mini/l-systems) | 31 |
@@ -165,7 +165,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [caves](mini/caves) | 7 |
 | [cartography](mini/cartography) | 5 |
 | [bicycles](mini/bicycles) | 6 |
-| [mosaics](mini/mosaics) | 3 |
+| [mosaics](mini/mosaics) | 6 |
 | [dyeing](mini/dyeing) | 6 |
 | [fermentation](mini/fermentation) | 3 |
 | [windmills](mini/windmills) | 12 |

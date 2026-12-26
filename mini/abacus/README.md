@@ -23,3 +23,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_compare.py` — compare two numbers rod by rod and find the deciding rod.
 - `bead_budget.py` — peak rod count a running calculation needs.
 - `two_rod_pairs.py` — group digits in pairs from the right, as for square roots.
+- `rod_reverse.py` — reverse a number's rods and count the bead moves it costs.
+- `rod_double.py` — double with carries and halve from the left, each with a rod log.
+- `bead_symmetry.py` — picture a rod pattern and score how mirror-like it is.

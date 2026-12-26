@@ -154,7 +154,7 @@
 - [x] 19.2 Transcript replay tests
 - [x] 19.3 Random-command fuzzer
 - [x] 19.4 Performance check on big worlds
-- [ ] 19.5 Output formatting and colour option
+- [x] 19.5 Output formatting and colour option
 - [ ] 19.6 Adventure picker menu
 
 ## Phase 20 — Docs and wrap-up
