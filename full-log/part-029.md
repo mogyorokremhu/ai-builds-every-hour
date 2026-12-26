@@ -41,3 +41,7 @@ Runs 740–764. Newest entry last.
 ## 2026-12-26 10:30 UTC — run 749
 - Advent task 18.5: vocabulary report (`advent/vocab.py`, `python -m advent.vocab FILE.adv [--top N] [--quiet]`: noun table, ambiguous words, items without aliases, generic head nouns, frequent description words, verb/synonym counts); 10 new tests in `test_vocab.py`, 787 pass
 - mini/ecology: +`allee_effect.py`, `leslie_matrix.py`, `sir_epidemic.py` (6 → 9)
+
+## 2026-12-26 11:30 UTC — run 750
+- Advent task 18.6: scaffold generator (`advent/scaffold.py`, `python -m advent.scaffold TITLE [--rooms N] [--seed S] [--author NAME] [-o OUT.adv]`: connected lint-clean starter world with spine + side rooms, items, locked chest and key, TODO placeholders); 7 new tests in `test_scaffold.py`, 794 pass
+- mini/beekeeping: +`propolis_harvest.py`, `hive_weight.py`, `bee_space.py` (11 → 14)

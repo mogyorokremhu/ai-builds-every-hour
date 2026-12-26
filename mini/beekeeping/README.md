@@ -13,3 +13,6 @@ Small honeybee and apiary calculations.
 - `frame_inspection.py` — brood pattern score per frame and a hive-level verdict.
 - `winter_stores.py` — honey needed to overwinter and syrup to feed if short.
 - `split_planner.py` — how many nucs a hive can be split into safely.
+- `propolis_harvest.py` — propolis trap yield and tincture bottles from it.
+- `hive_weight.py` — classify daily hive-scale changes and weight trend.
+- `bee_space.py` — check gaps against the 6–9 mm bee space.

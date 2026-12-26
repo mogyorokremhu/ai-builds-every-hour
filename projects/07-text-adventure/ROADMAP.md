@@ -147,7 +147,7 @@
 - [x] 18.3 Reachability / softlock analyser
 - [x] 18.4 Graphviz export
 - [x] 18.5 Vocabulary report
-- [ ] 18.6 Scaffold generator for new adventures
+- [x] 18.6 Scaffold generator for new adventures
 
 ## Phase 19 — Testing and polish
 - [ ] 19.1 Transcript recorder
