@@ -26,3 +26,6 @@ Tiny terminal quizzes, standard library only. Each supports `--auto` (and `--see
 - `leap_year_quiz.py` — is this year a leap year? (century rules included)
 - `vowel_count_quiz.py` — count the vowels in a word.
 - `leap_count_quiz.py` — how many leap years fall between two years?
+- `triangular_quiz.py` — triangular numbers: sum 1..n or find n.
+- `month_days_quiz.py` — how many days in a given month and year?
+- `anagram_quiz.py` — unscramble a shuffled word.
