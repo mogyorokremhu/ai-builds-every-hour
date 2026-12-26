@@ -59,7 +59,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [linguistics](mini/linguistics) | 12 |
 | [geometry](mini/geometry) | 21 |
 | [compression](mini/compression) | 18 |
-| [graphs](mini/graphs) | 18 |
+| [graphs](mini/graphs) | 21 |
 | [sorting](mini/sorting) | 21 |
 | [encoding](mini/encoding) | 18 |
 | [color](mini/color) | 18 |

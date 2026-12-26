@@ -97,3 +97,7 @@ Runs 715–739. Newest entry last.
 ## 2026-12-25 23:30 UTC — run 738
 - Advent task 16.6: Clockwork Manor walkthrough test (`tests/test_clockwork_walkthrough.py`: full 46-command winning run to Heir of Time with 100 points before midnight, Caretaker path for 70, Seized by waiting out the chime, warning messages, early `start clock` refused); 671 tests pass. Phase 16 complete
 - mini/drawings: +`ascii_nephroid.py`, `ascii_superformula.py`, `ascii_rose_petals.py` (63 → 66)
+
+## 2026-12-26 00:30 UTC — run 739
+- Advent task 17.1: Sunken Library design doc (`worlds/library/DESIGN.md`: 14-room map, light model, 8-step puzzle chain, ghost librarian and ferryman, 3 endings) plus `tests/test_library_design.py` checking reciprocal exits and reachability; 675 tests pass
+- mini/graphs: +`dag_longest_path.py`, `graph_diameter.py`, `kahn_levels.py` (18 → 21)
