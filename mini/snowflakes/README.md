@@ -8,3 +8,5 @@ Snow and ice toys, standard library only.
 - `koch_snowflake.py` — Koch snowflake vertices, perimeter/area closed forms checked numerically, ASCII render.
 - `frost_ferns.py` — diffusion-limited aggregation growing frost ferns up a window pane.
 - `degree_days.py` — degree-day snow-melt model with a remaining-water-equivalent bar chart.
+- `ice_thickness.py` — Stefan's-law lake-ice growth with a safe-use rating per day.
+- `snow_crystal_habit.py` — Nakaya-diagram lookup of crystal habit by temperature and supersaturation.
