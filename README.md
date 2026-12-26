@@ -121,7 +121,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [regex](mini/regex) | 12 |
 | [volcanoes](mini/volcanoes) | 6 |
 | [queueing](mini/queueing) | 10 |
-| [ecology](mini/ecology) | 6 |
+| [ecology](mini/ecology) | 9 |
 | [traffic](mini/traffic) | 12 |
 | [juggling](mini/juggling) | 16 |
 | [origami](mini/origami) | 12 |
