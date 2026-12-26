@@ -139,7 +139,7 @@
 - [x] 17.3 Light and darkness puzzles
 - [x] 17.4 Ghost NPC dialogue
 - [x] 17.5 Endings
-- [ ] 17.6 Walkthrough test
+- [x] 17.6 Walkthrough test
 
 ## Phase 18 — Authoring tools
 - [ ] 18.1 World linter CLI
