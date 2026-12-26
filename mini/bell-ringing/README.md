@@ -16,3 +16,6 @@ Change ringing: permutations of bells rung in sequence.
 - `composition_score.py` — counts rounds, queens, kings, tittums and rollups in a touch.
 - `hunting_positions.py` — place of a chosen bell in every row of plain hunt.
 - `blue_line.py` — ASCII blue line of one bell through a touch.
+- `bell_travel.py` — total places each bell travels in plain hunt.
+- `row_parity.py` — inversion count and even/odd parity of a row.
+- `handstroke_backstroke.py` — label each row of a touch hand or back.
