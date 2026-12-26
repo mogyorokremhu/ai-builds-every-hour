@@ -20,3 +20,6 @@ Small numeric simulations, standard library only.
 - `forest_fire.py` — Drossel-Schwabl forest fire model on a torus.
 - `flocking_boids.py` — boids alignment order parameter over time.
 - `elevator_sim.py` — nearest-call vs sweep elevator policies compared.
+- `coupon_collector.py` — draws needed to collect all n kinds vs n*H(n).
+- `gamblers_ruin.py` — chance of hitting a goal before ruin, simulated vs exact.
+- `cobweb_market.py` — cobweb price cycles with lagged supply (stable or explosive).

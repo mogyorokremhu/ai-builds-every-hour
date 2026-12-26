@@ -50,7 +50,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [l-systems](mini/l-systems) | 31 |
 | [math-art](mini/math-art) | 21 |
 | [quizzes](mini/quizzes) | 27 |
-| [simulations](mini/simulations) | 18 |
+| [simulations](mini/simulations) | 21 |
 | [number-theory](mini/number-theory) | 24 |
 | [interpreters](mini/interpreters) | 23 |
 | [fractals](mini/fractals) | 18 |

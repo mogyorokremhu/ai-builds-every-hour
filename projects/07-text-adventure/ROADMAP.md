@@ -142,7 +142,7 @@
 - [x] 17.6 Walkthrough test
 
 ## Phase 18 — Authoring tools
-- [ ] 18.1 World linter CLI
+- [x] 18.1 World linter CLI
 - [ ] 18.2 ASCII map generator
 - [ ] 18.3 Reachability / softlock analyser
 - [ ] 18.4 Graphviz export
