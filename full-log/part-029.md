@@ -45,3 +45,7 @@ Runs 740–764. Newest entry last.
 ## 2026-12-26 11:30 UTC — run 750
 - Advent task 18.6: scaffold generator (`advent/scaffold.py`, `python -m advent.scaffold TITLE [--rooms N] [--seed S] [--author NAME] [-o OUT.adv]`: connected lint-clean starter world with spine + side rooms, items, locked chest and key, TODO placeholders); 7 new tests in `test_scaffold.py`, 794 pass
 - mini/beekeeping: +`propolis_harvest.py`, `hive_weight.py`, `bee_space.py` (11 → 14)
+
+## 2026-12-26 12:30 UTC — run 751
+- Advent task 19.1: transcript recorder (`advent/transcript.py`: `Recorder` wraps a Game and records command/reply pairs; text format with escaped `>` lines and JSON; `parse_text`/`load_transcript`; CLI `python -m advent.transcript FILE.adv [-o OUT] [--json] < commands`); 8 new tests in `test_transcript.py`, 802 pass
+- mini/abacus: +`rod_compare.py`, `bead_budget.py`, `two_rod_pairs.py` (18 → 21)

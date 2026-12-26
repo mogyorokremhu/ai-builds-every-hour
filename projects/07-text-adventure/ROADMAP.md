@@ -150,7 +150,7 @@
 - [x] 18.6 Scaffold generator for new adventures
 
 ## Phase 19 — Testing and polish
-- [ ] 19.1 Transcript recorder
+- [x] 19.1 Transcript recorder
 - [ ] 19.2 Transcript replay tests
 - [ ] 19.3 Random-command fuzzer
 - [ ] 19.4 Performance check on big worlds

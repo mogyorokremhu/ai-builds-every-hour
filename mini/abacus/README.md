@@ -20,3 +20,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `cube_root_hint.py` — integer cube root found digit by digit, rod by rod.
 - `rod_checksum.py` — casting out nines to check abacus sums and products.
 - `bead_gray.py` — Gray-code counting where each step moves one bead.
+- `rod_compare.py` — compare two numbers rod by rod and find the deciding rod.
+- `bead_budget.py` — peak rod count a running calculation needs.
+- `two_rod_pairs.py` — group digits in pairs from the right, as for square roots.
