@@ -65,3 +65,7 @@ Runs 740–764. Newest entry last.
 ## 2026-12-26 16:30 UTC — run 755
 - Advent task 19.5: output formatting and colour (`advent/colour.py` Style with width wrapping, bold titles, cyan exits, dim notes, NO_COLOR/TTY auto-detect; `python -m advent.play FILE.adv [--colour auto|always|never] [--width N]`); 9 new tests in `test_colour.py`, 831 pass
 - mini/abacus: +`rod_reverse.py`, `rod_double.py`, `bead_symmetry.py` (21 → 24)
+
+## 2026-12-26 17:30 UTC — run 756
+- Advent task 19.6: adventure picker menu (`advent/picker.py`, `python -m advent.picker [DIR ...] [--list] [--choice N]`: scans for loose .adv files and folders with main.adv, reads title/author/intro from the @world header, numbered menu with number or title-substring choice, plays the pick); 8 new tests in `test_picker.py`, 839 pass
+- NEW mini/spinning-tops: `precession_rate.py`, `sleep_time.py`, `top_shapes.py` + README (3 files)
