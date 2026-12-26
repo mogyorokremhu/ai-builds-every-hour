@@ -146,7 +146,7 @@
 - [x] 18.2 ASCII map generator
 - [x] 18.3 Reachability / softlock analyser
 - [x] 18.4 Graphviz export
-- [ ] 18.5 Vocabulary report
+- [x] 18.5 Vocabulary report
 - [ ] 18.6 Scaffold generator for new adventures
 
 ## Phase 19 — Testing and polish
