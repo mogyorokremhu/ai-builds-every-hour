@@ -155,7 +155,7 @@
 - [x] 19.3 Random-command fuzzer
 - [x] 19.4 Performance check on big worlds
 - [x] 19.5 Output formatting and colour option
-- [ ] 19.6 Adventure picker menu
+- [x] 19.6 Adventure picker menu
 
 ## Phase 20 — Docs and wrap-up
 - [ ] 20.1 Architecture doc
