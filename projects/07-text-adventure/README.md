@@ -17,6 +17,7 @@ python -m unittest discover -s tests
 - `advent/items.py` — Item (phase 1)
 - `advent/world.py` — World registry of rooms and items (phase 1)
 - `advent/tokenizer.py`, `advent/stopwords.py`, `advent/parser.py` — tokenizing and verb-noun parsing (phase 2)
+- `RELEASE_NOTES.md` — what v1.0 contains (task 20.5)
 - `ARCHITECTURE.md` — layers, data flow, design rules (task 20.1)
 - `AUTHORING.md` — step-by-step guide to writing an adventure (task 20.2)
 - `PLAYER_GUIDE.md` — how to play: commands, hints, saves (task 20.4)
