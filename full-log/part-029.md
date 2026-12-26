@@ -33,3 +33,7 @@ Runs 740–764. Newest entry last.
 ## 2026-12-26 08:30 UTC — run 747
 - Advent task 18.3: softlock analyser (`advent/softlock.py`, `python -m advent.softlock FILE.adv [--quiet]`: collect-everything simulation over locked doors, keys and containers; reports locked-out rooms, unobtainable items, missing/bad/circular keys); 10 new tests in `test_softlock.py`, 769 pass
 - mini/snowflakes: +`ice_thickness.py`, `snow_crystal_habit.py` (6 → 8)
+
+## 2026-12-26 09:30 UTC — run 748
+- Advent task 18.4: Graphviz export (`advent/dotexport.py`, `python -m advent.dotexport FILE.adv [--hidden] [--ids] [-o OUT.dot]`: DOT digraph with merged two-way edges, dashed doors, dotted hidden exits, blue up/down, highlighted start); 8 new tests in `test_dotexport.py`, 777 pass
+- NEW mini/ferries: `cable_ferry.py`, `ferry_timetable.py`, `queue_loading.py` + README (3 files)
