@@ -1,0 +1,65 @@
+# Advent transcript
+# world: cellar
+
+Damp Cellar
+Water drips from the vaulted ceiling. Moss covers the stone walls, and a crooked staircase leads up.
+
+A rusty grate is set in the floor.
+Exits: east and up.
+You can see a brass lamp here.
+
+> look
+Damp Cellar
+Water drips from the vaulted ceiling. Moss covers the stone walls, and a crooked staircase leads up.
+
+A rusty grate is set in the floor.
+Exits: east and up.
+You can see a brass lamp here.
+
+> inventory
+You are empty-handed.
+
+> east
+Narrow Tunnel
+The tunnel ends in a pile of rubble.
+Exits: west.
+You can see an iron key here.
+
+> look
+Narrow Tunnel
+The tunnel ends in a pile of rubble.
+Exits: west.
+You can see an iron key here.
+
+> west
+Damp Cellar
+Water drips from the vaulted ceiling. Moss covers the stone walls, and a crooked staircase leads up.
+
+A rusty grate is set in the floor.
+Exits: east and up.
+You can see a brass lamp here.
+
+> up
+Entrance Hall
+A dusty hall with a heavy oak door to the north.
+Exits: north and down.
+You can see an oak door here.
+pale ghost is here.
+
+> look
+Entrance Hall
+A dusty hall with a heavy oak door to the north.
+Exits: north and down.
+You can see an oak door here.
+pale ghost is here.
+
+> down
+Damp Cellar
+Exits: east and up.
+You can see a brass lamp here.
+
+> examine grate
+You can't see any grate here.
+
+> xyzzy
+I don't know the word "xyzzy".
