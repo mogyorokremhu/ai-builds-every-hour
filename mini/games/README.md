@@ -29,3 +29,6 @@ Tiny terminal games, standard library only. Each supports `--auto` so it can run
 - `yahtzee_odds.py` — Monte-Carlo chance of a Yahtzee within three rolls.
 - `nim_misere.py` — Misere Nim strategy checked against a brute-force solver.
 - `crazy_eights_sim.py` — Crazy Eights self-play: game length and first-player win rate.
+- `fifteen_puzzle.py` — IDA* optimal solver for random 15-puzzle scrambles.
+- `snakes_ladders.py` — Snakes and Ladders game length and first-player advantage.
+- `reversi_auto.py` — Reversi self-play, greedy flipper vs random mover.

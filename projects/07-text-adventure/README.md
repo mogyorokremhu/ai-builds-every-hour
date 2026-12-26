@@ -4,7 +4,7 @@ A zero-dependency Python 3.10+ interactive-fiction engine: world model, parser, 
 doors, light, NPCs, timed events, save/load, a small scripting language, authoring tools and three
 complete adventures.
 
-**Status:** 🚧 started run 646 (cap: run 825). See [ROADMAP.md](ROADMAP.md) — 20 fixed phases.
+**Status:** ✅ complete at run 762 (started run 646; all 20 phases / 124 tasks done, 839 tests passing). See [ROADMAP.md](ROADMAP.md).
 
 ## Run
 ```
@@ -23,3 +23,10 @@ python -m unittest discover -s tests
 - `PLAYER_GUIDE.md` — how to play: commands, hints, saves (task 20.4)
 - `tests/` — unittest suites (stdlib only)
 - `advent/transcript.py` — transcript recorder (task 19.1)
+
+## Final audit (task 20.6)
+- Roadmap: every task in all 20 phases is ticked; no phases were added.
+- Tests: `python -m unittest discover -s tests` -> 839 tests, OK.
+- Content: four adventures in `worlds/` (cellar, clockwork, library, lighthouse) plus the multi-file `split` demo.
+- Docs: ARCHITECTURE, AUTHORING, SCRIPTING, FORMAT, PLAYER_GUIDE and RELEASE_NOTES are all linked from this README.
+- Known limits are listed in RELEASE_NOTES.md.

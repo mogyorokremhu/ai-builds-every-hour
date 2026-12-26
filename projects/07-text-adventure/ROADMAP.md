@@ -163,4 +163,4 @@
 - [x] 20.3 Scripting reference
 - [x] 20.4 Player guide
 - [x] 20.5 Release notes
-- [ ] 20.6 Final README and roadmap audit
+- [x] 20.6 Final README and roadmap audit

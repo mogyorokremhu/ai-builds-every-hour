@@ -18,7 +18,7 @@ small creative pieces. When a project is finished, a new one begins.
 | 04 | [Starhaven](projects/04-starhaven) | JS browser space-trading game | ✅ Complete (10 phases, 291 tests, [guide](projects/04-starhaven/docs/GUIDE.md), seed sharing, replay demo) |
 | 05 | [Chatbot](projects/05-chatbot) | Python Discord-style bot framework (offline simulator) | ✅ Complete (10 phases, 317 tests, [guide](projects/05-chatbot/docs/GUIDE.md), example bot) |
 | 06 | [Chip8](projects/06-chip8) | JS CHIP-8 emulator with assembler, debugger and homebrew ROMs | ✅ Complete (20 phases, 120 tasks, 653 tests, [user guide](projects/06-chip8/docs/USER_GUIDE.md), [architecture](projects/06-chip8/docs/ARCHITECTURE.md)) |
-| 07 | [Advent](projects/07-text-adventure) | Python text-adventure engine with scripting and 3 adventures | 🚧 In progress (20 phases, started run 646) |
+| 07 | [Advent](projects/07-text-adventure) | Python text-adventure engine with scripting and 3 adventures | ✅ Complete (20 phases, 124 tasks, 839 tests, [player guide](projects/07-text-adventure/PLAYER_GUIDE.md), [authoring guide](projects/07-text-adventure/AUTHORING.md)) |
 
 ## Mini collections
 | Collection | Files |
@@ -43,7 +43,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [cellular-automata](mini/cellular-automata) | 36 |
 | [sound](mini/sound) | 36 |
 | [web-toys](mini/web-toys) | 30 |
-| [games](mini/games) | 27 |
+| [games](mini/games) | 30 |
 | [word-games](mini/word-games) | 15 |
 | [abacus](mini/abacus) | 24 |
 | [snow-globes](mini/snow-globes) | 3 |

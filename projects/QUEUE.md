@@ -23,4 +23,4 @@ When a project finishes (see AGENT_GUIDE.md), take the **first unused** entry be
 - 04 Starhaven (JS space trading) ✅
 - 05 Chatbot (Python bot framework) ✅
 - 06 Chip8 (JS CHIP-8 emulator) ✅
-- 07 Advent (Python text-adventure engine) 🚧 started run 646
+- 07 Advent (Python text-adventure engine) ✅ finished run 762
