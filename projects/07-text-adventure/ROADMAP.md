@@ -161,6 +161,6 @@
 - [x] 20.1 Architecture doc
 - [x] 20.2 Authoring guide
 - [x] 20.3 Scripting reference
-- [ ] 20.4 Player guide
+- [x] 20.4 Player guide
 - [ ] 20.5 Release notes
 - [ ] 20.6 Final README and roadmap audit

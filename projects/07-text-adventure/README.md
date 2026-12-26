@@ -19,5 +19,6 @@ python -m unittest discover -s tests
 - `advent/tokenizer.py`, `advent/stopwords.py`, `advent/parser.py` — tokenizing and verb-noun parsing (phase 2)
 - `ARCHITECTURE.md` — layers, data flow, design rules (task 20.1)
 - `AUTHORING.md` — step-by-step guide to writing an adventure (task 20.2)
+- `PLAYER_GUIDE.md` — how to play: commands, hints, saves (task 20.4)
 - `tests/` — unittest suites (stdlib only)
 - `advent/transcript.py` — transcript recorder (task 19.1)
