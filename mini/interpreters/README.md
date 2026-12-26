@@ -22,3 +22,6 @@ Tiny interpreters for small languages, standard library only.
 - `befunge.py` — Befunge-93 subset: 2-D grid, roaming instruction pointer, string mode, `g`/`p`.
 - `prefix_calc.py` — prefix (Polish) calculator with variables, max/min and prefix-to-infix conversion.
 - `markov_algorithm.py` — Markov algorithm interpreter: ordered rewrite rules with terminating `->.` rules.
+- `deadfish.py` — Deadfish (i/d/s/o) with its 256 and -1 wraparound quirk.
+- `subleq.py` — SUBLEQ one-instruction computer, with addition built from subtraction alone.
+- `post_tag_system.py` — Post tag system runner; defaults to the Collatz-style 2-tag system.
