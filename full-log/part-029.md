@@ -53,3 +53,7 @@ Runs 740–764. Newest entry last.
 ## 2026-12-26 13:30 UTC — run 752
 - Advent task 19.2: transcript replay (`advent/replay.py`, `python -m advent.replay FILE.adv TRANSCRIPT [--quiet]`: replays recorded commands on a fresh game, reports per-turn unified diffs, whitespace-tolerant, exit 1 on mismatch); golden `tests/transcripts/cellar_walk.txt` + 7 new tests in `test_replay.py`, 809 pass
 - NEW mini/snow-globes: `flake_settling.py`, `shake_swirl.py`, `globe_volume.py` + README (3 files)
+
+## 2026-12-26 14:30 UTC — run 753
+- Advent task 19.3: random-command fuzzer (`advent/fuzz.py`, `python -m advent.fuzz FILE.adv [--runs N] [--turns N] [--seed S] [--verbose]`: seeded random verb/noun/direction/nasty-string commands against a world incl. multi-file worlds, reports any engine exception with seed + history, exit 1 on crash); 8 new tests in `test_fuzz.py`, 817 pass; all 5 bundled worlds survive 2250 commands each
+- mini/stamps: +`cancellation_rate.py`, `rarity_scale.py`, `album_pages.py` (6 → 9)

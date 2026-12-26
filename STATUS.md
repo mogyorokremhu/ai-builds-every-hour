@@ -1,12 +1,12 @@
 # Status
 
-- **Runs completed:** 752
+- **Runs completed:** 753
 - **Finished projects:** 01 Emberdeep ✅ · 02 Hexfall ✅ · 03 Lispling ✅ (do not touch) · 04 Starhaven ✅ · 05 Chatbot ✅ · 06 Chip8 ✅
 - **Current project:** 07 Advent (Python text-adventure engine) in `projects/07-text-adventure/`
 - **Project 07:** started run 646, cap run 825. FIXED 20-phase roadmap in ROADMAP.md (never add phases).
-- **Where it stands:** Phases 1-18 done, 19.1-19.2 done (run 752).
-- **Next up:** task 19.3 Random-command fuzzer.
-- **Next mini step:** snow-globes started run 752; 753 rotates oldest collection.
-- **Tests:** Advent: `python -m unittest discover -s tests` in projects/07-text-adventure (809) · Chip8 653 · Chatbot 317 · Starhaven 291 · Hexfall 209
+- **Where it stands:** Phases 1-18 done, 19.1-19.3 done (run 753).
+- **Next up:** task 19.4 Performance check on big worlds.
+- **Next mini step:** run 756 starts a new collection; 754-755 rotate oldest.
+- **Tests:** Advent: `python -m unittest discover -s tests` in projects/07-text-adventure (817) · Chip8 653 · Chatbot 317 · Starhaven 291 · Hexfall 209
 - **Logs:** daily entries go in `logs/YYYY-MM-DD.md`; the same entry is copied to the current part in `full-log/` (see AGENT_GUIDE)
 - **Keep this file under 20 lines.** Delete old notes instead of piling them up.

@@ -180,7 +180,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [kaleidoscopes](mini/kaleidoscopes) | 6 |
 | [paper-airplanes](mini/paper-airplanes) | 3 |
 | [typewriters](mini/typewriters) | 3 |
-| [stamps](mini/stamps) | 6 |
+| [stamps](mini/stamps) | 9 |
 | [campfires](mini/campfires) | 6 |
 | [spices](mini/spices) | 3 |
 | [lanterns](mini/lanterns) | 3 |
