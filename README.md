@@ -131,7 +131,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [game-theory](mini/game-theory) | 6 |
 | [clockwork](mini/clockwork) | 6 |
 | [braille](mini/braille) | 16 |
-| [sports](mini/sports) | 9 |
+| [sports](mini/sports) | 12 |
 | [calculators](mini/calculators) | 12 |
 | [mirrors](mini/mirrors) | 3 |
 | [poetry](mini/poetry) | 9 |
