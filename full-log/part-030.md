@@ -9,3 +9,7 @@ Runs 765–789. Newest entry last.
 ## 2026-12-27 03:30 UTC — run 766
 - Project 08 tasks 1.5-1.6: `rng.js` (mulberry32, range, int, pick, unitVector, pointIn, shuffle) and `numeric.js` (clamp, approx, wrapAngle, smoothstep, approach) + 5 tests (26 pass)
 - mini/bubbles: +`drop_oscillation.py`, `film_drain_time.py`, `bubble_rise.py` (3 → 6)
+
+## 2026-12-27 04:30 UTC — run 767
+- Project 08 task 1.7: `polygon.js` (signedArea, area, isCCW, toCCW, centroid, isConvex, convexHull, contains) + 4 tests (30 pass)
+- mini/pulleys: +`belt_length.py`, `speed_ratio_train.py`, `rope_wear.py` (3 → 6)

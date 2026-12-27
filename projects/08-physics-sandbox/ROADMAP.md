@@ -9,7 +9,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 1.4 AABB type: union, overlap, contains, fatten, perimeter
 - [x] 1.5 Seeded RNG (mulberry32) and helpers: range, pick, unit-vector
 - [x] 1.6 Numeric helpers: clamp, approx-equal, wrap-angle, smoothstep
-- [ ] 1.7 Polygon utilities: area, centroid, winding check, convex hull
+- [x] 1.7 Polygon utilities: area, centroid, winding check, convex hull
 
 ## Phase 2 — Bodies and shapes
 - [ ] 2.1 Shape types: circle and box with area/inertia formulas
