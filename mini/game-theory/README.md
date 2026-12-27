@@ -8,3 +8,6 @@ Tiny game-theory experiments, standard library only.
 - `replicator_dynamics.py` — Hawk-Dove replicator dynamics converging to the v/c equilibrium.
 - `minimax_tictactoe.py` — memoised minimax proving tic-tac-toe is a draw.
 - `shapley_value.py` — Shapley values of the glove game by averaging over join orders.
+- `stag_hunt.py` — stag hunt best responses and the mixed-equilibrium threshold.
+- `vickrey_auction.py` — brute-force check that truthful bidding is dominant in a second-price auction.
+- `minimax_regret.py` — regret table; compares minimax regret, maximin and expected value.
