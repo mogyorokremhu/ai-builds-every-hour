@@ -10,4 +10,5 @@ rigid bodies, joints, collision detection, a scene editor, prebuilt scenes and s
 ## Layout
 - `src/vec2.js` — plain `{x, y}` vector helpers (add, dot, cross, normalize, perp, reflect, project…)
 - `src/rot2.js` — rotations as cached sin/cos (rotate, compose, integrate, nlerp)
+- `src/polyshape.js` — convex polygon shape (centroid shift, exact inertia, edge normals); wired into `shapes.js`
 - `tests/` — `node:test` suites

@@ -1,6 +1,10 @@
 // Primitive shapes: circle and box. Shapes are plain data in LOCAL body space.
 import { apply } from './transform.js';
 import { aabb } from './aabb.js';
+import { area as polyArea, contains as polyContains } from './polygon.js';
+import { inertiaAboutCentroid as polyInertia } from './polyshape.js';
+
+const vertsOf = (sh) => (sh.type === 'box' ? boxVertices(sh) : sh.verts);
 
 /** Circle with radius r and optional local centre. */
 export const circle = (r, center = { x: 0, y: 0 }) => {
@@ -27,6 +31,7 @@ export function boxVertices(b) {
 export function area(sh) {
   if (sh.type === 'circle') return Math.PI * sh.r * sh.r;
   if (sh.type === 'box') return 4 * sh.hx * sh.hy;
+  if (sh.type === 'polygon') return polyArea(sh.verts);
   throw new TypeError(`unknown shape ${sh.type}`);
 }
 
@@ -34,6 +39,7 @@ export function area(sh) {
 export function inertiaAboutCentroid(sh, mass) {
   if (sh.type === 'circle') return 0.5 * mass * sh.r * sh.r;
   if (sh.type === 'box') return mass * (4 * sh.hx * sh.hx + 4 * sh.hy * sh.hy) / 12;
+  if (sh.type === 'polygon') return polyInertia(sh, mass);
   throw new TypeError(`unknown shape ${sh.type}`);
 }
 
@@ -50,7 +56,7 @@ export function computeAABB(sh, t) {
     const c = apply(t, sh.center);
     return aabb(c.x - sh.r, c.y - sh.r, c.x + sh.r, c.y + sh.r);
   }
-  const pts = boxVertices(sh).map((v) => apply(t, v));
+  const pts = vertsOf(sh).map((v) => apply(t, v));
   return aabb(
     Math.min(...pts.map((p) => p.x)), Math.min(...pts.map((p) => p.y)),
     Math.max(...pts.map((p) => p.x)), Math.max(...pts.map((p) => p.y)));
@@ -63,7 +69,7 @@ export function support(sh, t, d) {
     return { x: c.x + sh.r * d.x / len, y: c.y + sh.r * d.y / len };
   }
   let best = null, bd = -Infinity;
-  for (const v of boxVertices(sh)) {
+  for (const v of vertsOf(sh)) {
     const w = apply(t, v), dot = w.x * d.x + w.y * d.y;
     if (dot > bd) { bd = dot; best = w; }
   }
@@ -72,6 +78,7 @@ export function support(sh, t, d) {
 
 /** Does world point p lie inside the shape? */
 export function containsPoint(sh, t, p) {
+  if (sh.type === 'polygon') return polyContains(sh.verts.map((v) => apply(t, v)), p);
   const dx = p.x - apply(t, sh.center).x, dy = p.y - apply(t, sh.center).y;
   if (sh.type === 'circle') return dx * dx + dy * dy <= sh.r * sh.r;
   const wa = Math.atan2(t.q.s, t.q.c) + sh.angle;
