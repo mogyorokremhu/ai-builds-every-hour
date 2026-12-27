@@ -211,3 +211,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [wind-chimes](mini/wind-chimes) | 3 |
 | [seesaws](mini/seesaws) | 3 |
 | [yo-yos](mini/yoyos) | 6 |
+| [trampolines](mini/trampolines) | 3 |

@@ -77,3 +77,7 @@ Runs 765–789. Newest entry last.
 ## 2026-12-27 20:30 UTC — run 783
 - Project 08 task 4.4: `clip.js` (reference/incident edge clipping: segment-vs-plane clip, side-plane clipping, up to 2 contact points with separation and midpoint) + 9 tests (155 pass)
 - mini/astronomy: +`stellar_aberration.py`, `doppler_shift.py`, `lunar_libration.py` (33 → 36)
+
+## 2026-12-27 21:30 UTC — run 784
+- Project 08 task 4.5: `contact_id.js` (packed feature ids, flipId, collideWithIds stamping manifold points, matchContacts carrying impulses across frames) + 8 tests (163 pass)
+- mini/trampolines: NEW collection with `bounce_height.py`, `spring_energy.py`, `flight_time.py` + README (0 → 3)

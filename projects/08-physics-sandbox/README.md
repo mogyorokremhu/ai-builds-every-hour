@@ -12,5 +12,6 @@ rigid bodies, joints, collision detection, a scene editor, prebuilt scenes and s
 - `src/rot2.js` — rotations as cached sin/cos (rotate, compose, integrate, nlerp)
 - `src/sweep_prune.js` — sweep-and-prune broadphase on the x axis (persistent insertion-sorted list)
 - `src/spatial_hash.js` — uniform spatial hash grid broadphase (multi-cell registration, de-duplicated pairs)
+- `src/contact_id.js` — packed contact feature ids + impulse matching across frames (warm starting)
 - `src/polyshape.js` — convex polygon shape (centroid shift, exact inertia, edge normals); wired into `shapes.js`
 - `tests/` — `node:test` suites
