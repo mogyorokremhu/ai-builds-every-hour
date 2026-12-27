@@ -20,3 +20,6 @@ Tiny lossless compression algorithms, each self-contained with a round-trip demo
 - `bpe.py` — byte-pair encoding: learn and apply pair merges.
 - `canonical_huffman.py` — rebuild a Huffman prefix code from code lengths alone.
 - `bitpack.py` — fixed-width bit packing of small integers.
+- `fibonacci_code.py` — Fibonacci/Zeckendorf universal code with a "11" terminator.
+- `rice_adaptive.py` — adaptive Rice coding driven by a running mean.
+- `dictionary_ratio.py` — zlib/bz2/lzma compression ratios on synthetic inputs.

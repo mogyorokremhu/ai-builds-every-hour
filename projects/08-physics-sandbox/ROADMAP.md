@@ -25,7 +25,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 3.2 Fattened AABB cache per body
 - [x] 3.3 Sweep-and-prune on x axis
 - [x] 3.4 Uniform spatial hash grid
-- [ ] 3.5 Dynamic AABB tree with insert/remove/rotate
+- [x] 3.5 Dynamic AABB tree with insert/remove/rotate
 - [ ] 3.6 Pair cache with begin/persist/end pair events
 - [ ] 3.7 Broadphase benchmark and cross-check tests
 
