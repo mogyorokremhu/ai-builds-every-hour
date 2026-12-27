@@ -65,3 +65,7 @@ Runs 765–789. Newest entry last.
 ## 2026-12-27 17:30 UTC — run 780
 - Project 08 task 4.1: `collide_circle.js` (circle vs circle manifold: normal A→B, midpoint contact, separation, speculative margin, coincident-centre fallback, body helper) + 8 tests (126 pass)
 - mini/sandcastles: NEW collection with `slump_angle.py`, `bucket_volume.py`, `tide_deadline.py` + README (0 → 3)
+
+## 2026-12-27 18:30 UTC — run 781
+- Project 08 task 4.2: `collide_circle_polygon.js` (circle vs convex polygon/box manifold: face and vertex regions, inside-centre case, margin, flip + body helpers) + 8 tests (134 pass)
+- mini/automata: +`dfa_to_regex.py`, `dfa_counting.py`, `hopcroft_partition.py` (21 → 24)

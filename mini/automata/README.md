@@ -23,3 +23,6 @@ Finite and pushdown automata demos, standard library only. Run from this folder.
 - `nfa_concat.py` — NFA concatenation with epsilon links and an acceptance check.
 - `nfa_star.py` — Kleene star construction, verified on (ab)*.
 - `dfa_shortest_word.py` — BFS for the shortest accepted word of a DFA.
+- `dfa_to_regex.py` — DFA to regular expression by state elimination, checked with `re`.
+- `dfa_counting.py` — count accepted strings per length via DP (Fibonacci demo).
+- `hopcroft_partition.py` — partition refinement into equivalent-state classes.
