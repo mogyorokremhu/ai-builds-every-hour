@@ -53,3 +53,7 @@ Runs 765–789. Newest entry last.
 ## 2026-12-27 14:30 UTC — run 777
 - Project 08 task 3.5: `aabb_tree.js` (dynamic AABB tree: SAH sibling choice, AVL-style rotations, proxy create/destroy/move with fat-box skip, query, validate) + 8 tests (102 pass)
 - mini/compression: +`fibonacci_code.py`, `rice_adaptive.py`, `dictionary_ratio.py` (18 → 21)
+
+## 2026-12-27 15:30 UTC — run 778
+- Project 08 task 3.6: `pair_cache.js` (begin/persist/end pair events with ages, body removal, handler dispatch) + 6 tests (108 pass)
+- mini/encoding: +`baudot_ita2.py`, `gray_code.py`, `manchester.py` (18 → 21)

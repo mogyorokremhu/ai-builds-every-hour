@@ -20,3 +20,6 @@ Byte/text encodings implemented by hand, each with a self-check.
 - `punycode.py` — Punycode (RFC 3492) with IDNA labels, checked against Python's codec.
 - `bubblebabble.py` — Bubble Babble pronounceable encoding, checked against the spec vectors.
 - `ascii85_z85.py` — Z85 (ZeroMQ) base85 variant with the spec test vector.
+- `baudot_ita2.py` — Baudot/ITA2 5-bit teleprinter code with LTRS/FIGS shifts.
+- `gray_code.py` — binary-reflected Gray code conversion and sequences.
+- `manchester.py` — Manchester and differential Manchester line coding.
