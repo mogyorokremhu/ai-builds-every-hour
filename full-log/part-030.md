@@ -29,3 +29,7 @@ Runs 765–789. Newest entry last.
 ## 2026-12-27 08:30 UTC — run 771
 - Project 08 task 2.4: `integrator.js` (semi-implicit Euler, Box2D-style damping, gravityScale, rotation about centre of mass, force clearing) + 6 tests (55 pass)
 - mini/hammocks: +`weight_limit.py`, `ridge_line.py`, `sway_period.py` (3 → 6)
+
+## 2026-12-27 09:30 UTC — run 772
+- Project 08 task 2.5: `world.js` (world container with stable never-reused body ids, add/remove, gravity, stepWorld, bodiesOfType) + 5 tests (60 pass)
+- mini/seesaws: NEW collection with `balance_point.py`, `torque_tilt.py`, `fair_distance.py` + README (0 → 3)

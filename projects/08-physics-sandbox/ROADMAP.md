@@ -16,7 +16,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 2.2 Convex polygon shape with centroid shift and inertia
 - [x] 2.3 Body class: static, dynamic, kinematic, mass data
 - [x] 2.4 Semi-implicit Euler integrator with damping
-- [ ] 2.5 World container: add/remove bodies, gravity, stable ids
+- [x] 2.5 World container: add/remove bodies, gravity, stable ids
 - [ ] 2.6 Fixed-timestep accumulator with interpolation alpha
 - [ ] 2.7 Body transform helpers: local/world points and vectors
 
