@@ -5,3 +5,6 @@ Spin, string and fall in tiny scripts.
 - `sleep_time.py` — how long a yo-yo sleeps as friction bleeds off its spin.
 - `string_length.py` — string length from body height.
 - `descent.py` — fall time down the string from axle radius and inertia.
+- `spin_decay.py` — spin rate after bearing friction acts for a while.
+- `gyro_stability.py` — precession rate of a spinning yo-yo under a tilt torque.
+- `return_energy.py` — energy to climb back up versus stored spin energy.
