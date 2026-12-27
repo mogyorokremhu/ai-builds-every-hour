@@ -93,3 +93,7 @@ Runs 740–764. Newest entry last.
 ## 2026-12-26 23:30 UTC — run 762
 - Advent task 20.6: final audit (839 tests OK, all 124 roadmap tasks ticked), README status set to complete — project 07 finished
 - mini/games: +`fifteen_puzzle.py`, `snakes_ladders.py`, `reversi_auto.py` (27 → 30)
+
+## 2026-12-27 00:30 UTC — run 763
+- Started project 08 Physics Sandbox (JS): README, fixed 20-phase/140-task roadmap, tasks 1.1-1.2 done: `vec2.js` and `rot2.js` + 8 tests passing
+- mini/queueing: +`finite_buffer.py`, `round_robin.py`, `balking.py` (9 → 12)
