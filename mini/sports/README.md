@@ -11,3 +11,6 @@ Tiny sports maths and scoring.
 - `elo_margin.py` — Elo that scales updates by goal margin with a log damper.
 - `fantasy_points.py` — fantasy-football points from a configurable scoring table.
 - `swiss_pairing.py` — Swiss-system pairing by score without rematches.
+- `magic_number.py` — clinch magic numbers against the best rival.
+- `streaks.py` — longest and current win/loss streaks.
+- `playoff_odds.py` — Monte Carlo playoff qualification odds.
