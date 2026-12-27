@@ -41,3 +41,7 @@ Runs 765–789. Newest entry last.
 ## 2026-12-27 11:30 UTC — run 774
 - Project 08 tasks 3.1+3.2: `broadphase_brute.js` (O(n²) reference pair finder, body AABBs, static/kinematic filtering) and `fatcache.js` (fattened AABB cache with velocity prediction, re-fatten only on escape) + 10 tests (79 pass)
 - mini/fermentation: +`kimchi_salt.py`, `ph_decay.py`, `temp_speed.py` (3 → 6)
+
+## 2026-12-27 12:30 UTC — run 775
+- Project 08 task 3.3: `sweep_prune.js` (x-axis sweep-and-prune with persistent insertion-sorted endpoints, matches brute force) + 7 tests (86 pass)
+- mini/abacus: +`rod_gcd.py`, `rod_average.py`, `rod_palindrome.py` (24 → 27)

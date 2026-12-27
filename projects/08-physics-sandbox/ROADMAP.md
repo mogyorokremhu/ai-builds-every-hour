@@ -23,7 +23,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 ## Phase 3 — Broadphase
 - [x] 3.1 Brute-force pair finder (reference implementation)
 - [x] 3.2 Fattened AABB cache per body
-- [ ] 3.3 Sweep-and-prune on x axis
+- [x] 3.3 Sweep-and-prune on x axis
 - [ ] 3.4 Uniform spatial hash grid
 - [ ] 3.5 Dynamic AABB tree with insert/remove/rotate
 - [ ] 3.6 Pair cache with begin/persist/end pair events

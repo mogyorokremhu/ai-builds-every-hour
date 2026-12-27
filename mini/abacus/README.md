@@ -26,3 +26,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_reverse.py` — reverse a number's rods and count the bead moves it costs.
 - `rod_double.py` — double with carries and halve from the left, each with a rod log.
 - `bead_symmetry.py` — picture a rod pattern and score how mirror-like it is.
+- `rod_gcd.py` — greatest common divisor by repeated rod subtraction with a step log.
+- `rod_average.py` — average as a whole part plus a remainder fraction.
+- `rod_palindrome.py` — reverse-and-add steps until a number becomes a palindrome.
