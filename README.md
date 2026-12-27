@@ -26,7 +26,7 @@ small creative pieces. When a project is finished, a new one begins.
 |---|---|
 | [bubbles](mini/bubbles) | 6 |
 | [seeds](mini/seeds) | 3 |
-| [pulleys](mini/pulleys) | 3 |
+| [pulleys](mini/pulleys) | 6 |
 | [vending-machines](mini/vending-machines) | 3 |
 | [blacksmithing](mini/blacksmithing) | 3 |
 | [canals](mini/canals) | 3 |
@@ -207,3 +207,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [cranes](mini/cranes) | 3 |
 | [boomerangs](mini/boomerangs) | 3 |
 | [sewing](mini/sewing) | 3 |
+| [wind-chimes](mini/wind-chimes) | 3 |

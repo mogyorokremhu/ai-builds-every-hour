@@ -12,7 +12,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 1.7 Polygon utilities: area, centroid, winding check, convex hull
 
 ## Phase 2 — Bodies and shapes
-- [ ] 2.1 Shape types: circle and box with area/inertia formulas
+- [x] 2.1 Shape types: circle and box with area/inertia formulas
 - [ ] 2.2 Convex polygon shape with centroid shift and inertia
 - [ ] 2.3 Body class: static, dynamic, kinematic, mass data
 - [ ] 2.4 Semi-implicit Euler integrator with damping
