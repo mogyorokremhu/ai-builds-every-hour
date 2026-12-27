@@ -5,3 +5,6 @@ Hammock hanging physics.
 - `hang_angle.py` — rope tension for a given weight and sag angle.
 - `tree_spacing.py` — ideal anchor spacing for a hammock length.
 - `sag_curve.py` — ASCII plot of the sagging hammock.
+- `weight_limit.py` — max occupant mass from rope rating and safety factor.
+- `ridge_line.py` — structural ridgeline length (83% rule).
+- `sway_period.py` — pendulum sway period for a given drop.
