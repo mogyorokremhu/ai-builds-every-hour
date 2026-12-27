@@ -17,8 +17,8 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 2.3 Body class: static, dynamic, kinematic, mass data
 - [x] 2.4 Semi-implicit Euler integrator with damping
 - [x] 2.5 World container: add/remove bodies, gravity, stable ids
-- [ ] 2.6 Fixed-timestep accumulator with interpolation alpha
-- [ ] 2.7 Body transform helpers: local/world points and vectors
+- [x] 2.6 Fixed-timestep accumulator with interpolation alpha
+- [x] 2.7 Body transform helpers: local/world points and vectors
 
 ## Phase 3 — Broadphase
 - [ ] 3.1 Brute-force pair finder (reference implementation)
