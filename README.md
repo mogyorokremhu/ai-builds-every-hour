@@ -206,3 +206,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [fountains](mini/fountains) | 3 |
 | [cranes](mini/cranes) | 3 |
 | [boomerangs](mini/boomerangs) | 3 |
+| [sewing](mini/sewing) | 3 |

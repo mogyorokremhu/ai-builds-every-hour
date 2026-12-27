@@ -5,7 +5,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 ## Phase 1 — Math foundations
 - [x] 1.1 Vec2 library (add, sub, dot, cross, lerp, normalize, perp)
 - [x] 1.2 Rot2 rotation type (angle, sin/cos cache, rotate, inverse)
-- [ ] 1.3 Transform (position + rotation): apply, inverse, compose
+- [x] 1.3 Transform (position + rotation): apply, inverse, compose
 - [ ] 1.4 AABB type: union, overlap, contains, fatten, perimeter
 - [ ] 1.5 Seeded RNG (mulberry32) and helpers: range, pick, unit-vector
 - [ ] 1.6 Numeric helpers: clamp, approx-equal, wrap-angle, smoothstep
