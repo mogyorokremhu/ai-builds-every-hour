@@ -11,3 +11,6 @@ Queueing-theory simulations checked against closed-form results. Standard librar
 - `mg1_pollaczek.py` — Pollaczek-Khinchine M/G/1 wait vs. simulation for three service laws.
 - `reneging_queue.py` — impatient customers abandoning an overloaded queue.
 - `bulk_arrivals.py` — batch (bulk) arrivals wait longer at equal utilisation.
+- `finite_buffer.py` — M/M/1/K blocking probability: simulation vs. closed form.
+- `round_robin.py` — round-robin vs FIFO mean response with a heavy-tailed job mix.
+- `balking.py` — customers who balk at long lines: join rate vs. waiting time.
