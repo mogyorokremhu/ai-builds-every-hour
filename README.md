@@ -38,7 +38,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [tarot](mini/tarot) | 9 |
 | [puzzles](mini/puzzles) | 72 |
 | [tools](mini/tools) | 66 |
-| [ascii-animations](mini/ascii-animations) | 78 |
+| [ascii-animations](mini/ascii-animations) | 81 |
 | [ciphers](mini/ciphers) | 39 |
 | [generators](mini/generators) | 33 |
 | [cellular-automata](mini/cellular-automata) | 36 |
