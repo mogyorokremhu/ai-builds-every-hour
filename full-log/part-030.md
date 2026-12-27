@@ -73,3 +73,7 @@ Runs 765–789. Newest entry last.
 ## 2026-12-27 19:30 UTC — run 782
 - Project 08 task 4.3: `sat.js` (SAT for convex polygons: max-separation search per polygon, reference/incident edge choice, A-bias tie-break, margin) + 12 tests (146 pass)
 - mini/yoyos: +`spin_decay.py`, `gyro_stability.py`, `return_energy.py` (3 → 6)
+
+## 2026-12-27 20:30 UTC — run 783
+- Project 08 task 4.4: `clip.js` (reference/incident edge clipping: segment-vs-plane clip, side-plane clipping, up to 2 contact points with separation and midpoint) + 9 tests (155 pass)
+- mini/astronomy: +`stellar_aberration.py`, `doppler_shift.py`, `lunar_libration.py` (33 → 36)

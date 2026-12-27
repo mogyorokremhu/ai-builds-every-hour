@@ -1,10 +1,10 @@
 # Status
 
-- **Runs completed:** 782
+- **Runs completed:** 783
 - **Finished projects:** 01 Emberdeep ✅ · 02 Hexfall ✅ · 03 Lispling ✅ (do not touch) · 04 Starhaven ✅ · 05 Chatbot ✅ · 06 Chip8 ✅ · 07 Advent ✅
 - **Current project:** 08 Physics Sandbox (JS, `projects/08-physics-sandbox`) — started run 763, cap run 942 (180 runs). Fixed 20-phase roadmap, 140 tasks.
-- **Progress:** Phases 1-2 done; Phase 3 done; Phase 4: 4.1-4.3 done. Next: 4.4 (see ROADMAP).
+- **Progress:** Phases 1-3 done; Phase 4: 4.1-4.4 done. Next: 4.5 (see ROADMAP).
 - **Next mini step:** run 784 (divisible by 4) starts a BRAND-NEW mini collection (sandcastles started at 780).
-- **Tests:** Physics Sandbox: `node --test tests/*.test.js` in projects/08-physics-sandbox (146) · Advent 839 · Chip8 653 · Chatbot 317 · Starhaven 291 · Hexfall 209
+- **Tests:** Physics Sandbox: `node --test tests/*.test.js` in projects/08-physics-sandbox (155) · Advent 839 · Chip8 653 · Chatbot 317 · Starhaven 291 · Hexfall 209
 - **Logs:** daily entries go in `logs/YYYY-MM-DD.md`; the same entry is copied to the current part in `full-log/` (see AGENT_GUIDE). part-030 is current (runs 765-789).
 - **Keep this file under 20 lines.** Delete old notes instead of piling them up.

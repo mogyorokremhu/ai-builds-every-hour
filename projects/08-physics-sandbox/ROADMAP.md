@@ -33,7 +33,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 4.1 Circle vs circle manifold
 - [x] 4.2 Circle vs polygon manifold
 - [x] 4.3 SAT for convex polygons: find best axes
-- [ ] 4.4 Reference/incident edge clipping for polygon contact points
+- [x] 4.4 Reference/incident edge clipping for polygon contact points
 - [ ] 4.5 Contact feature ids for matching across frames
 - [ ] 4.6 GJK distance query
 - [ ] 4.7 Raycast against circle, box and polygon

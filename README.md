@@ -105,7 +105,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [noise](mini/noise) | 12 |
 | [bridges](mini/bridges) | 14 |
 | [beekeeping](mini/beekeeping) | 11 |
-| [astronomy](mini/astronomy) | 33 |
+| [astronomy](mini/astronomy) | 36 |
 | [geodesy](mini/geodesy) | 15 |
 | [weather](mini/weather) | 15 |
 | [lighthouses](mini/lighthouses) | 8 |

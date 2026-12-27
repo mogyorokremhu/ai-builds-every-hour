@@ -35,3 +35,6 @@ Small astronomy calculations in pure Python (standard library only).
 - `analemma_offset.py` — equation of time and solar declination by day of year (the analemma curves)
 - `chandrasekhar_limit.py` — white dwarf / neutron star / black hole fate by core mass, plus white-dwarf radius
 - `saturn_ring_tilt.py` — Saturn's ring opening angle over its orbit and when the rings go edge-on
+- `stellar_aberration.py` — annual aberration constant (~20.5") and shift by angle to Earth's motion
+- `doppler_shift.py` — relativistic Doppler shift of a spectral line and radial velocity from it
+- `lunar_libration.py` — Moon's optical libration in longitude over its eccentric orbit
