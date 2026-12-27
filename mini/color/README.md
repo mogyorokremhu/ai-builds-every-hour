@@ -20,3 +20,6 @@ Colour maths and palettes, each file self-contained.
 - `oklab_convert.py` — sRGB ↔ OKLab/OKLCH with perceptual mixing.
 - `median_cut.py` — median-cut palette quantisation of a pixel list.
 - `accessible_text.py` — pick black/white text by WCAG contrast and nudge failing foregrounds.
+- `chroma_key.py` — soft green-screen matte from YCbCr chroma distance.
+- `white_balance.py` — gray-world and white-patch white balance.
+- `quantize_levels.py` — posterize and Bayer ordered dithering.
