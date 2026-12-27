@@ -132,6 +132,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [clockwork](mini/clockwork) | 6 |
 | [braille](mini/braille) | 16 |
 | [sports](mini/sports) | 12 |
+| [sandcastles](mini/sandcastles) | 3 |
 | [calculators](mini/calculators) | 12 |
 | [mirrors](mini/mirrors) | 3 |
 | [poetry](mini/poetry) | 9 |

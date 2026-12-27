@@ -30,7 +30,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 3.7 Broadphase benchmark and cross-check tests
 
 ## Phase 4 — Narrowphase
-- [ ] 4.1 Circle vs circle manifold
+- [x] 4.1 Circle vs circle manifold
 - [ ] 4.2 Circle vs polygon manifold
 - [ ] 4.3 SAT for convex polygons: find best axes
 - [ ] 4.4 Reference/incident edge clipping for polygon contact points
