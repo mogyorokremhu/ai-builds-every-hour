@@ -18,5 +18,10 @@ Runs 765–789. Newest entry last.
 - Project 08 task 2.1: `shapes.js` (circle, box, boxVertices, area, massData with parallel axis, computeAABB, support, containsPoint) + 6 tests (36 pass)
 - mini/wind-chimes: NEW collection with `tube_frequency.py`, `cut_lengths.py`, `node_points.py` + README (0 → 3)
 
-## 2026-12-27 06:30 UTC — run 768
-- placeholder
+## 2026-12-27 06:30 UTC — run 769
+- Project 08 task 2.2: `polyshape.js` (convex polygon with centroid shift, exact inertia via triangle fan, regularPolygon, edgeNormals) wired into `shapes.js` + 6 tests (42 pass)
+- mini/seeds: +`seed_viability.py`, `soil_temp_sowing.py`, `seed_tray_planner.py` (3 → 6)
+
+## 2026-12-27 07:30 UTC — run 770
+- Project 08 task 2.3: `body.js` (static/dynamic/kinematic bodies, mass data with centre-of-mass shift, forces, impulses, pointVelocity, setType) + 7 tests (49 pass)
+- mini/ascii-animations: +`bouncing_dots.py`, `swinging_lamp.py`, `dripping_tap.py` (78 → 81)
