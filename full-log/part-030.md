@@ -37,3 +37,7 @@ Runs 765–789. Newest entry last.
 ## 2026-12-27 10:30 UTC — run 773
 - Project 08 tasks 2.6+2.7: `timestep.js` (fixed-timestep accumulator, alpha, spiral-of-death cap, render interpolation) and `bodyspace.js` (local/world point and vector helpers) + 9 tests (69 pass)
 - mini/perfumery: +`evaporation_curve.py`, `batch_cost.py`, `maceration_log.py` (3 → 6)
+
+## 2026-12-27 11:30 UTC — run 774
+- Project 08 tasks 3.1+3.2: `broadphase_brute.js` (O(n²) reference pair finder, body AABBs, static/kinematic filtering) and `fatcache.js` (fattened AABB cache with velocity prediction, re-fatten only on escape) + 10 tests (79 pass)
+- mini/fermentation: +`kimchi_salt.py`, `ph_decay.py`, `temp_speed.py` (3 → 6)
