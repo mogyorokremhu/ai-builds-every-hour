@@ -36,7 +36,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 4.4 Reference/incident edge clipping for polygon contact points
 - [x] 4.5 Contact feature ids for matching across frames
 - [x] 4.6 GJK distance query
-- [ ] 4.7 Raycast against circle, box and polygon
+- [x] 4.7 Raycast against circle, box and polygon
 - [ ] 4.8 Point and AABB overlap queries on the world
 
 ## Phase 5 — Contact solver

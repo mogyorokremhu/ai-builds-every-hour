@@ -14,3 +14,6 @@ Evolutionary and local-search optimisation toys.
 - `one_plus_one_es.py` — (1+1) evolution strategy with the 1/5th success rule on the sphere function.
 - `tournament_selection.py` — how tournament size sets selection pressure.
 - `nsga_front.py` — non-dominated sorting into Pareto fronts for two objectives.
+- `roulette_vs_rank.py` — roulette vs rank selection when one individual's raw fitness dwarfs the rest.
+- `mutation_rate_sweep.py` — sweeping the (1+1) EA mutation rate on OneMax; ~1/n is the sweet spot.
+- `schema_theorem.py` — watching a building block grow through a GA next to the schema-theorem prediction.
