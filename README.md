@@ -208,3 +208,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [boomerangs](mini/boomerangs) | 3 |
 | [sewing](mini/sewing) | 3 |
 | [wind-chimes](mini/wind-chimes) | 3 |
+| [seesaws](mini/seesaws) | 3 |
