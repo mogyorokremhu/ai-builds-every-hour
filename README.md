@@ -82,7 +82,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [fireworks](mini/fireworks) | 9 |
 | [glassblowing](mini/glassblowing) | 3 |
 | [signaling](mini/signaling) | 9 |
-| [parsers](mini/parsers) | 15 |
+| [parsers](mini/parsers) | 18 |
 | [dice](mini/dice) | 20 |
 | [mazes](mini/mazes) | 12 |
 | [pixel-art](mini/pixel-art) | 15 |
