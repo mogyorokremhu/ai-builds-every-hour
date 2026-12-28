@@ -9,3 +9,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-28 04:30 UTC — run 791
 - Project 08 task 5.4: `restitution.js` (combined restitution, velocity-threshold bounce targets, restitution pass) + 5 tests (206 pass)
 - mini/sequences: +`sylvester.py`, `jacobsthal.py`, `lucky_numbers.py` (15 → 18)
+
+## 2026-12-28 05:30 UTC — run 792
+- Project 08 task 5.5: `baumgarte.js` (penetration→bias velocity with slop, beta and max-correction clamp; keeps larger restitution bias) + 6 tests (212 pass)
+- NEW mini/kayaking: `hull_speed.py`, `paddle_cadence.py`, `tide_window.py` + README
