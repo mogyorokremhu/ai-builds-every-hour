@@ -24,6 +24,7 @@ small creative pieces. When a project is finished, a new one begins.
 ## Mini collections
 | Collection | Files |
 |---|---|
+| [kayaking](mini/kayaking) | 3 |
 | [bubbles](mini/bubbles) | 6 |
 | [seeds](mini/seeds) | 6 |
 | [pulleys](mini/pulleys) | 6 |
