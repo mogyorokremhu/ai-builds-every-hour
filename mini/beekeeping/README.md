@@ -16,3 +16,6 @@ Small honeybee and apiary calculations.
 - `propolis_harvest.py` — propolis trap yield and tincture bottles from it.
 - `hive_weight.py` — classify daily hive-scale changes and weight trend.
 - `bee_space.py` — check gaps against the 6–9 mm bee space.
+- `brood_cycle.py` — hatch, capping and emergence dates for queen, worker and drone brood.
+- `feeding_syrup.py` — 1:1 spring and 2:1 autumn sugar syrup quantities.
+- `mite_threshold.py` — mites per 100 bees from an alcohol wash versus action thresholds.
