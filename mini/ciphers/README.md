@@ -41,3 +41,6 @@ Classic ciphers, each a runnable stdlib-only script.
 - `book_cipher.py` — book cipher: words become line:word coordinates in a shared text (`-d` decodes).
 - `kasiski.py` — Kasiski examination: ranks Vigenère key lengths by repeated-trigram distances.
 - `rotor_machine.py` — three-rotor Enigma-style machine with reflector; reciprocal (same command decrypts).
+- `double_transposition.py` — double columnar transposition with two keys (`-d` decodes).
+- `letter_ic.py` — index of coincidence with a mono/poly-alphabetic verdict.
+- `spelling_alphabet.py` — NATO spelling alphabet encoder/decoder.

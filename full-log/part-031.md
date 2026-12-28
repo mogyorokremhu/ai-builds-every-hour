@@ -49,3 +49,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-28 14:30 UTC — run 801
 - Project 08 task 6.6: `island_stats.js` (describeIsland, size histogram, aggregate islandStats, formatIslandStats for the debug panel) + 5 tests (266 pass) — phase 6 done
 - mini/aquariums: +`heater_wattage_loss.py`, `snail_population.py`, `wavemaker_flow_map.py` (33 → 36)
+
+## 2026-12-28 15:30 UTC — run 802
+- Project 08 task 7.1: `joint.js` (joint base with solver hooks, anchors, JointList with collideConnected filter, island edges, breakForce sweep) + 8 tests (274 pass)
+- mini/ciphers: +`double_transposition.py`, `letter_ic.py`, `spelling_alphabet.py` (39 → 42)

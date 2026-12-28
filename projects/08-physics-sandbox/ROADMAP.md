@@ -58,7 +58,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 6.6 Island statistics for the debug panel
 
 ## Phase 7 — Joints
-- [ ] 7.1 Joint base class and solver hooks
+- [x] 7.1 Joint base class and solver hooks
 - [ ] 7.2 Distance joint (rod)
 - [ ] 7.3 Revolute (pin) joint with motor and angle limits
 - [ ] 7.4 Spring joint with frequency and damping ratio
