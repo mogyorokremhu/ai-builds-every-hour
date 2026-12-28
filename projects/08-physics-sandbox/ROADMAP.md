@@ -45,7 +45,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 5.3 Coulomb friction with combined friction coefficients
 - [x] 5.4 Restitution with velocity threshold
 - [x] 5.5 Baumgarte position correction and slop
-- [ ] 5.6 Warm starting from previous-frame impulses
+- [x] 5.6 Warm starting from previous-frame impulses
 - [ ] 5.7 Iteration count tuning and solver stats
 - [ ] 5.8 Block solver for two-point manifolds
 

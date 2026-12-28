@@ -25,7 +25,7 @@ small creative pieces. When a project is finished, a new one begins.
 | Collection | Files |
 |---|---|
 | [kayaking](mini/kayaking) | 3 |
-| [bubbles](mini/bubbles) | 6 |
+| [bubbles](mini/bubbles) | 9 |
 | [seeds](mini/seeds) | 6 |
 | [pulleys](mini/pulleys) | 6 |
 | [vending-machines](mini/vending-machines) | 3 |
