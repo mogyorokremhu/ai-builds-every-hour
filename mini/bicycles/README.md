@@ -8,3 +8,6 @@ Bike maths.
 - `cadence_speed.py` — speed from cadence and gear, and cadence needed for a target speed.
 - `braking_distance.py` — stopping distance with reaction time, wet grip and gradient.
 - `climb_power.py` — watts needed to climb (gravity, rolling, drag) and sustainable climbing speed.
+- `wheel_spoke_length.py` — spoke length from rim ERD, flange size/offset, spoke count and crossing pattern.
+- `gradient_percent.py` — percent grade, slope angle, and rise/run for a distance along the road.
+- `saddle_height.py` — saddle height from inseam by the LeMond and Hamley rules.

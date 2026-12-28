@@ -21,3 +21,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-28 07:30 UTC — run 794
 - Project 08 task 5.7: `solver_stats.js` (per-solve residual history, convergence rate, suggested iteration count, adaptive iteration tuner) + 6 tests (224 pass)
 - mini/bagpipes: +`chanter_reed_beats.py`, `bag_volume_fill.py`, `tune_key_signature.py` (21 → 24)
+
+## 2026-12-28 08:30 UTC — run 795
+- Project 08 task 5.8: `block_solver.js` (2x2 LCP block solve for two-point manifolds: both/first/second/none cases, conditioning guard, sequential fallback) + 6 tests (230 pass)
+- mini/bicycles: +`wheel_spoke_length.py`, `gradient_percent.py`, `saddle_height.py` (6 → 9)
