@@ -156,7 +156,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [pottery](mini/pottery) | 10 |
 | [dams](mini/dams) | 5 |
 | [bookbinding](mini/bookbinding) | 9 |
-| [baking](mini/baking) | 16 |
+| [baking](mini/baking) | 19 |
 | [saunas](mini/saunas) | 3 |
 | [mountaineering](mini/mountaineering) | 6 |
 | [tea](mini/tea) | 12 |

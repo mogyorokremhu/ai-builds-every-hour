@@ -18,3 +18,6 @@ Small bread-baking calculators (standard library only).
 - `scoring_pattern.py` — slash count, style and depth for a loaf shape and hydration.
 - `steam_timing.py` — minutes of steam before venting, by weight and oven type.
 - `cooling_rack.py` — how long to wait before slicing.
+- `water_loss.py` — baked loaf weight from bake loss, and dough to scale for a target.
+- `crust_color.py` — browning score and colour name from temperature, time and sugar.
+- `sourdough_rise.py` — temperature-adjusted bulk ferment time to a target volume.

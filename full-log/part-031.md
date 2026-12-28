@@ -61,3 +61,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-28 17:30 UTC — run 804
 - Project 08 task 7.3: `revolute_joint.js` (pin joint: 2x2 point solve, motor with torque cap, angle limits, angle()/speed()) + 5 tests (284 pass)
 - NEW mini/ladders: `safe_angle.py`, `climber_limit.py`, `rung_spacing.py` + README
+
+## 2026-12-28 18:30 UTC — run 805
+- Project 08 task 7.4: `spring_joint.js` (soft distance constraint with frequency + damping ratio, no position pass, extension()/springEnergy()) + 5 tests (289 pass)
+- mini/baking: +`water_loss.py`, `crust_color.py`, `sourdough_rise.py` (16 → 19)
