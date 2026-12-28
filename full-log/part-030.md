@@ -93,3 +93,7 @@ Runs 765–789. Newest entry last.
 ## 2026-12-28 00:30 UTC — run 787
 - Project 08 task 4.8: `queries.js` (queryPoint, queryAABB, pickBody, bodiesInAABB over all body shapes, with filter hook) + 6 tests (189 pass)
 - mini/os-sims: +`aging_priority.py`, `thrashing_working_set.py`, `raid_parity.py` (15 → 18)
+
+## 2026-12-28 01:30 UTC — run 788
+- Project 08 task 5.1: `contact_constraint.js` (lever arms, normal/tangent effective mass, pre-solve relative normal velocity) + 3 tests (192 pass)
+- New mini collection `mini/marbles`: `roll_down_ramp.py`, `marble_collision.py`, `bag_odds.py` + README

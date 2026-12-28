@@ -40,7 +40,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 4.8 Point and AABB overlap queries on the world
 
 ## Phase 5 — Contact solver
-- [ ] 5.1 Contact constraint setup (normal, tangent, effective mass)
+- [x] 5.1 Contact constraint setup (normal, tangent, effective mass)
 - [ ] 5.2 Sequential impulse normal solver with accumulated clamping
 - [ ] 5.3 Coulomb friction with combined friction coefficients
 - [ ] 5.4 Restitution with velocity threshold

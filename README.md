@@ -89,7 +89,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [physics](mini/physics) | 15 |
 | [voting](mini/voting) | 18 |
 | [cards](mini/cards) | 17 |
-| [os-sims](mini/os-sims) | 15 |
+| [os-sims](mini/os-sims) | 18 |
 | [finance](mini/finance) | 15 |
 | [automata](mini/automata) | 24 |
 | [bell-ringing](mini/bell-ringing) | 17 |
@@ -212,3 +212,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [seesaws](mini/seesaws) | 3 |
 | [yo-yos](mini/yoyos) | 6 |
 | [trampolines](mini/trampolines) | 3 |
+| [marbles](mini/marbles) | 3 |
