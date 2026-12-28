@@ -59,7 +59,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 
 ## Phase 7 — Joints
 - [x] 7.1 Joint base class and solver hooks
-- [ ] 7.2 Distance joint (rod)
+- [x] 7.2 Distance joint (rod)
 - [ ] 7.3 Revolute (pin) joint with motor and angle limits
 - [ ] 7.4 Spring joint with frequency and damping ratio
 - [ ] 7.5 Weld joint
