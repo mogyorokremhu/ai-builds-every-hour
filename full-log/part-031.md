@@ -29,3 +29,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-28 09:30 UTC — run 796
 - Project 08 task 6.1: `islands.js` (union-find + contact-graph island builder; static/kinematic bodies never merge islands) + 5 tests (235 pass)
 - NEW mini/tents: `guy_line_angle.py`, `tent_capacity.py`, `rain_runoff.py` + README
+
+## 2026-12-28 10:30 UTC — run 797
+- Project 08 task 6.2: `island_solver.js` (per-island warm start + normal/friction sweeps, size-scaled iteration budget, independent early-out) + 4 tests (239 pass)
+- mini/abacus: +`rod_lcm.py`, `rod_digit_sum.py`, `bead_change.py` (27 → 30)

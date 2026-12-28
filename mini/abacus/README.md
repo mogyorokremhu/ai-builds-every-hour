@@ -29,3 +29,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_gcd.py` — greatest common divisor by repeated rod subtraction with a step log.
 - `rod_average.py` — average as a whole part plus a remainder fraction.
 - `rod_palindrome.py` — reverse-and-add steps until a number becomes a palindrome.
+- `rod_lcm.py` — least common multiple via subtraction gcd with a log.
+- `rod_digit_sum.py` — digit sums and digital root step by step.
+- `bead_change.py` — fewest-coins change for an amount.
