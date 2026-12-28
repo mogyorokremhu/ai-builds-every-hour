@@ -14,3 +14,6 @@ Tide and lunar-cycle arithmetic, standard library only.
 - `tidal_stream.py` — tidal stream rate profile by hour after slack, spring/neap interpolation, set distance.
 - `tide_gauge_filter.py` — despike plus moving-average filter for a noisy synthetic tide-gauge series.
 - `tidal_energy.py` — barrage energy and mean power from basin area and tidal range.
+- `tide_bore.py` — when a tidal bore forms, its front speed and travel time up a river.
+- `tide_pole_marks.py` — convert tide-pole readings to chart-datum height, painted marks and trend.
+- `lunitidal_interval.py` — high water predicted from moon transit plus the port's lunitidal interval.
