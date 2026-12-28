@@ -81,7 +81,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [chess](mini/chess) | 18 |
 | [evolution](mini/evolution) | 15 |
 | [calendar](mini/calendar) | 21 |
-| [probability](mini/probability) | 15 |
+| [probability](mini/probability) | 18 |
 | [hashing](mini/hashing) | 18 |
 | [sequences](mini/sequences) | 18 |
 | [fireworks](mini/fireworks) | 9 |
