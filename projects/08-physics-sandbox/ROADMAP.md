@@ -46,7 +46,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 5.4 Restitution with velocity threshold
 - [x] 5.5 Baumgarte position correction and slop
 - [x] 5.6 Warm starting from previous-frame impulses
-- [ ] 5.7 Iteration count tuning and solver stats
+- [x] 5.7 Iteration count tuning and solver stats
 - [ ] 5.8 Block solver for two-point manifolds
 
 ## Phase 6 — Islands and sleeping

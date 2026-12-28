@@ -17,3 +17,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-28 06:30 UTC — run 793
 - Project 08 task 5.6: `warm_start.js` (cache/load impulses by pair + feature id, damping factor, tangent sign flip, applyWarmStart) + 6 tests (218 pass)
 - mini/bubbles: +`bubble_lifetime.py`, `bubble_wall_angle.py`, `bubble_chain_length.py` (6 → 9)
+
+## 2026-12-28 07:30 UTC — run 794
+- Project 08 task 5.7: `solver_stats.js` (per-solve residual history, convergence rate, suggested iteration count, adaptive iteration tuner) + 6 tests (224 pass)
+- mini/bagpipes: +`chanter_reed_beats.py`, `bag_volume_fill.py`, `tune_key_signature.py` (21 → 24)

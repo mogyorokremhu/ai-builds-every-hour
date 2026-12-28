@@ -23,3 +23,6 @@ Highland bagpipe physics and tuning, standard library only.
 - `drone_length_for_pitch.py` — quarter-wave drone air-column length for a pitch and temperature.
 - `temperature_pitch_shift.py` — pitch change in cents with temperature.
 - `tune_set_planner.py` — greedy tune selection for a time-limited set.
+- `chanter_reed_beats.py` — beat rate and cents gap between two slightly mistuned chanters.
+- `bag_volume_fill.py` — breaths needed to fill the bag from slack, allowing for leak.
+- `tune_key_signature.py` — check a tune's notes against the nine-note chanter scale.
