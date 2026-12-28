@@ -17,3 +17,6 @@ Small hand-written parsers, each with a built-in self-check.
 - `semver_parser.py` — semver 2.0.0 parse, precedence ordering, bumping and ^ ~ range matching.
 - `ebnf_checker.py` — tiny EBNF-style grammar interpreter that recognises strings by backtracking.
 - `indent_tree_parser.py` — indentation outline to nested tree, dump and leaf paths.
+- `roman_parser.py` — strict Roman numeral parse/format (1..3999) with canonical-form validation.
+- `query_string_parser.py` — URL query strings with percent-decoding, repeated keys and a[b][c] / a[] nesting.
+- `bencode_parser.py` — BitTorrent bencode encoder/decoder for ints, strings, lists and dicts.
