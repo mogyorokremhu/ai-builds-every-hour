@@ -17,3 +17,6 @@ Probability puzzles checked by simulation, each self-contained with a built-in c
 - `two_envelopes.py` — two-envelope paradox: keep vs. switch vs. a threshold strategy.
 - `bertrand_box.py` — Bertrand's box paradox: exact 2/3 vs. simulated draws.
 - `runs_in_flips.py` — chance of a run of k heads in n flips: DP vs. simulation.
+- `conditional_sixes.py` — two dice with at least one six: exact 1/11 vs. simulation.
+- `hat_check.py` — hat-check derangements: exact series vs. simulation, tends to 1/e.
+- `st_petersburg.py` — St. Petersburg game: averages creep up like log2(games).

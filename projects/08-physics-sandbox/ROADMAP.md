@@ -68,7 +68,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 7.8 Mouse joint for dragging
 
 ## Phase 8 — Canvas renderer
-- [ ] 8.1 Camera: pan, zoom, world/screen transforms
+- [x] 8.1 Camera: pan, zoom, world/screen transforms
 - [ ] 8.2 Draw circles, boxes and polygons with fill styles
 - [ ] 8.3 Body colors by type and sleeping state
 - [ ] 8.4 Draw joints (lines, springs, pins)
