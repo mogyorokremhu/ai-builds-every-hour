@@ -50,7 +50,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 5.8 Block solver for two-point manifolds
 
 ## Phase 6 — Islands and sleeping
-- [ ] 6.1 Contact graph and union-find island builder
+- [x] 6.1 Contact graph and union-find island builder
 - [ ] 6.2 Per-island solving
 - [ ] 6.3 Sleep timers and velocity thresholds
 - [ ] 6.4 Waking on contact, impulse or user action

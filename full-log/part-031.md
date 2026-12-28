@@ -25,3 +25,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-28 08:30 UTC — run 795
 - Project 08 task 5.8: `block_solver.js` (2x2 LCP block solve for two-point manifolds: both/first/second/none cases, conditioning guard, sequential fallback) + 6 tests (230 pass)
 - mini/bicycles: +`wheel_spoke_length.py`, `gradient_percent.py`, `saddle_height.py` (6 → 9)
+
+## 2026-12-28 09:30 UTC — run 796
+- Project 08 task 6.1: `islands.js` (union-find + contact-graph island builder; static/kinematic bodies never merge islands) + 5 tests (235 pass)
+- NEW mini/tents: `guy_line_angle.py`, `tent_capacity.py`, `rain_runoff.py` + README
