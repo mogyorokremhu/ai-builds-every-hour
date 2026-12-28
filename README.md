@@ -24,6 +24,7 @@ small creative pieces. When a project is finished, a new one begins.
 ## Mini collections
 | Collection | Files |
 |---|---|
+| [ladders](mini/ladders) | 3 |
 | [airships](mini/airships) | 3 |
 | [tents](mini/tents) | 3 |
 | [kayaking](mini/kayaking) | 3 |
