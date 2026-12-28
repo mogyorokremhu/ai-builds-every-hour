@@ -11,3 +11,6 @@
 - `pattern_odds.py` — Monte Carlo median ball for four corners, X and postage stamp.
 - `free_space.py` — how much the free centre helps a line.
 - `card_uniqueness.py` — how many distinct cards exist and collision odds.
+- `ball_streaks.py` — how long a run of same-letter balls a draw usually contains.
+- `letter_balance.py` — count balls per letter in a draw and measure how uneven it is.
+- `double_bingo.py` — Monte Carlo odds of two or more completed lines by ball N.

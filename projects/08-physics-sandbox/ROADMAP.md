@@ -53,7 +53,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 6.1 Contact graph and union-find island builder
 - [x] 6.2 Per-island solving
 - [x] 6.3 Sleep timers and velocity thresholds
-- [ ] 6.4 Waking on contact, impulse or user action
+- [x] 6.4 Waking on contact, impulse or user action
 - [ ] 6.5 Sleep-aware broadphase skipping
 - [ ] 6.6 Island statistics for the debug panel
 
