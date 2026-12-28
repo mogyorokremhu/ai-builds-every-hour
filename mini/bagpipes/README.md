@@ -26,3 +26,6 @@ Highland bagpipe physics and tuning, standard library only.
 - `chanter_reed_beats.py` — beat rate and cents gap between two slightly mistuned chanters.
 - `bag_volume_fill.py` — breaths needed to fill the bag from slack, allowing for leak.
 - `tune_key_signature.py` — check a tune's notes against the nine-note chanter scale.
+- `drone_reed_flow.py` — orifice air use of a drone reed and how long the bag lasts unblown.
+- `chanter_scale_ratios.py` — Highland chanter scale in cents versus just intonation.
+- `tuning_pin_drift.py` — tuning pin slide distance needed to correct a flat drone.

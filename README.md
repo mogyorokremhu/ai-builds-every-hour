@@ -147,7 +147,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [dominoes](mini/dominoes) | 13 |
 | [state-machines](mini/state-machines) | 6 |
 | [rhythm](mini/rhythm) | 5 |
-| [bagpipes](mini/bagpipes) | 24 |
+| [bagpipes](mini/bagpipes) | 27 |
 | [knots](mini/knots) | 14 |
 | [tides](mini/tides) | 12 |
 | [manual-computing](mini/manual-computing) | 6 |
