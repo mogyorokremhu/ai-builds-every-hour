@@ -37,7 +37,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 4.5 Contact feature ids for matching across frames
 - [x] 4.6 GJK distance query
 - [x] 4.7 Raycast against circle, box and polygon
-- [ ] 4.8 Point and AABB overlap queries on the world
+- [x] 4.8 Point and AABB overlap queries on the world
 
 ## Phase 5 — Contact solver
 - [ ] 5.1 Contact constraint setup (normal, tangent, effective mass)

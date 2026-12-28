@@ -17,3 +17,6 @@ Operating-system algorithm simulators, standard library only. Run each file dire
 - `clock_page_replacement.py` — second-chance (clock) replacement compared with FIFO.
 - `lottery_scheduler.py` — ticket-proportional CPU shares, expected vs actual.
 - `dining_philosophers.py` — naive forks deadlock; resource ordering avoids it.
+- `aging_priority.py` — priority scheduling with aging prevents starvation.
+- `thrashing_working_set.py` — working-set sizes and LRU faults versus frame count.
+- `raid_parity.py` — XOR parity rebuild and RAID capacity by level.

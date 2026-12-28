@@ -89,3 +89,7 @@ Runs 765–789. Newest entry last.
 ## 2026-12-27 23:30 UTC — run 786
 - Project 08 task 4.7: `raycast.js` (ray vs circle, convex polygon via half-plane clipping, and shape/transform dispatch for box/polygon; returns t, point, normal) + 11 tests (183 pass)
 - mini/evolution: +`roulette_vs_rank.py`, `mutation_rate_sweep.py`, `schema_theorem.py` (12 → 15)
+
+## 2026-12-28 00:30 UTC — run 787
+- Project 08 task 4.8: `queries.js` (queryPoint, queryAABB, pickBody, bodiesInAABB over all body shapes, with filter hook) + 6 tests (189 pass)
+- mini/os-sims: +`aging_priority.py`, `thrashing_working_set.py`, `raid_parity.py` (15 → 18)
