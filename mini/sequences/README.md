@@ -17,3 +17,6 @@ Famous integer sequences, each self-contained with built-in asserts.
 - `hofstadter.py` — Hofstadter Q-sequence and Female/Male mutual recursion.
 - `ulam_numbers.py` — Ulam numbers (unique sums of two distinct earlier terms).
 - `farey.py` — Farey sequences via the next-term recurrence, neighbour determinant check.
+- `sylvester.py` — Sylvester's sequence and its Egyptian-fraction partial sums.
+- `jacobsthal.py` — Jacobsthal numbers with closed-form check.
+- `lucky_numbers.py` — lucky-number sieve.
