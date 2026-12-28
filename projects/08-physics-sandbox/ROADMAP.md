@@ -55,7 +55,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 6.3 Sleep timers and velocity thresholds
 - [x] 6.4 Waking on contact, impulse or user action
 - [x] 6.5 Sleep-aware broadphase skipping
-- [ ] 6.6 Island statistics for the debug panel
+- [x] 6.6 Island statistics for the debug panel
 
 ## Phase 7 — Joints
 - [ ] 7.1 Joint base class and solver hooks

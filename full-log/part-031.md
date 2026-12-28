@@ -45,3 +45,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-28 13:30 UTC — run 800
 - Project 08 task 6.5: `sleep_filter.js` (inert-body test, sleeping/static pair filtering with skip count, proxy update list, skip ratio) + 5 tests (261 pass)
 - NEW mini/airships: `buoyancy_lift.py`, `altitude_ceiling.py`, `drag_range.py` + README
+
+## 2026-12-28 14:30 UTC — run 801
+- Project 08 task 6.6: `island_stats.js` (describeIsland, size histogram, aggregate islandStats, formatIslandStats for the debug panel) + 5 tests (266 pass) — phase 6 done
+- mini/aquariums: +`heater_wattage_loss.py`, `snail_population.py`, `wavemaker_flow_map.py` (33 → 36)

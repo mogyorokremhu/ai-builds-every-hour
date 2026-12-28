@@ -35,3 +35,6 @@ Fishkeeping maths, standard library only.
 - `tank_cycling_days.py` — fishless cycle length by temperature and seeding, with milestones.
 - `kh_gh_ratio.py` — which species groups suit given KH/GH readings, plus a balance note.
 - `flow_rate_check.py` — effective turnovers per hour after clogging and fit per species type.
+- `heater_wattage_loss.py` — heater watts for a room gap, cool-down hours after failure, two-heater split.
+- `snail_population.py` — pest snail logistic growth capped by leftover food, weeks to double.
+- `wavemaker_flow_map.py` — jet-model flow speed along the tank and where the dead zone starts.
