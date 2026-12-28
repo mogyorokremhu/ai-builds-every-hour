@@ -15,3 +15,6 @@ Small bread-baking calculators (standard library only).
 - `salt_percent.py` — salt grams per flour weight with a taste verdict.
 - `bake_schedule.py` — work backwards from serving time to a bake-day timeline.
 - `starter_feed.py` — starter/water/flour amounts for common feeding ratios.
+- `scoring_pattern.py` — slash count, style and depth for a loaf shape and hydration.
+- `steam_timing.py` — minutes of steam before venting, by weight and oven type.
+- `cooling_rack.py` — how long to wait before slicing.
