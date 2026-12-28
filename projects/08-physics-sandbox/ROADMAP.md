@@ -65,7 +65,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 7.5 Weld joint
 - [x] 7.6 Prismatic (slider) joint with motor and translation limits
 - [x] 7.7 Rope joint (max length)
-- [ ] 7.8 Mouse joint for dragging
+- [x] 7.8 Mouse joint for dragging
 
 ## Phase 8 — Canvas renderer
 - [ ] 8.1 Camera: pan, zoom, world/screen transforms

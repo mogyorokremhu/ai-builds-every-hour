@@ -77,3 +77,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-28 21:30 UTC — run 808
 - Project 08 task 7.7: `rope_joint.js` (one-sided max-length joint, speculative slack handling, pull-only clamped impulse, isTaut()/ropeSlack()) + 5 tests (305 pass)
 - NEW mini/anchors: `scope_ratio.py`, `holding_power.py`, `swing_circle.py` + README (3 files)
+
+## 2026-12-28 22:30 UTC — run 809
+- Project 08 task 7.8: `mouse_joint.js` (soft drag joint: frequency/damping softness, maxForce cap, setTarget/getTarget/dragDistance) + 5 tests (310 pass) — phase 7 done
+- mini/marbles: +`rolling_vs_sliding_time.py`, `bounce_height_series.py`, `solitaire_jumps.py` (3 → 6)
