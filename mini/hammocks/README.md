@@ -8,3 +8,6 @@ Hammock hanging physics.
 - `weight_limit.py` — max occupant mass from rope rating and safety factor.
 - `ridge_line.py` — structural ridgeline length (83% rule).
 - `sway_period.py` — pendulum sway period for a given drop.
+- `stand_length.py` — post spacing for a free-standing stand.
+- `knot_strength.py` — rope strength left after common knots.
+- `two_sleepers.py` — end tension with two sleepers.

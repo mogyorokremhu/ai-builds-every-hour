@@ -17,3 +17,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 07:30 UTC — run 818
 - Project 08 task 9.2: `drag.js` (DragController: grab dynamic body at click point with a mouse joint, retarget on move with optional maxDistance clamp, stretch readout, release) + 6 tests (356 pass)
 - mini/finance: +`stock_split.py`, `dollar_cost_avg.py`, `bond_price.py` (15 → 18)
+
+## 2026-12-29 08:30 UTC — run 819
+- Project 08 task 9.3: `spawn.js` (SpawnTool: click-to-drop circle/box/wide/tall shapes, seeded size jitter and random angle, maxBodies recycling, screen-space spawn) + 5 tests (361 pass)
+- mini/hammocks: +`stand_length.py`, `knot_strength.py`, `two_sleepers.py` (6 → 9)
