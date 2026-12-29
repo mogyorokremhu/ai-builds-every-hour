@@ -61,3 +61,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 18:30 UTC — run 829
 - Project 08 task 10.7: `scene_car.js` (buildCar: chassis + two motorised revolute wheel joints, setDrive, registered `car` scene with ramp) + 5 tests (399 pass)
 - mini/canals: +`barge_draft.py`, `towpath_pull.py`, `aqueduct_load.py` (3 → 6)
+
+## 2026-12-29 19:30 UTC — run 830
+- Project 08 task 10.8: `scene_catapult.js` (buildCatapult: static base, counterweight arm on a limited revolute pivot, cocked payload, leverRatio, payloadSpeed, registered `catapult` scene with a box-tower target) + 4 tests (404 pass)
+- mini/abacus: +`rod_halve.py`, `rod_nines_check.py`, `bead_heaven_earth.py` (33 → 36)

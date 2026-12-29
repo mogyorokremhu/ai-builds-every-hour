@@ -35,3 +35,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_triple.py` — triple a number rod by rod with a carry log.
 - `bead_total.py` — beads standing against the bar for a whole number.
 - `rod_mod9.py` — remainders mod 3, 9 and 11 from digit sums.
+- `rod_halve.py` — halve a number rod by rod, carrying the remainder.
+- `rod_nines_check.py` — casting-out-nines check for sums.
+- `bead_heaven_earth.py` — heaven/earth bead split for each rod.
