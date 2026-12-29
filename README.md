@@ -34,7 +34,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [pulleys](mini/pulleys) | 6 |
 | [vending-machines](mini/vending-machines) | 3 |
 | [blacksmithing](mini/blacksmithing) | 3 |
-| [canals](mini/canals) | 3 |
+| [canals](mini/canals) | 6 |
 | [candles](mini/candles) | 6 |
 | [telescopes](mini/telescopes) | 7 |
 | [compasses](mini/compasses) | 6 |

@@ -57,3 +57,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 17:30 UTC — run 828
 - Project 08 task 10.6: `scene_ragdoll.js` (buildRagdoll: torso, head, 2-segment arms and legs on limited revolute pins, registered `ragdoll` scene) + 4 tests (394 pass)
 - New mini/rollercoasters: `lift_hill.py`, `loop_radius.py`, `airtime.py` + README
+
+## 2026-12-29 18:30 UTC — run 829
+- Project 08 task 10.7: `scene_car.js` (buildCar: chassis + two motorised revolute wheel joints, setDrive, registered `car` scene with ramp) + 5 tests (399 pass)
+- mini/canals: +`barge_draft.py`, `towpath_pull.py`, `aqueduct_load.py` (3 → 6)
