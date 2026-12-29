@@ -33,3 +33,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 11:30 UTC — run 822
 - Project 08 task 9.6: `keys.js` (KeyMap: default shortcut table, rebinding, tool:arg dispatch, help overlay toggle and text rows) + 3 tests (372 pass)
 - mini/yoyos: +`trick_time.py`, `string_wear.py`, `bounce_height.py` (6 → 9)
+
+## 2026-12-29 12:30 UTC — run 823
+- Project 08 task 10.1: `scenes.js` (scene registry, loadScene with world clear + per-scene gravity, addGround, built-in empty/ground scenes) + 4 tests (376 pass)
+- mini/abacus: +`rod_triple.py`, `bead_total.py`, `rod_mod9.py` (30 → 33)

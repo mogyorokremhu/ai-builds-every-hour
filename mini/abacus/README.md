@@ -32,3 +32,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_lcm.py` — least common multiple via subtraction gcd with a log.
 - `rod_digit_sum.py` — digit sums and digital root step by step.
 - `bead_change.py` — fewest-coins change for an amount.
+- `rod_triple.py` — triple a number rod by rod with a carry log.
+- `bead_total.py` — beads standing against the bar for a whole number.
+- `rod_mod9.py` — remainders mod 3, 9 and 11 from digit sums.

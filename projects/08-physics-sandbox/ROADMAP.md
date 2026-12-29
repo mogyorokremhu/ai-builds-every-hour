@@ -85,7 +85,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 9.6 Keyboard shortcuts and help overlay
 
 ## Phase 10 — Prebuilt scenes
-- [ ] 10.1 Scene registry and loader
+- [x] 10.1 Scene registry and loader
 - [ ] 10.2 Box stack and pyramid
 - [ ] 10.3 Domino run
 - [ ] 10.4 Newton's cradle
