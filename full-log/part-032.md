@@ -65,3 +65,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 19:30 UTC — run 830
 - Project 08 task 10.8: `scene_catapult.js` (buildCatapult: static base, counterweight arm on a limited revolute pivot, cocked payload, leverRatio, payloadSpeed, registered `catapult` scene with a box-tower target) + 4 tests (404 pass)
 - mini/abacus: +`rod_halve.py`, `rod_nines_check.py`, `bead_heaven_earth.py` (33 → 36)
+
+## 2026-12-29 20:30 UTC — run 831
+- Project 08 task 10.9: `scene_funnel.js` (buildFunnel: two tilted static walls; dropShapes: seeded mix of circles/boxes; countBelow; registered `funnel` scene) + 3 tests (407 pass)
+- mini/ladders: +`ladder_reach.py`, `stepladder_spread.py`, `ladder_load.py` (3 → 6)
