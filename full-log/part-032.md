@@ -73,3 +73,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 21:30 UTC — run 832
 - Project 08 task 11.1: `scene_schema.js` (SCENE_VERSION, SCHEMA description, validateScene returning path-prefixed errors for bodies/shapes/joints, assertScene) + 5 tests (412 pass)
 - New mini/carousels: `horse_speed.py`, `lean_angle.py`, `ride_cycle.py` + README
+
+## 2026-12-29 22:30 UTC — run 833
+- Project 08 task 11.2: `scene_serialize.js` (serializeWorld/Body/Shape/Joint, default-omitting, rounded floats, joints via `def` descriptor with skippedJoints count, sceneToJson) + 5 tests (417 pass)
+- mini/airships: +`gust_load.py`, `fin_area.py`, `cruise_altitude_fuel.py` (8 → 11)

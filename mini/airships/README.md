@@ -11,3 +11,6 @@ Lighter-than-air arithmetic, standard library only.
 - `envelope_volume.py` — spheroid hull volume, fineness ratio and fill volume.
 - `trim_moment.py` — ballast shift needed to level a nose-heavy hull.
 - `turn_radius.py` — turning radius and circle time from yaw rate.
+- `gust_load.py` — incremental load factor from a vertical gust and the largest safe gust.
+- `fin_area.py` — tail fin area from a volume coefficient and tail arm.
+- `cruise_altitude_fuel.py` — fuel burn over a leg and the gas to valve to stay trimmed.
