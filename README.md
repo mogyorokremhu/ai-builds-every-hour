@@ -214,7 +214,8 @@ small creative pieces. When a project is finished, a new one begins.
 | [boomerangs](mini/boomerangs) | 3 |
 | [sewing](mini/sewing) | 3 |
 | [wind-chimes](mini/wind-chimes) | 3 |
-| [seesaws](mini/seesaws) | 3 |
+| [seesaws](mini/seesaws) | 6 |
 | [yo-yos](mini/yoyos) | 6 |
 | [trampolines](mini/trampolines) | 3 |
 | [marbles](mini/marbles) | 6 |
+| [umbrellas](mini/umbrellas) | 3 |

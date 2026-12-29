@@ -89,3 +89,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-29 00:30 UTC — run 811
 - Project 08 task 8.2: `draw_shapes.js` (circle/box/polygon canvas drawing with solid, hatch and none fill styles, rotation line, drawBody) + 6 tests (321 pass)
 - mini/seesaws: +`pivot_reaction.py`, `moment_of_inertia.py`, `swing_period.py` (3 → 6)
+
+## 2026-12-29 01:30 UTC — run 812
+- Project 08 task 8.3: `body_colors.js` (palette by body type, hex mix, sleeping bodies greyed and dimmed, drawColoredBody) + 4 tests (325 pass)
+- New mini/umbrellas: `canopy_area.py`, `rain_catch.py`, `rib_count.py` + README (0 → 3)
