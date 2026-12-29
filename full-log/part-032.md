@@ -29,3 +29,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 10:30 UTC — run 821
 - Project 08 task 9.5: `playback.js` (Playback: pause/resume, single-step N fixed steps, slow-motion presets 0.1x-2x, HUD label) + 4 tests (369 pass)
 - mini/airships: +`ballast_drop.py`, `gas_purity.py`, `mooring_load.py` (3 → 6)
+
+## 2026-12-29 11:30 UTC — run 822
+- Project 08 task 9.6: `keys.js` (KeyMap: default shortcut table, rebinding, tool:arg dispatch, help overlay toggle and text rows) + 3 tests (372 pass)
+- mini/yoyos: +`trick_time.py`, `string_wear.py`, `bounce_height.py` (6 → 9)

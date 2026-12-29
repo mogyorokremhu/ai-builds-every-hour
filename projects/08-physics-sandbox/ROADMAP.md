@@ -82,7 +82,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 9.3 Spawn tool: click to drop shapes
 - [x] 9.4 Throw tool: drag to set velocity
 - [x] 9.5 Pause, single-step and slow-motion controls
-- [ ] 9.6 Keyboard shortcuts and help overlay
+- [x] 9.6 Keyboard shortcuts and help overlay
 
 ## Phase 10 — Prebuilt scenes
 - [ ] 10.1 Scene registry and loader

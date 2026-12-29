@@ -8,3 +8,6 @@ Spin, string and fall in tiny scripts.
 - `spin_decay.py` — spin rate after bearing friction acts for a while.
 - `gyro_stability.py` — precession rate of a spinning yo-yo under a tilt torque.
 - `return_energy.py` — energy to climb back up versus stored spin energy.
+- `trick_time.py` — sleeper time left after a budget of tricks drains spin.
+- `string_wear.py` — days until the string wears out from daily throws.
+- `bounce_height.py` — bounce-back heights after each bottom snap.
