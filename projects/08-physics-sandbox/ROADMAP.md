@@ -74,7 +74,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 8.4 Draw joints (lines, springs, pins)
 - [x] 8.5 Grid and axes backdrop
 - [x] 8.6 Device-pixel-ratio aware resize and redraw loop
-- [ ] 8.7 Trails and motion-blur toggle
+- [x] 8.7 Trails and motion-blur toggle
 
 ## Phase 9 — Interaction
 - [ ] 9.1 Mouse picking via point query
