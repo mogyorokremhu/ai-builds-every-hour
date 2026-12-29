@@ -91,4 +91,13 @@ Runs 790-814. Newest entry last.
 - mini/seesaws: +`pivot_reaction.py`, `moment_of_inertia.py`, `swing_period.py` (3 → 6)
 
 ## 2026-12-29 01:30 UTC — run 812
-- Project 08 task 9.3: placeholder
+- Project 08 task 8.3: `body_colors.js` (palette by body type, hex mix, sleeping bodies greyed and dimmed, drawColoredBody) + 4 tests (325 pass)
+- New mini/umbrellas: `canopy_area.py`, `rain_catch.py`, `rib_count.py` + README (0 → 3)
+
+## 2026-12-29 02:30 UTC — run 813
+- Project 08 task 8.4: `draw_joints.js` (distance/rope lines, zigzag springs, pin circles for revolute/weld, grey dashed broken joints) + 6 tests (331 pass)
+- mini/sandcastles: +`moat_volume.py`, `castle_load.py`, `drip_towers.py` (3 → 6)
+
+## 2026-12-29 03:30 UTC — run 814
+- Project 08 task 8.5: `draw_grid.js` (nice 1/2/5 grid spacing, minor/major lines, x/y axes) + 4 tests (335 pass)
+- mini/bio: +`gc_window_extremes.py`, `dinucleotide_counts.py`, `rna_fold_pairs.py` (18 → 21)
