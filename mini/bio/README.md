@@ -20,3 +20,6 @@ Tiny bioinformatics helpers, each self-contained with a built-in check.
 - `tm_wallace.py` — Wallace-rule primer melting temperature and primer-pair Tm gap.
 - `cpg_islands.py` — sliding-window CpG island finder (GC and obs/exp CpG).
 - `poly_run_finder.py` — homopolymer runs of a minimum length.
+- `gc_window_extremes.py` — richest and poorest GC windows of a sequence.
+- `dinucleotide_counts.py` — all 16 dinucleotide counts and observed/expected ratios.
+- `rna_fold_pairs.py` — hairpin stem length from end-to-end Watson-Crick/wobble pairing.
