@@ -77,7 +77,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 8.7 Trails and motion-blur toggle
 
 ## Phase 9 — Interaction
-- [ ] 9.1 Mouse picking via point query
+- [x] 9.1 Mouse picking via point query
 - [ ] 9.2 Drag bodies with mouse joint
 - [ ] 9.3 Spawn tool: click to drop shapes
 - [ ] 9.4 Throw tool: drag to set velocity
