@@ -93,7 +93,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 10.6 Ragdoll
 - [x] 10.7 Car with wheel joints
 - [x] 10.8 Catapult
-- [ ] 10.9 Dropping shapes funnel
+- [x] 10.9 Dropping shapes funnel
 
 ## Phase 11 — Scene format
 - [ ] 11.1 Scene JSON schema and validator
