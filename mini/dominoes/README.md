@@ -15,3 +15,6 @@ Domino tile tools, standard library only. Each runs with no args as a demo + sel
 - `draw_probability.py` — boneyard draw odds for a wanted pip with exact fractions.
 - `pip_histogram.py` — pip-total histogram of a double-n set with a text bar chart.
 - `train_layout.py` — Mexican Train longest train from a hand by backtracking.
+- `double_blank_runs.py` — tiles by blank count and the zero-touching chain.
+- `pip_parity.py` — even/odd pip-total split (16/12) with checks.
+- `double_ratio.py` — fraction of doubles vs n using Fractions.
