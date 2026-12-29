@@ -86,7 +86,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 
 ## Phase 10 — Prebuilt scenes
 - [x] 10.1 Scene registry and loader
-- [ ] 10.2 Box stack and pyramid
+- [x] 10.2 Box stack and pyramid
 - [ ] 10.3 Domino run
 - [ ] 10.4 Newton's cradle
 - [ ] 10.5 Chain and bridge

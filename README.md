@@ -221,3 +221,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [umbrellas](mini/umbrellas) | 3 |
 | [slingshots](mini/slingshots) | 3 |
 | [tuning-forks](mini/tuning-forks) | 3 |
+| [crystals](mini/crystals) | 3 |
