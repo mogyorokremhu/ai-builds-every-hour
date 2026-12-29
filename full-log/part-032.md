@@ -21,3 +21,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 08:30 UTC — run 819
 - Project 08 task 9.3: `spawn.js` (SpawnTool: click-to-drop circle/box/wide/tall shapes, seeded size jitter and random angle, maxBodies recycling, screen-space spawn) + 5 tests (361 pass)
 - mini/hammocks: +`stand_length.py`, `knot_strength.py`, `two_sleepers.py` (6 → 9)
+
+## 2026-12-29 09:30 UTC — run 820
+- Project 08 task 9.4: `throw.js` (ThrowTool: press body, drag to aim, release velocity proportional to drag with speed cap, slingshot mode, ballistic preview arc) + 4 tests (365 pass)
+- New mini/tuning-forks: `fork_frequency.py`, `beat_frequency.py`, `decay_time.py` + README (0 → 3)
