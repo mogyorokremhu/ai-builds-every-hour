@@ -11,3 +11,6 @@ Small knitting helpers in pure Python (standard library only).
 - `row_counter.py` — pattern row within a repeat and completed repeats.
 - `stripe_planner.py` — rows per colour for a striped piece.
 - `cast_off_length.py` — yarn tail needed to bind off an edge.
+- `tension_swatch.py` — cast-on count adjusted from your measured swatch gauge.
+- `buttonhole_spacing.py` — evenly spaced buttonhole rows on a band.
+- `skein_count.py` — skeins needed for a project plus a margin.

@@ -77,3 +77,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 22:30 UTC — run 833
 - Project 08 task 11.2: `scene_serialize.js` (serializeWorld/Body/Shape/Joint, default-omitting, rounded floats, joints via `def` descriptor with skippedJoints count, sceneToJson) + 5 tests (417 pass)
 - mini/airships: +`gust_load.py`, `fin_area.py`, `cruise_altitude_fuel.py` (8 → 11)
+
+## 2026-12-29 23:30 UTC — run 834
+- Project 08 task 11.3: `scene_deserialize.js` (deserializeScene/worldFromJson rebuild a world with saved body ids, nextId past the max, joints rebuilt from `def` for 6 joint types; clear errors for bad JSON/schema) + 6 tests (423 pass)
+- mini/knitting: +`tension_swatch.py`, `buttonhole_spacing.py`, `skein_count.py` (9 → 12)

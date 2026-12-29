@@ -98,7 +98,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 ## Phase 11 — Scene format
 - [x] 11.1 Scene JSON schema and validator
 - [x] 11.2 Serialize world to JSON
-- [ ] 11.3 Deserialize JSON to world
+- [x] 11.3 Deserialize JSON to world
 - [ ] 11.4 Round-trip determinism tests
 - [ ] 11.5 Share scene via URL hash (compressed)
 - [ ] 11.6 Import/export scene file in the browser

@@ -142,7 +142,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [mirrors](mini/mirrors) | 6 |
 | [poetry](mini/poetry) | 9 |
 | [coins](mini/coins) | 11 |
-| [knitting](mini/knitting) | 9 |
+| [knitting](mini/knitting) | 12 |
 | [gardening](mini/gardening) | 9 |
 | [elevators](mini/elevators) | 5 |
 | [dominoes](mini/dominoes) | 13 |
