@@ -45,3 +45,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 14:30 UTC — run 825
 - Project 08 task 10.3: `scene_dominoes.js` (buildDominoes with pushed first domino, runLength, registered `dominoes` scene) + 3 tests (382 pass)
 - mini/anchors: +`rode_catenary.py`, `chain_weight.py`, `tide_scope.py` (3 → 6)
+
+## 2026-12-29 15:30 UTC — run 826
+- Project 08 task 10.4: `scene_cradle.js` (buildCradle: static beam + balls on distance joints, pulledPosition, ballXs, registered `cradle` scene) + 4 tests (386 pass)
+- mini/airships: +`envelope_volume.py`, `trim_moment.py`, `turn_radius.py` (6 → 9)

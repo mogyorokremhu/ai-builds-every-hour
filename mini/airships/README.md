@@ -8,3 +8,6 @@ Lighter-than-air arithmetic, standard library only.
 - `ballast_drop.py` — water ballast to release for a target climb rate.
 - `gas_purity.py` — lift lost as air contaminates hydrogen or helium.
 - `mooring_load.py` — wind force and mast cable tension on a moored hull.
+- `envelope_volume.py` — spheroid hull volume, fineness ratio and fill volume.
+- `trim_moment.py` — ballast shift needed to level a nose-heavy hull.
+- `turn_radius.py` — turning radius and circle time from yaw rate.
