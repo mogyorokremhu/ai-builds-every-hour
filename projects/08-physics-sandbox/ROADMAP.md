@@ -96,7 +96,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 10.9 Dropping shapes funnel
 
 ## Phase 11 — Scene format
-- [ ] 11.1 Scene JSON schema and validator
+- [x] 11.1 Scene JSON schema and validator
 - [ ] 11.2 Serialize world to JSON
 - [ ] 11.3 Deserialize JSON to world
 - [ ] 11.4 Round-trip determinism tests

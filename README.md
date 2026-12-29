@@ -223,3 +223,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [tuning-forks](mini/tuning-forks) | 3 |
 | [crystals](mini/crystals) | 3 |
 | [rollercoasters](mini/rollercoasters) | 3 |
+| [carousels](mini/carousels) | 3 |

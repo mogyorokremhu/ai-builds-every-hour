@@ -69,3 +69,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 20:30 UTC — run 831
 - Project 08 task 10.9: `scene_funnel.js` (buildFunnel: two tilted static walls; dropShapes: seeded mix of circles/boxes; countBelow; registered `funnel` scene) + 3 tests (407 pass)
 - mini/ladders: +`ladder_reach.py`, `stepladder_spread.py`, `ladder_load.py` (3 → 6)
+
+## 2026-12-29 21:30 UTC — run 832
+- Project 08 task 11.1: `scene_schema.js` (SCENE_VERSION, SCHEMA description, validateScene returning path-prefixed errors for bodies/shapes/joints, assertScene) + 5 tests (412 pass)
+- New mini/carousels: `horse_speed.py`, `lean_angle.py`, `ride_cycle.py` + README
