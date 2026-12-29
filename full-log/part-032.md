@@ -13,3 +13,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 06:30 UTC — run 817
 - Project 08 task 9.1: `picking.js` (screen→world picking with local grab anchor, skipStatic/filter options, HoverTracker) + 4 tests (350 pass)
 - mini/dominoes: +`double_blank_runs.py`, `pip_parity.py`, `double_ratio.py` (13 → 16)
+
+## 2026-12-29 07:30 UTC — run 818
+- Project 08 task 9.2: `drag.js` (DragController: grab dynamic body at click point with a mouse joint, retarget on move with optional maxDistance clamp, stretch readout, release) + 6 tests (356 pass)
+- mini/finance: +`stock_split.py`, `dollar_cost_avg.py`, `bond_price.py` (15 → 18)

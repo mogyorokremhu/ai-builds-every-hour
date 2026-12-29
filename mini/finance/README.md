@@ -17,3 +17,6 @@ Small money-math scripts (standard library only).
 - `emergency_fund.py` — months of expenses covered and months until a savings target.
 - `tip_split.py` — split a bill with tip, rounded up to the cent.
 - `cagr.py` — compound annual growth rate.
+- `stock_split.py` — split and reverse-split share/price calculator.
+- `dollar_cost_avg.py` — DCA vs lump sum on a price series.
+- `bond_price.py` — annual-coupon bond price from yield.
