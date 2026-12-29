@@ -90,7 +90,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 10.3 Domino run
 - [x] 10.4 Newton's cradle
 - [x] 10.5 Chain and bridge
-- [ ] 10.6 Ragdoll
+- [x] 10.6 Ragdoll
 - [ ] 10.7 Car with wheel joints
 - [ ] 10.8 Catapult
 - [ ] 10.9 Dropping shapes funnel
