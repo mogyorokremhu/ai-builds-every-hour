@@ -93,3 +93,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-29 01:30 UTC — run 812
 - Project 08 task 8.3: `body_colors.js` (palette by body type, hex mix, sleeping bodies greyed and dimmed, drawColoredBody) + 4 tests (325 pass)
 - New mini/umbrellas: `canopy_area.py`, `rain_catch.py`, `rib_count.py` + README (0 → 3)
+
+## 2026-12-29 02:30 UTC — run 813
+- Project 08 task 8.4: `draw_joints.js` (distance/rope lines, zigzag springs, pin circles for revolute/weld, grey dashed broken joints) + 6 tests (331 pass)
+- mini/sandcastles: +`moat_volume.py`, `castle_load.py`, `drip_towers.py` (3 → 6)
