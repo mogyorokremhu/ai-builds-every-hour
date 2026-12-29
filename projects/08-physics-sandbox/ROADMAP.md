@@ -69,7 +69,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 
 ## Phase 8 — Canvas renderer
 - [x] 8.1 Camera: pan, zoom, world/screen transforms
-- [ ] 8.2 Draw circles, boxes and polygons with fill styles
+- [x] 8.2 Draw circles, boxes and polygons with fill styles
 - [ ] 8.3 Body colors by type and sleeping state
 - [ ] 8.4 Draw joints (lines, springs, pins)
 - [ ] 8.5 Grid and axes backdrop
