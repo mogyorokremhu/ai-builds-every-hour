@@ -85,3 +85,7 @@ Runs 790-814. Newest entry last.
 ## 2026-12-28 23:30 UTC — run 810
 - Project 08 task 8.1: `camera.js` (pan, zoom-at-anchor, world/screen transforms, visibleBounds, fit, isVisible) + 5 tests (315 pass) — phase 8 started
 - mini/probability: +`conditional_sixes.py`, `hat_check.py`, `st_petersburg.py` (15 → 18)
+
+## 2026-12-29 00:30 UTC — run 811
+- Project 08 task 8.2: `draw_shapes.js` (circle/box/polygon canvas drawing with solid, hatch and none fill styles, rotation line, drawBody) + 6 tests (321 pass)
+- mini/seesaws: +`pivot_reaction.py`, `moment_of_inertia.py`, `swing_period.py` (3 → 6)
