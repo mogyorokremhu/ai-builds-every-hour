@@ -102,7 +102,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 11.4 Round-trip determinism tests
 - [x] 11.5 Share scene via URL hash (compressed)
 - [x] 11.6 Import/export scene file in the browser
-- [ ] 11.7 Scene migration by version number
+- [x] 11.7 Scene migration by version number
 
 ## Phase 12 — Editor
 - [ ] 12.1 Selection model and highlight

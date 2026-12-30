@@ -14,3 +14,6 @@ Lighter-than-air arithmetic, standard library only.
 - `gust_load.py` — incremental load factor from a vertical gust and the largest safe gust.
 - `fin_area.py` — tail fin area from a volume coefficient and tail arm.
 - `cruise_altitude_fuel.py` — fuel burn over a leg and the gas to valve to stay trimmed.
+- `lift_per_altitude.py` — gross lift of a sealed envelope at several altitudes.
+- `envelope_stress.py` — hoop/axial fabric line tension and safety factor from overpressure.
+- `ballonet_fill.py` — ballonet air left while climbing and the pressure height.

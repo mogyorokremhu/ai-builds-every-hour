@@ -93,3 +93,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-30 02:30 UTC — run 837
 - Project 08 task 11.6: `scene_file.js` (sceneFilename sanitizer, exportSceneFile, importSceneText with size limit + BOM strip, downloadSceneFile via Blob/anchor, pickSceneFile file-input promise) + 5 tests (445 pass)
 - mini/abacus: +`rod_square.py`, `rod_digit_count.py`, `rod_round.py` (36 → 39)
+
+## 2026-12-30 03:30 UTC — run 838
+- Project 08 task 11.7: `scene_migrate.js` (version registry, v0 legacy -> v1 migration, migrateScene/needsMigration/loadAnyVersion) + 5 tests (450 pass)
+- mini/airships: +`lift_per_altitude.py`, `envelope_stress.py`, `ballonet_fill.py` (11 → 14)
