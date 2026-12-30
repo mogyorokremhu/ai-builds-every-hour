@@ -8,3 +8,6 @@ Leaning-ladder arithmetic, standard library only.
 - `ladder_reach.py` — wall height and foot distance for a given length and angle.
 - `stepladder_spread.py` — stepladder height, leg spread and brace length from apex angle.
 - `ladder_load.py` — wall, floor and friction reactions as a climber ascends.
+- `ladder_wind.py` — wind torque on a ladder and the extra friction it demands.
+- `ladder_tip_angle.py` — sideways lean at which a side-loaded ladder tips.
+- `ladder_cost.py` — price and weight by ladder material.
