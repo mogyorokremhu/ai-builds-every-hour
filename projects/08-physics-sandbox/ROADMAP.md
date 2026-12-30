@@ -106,7 +106,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 
 ## Phase 12 — Editor
 - [x] 12.1 Selection model and highlight
-- [ ] 12.2 Move, rotate and scale handles
+- [x] 12.2 Move, rotate and scale handles
 - [ ] 12.3 Draw polygon tool with convex check
 - [ ] 12.4 Property panel (mass, friction, restitution, type)
 - [ ] 12.5 Joint creation tool
