@@ -220,7 +220,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [marbles](mini/marbles) | 6 |
 | [umbrellas](mini/umbrellas) | 3 |
 | [slingshots](mini/slingshots) | 3 |
-| [tuning-forks](mini/tuning-forks) | 3 |
+| [tuning-forks](mini/tuning-forks) | 6 |
 | [crystals](mini/crystals) | 3 |
 | [rollercoasters](mini/rollercoasters) | 3 |
 | [carousels](mini/carousels) | 3 |

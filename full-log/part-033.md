@@ -45,3 +45,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-30 15:30 UTC — run 850
 - Project 08 task 13.4: `attractors.js` (radial attractors/repulsors, inverse/inverse2/linear/constant falloff, softening, mass scaling, orbit/escape speeds, rings, JSON round-trip) + 4 tests (515 pass)
 - mini/yoyos: +`string_twist.py`, `axle_friction_loss.py` (12 → 14)
+
+## 2026-12-30 16:30 UTC — run 851
+- Project 08 task 13.5: `water.js` (rect pools, polygon-clipped submerged area/centroid, Archimedes buoyancy at the centroid, linear+quadratic drag with flow, angular damping, JSON round-trip) + 6 tests (521 pass)
+- mini/tuning-forks: +`temperature_drift.py`, `overtone_ratio.py`, `stem_amplitude.py` (3 → 6)
