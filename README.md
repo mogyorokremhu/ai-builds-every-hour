@@ -224,3 +224,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [crystals](mini/crystals) | 3 |
 | [rollercoasters](mini/rollercoasters) | 3 |
 | [carousels](mini/carousels) | 3 |
+| [skateboards](mini/skateboards) | 3 |

@@ -85,3 +85,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-30 00:30 UTC — run 835
 - Project 08 task 11.4: `tests/scene_roundtrip.test.js` (save -> load -> save JSON stability, id preservation, and 120-step / mid-simulation trajectory agreement on stack, dominoes and bridge scenes) + 11 tests (434 pass)
 - mini/kayaking: +`roll_stability.py`, `wind_drift.py`, `capsize_recovery.py` (3 → 6)
+
+## 2026-12-30 01:30 UTC — run 836
+- Project 08 task 11.5: `scene_share.js` (LZSS compressor/decompressor + base64url, `#scene=1.` hash encode/decode, shareWorld/worldFromShare, shareRatio) + 6 tests (440 pass)
+- New mini/skateboards: `ollie_height.py`, `kicker_ramp.py`, `bowl_energy.py` + README
