@@ -97,3 +97,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-30 03:30 UTC — run 838
 - Project 08 task 11.7: `scene_migrate.js` (version registry, v0 legacy -> v1 migration, migrateScene/needsMigration/loadAnyVersion) + 5 tests (450 pass)
 - mini/airships: +`lift_per_altitude.py`, `envelope_stress.py`, `ballonet_fill.py` (11 → 14)
+
+## 2026-12-30 04:30 UTC — run 839
+- Project 08 task 12.1: `selection.js` (Selection set with primary + change events, selectAt click/shift-toggle, bodyBounds, highlightRects, drawSelection, prune) + 4 tests (454 pass)
+- mini/tents: +`peg_holding.py`, `fly_gap.py`, `pack_weight.py` (6 → 9)

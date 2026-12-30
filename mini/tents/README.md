@@ -8,3 +8,6 @@ Small camping tent calculators (standard library only).
 - `wind_load.py` — wind force on a wall and the pull on each peg.
 - `condensation.py` — dew point and whether the fly will drip.
 - `pole_flex.py` — Euler buckling load of a hollow tent pole.
+- `peg_holding.py` — holding power by soil and pegs needed.
+- `fly_gap.py` — inner-to-fly gap and parabolic fly sag.
+- `pack_weight.py` — greedy split of tent parts between hikers.
