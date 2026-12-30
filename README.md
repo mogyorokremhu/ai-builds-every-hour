@@ -226,3 +226,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [carousels](mini/carousels) | 3 |
 | [skateboards](mini/skateboards) | 3 |
 | [compost](mini/compost) | 3 |
+| [waterwheels](mini/waterwheels) | 3 |

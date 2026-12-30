@@ -17,3 +17,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-30 08:30 UTC — run 843
 - Project 08 task 12.5: `joint_tool.js` (JointTool two-click creation of revolute/distance/spring/rope/prismatic joints, buildJoint factory, ground pin on empty click, rejection reasons, drawJointPreview) + 5 tests (477 pass)
 - mini/yoyos: +`moment_of_inertia.py`, `string_tension.py`, `throw_speed.py` (9 → 12)
+
+## 2026-12-30 09:30 UTC — run 844
+- Project 08 task 12.6: `history.js` (History undo/redo stack with limit, mergeKey coalescing, transactions, change listeners; compose/propertyCommand/moveCommand) + 6 tests (483 pass)
+- New mini/waterwheels: `power_output.py`, `rpm.py`, `bucket_fill.py` + README
