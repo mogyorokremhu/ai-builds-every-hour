@@ -120,7 +120,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 13.3 Wind force field
 - [x] 13.4 Radial attractors and repulsors
 - [x] 13.5 Buoyancy and fluid drag in water regions
-- [ ] 13.6 Conveyor surfaces (surface velocity)
+- [x] 13.6 Conveyor surfaces (surface velocity)
 - [ ] 13.7 Magnet joints between tagged bodies
 
 ## Phase 14 — Events and filtering

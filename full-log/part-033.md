@@ -49,3 +49,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-30 16:30 UTC — run 851
 - Project 08 task 13.5: `water.js` (rect pools, polygon-clipped submerged area/centroid, Archimedes buoyancy at the centroid, linear+quadratic drag with flow, angular damping, JSON round-trip) + 6 tests (521 pass)
 - mini/tuning-forks: +`temperature_drift.py`, `overtone_ratio.py`, `stem_amplitude.py` (3 → 6)
+
+## 2026-12-30 17:30 UTC — run 852
+- Project 08 task 13.6: `conveyor.js` (per-body belt surface velocity along local axis, friction pass targeting surface(A)-surface(B), matchTime, JSON round-trip) + 4 tests (525 pass)
+- mini/weathervanes: NEW collection with `vane_alignment.py`, `natural_frequency.py`, `compass_points.py` + README (3 files)
