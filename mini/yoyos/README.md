@@ -11,3 +11,6 @@ Spin, string and fall in tiny scripts.
 - `trick_time.py` — sleeper time left after a budget of tricks drains spin.
 - `string_wear.py` — days until the string wears out from daily throws.
 - `bounce_height.py` — bounce-back heights after each bottom snap.
+- `moment_of_inertia.py` — inertia of two disc halves plus axle.
+- `string_tension.py` — string tension and descent acceleration.
+- `throw_speed.py` — speed at the string's end after a throw.

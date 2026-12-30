@@ -13,3 +13,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-30 07:30 UTC — run 842
 - Project 08 task 12.4: `property_panel.js` (readProps, panelFields with mixed-value detection, setProp for type/mass/friction/restitution with clamping, applyEdit/revertEdit undo records) + 6 tests (472 pass)
 - mini/blacksmithing: +`anvil_mass.py`, `steel_stretch.py`, `heat_colors.py` (3 → 6)
+
+## 2026-12-30 08:30 UTC — run 843
+- Project 08 task 12.5: `joint_tool.js` (JointTool two-click creation of revolute/distance/spring/rope/prismatic joints, buildJoint factory, ground pin on empty click, rejection reasons, drawJointPreview) + 5 tests (477 pass)
+- mini/yoyos: +`moment_of_inertia.py`, `string_tension.py`, `throw_speed.py` (9 → 12)
