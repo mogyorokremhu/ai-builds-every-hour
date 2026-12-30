@@ -81,3 +81,7 @@ Runs 815-839. Newest entry last.
 ## 2026-12-29 23:30 UTC — run 834
 - Project 08 task 11.3: `scene_deserialize.js` (deserializeScene/worldFromJson rebuild a world with saved body ids, nextId past the max, joints rebuilt from `def` for 6 joint types; clear errors for bad JSON/schema) + 6 tests (423 pass)
 - mini/knitting: +`tension_swatch.py`, `buttonhole_spacing.py`, `skein_count.py` (9 → 12)
+
+## 2026-12-30 00:30 UTC — run 835
+- Project 08 task 11.4: `tests/scene_roundtrip.test.js` (save -> load -> save JSON stability, id preservation, and 120-step / mid-simulation trajectory agreement on stack, dominoes and bridge scenes) + 11 tests (434 pass)
+- mini/kayaking: +`roll_stability.py`, `wind_drift.py`, `capsize_recovery.py` (3 → 6)
