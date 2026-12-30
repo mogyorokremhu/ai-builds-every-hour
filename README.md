@@ -28,7 +28,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [ladders](mini/ladders) | 6 |
 | [airships](mini/airships) | 11 |
 | [tents](mini/tents) | 6 |
-| [kayaking](mini/kayaking) | 3 |
+| [kayaking](mini/kayaking) | 6 |
 | [bubbles](mini/bubbles) | 9 |
 | [seeds](mini/seeds) | 6 |
 | [pulleys](mini/pulleys) | 6 |
