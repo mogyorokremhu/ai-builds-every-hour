@@ -11,3 +11,6 @@ Hammock hanging physics.
 - `stand_length.py` — post spacing for a free-standing stand.
 - `knot_strength.py` — rope strength left after common knots.
 - `two_sleepers.py` — end tension with two sleepers.
+- `fabric_width.py` — minimum fabric width for a diagonal lay.
+- `rope_stretch.py` — rope extension at working load by material.
+- `bug_net_area.py` — fabric area of a cylindrical bug net.
