@@ -14,3 +14,6 @@ Small language toys in pure Python (standard library only).
 - `ngram_overlap.py` — Jaccard and Dice similarity via character bigrams.
 - `lipogram.py` — lipogram/pangram checks and missing letters.
 - `consonant_clusters.py` — longest consonant cluster per word.
+- `soundex.py` — American Soundex codes for matching names by sound.
+- `hapax.py` — hapax legomena, type-token ratio and Guiraud's index.
+- `rhyme_key.py` — spelling-based rhyme keys and rhyme grouping.

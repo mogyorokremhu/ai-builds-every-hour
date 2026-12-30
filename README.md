@@ -67,7 +67,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [snowflakes](mini/snowflakes) | 8 |
 | [ferries](mini/ferries) | 3 |
 | [typography](mini/typography) | 21 |
-| [linguistics](mini/linguistics) | 12 |
+| [linguistics](mini/linguistics) | 15 |
 | [geometry](mini/geometry) | 21 |
 | [compression](mini/compression) | 21 |
 | [graphs](mini/graphs) | 21 |

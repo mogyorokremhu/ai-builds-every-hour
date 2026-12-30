@@ -124,7 +124,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 13.7 Magnet joints between tagged bodies
 
 ## Phase 14 — Events and filtering
-- [ ] 14.1 Collision category/mask filters
+- [x] 14.1 Collision category/mask filters
 - [ ] 14.2 Contact begin/end event callbacks
 - [ ] 14.3 Sensor (trigger) shapes
 - [ ] 14.4 Pre-solve hooks for one-way platforms
