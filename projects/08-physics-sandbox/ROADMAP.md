@@ -128,7 +128,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 14.2 Contact begin/end event callbacks
 - [x] 14.3 Sensor (trigger) shapes
 - [x] 14.4 Pre-solve hooks for one-way platforms
-- [ ] 14.5 Joint breaking force threshold
+- [x] 14.5 Joint breaking force threshold
 - [ ] 14.6 Impact sound via WebAudio from impulse
 - [ ] 14.7 Event log panel
 

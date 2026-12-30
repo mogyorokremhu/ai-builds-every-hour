@@ -43,3 +43,5 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_round.py` — round to a rod position, clearing lower rods and carrying up.
 - `rod_negate_check.py` — negative numbers as ten's complement on a fixed set of rods.
 - `rod_run_length.py` — runs of equal digits across the rods.
+- `rod_sub_check.py` — add-back check of a subtraction with a rod-by-rod carry log.
+- `bead_stage_count.py` — rods that are empty, light (earth beads only) or heavy (heaven bead down).

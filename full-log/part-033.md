@@ -73,3 +73,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-30 22:30 UTC — run 857
 - Project 08 task 14.4: `presolve_hooks.js` (pre-solve hook registry, one-way platforms with up direction, approach-velocity test, pass-through memory until separation) + 4 tests (549 pass)
 - mini/ladders: +`ladder_wind.py`, `ladder_tip_angle.py`, `ladder_cost.py` (6 → 9)
+
+## 2026-12-30 23:30 UTC — run 858
+- Project 08 task 14.5: `joint_breaking.js` (break monitor with force threshold, sustain time, fatigue damage, stress ratio and heat colour, break events) + 4 tests (553 pass)
+- mini/abacus: +`rod_sub_check.py`, `bead_stage_count.py` (41 → 43)
