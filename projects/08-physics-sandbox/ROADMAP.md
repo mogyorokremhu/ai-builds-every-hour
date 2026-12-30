@@ -108,7 +108,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 12.1 Selection model and highlight
 - [x] 12.2 Move, rotate and scale handles
 - [x] 12.3 Draw polygon tool with convex check
-- [ ] 12.4 Property panel (mass, friction, restitution, type)
+- [x] 12.4 Property panel (mass, friction, restitution, type)
 - [ ] 12.5 Joint creation tool
 - [ ] 12.6 Undo/redo command stack
 - [ ] 12.7 Snap to grid and alignment guides

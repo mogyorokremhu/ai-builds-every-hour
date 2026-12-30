@@ -9,3 +9,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-30 06:30 UTC — run 841
 - Project 08 task 12.3: `draw_polygon.js` (DrawPolygonTool: grid-snapped clicks, convex check via canAppend with rejection reasons, close on first vertex, undo/cancel, centroid-centred body, drawPolygonPreview) + 6 tests (466 pass)
 - mini/lighthouses: +`range_table.py`, `duty_cycle.py`, `tower_shadow.py` (8 → 11)
+
+## 2026-12-30 07:30 UTC — run 842
+- Project 08 task 12.4: `property_panel.js` (readProps, panelFields with mixed-value detection, setProp for type/mass/friction/restitution with clamping, applyEdit/revertEdit undo records) + 6 tests (472 pass)
+- mini/blacksmithing: +`anvil_mass.py`, `steel_stretch.py`, `heat_colors.py` (3 → 6)
