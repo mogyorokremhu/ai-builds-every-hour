@@ -10,3 +10,6 @@ Small scripts about navigation lights.
 - `luminous_range.py` — luminous range from candela and visibility (Allard's law, bisection).
 - `rising_dipping.py` — dipping distance and whether a light is up yet.
 - `light_list.py` — parse light-list characteristics and describe them.
+- `range_table.py` — visible-range table for light heights against eye heights.
+- `duty_cycle.py` — duty cycle and lamp-hours of flashing characteristics.
+- `tower_shadow.py` — tower shadow length by sun elevation.
