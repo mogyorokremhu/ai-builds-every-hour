@@ -118,7 +118,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 13.1 Material presets (rubber, wood, ice, steel, wool)
 - [x] 13.2 Gravity zones and global gravity direction
 - [x] 13.3 Wind force field
-- [ ] 13.4 Radial attractors and repulsors
+- [x] 13.4 Radial attractors and repulsors
 - [ ] 13.5 Buoyancy and fluid drag in water regions
 - [ ] 13.6 Conveyor surfaces (surface velocity)
 - [ ] 13.7 Magnet joints between tagged bodies
