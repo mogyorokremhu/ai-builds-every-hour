@@ -111,7 +111,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 12.4 Property panel (mass, friction, restitution, type)
 - [x] 12.5 Joint creation tool
 - [x] 12.6 Undo/redo command stack
-- [ ] 12.7 Snap to grid and alignment guides
+- [x] 12.7 Snap to grid and alignment guides
 - [ ] 12.8 Multi-select and copy/paste
 
 ## Phase 13 — Materials and forces

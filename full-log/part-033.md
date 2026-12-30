@@ -21,3 +21,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-30 09:30 UTC — run 844
 - Project 08 task 12.6: `history.js` (History undo/redo stack with limit, mergeKey coalescing, transactions, change listeners; compose/propertyCommand/moveCommand) + 6 tests (483 pass)
 - New mini/waterwheels: `power_output.py`, `rpm.py`, `bucket_fill.py` + README
+
+## 2026-12-30 10:30 UTC — run 845
+- Project 08 task 12.7: `snap.js` (grid/angle snapping, alignment guides on edges and centres, combined snapMove) + 8 tests (491 pass)
+- mini/anchors: +`dragging_check.py`, `kedge_load.py` (6 → 8)
