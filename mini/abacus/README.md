@@ -41,3 +41,5 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_square.py` — square a number as digit-shifted partial products with a log.
 - `rod_digit_count.py` — rods occupied versus zero rods for a number.
 - `rod_round.py` — round to a rod position, clearing lower rods and carrying up.
+- `rod_negate_check.py` — negative numbers as ten's complement on a fixed set of rods.
+- `rod_run_length.py` — runs of equal digits across the rods.

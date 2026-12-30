@@ -25,3 +25,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-30 10:30 UTC — run 845
 - Project 08 task 12.7: `snap.js` (grid/angle snapping, alignment guides on edges and centres, combined snapMove) + 8 tests (491 pass)
 - mini/anchors: +`dragging_check.py`, `kedge_load.py` (6 → 8)
+
+## 2026-12-30 11:30 UTC — run 846
+- Project 08 task 12.8: `clipboard.js` (marquee select, select all/invert, copy relative to centre, cut/paste/duplicate as undoable commands) + 6 tests (497 pass)
+- mini/abacus: +`rod_negate_check.py`, `rod_run_length.py` (39 → 41)

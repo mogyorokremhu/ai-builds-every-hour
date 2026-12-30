@@ -112,7 +112,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 12.5 Joint creation tool
 - [x] 12.6 Undo/redo command stack
 - [x] 12.7 Snap to grid and alignment guides
-- [ ] 12.8 Multi-select and copy/paste
+- [x] 12.8 Multi-select and copy/paste
 
 ## Phase 13 — Materials and forces
 - [ ] 13.1 Material presets (rubber, wood, ice, steel, wool)
