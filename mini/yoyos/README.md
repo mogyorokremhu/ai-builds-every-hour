@@ -14,3 +14,5 @@ Spin, string and fall in tiny scripts.
 - `moment_of_inertia.py` — inertia of two disc halves plus axle.
 - `string_tension.py` — string tension and descent acceleration.
 - `throw_speed.py` — speed at the string's end after a throw.
+- `string_twist.py` — turns of twist per throw and throws before the string kinks.
+- `axle_friction_loss.py` — joules and share of the drop lost to axle friction.

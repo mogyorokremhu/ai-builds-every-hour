@@ -41,3 +41,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-30 14:30 UTC — run 849
 - Project 08 task 13.3: `wind.js` (uniform wind + sinusoidal gusts + rect/circle wind zones, quadratic drag with relative velocity, applyWind, terminalSpeed, windArrows, JSON round-trip) + 5 tests (511 pass)
 - mini/bonsai: +`soil_mix.py`, `light_hours.py`, `pruning_schedule.py` (6 → 9)
+
+## 2026-12-30 15:30 UTC — run 850
+- Project 08 task 13.4: `attractors.js` (radial attractors/repulsors, inverse/inverse2/linear/constant falloff, softening, mass scaling, orbit/escape speeds, rings, JSON round-trip) + 4 tests (515 pass)
+- mini/yoyos: +`string_twist.py`, `axle_friction_loss.py` (12 → 14)
