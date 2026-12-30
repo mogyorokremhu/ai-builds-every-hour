@@ -53,3 +53,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-30 17:30 UTC — run 852
 - Project 08 task 13.6: `conveyor.js` (per-body belt surface velocity along local axis, friction pass targeting surface(A)-surface(B), matchTime, JSON round-trip) + 4 tests (525 pass)
 - mini/weathervanes: NEW collection with `vane_alignment.py`, `natural_frequency.py`, `compass_points.py` + README (3 files)
+
+## 2026-12-30 18:30 UTC — run 853
+- Project 08 task 13.7: `magnet_joints.js` (tagged magnet poles, attract/repel by polarity, softened capped 1/r^2, latch on snap with spring hold and break force, JSON round-trip) + 6 tests (531 pass)
+- mini/hammocks: +`fabric_width.py`, `rope_stretch.py`, `bug_net_area.py` (9 → 12)
