@@ -16,3 +16,6 @@ Spin, string and fall in tiny scripts.
 - `throw_speed.py` — speed at the string's end after a throw.
 - `string_twist.py` — turns of twist per throw and throws before the string kinks.
 - `axle_friction_loss.py` — joules and share of the drop lost to axle friction.
+- `loop_period.py` — full up-and-down cycle time and loops per minute.
+- `string_slack.py` — string length with a slack margin and how much to trim.
+- `spin_to_fall_ratio.py` — rotational vs translational energy at the bottom.
