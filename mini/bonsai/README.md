@@ -8,3 +8,6 @@ Small bonsai care calculators, each self-contained (e.g. `python watering_interv
 - `pot_size.py` — pot length, width and depth from tree height and trunk thickness.
 - `repot_calendar.py` — repotting years by tree age.
 - `fertilizer_mix.py` — seasonal NPK feeding plan.
+- `soil_mix.py` — akadama/pumice/lava/organic parts by species and volume.
+- `light_hours.py` — sun-hours needed per species and a shortfall verdict.
+- `pruning_schedule.py` — monthly pruning tasks for deciduous vs evergreen.
