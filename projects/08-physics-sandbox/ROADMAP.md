@@ -101,7 +101,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 11.3 Deserialize JSON to world
 - [x] 11.4 Round-trip determinism tests
 - [x] 11.5 Share scene via URL hash (compressed)
-- [ ] 11.6 Import/export scene file in the browser
+- [x] 11.6 Import/export scene file in the browser
 - [ ] 11.7 Scene migration by version number
 
 ## Phase 12 — Editor

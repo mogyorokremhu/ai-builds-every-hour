@@ -38,3 +38,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_halve.py` — halve a number rod by rod, carrying the remainder.
 - `rod_nines_check.py` — casting-out-nines check for sums.
 - `bead_heaven_earth.py` — heaven/earth bead split for each rod.
+- `rod_square.py` — square a number as digit-shifted partial products with a log.
+- `rod_digit_count.py` — rods occupied versus zero rods for a number.
+- `rod_round.py` — round to a rod position, clearing lower rods and carrying up.
