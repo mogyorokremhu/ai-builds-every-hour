@@ -105,7 +105,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 11.7 Scene migration by version number
 
 ## Phase 12 — Editor
-- [ ] 12.1 Selection model and highlight
+- [x] 12.1 Selection model and highlight
 - [ ] 12.2 Move, rotate and scale handles
 - [ ] 12.3 Draw polygon tool with convex check
 - [ ] 12.4 Property panel (mass, friction, restitution, type)
