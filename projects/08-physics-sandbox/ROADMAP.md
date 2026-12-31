@@ -136,7 +136,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 15.1 Tunneling test suite
 - [x] 15.2 Substepping option
 - [x] 15.3 Time-of-impact for fast circles (conservative advancement)
-- [ ] 15.4 Speculative contacts
+- [x] 15.4 Speculative contacts
 - [ ] 15.5 Deterministic stepping hash and replay test
 - [ ] 15.6 Stacking stability benchmarks
 
