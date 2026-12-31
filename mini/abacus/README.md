@@ -45,3 +45,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_run_length.py` — runs of equal digits across the rods.
 - `rod_sub_check.py` — add-back check of a subtraction with a rod-by-rod carry log.
 - `bead_stage_count.py` — rods that are empty, light (earth beads only) or heavy (heaven bead down).
+- `rod_quarter.py` — quarter a number by halving twice with a remainder log.
+- `bead_odometer.py` — total bead moves to count upward from 0 to N.
+- `rod_even_odd.py` — divisibility by 2, 4, 5, 8 read from the lowest rods.
