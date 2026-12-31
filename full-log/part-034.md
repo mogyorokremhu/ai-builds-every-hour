@@ -17,3 +17,7 @@ Runs 865–889. Newest entry last.
 ## 2026-12-31 09:30 UTC — run 868
 - Project 08 task 16.2: `rounded.js` (roundedBox, capsule polygons with arc segments, exact createCapsuleBody compound, area-error helper) + 6 tests (619 pass)
 - mini/stilts (new collection): `balance_margin.py`, `stride_length.py`, `fall_height.py` + README
+
+## 2026-12-31 10:30 UTC — run 869
+- Project 08 task 16.3: `soft_blob.js` (ring + hub spring-mass blob with rim/spoke/brace springs, damping, floor bounce, area/center/kinetic helpers) + 5 tests (624 pass)
+- mini/bagpipes: +`chanter_hole_gaps.py`, `bag_squeeze_rate.py`, `reed_moisture_swab.py` (27 → 30)

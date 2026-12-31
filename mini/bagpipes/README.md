@@ -29,3 +29,6 @@ Highland bagpipe physics and tuning, standard library only.
 - `drone_reed_flow.py` — orifice air use of a drone reed and how long the bag lasts unblown.
 - `chanter_scale_ratios.py` — Highland chanter scale in cents versus just intonation.
 - `tuning_pin_drift.py` — tuning pin slide distance needed to correct a flat drone.
+- `chanter_hole_gaps.py` — distances between neighbouring finger holes.
+- `bag_squeeze_rate.py` — arm squeeze rate that cancels bag leak and drone air use.
+- `reed_moisture_swab.py` — swab times that keep reed drift under a cents limit.
