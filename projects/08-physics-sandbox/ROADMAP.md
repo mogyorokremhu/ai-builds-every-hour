@@ -146,7 +146,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 16.3 Spring-mass soft blob
 - [x] 16.4 Cloth grid with pinned corners
 - [x] 16.5 Particle emitter with simple collisions
-- [ ] 16.6 Soft body pressure model
+- [x] 16.6 Soft body pressure model
 
 ## Phase 17 — Debug and analysis
 - [ ] 17.1 Draw AABBs, contacts and normals
