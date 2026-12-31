@@ -17,3 +17,6 @@ Lighter-than-air arithmetic, standard library only.
 - `lift_per_altitude.py` — gross lift of a sealed envelope at several altitudes.
 - `envelope_stress.py` — hoop/axial fabric line tension and safety factor from overpressure.
 - `ballonet_fill.py` — ballonet air left while climbing and the pressure height.
+- `helium_leak_rate.py` — helium permeation loss, lift lost per day and days until grounded.
+- `rudder_authority.py` — fin side force, yaw moment and initial yaw acceleration.
+- `ascent_rate_valving.py` — terminal climb rate from excess lift and valve time to stop it.

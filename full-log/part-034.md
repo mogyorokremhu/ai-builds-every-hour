@@ -37,3 +37,7 @@ Runs 865–889. Newest entry last.
 ## 2026-12-31 14:30 UTC — run 873
 - Project 08 task 17.1: `draw_debug.js` (body AABB rectangles with sleeping bodies greyed, contact dots and normal lines, flag-driven drawDebug) + 5 tests (649 pass)
 - mini/abacus: +`rod_cube.py`, `rod_tens_complement_digit.py`, `bead_ratio.py` (46 → 49)
+
+## 2026-12-31 15:30 UTC — run 874
+- Project 08 task 17.2: `energy_graph.js` (kinetic/potential/total energy, momentum and angular momentum measurement, ring-buffer history with drift, line-graph drawer) + 6 tests (655 pass)
+- mini/airships: +`helium_leak_rate.py`, `rudder_authority.py`, `ascent_rate_valving.py` (15 → 18)

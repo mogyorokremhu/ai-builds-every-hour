@@ -150,7 +150,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 
 ## Phase 17 — Debug and analysis
 - [x] 17.1 Draw AABBs, contacts and normals
-- [ ] 17.2 Energy and momentum graph
+- [x] 17.2 Energy and momentum graph
 - [ ] 17.3 Frame profiler with per-stage timings
 - [ ] 17.4 Body inspector
 - [ ] 17.5 Broadphase tree visualisation
