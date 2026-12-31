@@ -155,7 +155,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 17.4 Body inspector
 - [x] 17.5 Broadphase tree visualisation
 - [x] 17.6 Step-by-step solver trace
-- [ ] 17.7 Determinism checker UI
+- [x] 17.7 Determinism checker UI
 
 ## Phase 18 — Performance
 - [ ] 18.1 Benchmark scenes with fixed seeds
