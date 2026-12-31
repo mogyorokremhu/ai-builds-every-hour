@@ -81,3 +81,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-31 00:30 UTC — run 859
 - Project 08 task 14.6: `impact_sound.js` (impulse→loudness/pitch mapping, per-pair cooldown, voice cap, pan from contact x, mute/volume, injectable AudioContext) + 5 tests (558 pass)
 - mini/scheduling: +`rate_monotonic.py`, `fair_share.py`, `convoy_effect.py` (9 → 12)
+
+## 2026-12-31 01:30 UTC — run 860
+- Project 08 task 14.7: `event_log.js` (ring-buffer event log with type filters, search, pause, text export) + 4 tests (562 pass) — Phase 14 complete
+- mini/windsocks: NEW collection with `wind_speed.py`, `crosswind.py`, `sock_sag.py` + README

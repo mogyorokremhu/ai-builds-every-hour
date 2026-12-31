@@ -130,7 +130,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 14.4 Pre-solve hooks for one-way platforms
 - [x] 14.5 Joint breaking force threshold
 - [x] 14.6 Impact sound via WebAudio from impulse
-- [ ] 14.7 Event log panel
+- [x] 14.7 Event log panel
 
 ## Phase 15 — Stability and CCD
 - [ ] 15.1 Tunneling test suite

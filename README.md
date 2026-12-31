@@ -230,3 +230,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [lava-lamps](mini/lava-lamps) | 3 |
 | [weathervanes](mini/weathervanes) | 3 |
 | [lifeboats](mini/lifeboats) | 3 |
+| [windsocks](mini/windsocks) | 3 |
