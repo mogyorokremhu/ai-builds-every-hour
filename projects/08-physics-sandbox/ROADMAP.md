@@ -134,7 +134,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 
 ## Phase 15 — Stability and CCD
 - [x] 15.1 Tunneling test suite
-- [ ] 15.2 Substepping option
+- [x] 15.2 Substepping option
 - [ ] 15.3 Time-of-impact for fast circles (conservative advancement)
 - [ ] 15.4 Speculative contacts
 - [ ] 15.5 Deterministic stepping hash and replay test

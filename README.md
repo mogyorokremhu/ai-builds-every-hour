@@ -104,7 +104,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [esolangs](mini/esolangs) | 15 |
 | [networking](mini/networking) | 12 |
 | [cheesemaking](mini/cheesemaking) | 6 |
-| [markov](mini/markov) | 12 |
+| [markov](mini/markov) | 15 |
 | [bio](mini/bio) | 18 |
 | [recursion](mini/recursion) | 12 |
 | [noise](mini/noise) | 12 |

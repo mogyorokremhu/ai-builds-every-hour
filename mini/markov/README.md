@@ -14,3 +14,6 @@ Markov chains, standard library only. Each runs with no args as a demo + self-ch
 - `hmm_viterbi.py` — Viterbi decoding of the most likely hidden weather path.
 - `forward_algorithm.py` — HMM sequence likelihood via the forward algorithm.
 - `metropolis.py` — Metropolis-Hastings sampling of a discrete target distribution.
+- `gamblers_ruin.py` — exact vs simulated ruin probability.
+- `lumping.py` — strong lumpability check and lumped matrix.
+- `reversibility.py` — detailed-balance test for reversible chains.
