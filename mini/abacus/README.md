@@ -51,3 +51,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_cube.py` — cube a number as two rounds of shifted partial products.
 - `rod_tens_complement_digit.py` — ten's complement from nines digits plus one.
 - `bead_ratio.py` — fraction of beads at the bar versus all beads on the rods.
+- `rod_seven_check.py` — divisibility by 7, 11 and 13 from alternating sums of 3-digit groups.
+- `bead_carry_count.py` — which rods produce a carry when adding two numbers.
+- `rod_repunit.py` — multiply by 9, 99, 999 as a shift minus the number, with a log.
