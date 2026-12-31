@@ -13,3 +13,6 @@ Rode, holding power and swing room for anchored boats.
 - `bottom_scope_depth.py` — rode needed from depth, bow height and tide rise at each scope ratio.
 - `chain_snub.py` — snubber stretch and peak force from boat mass, speed and stiffness.
 - `anchor_watch_alarm.py` — alarm radius from rode reach, boat length and GPS error.
+- `rode_chafe_hours.py` — hours until chafe wears a rode to half its diameter.
+- `fluke_penetration.py` — fluke anchor depth versus soil hardness and drag.
+- `rode_stretch.py` — nylon rode elongation from load fraction.
