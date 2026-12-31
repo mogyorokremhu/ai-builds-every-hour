@@ -56,7 +56,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [spinning-tops](mini/spinning-tops) | 3 |
 | [data-structures](mini/data-structures) | 29 |
 | [l-systems](mini/l-systems) | 31 |
-| [math-art](mini/math-art) | 21 |
+| [math-art](mini/math-art) | 24 |
 | [quizzes](mini/quizzes) | 27 |
 | [simulations](mini/simulations) | 21 |
 | [number-theory](mini/number-theory) | 24 |

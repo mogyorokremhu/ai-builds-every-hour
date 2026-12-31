@@ -23,3 +23,6 @@ Pictures from maths. Pure standard library, each file runnable on its own.
 - `spirograph_ascii.py` — hypotrochoid spirograph curves (R, r, d) as ASCII.
 - `sierpinski_carpet_ascii.py` — Sierpinski carpet from base-3 digits.
 - `cantor_dust_ascii.py` — the Cantor set, one row per removal level.
+- `ulam_spiral_ascii.py` — Ulam spiral with the primes marked.
+- `chaos_game_triangle_ascii.py` — chaos game halving toward random vertices makes a Sierpinski triangle.
+- `rule30_pyramid_ascii.py` — Wolfram rule 30 from a single cell.

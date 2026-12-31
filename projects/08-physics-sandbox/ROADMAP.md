@@ -144,7 +144,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 16.1 Compound bodies from several shapes
 - [x] 16.2 Rounded shapes and capsules
 - [x] 16.3 Spring-mass soft blob
-- [ ] 16.4 Cloth grid with pinned corners
+- [x] 16.4 Cloth grid with pinned corners
 - [ ] 16.5 Particle emitter with simple collisions
 - [ ] 16.6 Soft body pressure model
 
