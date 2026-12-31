@@ -53,3 +53,7 @@ Runs 865–889. Newest entry last.
 ## 2026-12-31 18:30 UTC — run 877
 - Project 08 task 17.5: `tree_viz.js` (flatten AABB tree to depth-tagged boxes, depth histogram, depth-coloured tree drawer) + 4 tests (666 pass)
 - mini/yoyos: +`string_stretch.py`, `response_catch_time.py`, `wind_turns.py` (17 → 20)
+
+## 2026-12-31 19:30 UTC — run 878
+- Project 08 task 17.6: `solver_trace.js` (per-contact step recording of the normal solver, convergence curve, step formatter, scrubbing stepper) + 3 tests (669 pass)
+- mini/abacus: +`rod_seven_check.py`, `bead_carry_count.py`, `rod_repunit.py` (49 → 52)
