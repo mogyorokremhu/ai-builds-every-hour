@@ -235,3 +235,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [stilts](mini/stilts) | 3 |
 | [thermometers](mini/thermometers) | 3 |
 | [lichens](mini/lichens) | 3 |
+| [kazoos](mini/kazoos) | 3 |
