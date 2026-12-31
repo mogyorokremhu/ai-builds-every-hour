@@ -38,3 +38,6 @@ Small astronomy calculations in pure Python (standard library only).
 - `stellar_aberration.py` — annual aberration constant (~20.5") and shift by angle to Earth's motion
 - `doppler_shift.py` — relativistic Doppler shift of a spectral line and radial velocity from it
 - `lunar_libration.py` — Moon's optical libration in longitude over its eccentric orbit
+- `solar_noon_shift.py` — clock time of solar noon from longitude, time zone and equation of time
+- `moon_age_illumination.py` — moon age and illuminated fraction from a date
+- `twilight_duration.py` — civil/nautical/astronomical twilight length by latitude
