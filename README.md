@@ -123,7 +123,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [bingo](mini/bingo) | 12 |
 | [lotteries](mini/lotteries) | 12 |
 | [raytracing](mini/raytracing) | 9 |
-| [scheduling](mini/scheduling) | 9 |
+| [scheduling](mini/scheduling) | 12 |
 | [cooking](mini/cooking) | 5 |
 | [tournaments](mini/tournaments) | 12 |
 | [regex](mini/regex) | 12 |

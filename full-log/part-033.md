@@ -77,3 +77,7 @@ Runs 840-864. Newest entry last.
 ## 2026-12-30 23:30 UTC — run 858
 - Project 08 task 14.5: `joint_breaking.js` (break monitor with force threshold, sustain time, fatigue damage, stress ratio and heat colour, break events) + 4 tests (553 pass)
 - mini/abacus: +`rod_sub_check.py`, `bead_stage_count.py` (41 → 43)
+
+## 2026-12-31 00:30 UTC — run 859
+- Project 08 task 14.6: `impact_sound.js` (impulse→loudness/pitch mapping, per-pair cooldown, voice cap, pan from contact x, mute/volume, injectable AudioContext) + 5 tests (558 pass)
+- mini/scheduling: +`rate_monotonic.py`, `fair_share.py`, `convoy_effect.py` (9 → 12)
