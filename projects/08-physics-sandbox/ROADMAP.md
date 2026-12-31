@@ -158,7 +158,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 17.7 Determinism checker UI
 
 ## Phase 18 — Performance
-- [ ] 18.1 Benchmark scenes with fixed seeds
+- [x] 18.1 Benchmark scenes with fixed seeds
 - [ ] 18.2 Typed-array body storage experiment
 - [ ] 18.3 Object pooling for manifolds and contacts
 - [ ] 18.4 Cache-friendly constraint ordering

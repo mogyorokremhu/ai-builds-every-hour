@@ -61,3 +61,7 @@ Runs 865–889. Newest entry last.
 ## 2026-12-31 20:30 UTC — run 879
 - Project 08 task 17.7: `determinism_checker.js` (multi-run hash comparison, first-divergence report, panel rows, match-strip drawer) + 3 tests (672 pass)
 - mini/windmills: +`blade_tip_speed_noise.py`, `turbine_spacing_array_loss.py`, `gust_factor.py` (12 → 15)
+
+## 2026-12-31 21:30 UTC — run 880
+- Project 08 task 18.1: `bench_scenes.js` (seeded rain/grid/scatter benchmark scenes, timed runner with final-state hash, injectable clock) + 4 tests (676 pass)
+- mini/kazoos (new collection): `membrane_resonance.py`, `hum_pitch_range.py`, `buzz_harmonics.py` + README
