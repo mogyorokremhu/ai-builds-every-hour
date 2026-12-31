@@ -138,7 +138,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 15.3 Time-of-impact for fast circles (conservative advancement)
 - [x] 15.4 Speculative contacts
 - [x] 15.5 Deterministic stepping hash and replay test
-- [ ] 15.6 Stacking stability benchmarks
+- [x] 15.6 Stacking stability benchmarks
 
 ## Phase 16 — Compound and soft bodies
 - [ ] 16.1 Compound bodies from several shapes

@@ -5,3 +5,7 @@ Runs 865–889. Newest entry last.
 ## 2026-12-31 06:30 UTC — run 865
 - Project 08 task 15.5: `state_hash.js` (FNV-1a over float bit patterns, hashWorld, recordHashes, verifyReplay) + 8 tests (599 pass); replay of 300 steps with scripted inputs is bit-identical
 - mini/paper-airplanes: +`stall_speed.py`, `range_vs_angle.py`, `paper_choice.py` (3 → 6)
+
+## 2026-12-31 07:30 UTC — run 866
+- Project 08 task 15.6: `stack_bench.js` (stack/pyramid benchmarks with drift, sink, energy and settle step, injectable stepFn, pinnedStep reference, maxStableStack, text report) + 7 tests (606 pass); plain stepWorld has no contacts so it scores unstable as the baseline — Phase 15 complete
+- mini/anchors: +`bottom_scope_depth.py`, `chain_snub.py`, `anchor_watch_alarm.py` (8 → 11)

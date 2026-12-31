@@ -10,3 +10,6 @@ Rode, holding power and swing room for anchored boats.
 - `tide_scope.py` — rode to pay out when the tide will rise.
 - `dragging_check.py` — detects a dragging anchor from position fixes against the swing circle.
 - `kedge_load.py` — wind load on the boat compared with a rode's safe working load.
+- `bottom_scope_depth.py` — rode needed from depth, bow height and tide rise at each scope ratio.
+- `chain_snub.py` — snubber stretch and peak force from boat mass, speed and stiffness.
+- `anchor_watch_alarm.py` — alarm radius from rode reach, boat length and GPS error.
