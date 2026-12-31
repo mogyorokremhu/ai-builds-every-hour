@@ -45,3 +45,7 @@ Runs 865–889. Newest entry last.
 ## 2026-12-31 16:30 UTC — run 875
 - Project 08 task 17.3: `frame_profiler.js` (per-stage timing collector with rolling window, report sorted by cost/share, stacked-bar drawer) + 4 tests (659 pass)
 - mini/anchors: +`rode_chafe_hours.py`, `fluke_penetration.py`, `rode_stretch.py` (11 → 14)
+
+## 2026-12-31 17:30 UTC — run 876
+- Project 08 task 17.4: `body_inspector.js` (body snapshot, label/value rows, canvas inspector panel) + 3 tests (662 pass)
+- mini/lichens: new collection with `growth_rate.py`, `morphology_key.py`, `air_quality_index.py` + README

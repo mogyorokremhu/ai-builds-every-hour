@@ -234,3 +234,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [gliders](mini/gliders) | 3 |
 | [stilts](mini/stilts) | 3 |
 | [thermometers](mini/thermometers) | 3 |
+| [lichens](mini/lichens) | 3 |
