@@ -232,3 +232,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [lifeboats](mini/lifeboats) | 6 |
 | [windsocks](mini/windsocks) | 3 |
 | [gliders](mini/gliders) | 3 |
+| [stilts](mini/stilts) | 3 |
