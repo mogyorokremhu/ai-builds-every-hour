@@ -48,3 +48,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_quarter.py` — quarter a number by halving twice with a remainder log.
 - `bead_odometer.py` — total bead moves to count upward from 0 to N.
 - `rod_even_odd.py` — divisibility by 2, 4, 5, 8 read from the lowest rods.
+- `rod_cube.py` — cube a number as two rounds of shifted partial products.
+- `rod_tens_complement_digit.py` — ten's complement from nines digits plus one.
+- `bead_ratio.py` — fraction of beads at the bar versus all beads on the rods.

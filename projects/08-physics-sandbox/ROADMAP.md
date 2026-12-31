@@ -149,7 +149,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 16.6 Soft body pressure model
 
 ## Phase 17 — Debug and analysis
-- [ ] 17.1 Draw AABBs, contacts and normals
+- [x] 17.1 Draw AABBs, contacts and normals
 - [ ] 17.2 Energy and momentum graph
 - [ ] 17.3 Frame profiler with per-stage timings
 - [ ] 17.4 Body inspector
