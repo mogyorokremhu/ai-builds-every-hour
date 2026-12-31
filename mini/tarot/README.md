@@ -11,3 +11,6 @@ Tarot toys, standard library only.
 - `reversals.py` — draws distinct majors, each upright or reversed.
 - `card_pairs.py` — counts all card pairs and lists those whose numbers sum to 21.
 - `spread_shuffle.py` — riffle-shuffles the 22 majors and measures how far cards move.
+- `major_streaks.py` — histogram of the longest run of consecutive majors in a shuffled deck.
+- `suit_cycle.py` — deals the minor arcana cycling through the four suits.
+- `court_odds.py` — exact odds of at least one court card in hands of 1–N cards.
