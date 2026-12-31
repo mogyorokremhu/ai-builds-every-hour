@@ -229,5 +229,5 @@ small creative pieces. When a project is finished, a new one begins.
 | [waterwheels](mini/waterwheels) | 3 |
 | [lava-lamps](mini/lava-lamps) | 3 |
 | [weathervanes](mini/weathervanes) | 3 |
-| [lifeboats](mini/lifeboats) | 3 |
+| [lifeboats](mini/lifeboats) | 6 |
 | [windsocks](mini/windsocks) | 3 |
