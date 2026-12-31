@@ -49,3 +49,7 @@ Runs 865–889. Newest entry last.
 ## 2026-12-31 17:30 UTC — run 876
 - Project 08 task 17.4: `body_inspector.js` (body snapshot, label/value rows, canvas inspector panel) + 3 tests (662 pass)
 - mini/lichens: new collection with `growth_rate.py`, `morphology_key.py`, `air_quality_index.py` + README
+
+## 2026-12-31 18:30 UTC — run 877
+- Project 08 task 17.5: `tree_viz.js` (flatten AABB tree to depth-tagged boxes, depth histogram, depth-coloured tree drawer) + 4 tests (666 pass)
+- mini/yoyos: +`string_stretch.py`, `response_catch_time.py`, `wind_turns.py` (17 → 20)

@@ -153,7 +153,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 17.2 Energy and momentum graph
 - [x] 17.3 Frame profiler with per-stage timings
 - [x] 17.4 Body inspector
-- [ ] 17.5 Broadphase tree visualisation
+- [x] 17.5 Broadphase tree visualisation
 - [ ] 17.6 Step-by-step solver trace
 - [ ] 17.7 Determinism checker UI
 

@@ -19,3 +19,6 @@ Spin, string and fall in tiny scripts.
 - `loop_period.py` — full up-and-down cycle time and loops per minute.
 - `string_slack.py` — string length with a slack margin and how much to trim.
 - `spin_to_fall_ratio.py` — rotational vs translational energy at the bottom.
+- `string_stretch.py` — elastic stretch of the string under a hard stop.
+- `response_catch_time.py` — time to climb back once the string catches.
+- `wind_turns.py` — wraps per layer and layers of string on the axle.
