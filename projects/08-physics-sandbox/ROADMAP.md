@@ -133,7 +133,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 14.7 Event log panel
 
 ## Phase 15 — Stability and CCD
-- [ ] 15.1 Tunneling test suite
+- [x] 15.1 Tunneling test suite
 - [ ] 15.2 Substepping option
 - [ ] 15.3 Time-of-impact for fast circles (conservative advancement)
 - [ ] 15.4 Speculative contacts

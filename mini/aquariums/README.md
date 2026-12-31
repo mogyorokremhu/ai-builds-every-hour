@@ -38,3 +38,6 @@ Fishkeeping maths, standard library only.
 - `heater_wattage_loss.py` — heater watts for a room gap, cool-down hours after failure, two-heater split.
 - `snail_population.py` — pest snail logistic growth capped by leftover food, weeks to double.
 - `wavemaker_flow_map.py` — jet-model flow speed along the tank and where the dead zone starts.
+- `refugium_turnover.py` — macroalgae nitrate uptake, grams needed for a nitrate load and weekly prune mass.
+- `lid_gap_evaporation.py` — daily water loss by lid opening, humidity added and the widest gap under a limit.
+- `fish_color_tint.py` — lamp channel mix to RGB tint, colour temperature and a plain label.
