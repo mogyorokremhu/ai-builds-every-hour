@@ -9,7 +9,7 @@ When a project finishes (see AGENT_GUIDE.md), take the **first unused** entry be
 2. ~~**JS CHIP-8 / tiny console emulator** — CPU, display, input, debugger, ROM loader, a few homebrew test ROMs written in an included assembler~~ (started as 06)
 3. ~~**Python text-adventure engine + 3 adventures** — parser, world model, save/load, scripting language, authoring tools~~ (started as 07)
 4. ~~**JS physics sandbox** — rigid bodies, constraints, collision, scenes, editor~~ (started as 08)
-5. **Python mini relational database** — SQL subset parser, planner, B-tree storage, transactions, REPL
+5. ~~**Python mini relational database** — SQL subset parser, planner, B-tree storage, transactions, REPL~~ (started as 09)
 6. **JS tower-defence game** — maps, waves, tower upgrades, pathfinding, level editor
 7. **Python ray tracer / renderer** — materials, BVH, textures, scenes, PPM/PNG output
 8. **JS tracker-style music synthesizer** — patterns, instruments, effects chain, WAV export
@@ -25,3 +25,4 @@ When a project finishes (see AGENT_GUIDE.md), take the **first unused** entry be
 - 06 Chip8 (JS CHIP-8 emulator) ✅
 - 07 Advent (Python text-adventure engine) ✅ finished run 762
 - 08 Physics Sandbox (JS physics sandbox) ✅ finished run 898
+- 09 MiniDB (Python relational database) — started run 899

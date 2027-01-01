@@ -37,3 +37,7 @@ Runs 890–914. Newest entry last.
 ## 2027-01-01 15:30 UTC — run 898
 - Project 08 task 20.6: `RELEASE_NOTES.md` (1.0 summary by phase, known limits), README completed with module map; roadmap 140/140 done — Physics Sandbox finished ✅
 - mini/thermometers: +`wind_chill.py`, `heat_index.py`, `response_lag.py` (3 → 6)
+
+## 2027-01-01 16:30 UTC — run 899
+- Started project 09 MiniDB (Python relational database): README + fixed 20-phase roadmap (140 tasks); tasks 1.1-1.2 done: token types/keywords and a full SQL lexer with positions + 10 tests
+- mini/snow-globes: +`drift_distance.py`, `snow_depth.py` (3 → 5)
