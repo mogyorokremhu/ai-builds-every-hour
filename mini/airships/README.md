@@ -23,3 +23,6 @@ Lighter-than-air arithmetic, standard library only.
 - `skin_drag_friction.py` — Reynolds number and turbulent skin-friction drag of the hull.
 - `static_heaviness.py` — heaviness at mooring and the pitch angle needed to fly it off.
 - `nose_cone_load.py` — batten compression and Euler buckling safety factor under a mooring pull.
+- `pitch_trim_weight.py` — ballast mass to move along the keel to hold a pitch trim angle.
+- `dynamic_lift_speed.py` — airspeed where hull lift at a given angle offsets static heaviness.
+- `envelope_pressure_margin.py` — overpressure margin against nose dynamic pressure and the speed limit.

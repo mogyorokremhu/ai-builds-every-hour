@@ -65,3 +65,7 @@ Runs 890–914. Newest entry last.
 ## 2027-01-01 22:30 UTC — run 905
 - Project 09 MiniDB task 2.5: `visitor.py` with `children`/`walk`/`find_all`, `referenced_columns`, `contains_aggregate`, `depth`, plus `Visitor` and `Transformer` classes and a `transform` helper; 8 new tests (59 pass)
 - mini/yoyos: +`string_tangle_odds.py`, `spin_time_half_life.py`, `catch_force.py` (20 → 23)
+
+## 2027-01-01 23:30 UTC — run 906
+- Project 09 MiniDB task 2.6: `sexpr.py` with `to_sexpr` (compact/indented S-expression dump), strict `structural_equal` (1 vs 1.0 vs True differ) and `first_difference`; 9 new tests (68 pass) — Phase 2 complete
+- mini/airships: +`pitch_trim_weight.py`, `dynamic_lift_speed.py`, `envelope_pressure_margin.py` (21 → 24)

@@ -14,7 +14,7 @@
 - [x] 2.3 DDL nodes (create/drop table, create/drop index)
 - [x] 2.4 Pretty-printer back to SQL
 - [x] 2.5 AST visitor and walker helpers
-- [ ] 2.6 AST equality and S-expression dump for tests
+- [x] 2.6 AST equality and S-expression dump for tests
 
 ## Phase 3 — Expression parser
 - [ ] 3.1 Pratt parser skeleton with precedence table
