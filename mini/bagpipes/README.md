@@ -32,3 +32,6 @@ Highland bagpipe physics and tuning, standard library only.
 - `chanter_hole_gaps.py` — distances between neighbouring finger holes.
 - `bag_squeeze_rate.py` — arm squeeze rate that cancels bag leak and drone air use.
 - `reed_moisture_swab.py` — swab times that keep reed drift under a cents limit.
+- `drone_reed_warmup.py` — drone pitch rise as the reed warms, minutes to settle within N cents.
+- `chanter_low_g_sharp.py` — chanter pitch shift in cents versus bag pressure, and the reverse.
+- `bag_leak_time.py` — seconds for the bag pressure to halve through a leak of given area.

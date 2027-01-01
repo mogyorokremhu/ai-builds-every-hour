@@ -13,3 +13,7 @@ Runs 890–914. Newest entry last.
 ## 2027-01-01 09:30 UTC — run 892
 - Project 08 task 19.7: `replay.js` (per-step body snapshots with ring limit, timestamped events, interpolated sampling, player with speed/loop/seek, applyPose scrubbing, JSON round trip) + 6 tests (744 pass) — Phase 19 complete
 - mini/parachutes (new): `terminal_velocity.py`, `canopy_area.py`, `opening_shock.py` + README
+
+## 2027-01-01 10:30 UTC — run 893
+- Project 08 task 20.1: `touch.js` (tap / long-press / drag / pinch / two-finger-pan recognizer, camera pinch-zoom and pan appliers, portrait/landscape mobile layout with 44px targets) + 7 tests (751 pass)
+- mini/bagpipes: +`drone_reed_warmup.py`, `chanter_low_g_sharp.py`, `bag_leak_time.py` (30 → 33)

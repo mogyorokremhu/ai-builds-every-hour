@@ -175,7 +175,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 19.7 Replay recording and playback
 
 ## Phase 20 — Polish and wrap-up
-- [ ] 20.1 Touch support and mobile layout
+- [x] 20.1 Touch support and mobile layout
 - [ ] 20.2 Settings panel and persistence
 - [ ] 20.3 Accessibility pass (keyboard, contrast, reduced motion)
 - [ ] 20.4 User guide and architecture doc
