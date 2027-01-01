@@ -49,3 +49,7 @@ Runs 890–914. Newest entry last.
 ## 2027-01-01 18:30 UTC — run 901
 - Project 09 MiniDB tasks 1.5-1.6: `splitter.py` (multi-statement scripts, ignores `;` in strings/comments, returns tokens or source text) and `stream.py` (`TokenStream` peek/match/expect/mark/reset + `ParseError`); 9 new tests (28 pass) — Phase 1 complete
 - mini/bookbinding: +`bone_folder_passes.py`, `glue_open_time.py`, `press_weight.py` (9 → 12)
+
+## 2027-01-01 19:30 UTC — run 902
+- Project 09 MiniDB tasks 2.1-2.2: `ast.py` with frozen expression nodes (Literal, Column, Star, Unary/BinaryOp, FunctionCall, IsNull, Between, InList, Case) and DML nodes (Select, Insert, Update, Delete and helpers); 10 new tests (38 pass)
+- mini/anchors: +`rode_tension_angle.py`, `shackle_pin_check.py`, `anchor_drop_spacing.py` (16 → 19)
