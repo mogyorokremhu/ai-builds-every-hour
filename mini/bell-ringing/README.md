@@ -19,3 +19,6 @@ Change ringing: permutations of bells rung in sequence.
 - `bell_travel.py` — total places each bell travels in plain hunt.
 - `row_parity.py` — inversion count and even/odd parity of a row.
 - `handstroke_backstroke.py` — label each row of a touch hand or back.
+- `row_cycle_length.py` — cycle structure of a row as a permutation and how many repeats return to rounds.
+- `bell_lead_end.py` — plain hunt rows on n bells and their lead ends.
+- `row_distance.py` — displacement and adjacent-swap distance between two rows.

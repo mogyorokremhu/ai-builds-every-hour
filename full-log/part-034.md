@@ -89,3 +89,7 @@ Runs 865–889. Newest entry last.
 ## 2027-01-01 03:30 UTC — run 886
 - Project 08 task 19.1: `launcher_game.js` (drag-to-aim pull clamp, launch velocity, path preview, block pyramid, shot firing, topple/displace scoring, settle/win/lose, star rating) + 8 tests (707 pass)
 - mini/slingshots: +`fork_tension.py`, `ammo_drop.py`, `energy_transfer.py` (3 → 6)
+
+## 2027-01-01 04:30 UTC — run 887
+- Project 08 task 19.2: `pinball.js` (tilted table gravity, pop bumpers with kick + score, kinematic flippers driven to up/down angles, plunger, drain/ball counter, tick loop) + 7 tests (714 pass)
+- mini/bell-ringing: +`row_cycle_length.py`, `bell_lead_end.py`, `row_distance.py` (17 → 20)
