@@ -162,7 +162,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 18.2 Typed-array body storage experiment
 - [x] 18.3 Object pooling for manifolds and contacts
 - [x] 18.4 Cache-friendly constraint ordering
-- [ ] 18.5 Reach 1000 bodies at 60 fps benchmark
+- [x] 18.5 Reach 1000 bodies at 60 fps benchmark
 - [ ] 18.6 Perf regression test with budgets
 
 ## Phase 19 — Game modes

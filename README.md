@@ -236,3 +236,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [thermometers](mini/thermometers) | 3 |
 | [lichens](mini/lichens) | 3 |
 | [kazoos](mini/kazoos) | 3 |
+| [echoes](mini/echoes) | 3 |

@@ -77,3 +77,7 @@ Runs 865–889. Newest entry last.
 ## 2027-01-01 00:30 UTC — run 883
 - Project 08 task 18.4: `constraint_order.js` (body-pair sort, greedy shared-body chain, bottom-up stacking order, locality score, strategy dispatcher) + 5 tests (689 pass)
 - mini/ladders: +`rung_load.py`, `ladder_sway.py`, `rail_bending.py` (9 → 12)
+
+## 2027-01-01 01:30 UTC — run 884
+- Project 08 task 18.5: `fps_target.js` (percentile, measureFps against the 60 fps budget, findMaxBodies bisection, reachesTarget 1000-body check, report rows, injectable clock) + 5 tests (694 pass)
+- mini/echoes (new collection): `echo_delay.py`, `canyon_echoes.py`, `flutter_echo.py` + README
