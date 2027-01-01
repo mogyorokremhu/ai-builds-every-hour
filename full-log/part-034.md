@@ -73,3 +73,7 @@ Runs 865–889. Newest entry last.
 ## 2026-12-31 23:30 UTC — run 882
 - Project 08 task 18.3: `manifold_pool.js` (free-list pools, per-frame manifold/point arena with endFrame recycling, pooled circle-circle narrowphase, reuse stats) + 4 tests (684 pass)
 - mini/barcodes: +`upca_checkdigit_fix.py`, `bar_width_module.py`, `quiet_zone.py` (9 → 12)
+
+## 2027-01-01 00:30 UTC — run 883
+- Project 08 task 18.4: `constraint_order.js` (body-pair sort, greedy shared-body chain, bottom-up stacking order, locality score, strategy dispatcher) + 5 tests (689 pass)
+- mini/ladders: +`rung_load.py`, `ladder_sway.py`, `rail_bending.py` (9 → 12)

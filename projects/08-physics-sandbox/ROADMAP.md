@@ -161,7 +161,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 18.1 Benchmark scenes with fixed seeds
 - [x] 18.2 Typed-array body storage experiment
 - [x] 18.3 Object pooling for manifolds and contacts
-- [ ] 18.4 Cache-friendly constraint ordering
+- [x] 18.4 Cache-friendly constraint ordering
 - [ ] 18.5 Reach 1000 bodies at 60 fps benchmark
 - [ ] 18.6 Perf regression test with budgets
 

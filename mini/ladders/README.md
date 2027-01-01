@@ -11,3 +11,6 @@ Leaning-ladder arithmetic, standard library only.
 - `ladder_wind.py` — wind torque on a ladder and the extra friction it demands.
 - `ladder_tip_angle.py` — sideways lean at which a side-loaded ladder tips.
 - `ladder_cost.py` — price and weight by ladder material.
+- `rung_load.py` — load on a single rung and the rating needed at a 4x safety factor.
+- `ladder_sway.py` — sway period of a free-standing ladder on firm vs soft footing.
+- `rail_bending.py` — mid-span rail deflection for aluminium, fibreglass and wood.
