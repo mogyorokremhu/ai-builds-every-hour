@@ -187,7 +187,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [ice-cream](mini/ice-cream) | 6 |
 | [kaleidoscopes](mini/kaleidoscopes) | 6 |
 | [paper-airplanes](mini/paper-airplanes) | 6 |
-| [typewriters](mini/typewriters) | 3 |
+| [typewriters](mini/typewriters) | 6 |
 | [stamps](mini/stamps) | 9 |
 | [campfires](mini/campfires) | 6 |
 | [spices](mini/spices) | 3 |
