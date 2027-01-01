@@ -11,3 +11,6 @@ Small bookbinding helpers (standard library only).
 - `thread_tension.py` — linen thread length for sewing a block.
 - `grain_direction.py` — check paper grain follows the spine after folding.
 - `board_sizes.py` — cover board size from the block with squares and joint.
+- `bone_folder_passes.py` — bone-folder passes needed per paper weight.
+- `glue_open_time.py` — glue working time vs room temperature.
+- `press_weight.py` — pressing weight for a block at a target pressure.

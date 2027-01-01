@@ -5,8 +5,8 @@
 - [x] 1.2 Lexer: identifiers, keywords, numbers, strings, operators, comments, line/col positions
 - [x] 1.3 Quoted identifiers and escaped quotes in strings
 - [x] 1.4 Friendly lexer errors with a caret pointing at the position
-- [ ] 1.5 Statement splitter for multi-statement scripts
-- [ ] 1.6 Token stream with peek/expect helper class
+- [x] 1.5 Statement splitter for multi-statement scripts
+- [x] 1.6 Token stream with peek/expect helper class
 
 ## Phase 2 — AST
 - [ ] 2.1 Expression nodes (literal, column, unary, binary, function call)

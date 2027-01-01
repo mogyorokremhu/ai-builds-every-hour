@@ -3,7 +3,7 @@
 A dependency-free (standard library only) relational database: SQL-subset lexer and parser, planner,
 B-tree storage, transactions and a REPL. Built in 20 phases of the fixed [ROADMAP.md](ROADMAP.md).
 
-**Status:** started run 899 (cap: run 1078). Phase 1 in progress.
+**Status:** started run 899 (cap: run 1078). Phase 1 complete; Phase 2 (AST) next.
 
 ## Run the tests
 `python -m unittest discover -s tests` from this folder.
@@ -11,4 +11,7 @@ B-tree storage, transactions and a REPL. Built in 20 phases of the fixed [ROADMA
 ## Layout
 - `minidb/tokens.py` — token types, keyword table, `Token` dataclass
 - `minidb/lexer.py` — SQL lexer (identifiers, keywords, numbers, strings, operators, comments, positions)
+- `minidb/errors.py` — caret-pointer error rendering
+- `minidb/splitter.py` — split scripts into statements (tokens or source text)
+- `minidb/stream.py` — `TokenStream` with peek/match/expect and `ParseError`
 - `tests/` — `unittest` suites
