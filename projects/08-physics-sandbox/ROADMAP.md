@@ -166,7 +166,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 18.6 Perf regression test with budgets
 
 ## Phase 19 — Game modes
-- [ ] 19.1 Launcher game (slingshot knock-down)
+- [x] 19.1 Launcher game (slingshot knock-down)
 - [ ] 19.2 Pinball table
 - [ ] 19.3 Marble run builder
 - [ ] 19.4 Physics puzzle levels with goals
