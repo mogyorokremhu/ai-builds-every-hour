@@ -81,3 +81,7 @@ Runs 865–889. Newest entry last.
 ## 2027-01-01 01:30 UTC — run 884
 - Project 08 task 18.5: `fps_target.js` (percentile, measureFps against the 60 fps budget, findMaxBodies bisection, reachesTarget 1000-body check, report rows, injectable clock) + 5 tests (694 pass)
 - mini/echoes (new collection): `echo_delay.py`, `canyon_echoes.py`, `flutter_echo.py` + README
+
+## 2027-01-01 02:30 UTC — run 885
+- Project 08 task 18.6: `perf_budget.js` (per-scene ms/step budgets with slack, hash pinning, baseline regression finder, report lines; injectable clock) + 5 tests (699 pass) — Phase 18 complete
+- mini/typewriters: +`ribbon_wear.py`, `margin_stop.py`, `keystroke_speed.py` (3 → 6)

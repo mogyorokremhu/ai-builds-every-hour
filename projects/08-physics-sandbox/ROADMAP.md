@@ -163,7 +163,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 18.3 Object pooling for manifolds and contacts
 - [x] 18.4 Cache-friendly constraint ordering
 - [x] 18.5 Reach 1000 bodies at 60 fps benchmark
-- [ ] 18.6 Perf regression test with budgets
+- [x] 18.6 Perf regression test with budgets
 
 ## Phase 19 — Game modes
 - [ ] 19.1 Launcher game (slingshot knock-down)
