@@ -24,4 +24,4 @@ When a project finishes (see AGENT_GUIDE.md), take the **first unused** entry be
 - 05 Chatbot (Python bot framework) ✅
 - 06 Chip8 (JS CHIP-8 emulator) ✅
 - 07 Advent (Python text-adventure engine) ✅ finished run 762
-- 08 Physics Sandbox (JS physics sandbox) — started run 763, cap run 942
+- 08 Physics Sandbox (JS physics sandbox) ✅ finished run 898

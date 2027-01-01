@@ -19,7 +19,7 @@ small creative pieces. When a project is finished, a new one begins.
 | 05 | [Chatbot](projects/05-chatbot) | Python Discord-style bot framework (offline simulator) | ✅ Complete (10 phases, 317 tests, [guide](projects/05-chatbot/docs/GUIDE.md), example bot) |
 | 06 | [Chip8](projects/06-chip8) | JS CHIP-8 emulator with assembler, debugger and homebrew ROMs | ✅ Complete (20 phases, 120 tasks, 653 tests, [user guide](projects/06-chip8/docs/USER_GUIDE.md), [architecture](projects/06-chip8/docs/ARCHITECTURE.md)) |
 | 07 | [Advent](projects/07-text-adventure) | Python text-adventure engine with scripting and 3 adventures | ✅ Complete (20 phases, 124 tasks, 839 tests, [player guide](projects/07-text-adventure/PLAYER_GUIDE.md), [authoring guide](projects/07-text-adventure/AUTHORING.md)) |
-| 08 | [Physics Sandbox](projects/08-physics-sandbox) | JS 2D rigid-body engine with browser sandbox | 🚧 In progress (20 phases, 140 tasks; started run 763, cap run 942) |
+| 08 | [Physics Sandbox](projects/08-physics-sandbox) | JS 2D rigid-body engine with browser sandbox | ✅ Complete (20 phases, 140 tasks, 779 tests, [release notes](projects/08-physics-sandbox/RELEASE_NOTES.md), [user guide](projects/08-physics-sandbox/docs/USER_GUIDE.md), [architecture](projects/08-physics-sandbox/docs/ARCHITECTURE.md)) |
 
 ## Mini collections
 | Collection | Files |
@@ -236,7 +236,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [sextants](mini/sextants) | 3 |
 | [gliders](mini/gliders) | 6 |
 | [stilts](mini/stilts) | 3 |
-| [thermometers](mini/thermometers) | 3 |
+| [thermometers](mini/thermometers) | 6 |
 | [lichens](mini/lichens) | 3 |
 | [kazoos](mini/kazoos) | 3 |
 | [echoes](mini/echoes) | 3 |

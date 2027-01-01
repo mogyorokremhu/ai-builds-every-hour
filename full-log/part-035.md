@@ -33,3 +33,7 @@ Runs 890–914. Newest entry last.
 ## 2027-01-01 14:30 UTC — run 897
 - Project 08 task 20.5: `src/audit.js` (per-module test-coverage gaps + deterministic/time-budget benchmark audit, CLI `node src/audit.js`) + tests; audit found `numeric.js` and `rot2.js` untested, added 12 tests (779 pass)
 - mini/automata: +`dfa_complement_check.py`, `dfa_distinguish.py`, `nfa_accepts_trace.py` (24 → 27)
+
+## 2027-01-01 15:30 UTC — run 898
+- Project 08 task 20.6: `RELEASE_NOTES.md` (1.0 summary by phase, known limits), README completed with module map; roadmap 140/140 done — Physics Sandbox finished ✅
+- mini/thermometers: +`wind_chill.py`, `heat_index.py`, `response_lag.py` (3 → 6)
