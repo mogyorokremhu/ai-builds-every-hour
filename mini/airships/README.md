@@ -20,3 +20,6 @@ Lighter-than-air arithmetic, standard library only.
 - `helium_leak_rate.py` — helium permeation loss, lift lost per day and days until grounded.
 - `rudder_authority.py` — fin side force, yaw moment and initial yaw acceleration.
 - `ascent_rate_valving.py` — terminal climb rate from excess lift and valve time to stop it.
+- `skin_drag_friction.py` — Reynolds number and turbulent skin-friction drag of the hull.
+- `static_heaviness.py` — heaviness at mooring and the pitch angle needed to fly it off.
+- `nose_cone_load.py` — batten compression and Euler buckling safety factor under a mooring pull.

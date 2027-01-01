@@ -171,7 +171,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 - [x] 19.3 Marble run builder
 - [x] 19.4 Physics puzzle levels with goals
 - [x] 19.5 Level select and star scores
-- [ ] 19.6 Sandbox challenge cards
+- [x] 19.6 Sandbox challenge cards
 - [ ] 19.7 Replay recording and playback
 
 ## Phase 20 — Polish and wrap-up
