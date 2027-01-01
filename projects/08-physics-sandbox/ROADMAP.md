@@ -176,7 +176,7 @@ FIXED plan: 20 phases. Never add phases or tasks; only tick boxes. Started at ru
 
 ## Phase 20 — Polish and wrap-up
 - [x] 20.1 Touch support and mobile layout
-- [ ] 20.2 Settings panel and persistence
+- [x] 20.2 Settings panel and persistence
 - [ ] 20.3 Accessibility pass (keyboard, contrast, reduced motion)
 - [ ] 20.4 User guide and architecture doc
 - [ ] 20.5 Final audit of tests and benchmarks

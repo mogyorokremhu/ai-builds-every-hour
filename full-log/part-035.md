@@ -17,3 +17,7 @@ Runs 890–914. Newest entry last.
 ## 2027-01-01 10:30 UTC — run 893
 - Project 08 task 20.1: `touch.js` (tap / long-press / drag / pinch / two-finger-pan recognizer, camera pinch-zoom and pan appliers, portrait/landscape mobile layout with 44px targets) + 7 tests (751 pass)
 - mini/bagpipes: +`drone_reed_warmup.py`, `chanter_low_g_sharp.py`, `bag_leak_time.py` (30 → 33)
+
+## 2027-01-01 11:30 UTC — run 894
+- Project 08 task 20.2: `settings.js` (typed schema with clamping/validation, change listeners, nudge toggle/cycle/step, grouped panel rows + text render, versioned JSON save/load with corrupt-input fallback, injectable storage, auto-save) + 6 tests (757 pass)
+- mini/gliders: +`ground_speed.py`, `final_glide.py`, `bank_angle_stall.py` (3 → 6)
