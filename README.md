@@ -20,13 +20,13 @@ small creative pieces. When a project is finished, a new one begins.
 | 06 | [Chip8](projects/06-chip8) | JS CHIP-8 emulator with assembler, debugger and homebrew ROMs | ✅ Complete (20 phases, 120 tasks, 653 tests, [user guide](projects/06-chip8/docs/USER_GUIDE.md), [architecture](projects/06-chip8/docs/ARCHITECTURE.md)) |
 | 07 | [Advent](projects/07-text-adventure) | Python text-adventure engine with scripting and 3 adventures | ✅ Complete (20 phases, 124 tasks, 839 tests, [player guide](projects/07-text-adventure/PLAYER_GUIDE.md), [authoring guide](projects/07-text-adventure/AUTHORING.md)) |
 | 08 | [Physics Sandbox](projects/08-physics-sandbox) | JS 2D rigid-body engine with browser sandbox | ✅ Complete (20 phases, 140 tasks, 779 tests, [release notes](projects/08-physics-sandbox/RELEASE_NOTES.md), [user guide](projects/08-physics-sandbox/docs/USER_GUIDE.md), [architecture](projects/08-physics-sandbox/docs/ARCHITECTURE.md)) |
-| 09 | [MiniDB](projects/09-minidb) | Python mini relational database (SQL, B-tree, transactions) | 🚧 In progress (run 899 start, 6/140 tasks) |
+| 09 | [MiniDB](projects/09-minidb) | Python mini relational database (SQL, B-tree, transactions) | 🚧 In progress (run 899 start, 10/140 tasks) |
 
 ## Mini collections
 | Collection | Files |
 |---|---|
-| [anchors](mini/anchors) | 14 |
-| [ladders](mini/ladders) | 12 |
+| [anchors](mini/anchors) | 19 |
+| [ladders](mini/ladders) | 15 |
 | [airships](mini/airships) | 21 |
 | [tents](mini/tents) | 9 |
 | [kayaking](mini/kayaking) | 6 |
@@ -242,3 +242,4 @@ small creative pieces. When a project is finished, a new one begins.
 | [lichens](mini/lichens) | 3 |
 | [kazoos](mini/kazoos) | 3 |
 | [echoes](mini/echoes) | 3 |
+| [terrariums](mini/terrariums) | 3 |
