@@ -93,3 +93,7 @@ Runs 865–889. Newest entry last.
 ## 2027-01-01 04:30 UTC — run 887
 - Project 08 task 19.2: `pinball.js` (tilted table gravity, pop bumpers with kick + score, kinematic flippers driven to up/down angles, plunger, drain/ball counter, tick loop) + 7 tests (714 pass)
 - mini/bell-ringing: +`row_cycle_length.py`, `bell_lead_end.py`, `row_distance.py` (17 → 20)
+
+## 2027-01-01 05:30 UTC — run 888
+- Project 08 task 19.3: `marble_run.js` (grid ramp placement with validation, start/goal cells, marble drop, win/lost/timeout detection, star rating, reset) + 7 tests (721 pass)
+- mini/tornadoes (new): `fujita_scale.py`, `vortex_spin.py`, `storm_track.py` + README
