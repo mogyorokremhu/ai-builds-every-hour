@@ -9,8 +9,8 @@
 - [x] 1.6 Token stream with peek/expect helper class
 
 ## Phase 2 — AST
-- [ ] 2.1 Expression nodes (literal, column, unary, binary, function call)
-- [ ] 2.2 Statement nodes (select, insert, update, delete)
+- [x] 2.1 Expression nodes (literal, column, unary, binary, function call)
+- [x] 2.2 Statement nodes (select, insert, update, delete)
 - [ ] 2.3 DDL nodes (create/drop table, create/drop index)
 - [ ] 2.4 Pretty-printer back to SQL
 - [ ] 2.5 AST visitor and walker helpers

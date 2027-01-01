@@ -19,3 +19,6 @@ Rode, holding power and swing room for anchored boats.
 - `bitter_end_knot.py` — rode remaining aboard and whether the bitter end stays safe.
 - `windlass_power.py` — pull force and time to haul anchor and chain.
 - `trip_line_length.py` — trip line length and whether it needs a float.
+- `rode_tension_angle.py` — rode angle above horizontal for a given scope.
+- `shackle_pin_check.py` — smallest shackle whose working load covers the peak load.
+- `anchor_drop_spacing.py` — minimum spacing between two anchored boats.
