@@ -22,3 +22,6 @@ Spin, string and fall in tiny scripts.
 - `string_stretch.py` — elastic stretch of the string under a hard stop.
 - `response_catch_time.py` — time to climb back once the string catches.
 - `wind_turns.py` — wraps per layer and layers of string on the axle.
+- `string_tangle_odds.py` — chance of at least one tangle in a run of tricks.
+- `spin_time_half_life.py` — spin-rate half-life from two readings and time to a target.
+- `catch_force.py` — average force on the finger when the yo-yo is caught.
