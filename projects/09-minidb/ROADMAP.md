@@ -11,7 +11,7 @@
 ## Phase 2 — AST
 - [x] 2.1 Expression nodes (literal, column, unary, binary, function call)
 - [x] 2.2 Statement nodes (select, insert, update, delete)
-- [ ] 2.3 DDL nodes (create/drop table, create/drop index)
+- [x] 2.3 DDL nodes (create/drop table, create/drop index)
 - [ ] 2.4 Pretty-printer back to SQL
 - [ ] 2.5 AST visitor and walker helpers
 - [ ] 2.6 AST equality and S-expression dump for tests

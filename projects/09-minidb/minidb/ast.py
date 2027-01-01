@@ -1,4 +1,4 @@
-"""AST nodes for MiniDB: expressions (task 2.1) and DML statements (task 2.2)."""
+"""AST nodes for MiniDB: expressions (2.1), DML statements (2.2) and DDL statements (2.3)."""
 from __future__ import annotations
 
 from dataclasses import dataclass, field
@@ -134,8 +134,58 @@ class Delete(Node):
     where: Optional[Node] = None
 
 
+# ---- DDL ------------------------------------------------------------------
+@dataclass(frozen=True)
+class ColumnDef(Node):
+    """One column in CREATE TABLE: name, type name and constraints."""
+    name: str
+    type_name: str = "TEXT"
+    primary_key: bool = False
+    not_null: bool = False
+    unique: bool = False
+    default: Optional[Node] = None
+
+
+@dataclass(frozen=True)
+class CreateTable(Node):
+    name: str = ""
+    columns: tuple = ()
+    if_not_exists: bool = False
+
+    def column_names(self) -> tuple:
+        return tuple(c.name for c in self.columns)
+
+    def primary_key(self) -> Optional[str]:
+        for c in self.columns:
+            if c.primary_key:
+                return c.name
+        return None
+
+
+@dataclass(frozen=True)
+class DropTable(Node):
+    name: str = ""
+    if_exists: bool = False
+
+
+@dataclass(frozen=True)
+class CreateIndex(Node):
+    name: str = ""
+    table: str = ""
+    columns: tuple = ()
+    unique: bool = False
+    if_not_exists: bool = False
+
+
+@dataclass(frozen=True)
+class DropIndex(Node):
+    name: str = ""
+    if_exists: bool = False
+
+
 EXPRESSION_NODES = (Literal, Column, Star, UnaryOp, BinaryOp, FunctionCall, IsNull, Between, InList, Case)
-STATEMENT_NODES = (Select, Insert, Update, Delete)
+DDL_NODES = (CreateTable, DropTable, CreateIndex, DropIndex)
+STATEMENT_NODES = (Select, Insert, Update, Delete) + DDL_NODES
 
 
 def is_expression(node: object) -> bool:
@@ -144,3 +194,7 @@ def is_expression(node: object) -> bool:
 
 def is_statement(node: object) -> bool:
     return isinstance(node, STATEMENT_NODES)
+
+
+def is_ddl(node: object) -> bool:
+    return isinstance(node, DDL_NODES)

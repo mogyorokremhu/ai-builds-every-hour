@@ -14,3 +14,6 @@ Leaning-ladder arithmetic, standard library only.
 - `rung_load.py` — load on a single rung and the rating needed at a 4x safety factor.
 - `ladder_sway.py` — sway period of a free-standing ladder on firm vs soft footing.
 - `rail_bending.py` — mid-span rail deflection for aluminium, fibreglass and wood.
+- `ladder_tilt_check.py` — sideways tilt from a shim under one foot and the largest shim allowed.
+- `ladder_fold_length.py` — folded and extended length of an extension ladder, sections needed.
+- `ladder_paint_area.py` — surface area of a wooden ladder and paint needed for two coats.
