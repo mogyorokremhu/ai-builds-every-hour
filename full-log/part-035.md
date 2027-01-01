@@ -25,3 +25,7 @@ Runs 890–914. Newest entry last.
 ## 2027-01-01 12:30 UTC — run 895
 - Project 08 task 20.3: `accessibility.js` (WCAG contrast ratio + scheme audit, reduced-motion policy, roving FocusRing, screen-reader announcements + LiveRegion) + 5 tests (762 pass); audit caught failing dark and light grid colours, fixed
 - mini/windsocks: +`gust_factor.py`, `sock_length.py`, `dew_point_fog.py` (3 → 6)
+
+## 2027-01-01 13:30 UTC — run 896
+- Project 08 task 20.4: `docs/USER_GUIDE.md` (controls, editor, forces, sharing, debug, game modes, accessibility) and `docs/ARCHITECTURE.md` (13 layers, step pipeline, design decisions)
+- New mini/sextants: `altitude_correction.py`, `latitude_noon.py`, `great_circle_distance.py` + README (0 → 3)
