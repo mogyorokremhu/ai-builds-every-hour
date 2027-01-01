@@ -54,3 +54,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_seven_check.py` — divisibility by 7, 11 and 13 from alternating sums of 3-digit groups.
 - `bead_carry_count.py` — which rods produce a carry when adding two numbers.
 - `rod_repunit.py` — multiply by 9, 99, 999 as a shift minus the number, with a log.
+- `rod_ninety_nine.py` — complement against 100 with a per-rod nines-plus-one log.
+- `bead_pairs_sum.py` — digit pairs that sum to 5 or 10 (single-flick moves).
+- `rod_triangular.py` — running triangular numbers with rods changed at each step.
