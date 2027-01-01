@@ -7,7 +7,13 @@ from .tokens import KEYWORDS, OPERATORS, PUNCTUATION, Token, TokenType
 class LexError(Exception):
     def __init__(self, message: str, line: int, col: int):
         super().__init__(f"{message} at line {line}, column {col}")
+        self.message = message
         self.line, self.col = line, col
+
+    def pretty(self, src: str) -> str:
+        """Message with the offending source line and a caret under the column."""
+        from .errors import format_error
+        return format_error(src, self.message, self.line, self.col)
 
 
 def tokenize(src: str) -> list[Token]:
@@ -68,12 +74,37 @@ def tokenize(src: str) -> list[Token]:
             adv(j - i)
         elif c == "'":
             sl, sc = line, col
-            j = i + 1
-            while j < n and src[j] != "'":
+            j, buf = i + 1, []
+            while True:
+                if j >= n:
+                    raise LexError("unterminated string", sl, sc)
+                if src[j] == "'":
+                    if j + 1 < n and src[j + 1] == "'":  # escaped quote
+                        buf.append("'")
+                        j += 2
+                        continue
+                    break
+                buf.append(src[j])
                 j += 1
-            if j >= n:
-                raise LexError("unterminated string", sl, sc)
-            toks.append(Token(TokenType.STRING, src[i + 1:j], sl, sc))
+            toks.append(Token(TokenType.STRING, "".join(buf), sl, sc))
+            adv(j + 1 - i)
+        elif c in '"`':
+            sl, sc = line, col
+            j, buf = i + 1, []
+            while True:
+                if j >= n:
+                    raise LexError("unterminated quoted identifier", sl, sc)
+                if src[j] == c:
+                    if j + 1 < n and src[j + 1] == c:
+                        buf.append(c)
+                        j += 2
+                        continue
+                    break
+                buf.append(src[j])
+                j += 1
+            if not buf:
+                raise LexError("empty quoted identifier", sl, sc)
+            toks.append(Token(TokenType.IDENT, "".join(buf), sl, sc))
             adv(j + 1 - i)
         else:
             op = next((o for o in OPERATORS if src.startswith(o, i)), None)
