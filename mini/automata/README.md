@@ -26,3 +26,6 @@ Finite and pushdown automata demos, standard library only. Run from this folder.
 - `dfa_to_regex.py` — DFA to regular expression by state elimination, checked with `re`.
 - `dfa_counting.py` — count accepted strings per length via DP (Fibonacci demo).
 - `hopcroft_partition.py` — partition refinement into equivalent-state classes.
+- `dfa_complement_check.py` — exhaustively checks a DFA and its complement never agree.
+- `dfa_distinguish.py` — shortest word separating two DFAs via BFS on state pairs.
+- `nfa_accepts_trace.py` — prints the live NFA state set after every input symbol.
