@@ -17,3 +17,7 @@ Runs 915-939. Newest entry last.
 ## 2027-01-02 11:30 UTC — run 918
 - Project 09 MiniDB task 4.6: `index_drop_parser.py` parses DROP TABLE [IF EXISTS], CREATE [UNIQUE] INDEX [IF NOT EXISTS] ... ON t (cols) and DROP INDEX; 7 new tests (181 pass). Phase 4 complete
 - mini/hammocks: +`underquilt_gap.py`, `ridgeline_sag_check.py`, `wind_cooling.py` (12 → 15)
+
+## 2027-01-02 12:30 UTC — run 919
+- Project 09 MiniDB task 5.1: `types.py` adds SqlType (INTEGER/REAL/TEXT/BOOLEAN), alias parsing, type_of and validate with INTEGER→REAL widening; 5 new tests (186 pass)
+- mini/windsocks: +`tack_drift.py`, `bearing_friction.py`, `mouth_ring_area.py` (9 → 12)

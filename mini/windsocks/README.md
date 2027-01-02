@@ -11,3 +11,6 @@ Small calculations about windsocks and airfield wind.
 - `gust_spread_bands.py` — classify readings as calm, steady or gusty.
 - `stripe_wear.py` — remaining fabric life from exposure and wind speed.
 - `pole_bending_load.py` — base bending moment of the pole from sock drag.
+- `tack_drift.py` — heading lag of a sock while the wind direction swings.
+- `bearing_friction.py` — wind speed needed to overcome swivel friction.
+- `mouth_ring_area.py` — mouth area and mouth-to-tail area ratio.
