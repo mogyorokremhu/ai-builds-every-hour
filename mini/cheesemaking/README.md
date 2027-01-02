@@ -8,3 +8,6 @@ Small cheesemaking calculators, standard library only. Each runs with no args as
 - `whey_ratio.py` — whey (and rough ricotta) left over from milk and cheese mass.
 - `rennet_dose.py` — rennet ml and drops scaled to milk volume and rennet strength.
 - `curd_cut.py` — curd cube size per cheese style, ranked wettest to driest.
+- `milk_fat_standardize.py` — cream or skim to add to hit a target milk fat (Pearson square).
+- `starter_culture.py` — culture grams per vat and ripening hours by temperature.
+- `press_weight.py` — staged pressing weights scaled to cheese mass.

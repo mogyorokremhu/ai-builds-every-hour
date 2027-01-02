@@ -25,7 +25,7 @@
 - [x] 3.6 Parenthesised expressions and parse errors
 
 ## Phase 4 — Statement parser
-- [ ] 4.1 SELECT list, FROM, WHERE
+- [x] 4.1 SELECT list, FROM, WHERE
 - [ ] 4.2 ORDER BY, LIMIT, OFFSET
 - [ ] 4.3 INSERT (values and multi-row)
 - [ ] 4.4 UPDATE and DELETE
