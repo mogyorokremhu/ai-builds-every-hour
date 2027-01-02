@@ -13,3 +13,6 @@ Textile weaving helpers, standard library only.
 - `twill_angle.py` — twill diagonal angle from ends/cm, picks/cm and step.
 - `tie_up_check.py` — render pick rows from a threading / tie-up / treadling draft.
 - `warp_color_order.py` — expand warp colour stripe specs and total yarn per colour.
+- `warp_length.py` — warp length to wind from cloth length, take-up, shrinkage and waste.
+- `weft_per_pick.py` — weft per pick (with draw-in) and total metres of weft.
+- `loom_tension_ramp.py` — extra warp stretch as the shed opens wider.

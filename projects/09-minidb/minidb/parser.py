@@ -117,12 +117,56 @@ class Parser:
             return A.Literal(False)
         if t.is_kw("NULL"):
             return A.Literal(None)
+        if t.is_kw("CASE"):
+            return self._case()
+        if t.type is TokenType.IDENT and self.ts.peek().type is TokenType.PUNCT and self.ts.peek().value == "(":
+            return self._call(t.value)
         if t.type is TokenType.IDENT:
             if self.ts.match_punct("."):
                 return A.Column(self.ts.expect_ident().value, t.value)
             return A.Column(t.value)
         desc = "end of input" if t.type is TokenType.EOF else repr(t.value)
         raise ParseError(f"expected an expression, found {desc}", t)
+
+
+def _call(self, name: str) -> A.Node:
+    """name(args) | name(*) | name(DISTINCT expr) | name()."""
+    self.ts.expect_punct("(")
+    if self.ts.match_punct(")"):
+        return A.FunctionCall(name, ())
+    distinct = self.ts.match_kw("DISTINCT") is not None
+    if self.ts.peek().type is TokenType.OP and self.ts.peek().value == "*":
+        self.ts.next()
+        self.ts.expect_punct(")")
+        return A.FunctionCall(name, (A.Star(),), distinct)
+    args = [self.parse_expression()]
+    while self.ts.match_punct(","):
+        args.append(self.parse_expression())
+    self.ts.expect_punct(")")
+    return A.FunctionCall(name, tuple(args), distinct)
+
+
+def _case(self) -> A.Node:
+    """CASE WHEN c THEN v [WHEN ...] [ELSE e] END, plus simple form CASE x WHEN v THEN ..."""
+    subject = None
+    if not self.ts.peek().is_kw("WHEN"):
+        subject = self.parse_expression()
+    whens = []
+    while self.ts.match_kw("WHEN"):
+        cond = self.parse_expression()
+        if subject is not None:
+            cond = A.BinaryOp("=", subject, cond)
+        self.ts.expect_kw("THEN")
+        whens.append((cond, self.parse_expression()))
+    if not whens:
+        raise ParseError("CASE needs at least one WHEN", self.ts.peek())
+    else_ = self.parse_expression() if self.ts.match_kw("ELSE") else None
+    self.ts.expect_kw("END")
+    return A.Case(tuple(whens), else_)
+
+
+Parser._call = _call  # type: ignore[attr-defined]
+Parser._case = _case  # type: ignore[attr-defined]
 
 
 def parse_expression(src: str) -> A.Node:

@@ -21,7 +21,7 @@
 - [x] 3.2 Arithmetic and comparison operators
 - [x] 3.3 AND / OR / NOT
 - [x] 3.4 IS NULL, BETWEEN, IN, LIKE
-- [ ] 3.5 Function calls and CASE expressions
+- [x] 3.5 Function calls and CASE expressions
 - [ ] 3.6 Parenthesised expressions and parse errors
 
 ## Phase 4 — Statement parser
