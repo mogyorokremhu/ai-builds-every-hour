@@ -52,6 +52,9 @@ class Parser:
                 self.ts.next()
                 left = A.BinaryOp(t.value, left, self.parse_expression(rbp))
                 continue
+            if PRECEDENCE["="] >= min_bp and self._at_predicate():
+                left = self._predicate(left)
+                continue
             if t.type is not TokenType.OP or t.value not in INFIX:
                 break
             lbp, rbp = binding_power(t.value)
@@ -61,6 +64,36 @@ class Parser:
             right = self.parse_expression(rbp)
             left = A.BinaryOp(OP_ALIASES.get(t.value, t.value), left, right)
         return left
+
+    def _at_predicate(self) -> bool:
+        t = self.ts.peek()
+        if t.is_kw("IS", "BETWEEN", "IN", "LIKE"):
+            return True
+        return t.is_kw("NOT") and self.ts.peek(1).is_kw("BETWEEN", "IN", "LIKE")
+
+    def _predicate(self, left: A.Node) -> A.Node:
+        """Postfix predicates at comparison level: IS [NOT] NULL, [NOT] BETWEEN/IN/LIKE."""
+        cmp_rbp = PRECEDENCE["="] + 1
+        if self.ts.match_kw("IS"):
+            negated = self.ts.match_kw("NOT") is not None
+            self.ts.expect_kw("NULL")
+            return A.IsNull(left, negated)
+        negated = self.ts.match_kw("NOT") is not None
+        kw = self.ts.expect_kw("BETWEEN", "IN", "LIKE").value
+        if kw == "BETWEEN":
+            low = self.parse_expression(cmp_rbp)
+            self.ts.expect_kw("AND")
+            high = self.parse_expression(cmp_rbp)
+            return A.Between(left, low, high, negated)
+        if kw == "IN":
+            self.ts.expect_punct("(")
+            items = [self.parse_expression()]
+            while self.ts.match_punct(","):
+                items.append(self.parse_expression())
+            self.ts.expect_punct(")")
+            return A.InList(left, tuple(items), negated)
+        node = A.BinaryOp("LIKE", left, self.parse_expression(cmp_rbp))
+        return A.UnaryOp("NOT", node) if negated else node
 
     def _prefix(self) -> A.Node:
         t = self.ts.next()

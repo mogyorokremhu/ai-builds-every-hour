@@ -8,3 +8,6 @@ Small calculations about windsocks and airfield wind.
 - `gust_factor.py` — gust factor and spread from a series of readings.
 - `sock_length.py` — how many stripes stand flat at a given wind speed.
 - `dew_point_fog.py` — fog risk from temperature, dew point and wind.
+- `gust_spread_bands.py` — classify readings as calm, steady or gusty.
+- `stripe_wear.py` — remaining fabric life from exposure and wind speed.
+- `pole_bending_load.py` — base bending moment of the pole from sock drag.
