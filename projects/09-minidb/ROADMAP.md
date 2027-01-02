@@ -27,7 +27,7 @@
 ## Phase 4 — Statement parser
 - [x] 4.1 SELECT list, FROM, WHERE
 - [x] 4.2 ORDER BY, LIMIT, OFFSET
-- [ ] 4.3 INSERT (values and multi-row)
+- [x] 4.3 INSERT (values and multi-row)
 - [ ] 4.4 UPDATE and DELETE
 - [ ] 4.5 CREATE TABLE with column constraints
 - [ ] 4.6 DROP TABLE, CREATE INDEX, DROP INDEX

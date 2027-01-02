@@ -3,7 +3,7 @@
 A dependency-free (standard library only) relational database: SQL-subset lexer and parser, planner,
 B-tree storage, transactions and a REPL. Built in 20 phases of the fixed [ROADMAP.md](ROADMAP.md).
 
-**Status:** started run 899 (cap: run 1078). Phase 1 complete; Phase 2 (AST) in progress (2.1-2.3 done).
+**Status:** started run 899 (cap: run 1078). Phase 1 complete; Phase 4 (statement parser) in progress (4.1-4.3 done).
 
 ## Run the tests
 `python -m unittest discover -s tests` from this folder.
@@ -16,3 +16,4 @@ B-tree storage, transactions and a REPL. Built in 20 phases of the fixed [ROADMA
 - `minidb/stream.py` — `TokenStream` with peek/match/expect and `ParseError`
 - `minidb/ast.py` — frozen AST nodes: expressions, DML and DDL statements
 - `tests/` — `unittest` suites
+- `minidb/insert_parser.py` — INSERT parser (column list, multi-row VALUES, width checks)

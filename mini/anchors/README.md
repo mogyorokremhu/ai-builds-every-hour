@@ -22,3 +22,6 @@ Rode, holding power and swing room for anchored boats.
 - `rode_tension_angle.py` — rode angle above horizontal for a given scope.
 - `shackle_pin_check.py` — smallest shackle whose working load covers the peak load.
 - `anchor_drop_spacing.py` — minimum spacing between two anchored boats.
+- `rode_weight_in_water.py` — apparent underwater weight of chain and rope rode.
+- `anchor_reset_count.py` — counts drag excursions outside the swing radius from position fixes.
+- `wind_veer_swing.py` — arc swept at the end of the rode when the wind veers.
