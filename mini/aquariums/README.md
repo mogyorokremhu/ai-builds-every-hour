@@ -41,3 +41,6 @@ Fishkeeping maths, standard library only.
 - `refugium_turnover.py` — macroalgae nitrate uptake, grams needed for a nitrate load and weekly prune mass.
 - `lid_gap_evaporation.py` — daily water loss by lid opening, humidity added and the widest gap under a limit.
 - `fish_color_tint.py` — lamp channel mix to RGB tint, colour temperature and a plain label.
+- `sump_volume_buffer.py` — drain-down litres on a power cut, sump headroom and the safe running level.
+- `kelvin_to_par.py` — lamp lumens at a colour temperature to PAR photon flux at the water surface.
+- `siphon_start_time.py` — gravel-vac siphon flow rate, drain time for a water change and head needed.

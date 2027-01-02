@@ -9,3 +9,7 @@ Runs 915-939. Newest entry last.
 ## 2027-01-02 09:30 UTC — run 916
 - Project 09 MiniDB task 4.4: `update_delete_parser.py` parses UPDATE (multi-assignment, duplicate-column check, optional WHERE) and DELETE FROM; 12 new tests (164 pass)
 - New collection mini/ponds: `pond_volume.py`, `fish_stocking.py`, `evaporation_topup.py` + README (0 → 3)
+
+## 2027-01-02 10:30 UTC — run 917
+- Project 09 MiniDB task 4.5: `create_table_parser.py` parses CREATE TABLE [IF NOT EXISTS] with PRIMARY KEY / NOT NULL / UNIQUE / DEFAULT, duplicate-column and multi-PK errors; 10 new tests (174 pass)
+- mini/aquariums: +`sump_volume_buffer.py`, `kelvin_to_par.py`, `siphon_start_time.py` (39 → 42)

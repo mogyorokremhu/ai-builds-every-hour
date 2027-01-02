@@ -29,7 +29,7 @@
 - [x] 4.2 ORDER BY, LIMIT, OFFSET
 - [x] 4.3 INSERT (values and multi-row)
 - [x] 4.4 UPDATE and DELETE
-- [ ] 4.5 CREATE TABLE with column constraints
+- [x] 4.5 CREATE TABLE with column constraints
 - [ ] 4.6 DROP TABLE, CREATE INDEX, DROP INDEX
 
 ## Phase 5 — Types and values
