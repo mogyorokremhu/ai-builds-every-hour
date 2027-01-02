@@ -1,0 +1,78 @@
+"""Pratt (precedence-climbing) expression parser.
+
+3.1 provides the skeleton: a binding-power table, atoms (literals and possibly qualified
+columns) and the left-associative infix loop for + - * /.  Later tasks extend `INFIX`
+and `Parser._prefix` with more operators and forms.
+"""
+from __future__ import annotations
+
+from . import ast as A
+from .lexer import tokenize
+from .stream import ParseError, TokenStream
+from .tokens import Token, TokenType
+
+# (left binding power, right binding power); higher binds tighter. Left-assoc: right = left + 1.
+# Levels are spaced by 10 so later tasks can slot in operators (comparison, NOT, AND, OR...).
+PRECEDENCE: dict[str, int] = {
+    "OR": 10, "AND": 20, "NOT": 30,
+    "=": 40, "<>": 40, "!=": 40, "<": 40, "<=": 40, ">": 40, ">=": 40,
+    "||": 50, "+": 60, "-": 60, "*": 70, "/": 70, "%": 70,
+}
+
+# Infix operators the parser currently understands (grows in 3.2-3.4).
+INFIX: frozenset[str] = frozenset({"+", "-", "*", "/"})
+
+
+def binding_power(op: str) -> tuple[int, int]:
+    """Return (left, right) binding power of a binary operator."""
+    lbp = PRECEDENCE[op]
+    return lbp, lbp + 1
+
+
+class Parser:
+    def __init__(self, tokens: list[Token]):
+        self.ts = TokenStream(tokens)
+
+    def parse_expression(self, min_bp: int = 0) -> A.Node:
+        left = self._prefix()
+        while True:
+            t = self.ts.peek()
+            if t.type is not TokenType.OP or t.value not in INFIX:
+                break
+            lbp, rbp = binding_power(t.value)
+            if lbp < min_bp:
+                break
+            self.ts.next()
+            right = self.parse_expression(rbp)
+            left = A.BinaryOp(t.value, left, right)
+        return left
+
+    def _prefix(self) -> A.Node:
+        t = self.ts.next()
+        if t.type is TokenType.INTEGER:
+            return A.Literal(int(t.value))
+        if t.type is TokenType.REAL:
+            return A.Literal(float(t.value))
+        if t.type is TokenType.STRING:
+            return A.Literal(t.value)
+        if t.is_kw("TRUE"):
+            return A.Literal(True)
+        if t.is_kw("FALSE"):
+            return A.Literal(False)
+        if t.is_kw("NULL"):
+            return A.Literal(None)
+        if t.type is TokenType.IDENT:
+            if self.ts.match_punct("."):
+                return A.Column(self.ts.expect_ident().value, t.value)
+            return A.Column(t.value)
+        desc = "end of input" if t.type is TokenType.EOF else repr(t.value)
+        raise ParseError(f"expected an expression, found {desc}", t)
+
+
+def parse_expression(src: str) -> A.Node:
+    """Parse `src` as one complete expression."""
+    p = Parser(tokenize(src))
+    node = p.parse_expression()
+    if not p.ts.at_end():
+        raise ParseError(f"unexpected {p.ts._desc()} after expression", p.ts.peek())
+    return node

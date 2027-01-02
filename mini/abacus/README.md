@@ -57,3 +57,6 @@ Bead-counting tools. Standard library only; each file runs a demo with self-chec
 - `rod_ninety_nine.py` — complement against 100 with a per-rod nines-plus-one log.
 - `bead_pairs_sum.py` — digit pairs that sum to 5 or 10 (single-flick moves).
 - `rod_triangular.py` — running triangular numbers with rods changed at each step.
+- `rod_quintuple.py` — multiply by 5 as shift-then-halve, with a halving helper.
+- `bead_heaven_count.py` — count lit heaven (5) and earth (1) beads in a number.
+- `rod_sum_of_digits_steps.py` — digital root with every pass listed.

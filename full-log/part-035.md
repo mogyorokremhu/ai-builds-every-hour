@@ -69,3 +69,7 @@ Runs 890–914. Newest entry last.
 ## 2027-01-01 23:30 UTC — run 906
 - Project 09 MiniDB task 2.6: `sexpr.py` with `to_sexpr` (compact/indented S-expression dump), strict `structural_equal` (1 vs 1.0 vs True differ) and `first_difference`; 9 new tests (68 pass) — Phase 2 complete
 - mini/airships: +`pitch_trim_weight.py`, `dynamic_lift_speed.py`, `envelope_pressure_margin.py` (21 → 24)
+
+## 2027-01-02 00:30 UTC — run 907
+- Project 09 MiniDB task 3.1: `parser.py` Pratt parser skeleton with binding-power table, atoms (literals, qualified columns), left-associative + - * / and `parse_expression`; 7 new tests (75 pass)
+- mini/abacus: +`rod_quintuple.py`, `bead_heaven_count.py`, `rod_sum_of_digits_steps.py` (52 → 55)

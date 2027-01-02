@@ -17,7 +17,7 @@
 - [x] 2.6 AST equality and S-expression dump for tests
 
 ## Phase 3 — Expression parser
-- [ ] 3.1 Pratt parser skeleton with precedence table
+- [x] 3.1 Pratt parser skeleton with precedence table
 - [ ] 3.2 Arithmetic and comparison operators
 - [ ] 3.3 AND / OR / NOT
 - [ ] 3.4 IS NULL, BETWEEN, IN, LIKE
