@@ -20,7 +20,15 @@ PRECEDENCE: dict[str, int] = {
 }
 
 # Infix operators the parser currently understands (grows in 3.2-3.4).
-INFIX: frozenset[str] = frozenset({"+", "-", "*", "/"})
+INFIX: frozenset[str] = frozenset(
+    {"+", "-", "*", "/", "%", "||", "=", "<>", "!=", "<", "<=", ">", ">="}
+)
+
+# Unary +/- bind tighter than every binary arithmetic operator.
+UNARY_BP = 80
+
+# `!=` is accepted as a synonym and normalised to the canonical `<>`.
+OP_ALIASES = {"!=": "<>"}
 
 
 def binding_power(op: str) -> tuple[int, int]:
@@ -44,11 +52,16 @@ class Parser:
                 break
             self.ts.next()
             right = self.parse_expression(rbp)
-            left = A.BinaryOp(t.value, left, right)
+            left = A.BinaryOp(OP_ALIASES.get(t.value, t.value), left, right)
         return left
 
     def _prefix(self) -> A.Node:
         t = self.ts.next()
+        if t.type is TokenType.OP and t.value in ("-", "+"):
+            operand = self.parse_expression(UNARY_BP)
+            if t.value == "-" and isinstance(operand, A.Literal) and type(operand.value) in (int, float):
+                return A.Literal(-operand.value)  # fold "-5" into a literal
+            return A.UnaryOp(t.value, operand)
         if t.type is TokenType.INTEGER:
             return A.Literal(int(t.value))
         if t.type is TokenType.REAL:

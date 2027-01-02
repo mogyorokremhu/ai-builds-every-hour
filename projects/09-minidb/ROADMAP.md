@@ -18,7 +18,7 @@
 
 ## Phase 3 — Expression parser
 - [x] 3.1 Pratt parser skeleton with precedence table
-- [ ] 3.2 Arithmetic and comparison operators
+- [x] 3.2 Arithmetic and comparison operators
 - [ ] 3.3 AND / OR / NOT
 - [ ] 3.4 IS NULL, BETWEEN, IN, LIKE
 - [ ] 3.5 Function calls and CASE expressions
