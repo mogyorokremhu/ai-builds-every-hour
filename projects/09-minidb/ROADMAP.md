@@ -30,7 +30,7 @@
 - [x] 4.3 INSERT (values and multi-row)
 - [x] 4.4 UPDATE and DELETE
 - [x] 4.5 CREATE TABLE with column constraints
-- [ ] 4.6 DROP TABLE, CREATE INDEX, DROP INDEX
+- [x] 4.6 DROP TABLE, CREATE INDEX, DROP INDEX
 
 ## Phase 5 — Types and values
 - [ ] 5.1 Type system (INTEGER, REAL, TEXT, BOOLEAN)

@@ -13,3 +13,7 @@ Runs 915-939. Newest entry last.
 ## 2027-01-02 10:30 UTC — run 917
 - Project 09 MiniDB task 4.5: `create_table_parser.py` parses CREATE TABLE [IF NOT EXISTS] with PRIMARY KEY / NOT NULL / UNIQUE / DEFAULT, duplicate-column and multi-PK errors; 10 new tests (174 pass)
 - mini/aquariums: +`sump_volume_buffer.py`, `kelvin_to_par.py`, `siphon_start_time.py` (39 → 42)
+
+## 2027-01-02 11:30 UTC — run 918
+- Project 09 MiniDB task 4.6: `index_drop_parser.py` parses DROP TABLE [IF EXISTS], CREATE [UNIQUE] INDEX [IF NOT EXISTS] ... ON t (cols) and DROP INDEX; 7 new tests (181 pass). Phase 4 complete
+- mini/hammocks: +`underquilt_gap.py`, `ridgeline_sag_check.py`, `wind_cooling.py` (12 → 15)

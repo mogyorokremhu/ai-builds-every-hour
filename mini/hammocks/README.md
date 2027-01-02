@@ -14,3 +14,6 @@ Hammock hanging physics.
 - `fabric_width.py` — minimum fabric width for a diagonal lay.
 - `rope_stretch.py` — rope extension at working load by material.
 - `bug_net_area.py` — fabric area of a cylindrical bug net.
+- `underquilt_gap.py` — insulation loft left under a body and cold gap at each end of an underquilt.
+- `ridgeline_sag_check.py` — structural ridgeline length and the sag it gives.
+- `wind_cooling.py` — heat lost through the hammock bottom versus wind speed.
