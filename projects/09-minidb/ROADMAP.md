@@ -22,7 +22,7 @@
 - [x] 3.3 AND / OR / NOT
 - [x] 3.4 IS NULL, BETWEEN, IN, LIKE
 - [x] 3.5 Function calls and CASE expressions
-- [ ] 3.6 Parenthesised expressions and parse errors
+- [x] 3.6 Parenthesised expressions and parse errors
 
 ## Phase 4 — Statement parser
 - [ ] 4.1 SELECT list, FROM, WHERE

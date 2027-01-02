@@ -102,6 +102,13 @@ class Parser:
             if t.value == "-" and isinstance(operand, A.Literal) and type(operand.value) in (int, float):
                 return A.Literal(-operand.value)  # fold "-5" into a literal
             return A.UnaryOp(t.value, operand)
+        if t.type is TokenType.PUNCT and t.value == "(":
+            inner = self.parse_expression()
+            close = self.ts.peek()
+            if not (close.type is TokenType.PUNCT and close.value == ")"):
+                raise ParseError(f"expected ')' to close '(' opened at line {t.line}, column {t.col}", close)
+            self.ts.next()
+            return inner
         if t.is_kw("NOT"):
             # NOT binds looser than comparison but tighter than AND: NOT a = b -> NOT (a = b)
             return A.UnaryOp("NOT", self.parse_expression(PRECEDENCE["NOT"]))
@@ -174,5 +181,18 @@ def parse_expression(src: str) -> A.Node:
     p = Parser(tokenize(src))
     node = p.parse_expression()
     if not p.ts.at_end():
-        raise ParseError(f"unexpected {p.ts._desc()} after expression", p.ts.peek())
+        t = p.ts.peek()
+        if t.type is TokenType.PUNCT and t.value == ")":
+            raise ParseError("unmatched ')'", t)
+        raise ParseError(f"unexpected {p.ts._desc()} after expression", t)
     return node
+
+
+def parse_expression_pretty(src: str) -> A.Node:
+    """Like parse_expression, but errors become ValueError with a source line and caret."""
+    from .errors import format_error
+
+    try:
+        return parse_expression(src)
+    except ParseError as e:
+        raise ValueError(format_error(src, e.message, e.token.line, e.token.col)) from None
