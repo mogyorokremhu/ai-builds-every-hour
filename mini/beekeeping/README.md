@@ -19,3 +19,6 @@ Small honeybee and apiary calculations.
 - `brood_cycle.py` — hatch, capping and emergence dates for queen, worker and drone brood.
 - `feeding_syrup.py` — 1:1 spring and 2:1 autumn sugar syrup quantities.
 - `mite_threshold.py` — mites per 100 bees from an alcohol wash versus action thresholds.
+- `wax_rendering.py` — Estimate beeswax yield from old comb, cappings and burr comb, and how many candles it makes.
+- `foraging_range.py` — Forager coverage: area of the circle around the hive for a given flight radius.
+- `smoker_fuel.py` — Smoker planning: burn time per fuel type and fuel needed for an apiary visit.

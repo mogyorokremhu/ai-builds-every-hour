@@ -45,6 +45,13 @@ class Parser:
         left = self._prefix()
         while True:
             t = self.ts.peek()
+            if t.is_kw("AND", "OR"):
+                lbp, rbp = binding_power(t.value)
+                if lbp < min_bp:
+                    break
+                self.ts.next()
+                left = A.BinaryOp(t.value, left, self.parse_expression(rbp))
+                continue
             if t.type is not TokenType.OP or t.value not in INFIX:
                 break
             lbp, rbp = binding_power(t.value)
@@ -62,6 +69,9 @@ class Parser:
             if t.value == "-" and isinstance(operand, A.Literal) and type(operand.value) in (int, float):
                 return A.Literal(-operand.value)  # fold "-5" into a literal
             return A.UnaryOp(t.value, operand)
+        if t.is_kw("NOT"):
+            # NOT binds looser than comparison but tighter than AND: NOT a = b -> NOT (a = b)
+            return A.UnaryOp("NOT", self.parse_expression(PRECEDENCE["NOT"]))
         if t.type is TokenType.INTEGER:
             return A.Literal(int(t.value))
         if t.type is TokenType.REAL:
