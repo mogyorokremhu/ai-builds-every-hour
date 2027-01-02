@@ -21,3 +21,7 @@ Runs 915-939. Newest entry last.
 ## 2027-01-02 12:30 UTC — run 919
 - Project 09 MiniDB task 5.1: `types.py` adds SqlType (INTEGER/REAL/TEXT/BOOLEAN), alias parsing, type_of and validate with INTEGER→REAL widening; 5 new tests (186 pass)
 - mini/windsocks: +`tack_drift.py`, `bearing_friction.py`, `mouth_ring_area.py` (9 → 12)
+
+## 2027-01-02 13:30 UTC — run 920
+- Project 09 MiniDB task 5.2: `nulls.py` adds Tri (TRUE/FALSE/UNKNOWN) with and/or/not truth tables, null-propagating compare/arith, IS NULL, COALESCE, NULLIF, IN/BETWEEN with NULLs and NULL sort keys; 8 new tests (194 pass)
+- New mini collection mini/kilns: `firing_cone.py`, `kiln_volume.py`, `cooling_curve.py` + README (0 → 3)
