@@ -23,3 +23,6 @@ Tiny text-layout toys in pure Python (standard library only).
 - `tab_stops.py` — expand tabs to custom tab stops with a ruler.
 - `number_align.py` — align numbers on the decimal point.
 - `hanging_indent.py` — hanging-indent bibliography-style paragraphs.
+- `rag_right_score.py` — score right-edge raggedness and find the tidiest wrap width.
+- `alignment_guide.py` — print text with a guide marking the longest-line column.
+- `title_case.py` — headline title case that keeps small words lowercase.

@@ -1,4 +1,5 @@
-"""Statement parser, part 1 (task 4.1): SELECT [DISTINCT] list FROM table [alias] [WHERE expr]."""
+"""Statement parser, part 1 (tasks 4.1-4.2): SELECT [DISTINCT] list FROM table [alias] [WHERE expr]
+[ORDER BY expr [ASC|DESC], ...] [LIMIT n [OFFSET m]]."""
 from __future__ import annotations
 
 from . import ast as A
@@ -34,6 +35,14 @@ def _select_item(p: Parser) -> A.SelectItem:
     return A.SelectItem(expr, alias)
 
 
+def _count(p: Parser, what: str) -> int:
+    t = p.ts.peek()
+    if t.type is not TokenType.INTEGER:
+        raise ParseError(f"{what} expects a non-negative integer, got {p.ts._desc()}", t)
+    p.ts.next()
+    return int(t.value)
+
+
 def parse_select_from(p: Parser) -> A.Select:
     """Parse a SELECT statement starting at the SELECT keyword (no trailing clauses yet)."""
     ts = p.ts
@@ -54,7 +63,29 @@ def parse_select_from(p: Parser) -> A.Select:
     where = p.parse_expression() if ts.match_kw("WHERE") else None
     if where is not None and table is None:
         raise ParseError("WHERE requires a FROM clause", ts.peek())
-    return A.Select(tuple(items), table, where, (), None, None, distinct)
+    order_by: list[A.OrderItem] = []
+    if ts.match_kw("ORDER"):
+        ts.expect_kw("BY")
+        while True:
+            expr = p.parse_expression()
+            desc = False
+            if ts.match_kw("DESC"):
+                desc = True
+            else:
+                ts.match_kw("ASC")
+            order_by.append(A.OrderItem(expr, desc))
+            if not ts.match_punct(","):
+                break
+    limit = offset = None
+    if ts.match_kw("LIMIT"):
+        limit = _count(p, "LIMIT")
+        if ts.match_punct(","):  # LIMIT offset, count (MySQL/SQLite form)
+            offset, limit = limit, _count(p, "LIMIT")
+    if ts.match_kw("OFFSET"):
+        if offset is not None:
+            raise ParseError("OFFSET given twice", ts.peek())
+        offset = _count(p, "OFFSET")
+    return A.Select(tuple(items), table, where, tuple(order_by), limit, offset, distinct)
 
 
 def parse_select(src: str) -> A.Select:

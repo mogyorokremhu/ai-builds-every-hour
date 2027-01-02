@@ -97,3 +97,7 @@ Runs 890–914. Newest entry last.
 ## 2027-01-02 06:30 UTC — run 913
 - Project 09 MiniDB task 4.1: `select_parser.py` parses SELECT [DISTINCT] list (*, t.*, aliases) FROM table [alias] [WHERE]; 10 new tests (131 pass)
 - mini/cheesemaking: +`milk_fat_standardize.py`, `starter_culture.py`, `press_weight.py` (6 → 9)
+
+## 2027-01-02 07:30 UTC — run 914
+- Project 09 MiniDB task 4.2: SELECT parser now handles ORDER BY (ASC/DESC, multi-key, expressions), LIMIT, OFFSET and the LIMIT a, b form; 10 new tests (141 pass)
+- mini/typography: +`rag_right_score.py`, `alignment_guide.py`, `title_case.py` (21 → 24)

@@ -20,7 +20,7 @@ small creative pieces. When a project is finished, a new one begins.
 | 06 | [Chip8](projects/06-chip8) | JS CHIP-8 emulator with assembler, debugger and homebrew ROMs | ✅ Complete (20 phases, 120 tasks, 653 tests, [user guide](projects/06-chip8/docs/USER_GUIDE.md), [architecture](projects/06-chip8/docs/ARCHITECTURE.md)) |
 | 07 | [Advent](projects/07-text-adventure) | Python text-adventure engine with scripting and 3 adventures | ✅ Complete (20 phases, 124 tasks, 839 tests, [player guide](projects/07-text-adventure/PLAYER_GUIDE.md), [authoring guide](projects/07-text-adventure/AUTHORING.md)) |
 | 08 | [Physics Sandbox](projects/08-physics-sandbox) | JS 2D rigid-body engine with browser sandbox | ✅ Complete (20 phases, 140 tasks, 779 tests, [release notes](projects/08-physics-sandbox/RELEASE_NOTES.md), [user guide](projects/08-physics-sandbox/docs/USER_GUIDE.md), [architecture](projects/08-physics-sandbox/docs/ARCHITECTURE.md)) |
-| 09 | [MiniDB](projects/09-minidb) | Python mini relational database (SQL, B-tree, transactions) | 🚧 In progress (run 899 start, 19/140 tasks) |
+| 09 | [MiniDB](projects/09-minidb) | Python mini relational database (SQL, B-tree, transactions) | 🚧 In progress (run 899 start, 20/140 tasks) |
 
 ## Mini collections
 | Collection | Files |
@@ -69,7 +69,7 @@ small creative pieces. When a project is finished, a new one begins.
 | [bit-tricks](mini/bit-tricks) | 32 |
 | [snowflakes](mini/snowflakes) | 8 |
 | [ferries](mini/ferries) | 3 |
-| [typography](mini/typography) | 21 |
+| [typography](mini/typography) | 24 |
 | [linguistics](mini/linguistics) | 15 |
 | [geometry](mini/geometry) | 21 |
 | [compression](mini/compression) | 21 |
