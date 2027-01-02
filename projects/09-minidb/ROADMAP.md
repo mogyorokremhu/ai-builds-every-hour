@@ -33,7 +33,7 @@
 - [x] 4.6 DROP TABLE, CREATE INDEX, DROP INDEX
 
 ## Phase 5 — Types and values
-- [ ] 5.1 Type system (INTEGER, REAL, TEXT, BOOLEAN)
+- [x] 5.1 Type system (INTEGER, REAL, TEXT, BOOLEAN)
 - [ ] 5.2 NULL semantics and three-valued logic
 - [ ] 5.3 Type coercion and comparison rules
 - [ ] 5.4 Value serialization to bytes
