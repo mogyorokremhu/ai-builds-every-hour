@@ -34,7 +34,7 @@
 
 ## Phase 5 — Types and values
 - [x] 5.1 Type system (INTEGER, REAL, TEXT, BOOLEAN)
-- [ ] 5.2 NULL semantics and three-valued logic
+- [x] 5.2 NULL semantics and three-valued logic
 - [ ] 5.3 Type coercion and comparison rules
 - [ ] 5.4 Value serialization to bytes
 - [ ] 5.5 Row encoding and decoding
